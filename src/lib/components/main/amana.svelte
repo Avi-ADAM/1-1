@@ -1,5 +1,6 @@
 <script>
   import { liUN } from '$lib/stores/liUN.js';
+  import { agentReturnUrl } from '$lib/func/agentReturn.js';
   import { Canvas } from '@threlte/core';
   import Scene from './globu.svelte';
   import { lang, setLanguage } from '$lib/stores/lang.js';
@@ -480,6 +481,14 @@
       let linko = `ref=true&id=${meData.data.id}&con=${find_contry_id(selected)}&un=${encodeURIComponent(formName)}&em=${encodeURIComponent(mail)}&lang=${$lang}`;
       linkos.set(linko);
       localStorage.setItem('linkos', linko);
+
+      // Back to an agent-prepared signup on 1lev1.com, when that is where they
+      // came from (and only then — see agentReturnUrl).
+      const agentBack = agentReturnUrl(returnParam, meData.data.id);
+      if (agentBack) {
+        window.location.href = agentBack;
+        return;
+      }
 
       if (returnParam) {
         window.location.href = `https://www.1lev1.com/hascama?${linko}`;

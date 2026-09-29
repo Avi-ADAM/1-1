@@ -1,5 +1,6 @@
 ﻿<script>
   import MultiSelect from 'svelte-multiselect';
+  import { agentReturnUrl } from '$lib/func/agentReturn.js';
   import { userName } from '../../stores/store.js';
   import { email } from '../registration/email.js';
   import { show } from '../registration/store-show.js';
@@ -483,6 +484,14 @@
               let linko = `ref=true&id=${chezinId}&con=${find_contry_id(selected)}&un=${encodeURIComponent($form.name)}&em=${encodeURIComponent(mail)}&lang=${$lang}`;
               linkos.set(linko);
               localStorage.setItem('linkos', linko);
+
+              // Back to an agent-prepared signup on 1lev1.com, when that is
+              // where they came from (and only then — see agentReturnUrl).
+              const agentBack = agentReturnUrl(returnParam, chezinId);
+              if (agentBack) {
+                window.location.href = agentBack;
+                return;
+              }
 
               if (returnParam) {
                 window.location.href = `https://www.1lev1.com/hascama?${linko}`;
