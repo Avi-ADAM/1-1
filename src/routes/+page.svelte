@@ -484,6 +484,27 @@ Es ist eine Reise von 9 Milliarden Schritten. Du kannst nur deinen einen eigenen
   });
 
   let content = $derived(CONTENT[currentLang] || CONTENT['he']);
+
+  // What the signature opens: consensus.1lev1.com, where a signatory settles
+  // disagreements by agreement. Languages without their own copy get English.
+  const CONSENSUS = {
+    he: {
+      title: 'חתמת? יש לך דרך לפתור מחלוקות בהסכמה',
+      text: 'מי שמסכים/ה להתנהל בהסכמה ובלי כפייה מקבל/ת את Consensus — פלטפורמה שבה כל הצדדים מציעים, טוענים ומגיעים יחד לנוסח שכולם יכולים לחיות איתו. החתימה על ההסכמה היא כל מה שצריך כדי להשתתף.',
+      button: 'ל־Consensus'
+    },
+    en: {
+      title: 'Signed? You now have a way to settle disagreements by agreement',
+      text: 'Whoever agrees to act by consent and without coercion gets Consensus — a platform where every side proposes, argues and reaches together a wording everyone can live with. Signing the agreement is all it takes to take part.',
+      button: 'Go to Consensus'
+    },
+    ar: {
+      title: 'وقّعت؟ لديك الآن طريقة لحلّ الخلافات بالتراضي',
+      text: 'من يوافق على التصرّف بالتراضي ودون إكراه يحصل على Consensus — منصة يقترح فيها كل طرف ويحاجّ ويصل الجميع معاً إلى صيغة يمكنهم التعايش معها. التوقيع على الاتفاقية هو كل ما يلزم للمشاركة.',
+      button: 'إلى Consensus'
+    }
+  };
+  let consensus = $derived(CONSENSUS[currentLang] || CONSENSUS.en);
   let isRTL = $derived(RTL_LOCALES.includes(currentLang));
 
   // All supported languages for the switcher — see $lib/config/locales.js
@@ -763,6 +784,20 @@ Es ist eine Reise von 9 Milliarden Schritten. Du kannst nur deinen einen eigenen
                shadow-lg shadow-pink-500/30 hover:shadow-pink-500/50 hover:scale-105"
       >
         {content.ctaButton}
+      </a>
+    </div>
+  </div>
+
+  <!-- ── Consensus ──────────────────────────────────────────────────────── -->
+  <div class="max-w-xl mx-auto px-6 pb-10 text-center">
+    <div class="rounded-2xl bg-gradient-to-br from-violet-600/20 to-indigo-600/20 border border-violet-400/30 p-8">
+      <h2 class="text-white font-bold text-xl mb-2">{consensus.title}</h2>
+      <p class="text-white/70 mb-6 leading-relaxed">{consensus.text}</p>
+      <a
+        href="https://consensus.1lev1.com"
+        class="inline-block border border-violet-300/60 hover:bg-violet-500/20 text-violet-100 font-semibold py-2.5 px-7 rounded-full transition-all"
+      >
+        {consensus.button}
       </a>
     </div>
   </div>

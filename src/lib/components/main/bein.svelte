@@ -36,6 +36,13 @@ let { idx = 1 } = $props();
     }
   };
 
+  // Signing opens consensus.1lev1.com — disagreements settled by agreement.
+  const consensusLink = {
+    he: 'לפתרון מחלוקות בהסכמה — Consensus',
+    en: 'Settle disagreements by agreement — Consensus',
+    ar: 'لحلّ الخلافات بالتراضي — Consensus'
+  };
+
   // Fall back to English for languages without their own copy here.
   const pick = (map) => map[$lang] ?? map.en;
 
@@ -83,6 +90,9 @@ let { idx = 1 } = $props();
         </a>
         <a href="/love" class="nav-link love-link">
           {$t('love.menu.map')}
+        </a>
+        <a href="https://consensus.1lev1.com" class="nav-link love-link" target="_blank" rel="noopener noreferrer">
+          {pick(consensusLink)}
         </a>
         <a href="https://www.1lev1.com/project/15" class="nav-link volunteer-link" target="_blank" rel="noopener noreferrer">
           {$lang === 'he' ? 'להתנדבות ותמיכה בעשיה' : $lang === 'en' ? 'Volunteer and support the initiative' : 'للتطوع ودعم المبادرة'}

@@ -1,6 +1,7 @@
 <script>
   import { liUN } from '$lib/stores/liUN.js';
   import { agentReturnUrl } from '$lib/func/agentReturn.js';
+  import { rememberSignature, signatureSource, sisterReturnUrl } from '$lib/func/sisterReturn.js';
   import { Canvas } from '@threlte/core';
   import Scene from './globu.svelte';
   import { lang, setLanguage } from '$lib/stores/lang.js';
@@ -444,6 +445,8 @@
 
       const response = await fetch('https://www.1lev1.com/api/chezin', {
         method: 'POST',
+        // Store the .1lev1.com signature cookies the response sets (see sisterReturn.js).
+        credentials: 'include',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           action: 'create',
@@ -451,7 +454,9 @@
           email: mail,
           countries: find_contry_id(selected),
           publishedAt: new Date().toISOString(),
-          fullAgreement: true
+          fullAgreement: true,
+          source: signatureSource(),
+          lang: $lang
         })
       });
 
@@ -487,6 +492,20 @@
       const agentBack = agentReturnUrl(returnParam, meData.data.id);
       if (agentBack) {
         window.location.href = agentBack;
+        return;
+      }
+
+      // Signed on behalf of a sister site (consensus.1lev1.com): the
+      // signature is all it asks for, so go straight back to the page.
+      rememberSignature({
+        id: meData.data.id,
+        name: formName,
+        email: mail,
+        countries: find_contry_id(selected)
+      });
+      const sisterBack = sisterReturnUrl(returnParam);
+      if (sisterBack) {
+        window.location.href = sisterBack;
         return;
       }
 

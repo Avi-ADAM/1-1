@@ -1,6 +1,7 @@
 ﻿<script>
   import MultiSelect from 'svelte-multiselect';
   import { agentReturnUrl } from '$lib/func/agentReturn.js';
+  import { rememberSignature, signatureSource, sisterReturnUrl } from '$lib/func/sisterReturn.js';
   import { userName } from '../../stores/store.js';
   import { email } from '../registration/email.js';
   import { show } from '../registration/store-show.js';
@@ -448,6 +449,8 @@
           console.log('t');
           fetch('https://www.1lev1.com/api/chezin', {
             method: 'POST',
+            // Store the .1lev1.com signature cookies the response sets (see sisterReturn.js).
+            credentials: 'include',
             headers: {
               'Content-Type': 'application/json'
             },
@@ -457,7 +460,9 @@
               email: mail,
               countries: find_contry_id(selected),
               publishedAt: new Date().toISOString(),
-              fullAgreement: true
+              fullAgreement: true,
+              source: signatureSource(),
+              lang: $lang
             })
           })
             .then((response) => response.json())
@@ -490,6 +495,20 @@
               const agentBack = agentReturnUrl(returnParam, chezinId);
               if (agentBack) {
                 window.location.href = agentBack;
+                return;
+              }
+
+              // Signed on behalf of a sister site (consensus.1lev1.com): the
+              // signature is all it asks for, so go straight back to the page.
+              rememberSignature({
+                id: chezinId,
+                name: $form.name,
+                email: mail,
+                countries: find_contry_id(selected)
+              });
+              const sisterBack = sisterReturnUrl(returnParam);
+              if (sisterBack) {
+                window.location.href = sisterBack;
                 return;
               }
 
