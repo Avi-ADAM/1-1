@@ -4,8 +4,8 @@
   import { rememberSignature, signatureSource, sisterReturnUrl } from '$lib/func/sisterReturn.js';
   import { Canvas } from '@threlte/core';
   import Scene from './globu.svelte';
-  import { lang, setLanguage } from '$lib/stores/lang.js';
-  import { LANGUAGES } from '$lib/config/locales.js';
+  import { lang } from '$lib/stores/lang.js';
+  import LanguageSelect from '$lib/components/LanguageSelect.svelte';
   import { goto } from '$app/navigation';
   import Maze from './maze.svelte';
   import MultiSelect from 'svelte-multiselect';
@@ -563,9 +563,6 @@ const lines = document.getElementById("lines")
   function erorer() {
     a = 5;
   }
-  function change(la) {
-    setLanguage(la);
-  }
   let w = $state(0);
   let wid = $state(0);
 
@@ -735,14 +732,7 @@ const lines = document.getElementById("lines")
           />
         </svg></button
       >
-      {#each LANGUAGES as language (language.code)}
-        <button
-          onclick={() => change(language.code)}
-          title={language.label}
-          class="text-barbi border-2 border-gold text-bold hover:text-lturk bg-lturk text-center hover:bg-barbi px-1 py-0.5"
-          >{language.label}</button
-        >
-      {/each}
+      <LanguageSelect theme="light" />
 
       <a
         class="text-barbi border-2 border-gold text-bold hover:text-lturk bg-lturk text-center hover:bg-barbi px-1 py-0.5"

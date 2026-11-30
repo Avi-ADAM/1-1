@@ -1,9 +1,8 @@
 <script>
   import { t, locale } from '$lib/translations';
-  import { setLanguage } from '$lib/stores/lang.js';
+  import LanguageSelect from '$lib/components/LanguageSelect.svelte';
   import { derived } from 'svelte/store';
   import {
-    LANGUAGES,
     RTL_LOCALES,
     DEFAULT_LOCALE
   } from '$lib/config/locales.js';
@@ -48,13 +47,6 @@
     currentLang === 'he' ? "font-family: 'StamSefarad', serif;" : ''
   );
 
-  // All supported languages for the switcher — see $lib/config/locales.js
-
-  function switchLang(code) {
-    // Remember the choice so it survives navigation and a page reload.
-    setLanguage(code);
-    locale.set(code);
-  }
 </script>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════
@@ -69,6 +61,12 @@
   <div class="fixed inset-0 pointer-events-none bg-black/20 z-[60]"></div>
 
   <!-- ── Hero banner ──────────────────────────────────────────────────────── -->
+
+  <!-- Language picker (dropdown) — outside the hero so its overflow-hidden
+       does not clip the list. See $lib/components/LanguageSelect.svelte -->
+  <div class="absolute top-3 end-3 z-[70]">
+    <LanguageSelect current={currentLang} />
+  </div>
 
   <div class="relative w-full overflow-hidden" style="aspect-ratio: 9/2;">
     {#each BG_IMAGES as bg, i}
@@ -93,24 +91,6 @@
       class="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/80 z-10"
     ></div>
 
-    <!-- Language switcher — always top-right visually -->
-    <div class="absolute top-3 end-3 z-20">
-      <div class="flex flex-wrap gap-1 justify-end">
-        {#each LANGUAGES as lng}
-          <button
-            onclick={() => switchLang(lng.code)}
-            class="px-2 py-1 rounded text-xs font-semibold transition-all duration-200
-              {currentLang === lng.code
-              ? 'bg-pink-500 text-white shadow-lg shadow-pink-500/40'
-              : 'bg-white/10 hover:bg-white/20 text-white/80 backdrop-blur-sm'}"
-            title={lng.label}
-          >
-            {lng.flag}
-            {lng.label}
-          </button>
-        {/each}
-      </div>
-    </div>
 
     <!-- Hero text overlay -->
     <div class="absolute bottom-4 start-0 end-0 px-6 text-center">

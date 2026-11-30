@@ -11,6 +11,7 @@
  * @typedef {Object} LocaleMeta
  * @property {string} code   BCP-47 primary subtag used as the i18n locale key
  * @property {string} label  Endonym shown in the language switchers
+ * @property {string} [name] English name, used to search the language picker
  * @property {string} flag   Emoji shown next to the label
  * @property {'ltr'|'rtl'} dir
  * @property {string} htmlLang  Value for `<html lang>` / og:locale
@@ -18,17 +19,17 @@
 
 /** @type {LocaleMeta[]} */
 export const LANGUAGES = [
-  { code: 'he', label: 'עברית', flag: '🇮🇱', dir: 'rtl', htmlLang: 'he-IL' },
-  { code: 'en', label: 'English', flag: '🇺🇸', dir: 'ltr', htmlLang: 'en-GB' },
-  { code: 'ar', label: 'العربية', flag: '🌍', dir: 'rtl', htmlLang: 'ar-EG' },
-  { code: 'fa', label: 'فارسی', flag: '🌍', dir: 'rtl', htmlLang: 'fa-IR' },
-  { code: 'es', label: 'Español', flag: '🇪🇸', dir: 'ltr', htmlLang: 'es-ES' },
-  { code: 'fr', label: 'Français', flag: '🇫🇷', dir: 'ltr', htmlLang: 'fr-FR' },
-  { code: 'de', label: 'Deutsch', flag: '🇩🇪', dir: 'ltr', htmlLang: 'de-DE' },
-  { code: 'hu', label: 'Magyar', flag: '🇭🇺', dir: 'ltr', htmlLang: 'hu-HU' },
-  { code: 'ru', label: 'Русский', flag: '🇷🇺', dir: 'ltr', htmlLang: 'ru-RU' },
-  { code: 'zh', label: '中文', flag: '🇨🇳', dir: 'ltr', htmlLang: 'zh-CN' },
-  { code: 'ja', label: '日本語', flag: '🇯🇵', dir: 'ltr', htmlLang: 'ja-JP' }
+  { code: 'he', name: 'Hebrew', label: 'עברית', flag: '🇮🇱', dir: 'rtl', htmlLang: 'he-IL' },
+  { code: 'en', name: 'English', label: 'English', flag: '🇺🇸', dir: 'ltr', htmlLang: 'en-GB' },
+  { code: 'ar', name: 'Arabic', label: 'العربية', flag: '🌍', dir: 'rtl', htmlLang: 'ar-EG' },
+  { code: 'fa', name: 'Persian', label: 'فارسی', flag: '🌍', dir: 'rtl', htmlLang: 'fa-IR' },
+  { code: 'es', name: 'Spanish', label: 'Español', flag: '🇪🇸', dir: 'ltr', htmlLang: 'es-ES' },
+  { code: 'fr', name: 'French', label: 'Français', flag: '🇫🇷', dir: 'ltr', htmlLang: 'fr-FR' },
+  { code: 'de', name: 'German', label: 'Deutsch', flag: '🇩🇪', dir: 'ltr', htmlLang: 'de-DE' },
+  { code: 'hu', name: 'Hungarian', label: 'Magyar', flag: '🇭🇺', dir: 'ltr', htmlLang: 'hu-HU' },
+  { code: 'ru', name: 'Russian', label: 'Русский', flag: '🇷🇺', dir: 'ltr', htmlLang: 'ru-RU' },
+  { code: 'zh', name: 'Chinese', label: '中文', flag: '🇨🇳', dir: 'ltr', htmlLang: 'zh-CN' },
+  { code: 'ja', name: 'Japanese', label: '日本語', flag: '🇯🇵', dir: 'ltr', htmlLang: 'ja-JP' }
 ];
 
 export const DEFAULT_LOCALE = 'he';

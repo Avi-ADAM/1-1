@@ -1,27 +1,18 @@
 <script>
   // === i18n translations ===
   import { t, locale } from '$lib/translations';
-  import { LANGUAGES, localeDir } from '$lib/config/locales.js';
-  import { setLanguage } from '$lib/stores/lang.js';
+  import { localeDir } from '$lib/config/locales.js';
+  import LanguageSelect from '$lib/components/LanguageSelect.svelte';
 
   let dir = $derived(localeDir($locale));
 
-  const languages = LANGUAGES;
 </script>
 
 <div class="maze-overlay" {dir}>
   <div class="inner">
     <!-- Language selector -->
     <div class="lang-bar">
-      {#each languages as lang}
-        <button
-          class="lang-btn {$locale === lang.code ? 'active' : ''}"
-          onclick={() => setLanguage(lang.code)}
-        >
-          {lang.flag}
-          {lang.label}
-        </button>
-      {/each}
+      <LanguageSelect />
     </div>
 
     <!-- Title -->
@@ -138,34 +129,6 @@
     margin-bottom: 2rem;
   }
 
-  .lang-btn {
-    background: var(--panel);
-    border: 1px solid var(--border);
-    color: #aaa;
-    padding: 0.3rem 0.75rem;
-    border-radius: 999px;
-    font-size: 0.78rem;
-    cursor: pointer;
-    transition: all 0.2s;
-    font-family: 'Assistant', sans-serif;
-    letter-spacing: 0.02em;
-  }
-
-  .lang-btn:hover {
-    border-color: var(--gold);
-    color: var(--gold-light);
-  }
-
-  .lang-btn.active {
-    background: linear-gradient(
-      135deg,
-      rgba(201, 168, 76, 0.2),
-      rgba(201, 168, 76, 0.08)
-    );
-    border-color: var(--gold);
-    color: var(--gold-light);
-    font-weight: 600;
-  }
 
   /* Title */
   .maze-title {

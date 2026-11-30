@@ -1,7 +1,7 @@
 <script>
   import { t, locale, loadTranslations } from '$lib/translations';
-  import { lang, setLanguage } from '$lib/stores/lang.js';
-  import { LANGUAGES } from '$lib/config/locales.js';
+  import { lang } from '$lib/stores/lang.js';
+  import LanguageSelect from '$lib/components/LanguageSelect.svelte';
   import { onMount } from 'svelte';
   import { fly, fade, scale } from 'svelte/transition';
   import { format } from 'd3-format';
@@ -22,22 +22,8 @@
   let activeCountriesCount = $state(0);
   let topCountry = $state({ name: '', count: 0 });
   let statsLoaded = $state(false);
-  let langMenuOpen = $state(false);
 
-  const languages = LANGUAGES;
 
-  async function switchLang(code) {
-    setLanguage(code);
-    locale.set(code);
-    await loadTranslations(code, $page.url.pathname);
-    langMenuOpen = false;
-  }
-
-  function handleClickOutside(event) {
-    if (langMenuOpen && !event.target.closest('.lang-switcher')) {
-      langMenuOpen = false;
-    }
-  }
 
   onMount(() => {
     visible = true;
@@ -64,38 +50,10 @@
   });
 </script>
 
-<!-- svelte-ignore a11y_click_events_have_key_events -->
-<!-- svelte-ignore a11y_no_static_element_interactions -->
-<!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
-<main dir={$t('love.lang.dir')} class="home-page" onclick={handleClickOutside}>
+<main dir={$t('love.lang.dir')} class="home-page">
   <!-- Language Switcher -->
   <div class="lang-switcher">
-    <button
-      class="lang-btn"
-      onclick={() => (langMenuOpen = !langMenuOpen)}
-      aria-label="Change language"
-    >
-      <span class="lang-icon">🌐</span>
-      <span class="lang-current">{languages.find(l => l.code === $lang)?.label || 'עברית'}</span>
-      <svg class="lang-chevron" class:lang-chevron-open={langMenuOpen} xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
-    </button>
-    {#if langMenuOpen}
-      <div class="lang-dropdown" in:fly={{ y: -8, duration: 200 }} out:fade={{ duration: 150 }}>
-        {#each languages as l}
-          <button
-            class="lang-option"
-            class:lang-option-active={$lang === l.code}
-            onclick={() => switchLang(l.code)}
-          >
-            <span class="lang-option-flag">{l.flag}</span>
-            <span class="lang-option-label">{l.label}</span>
-            {#if $lang === l.code}
-              <span class="lang-check">✓</span>
-            {/if}
-          </button>
-        {/each}
-      </div>
-    {/if}
+    <LanguageSelect current={$lang} onselect={(code) => loadTranslations(code, $page.url.pathname)} />
   </div>
   <!-- Animated Background Orbs -->
   <div class="bg-orbs" aria-hidden="true">
@@ -287,107 +245,6 @@
   [dir='rtl'] .lang-switcher {
     right: auto;
     left: 1.25rem;
-  }
-
-  .lang-btn {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.5rem 1rem;
-    background: rgba(255, 255, 255, 0.08);
-    backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 999px;
-    color: rgba(255, 255, 255, 0.8);
-    font-size: 0.85rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    font-family: inherit;
-  }
-
-  .lang-btn:hover {
-    background: rgba(255, 255, 255, 0.14);
-    border-color: rgba(255, 255, 255, 0.22);
-    color: #fff;
-  }
-
-  .lang-icon {
-    font-size: 1.1rem;
-  }
-
-  .lang-chevron {
-    transition: transform 0.2s ease;
-    opacity: 0.6;
-  }
-
-  .lang-chevron-open {
-    transform: rotate(180deg);
-  }
-
-  .lang-dropdown {
-    position: absolute;
-    top: calc(100% + 0.5rem);
-    right: 0;
-    min-width: 160px;
-    background: rgba(30, 27, 60, 0.95);
-    backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 1rem;
-    padding: 0.4rem;
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
-    overflow: hidden;
-  }
-
-  [dir='rtl'] .lang-dropdown {
-    right: auto;
-    left: 0;
-  }
-
-  .lang-option {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    width: 100%;
-    padding: 0.6rem 0.85rem;
-    background: transparent;
-    border: none;
-    border-radius: 0.65rem;
-    color: rgba(255, 255, 255, 0.7);
-    font-size: 0.9rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    font-family: inherit;
-    text-align: start;
-  }
-
-  .lang-option:hover {
-    background: rgba(255, 255, 255, 0.1);
-    color: #fff;
-  }
-
-  .lang-option-active {
-    background: rgba(99, 102, 241, 0.15);
-    color: #a5b4fc;
-  }
-
-  .lang-option-active:hover {
-    background: rgba(99, 102, 241, 0.25);
-  }
-
-  .lang-option-flag {
-    font-size: 1.15rem;
-  }
-
-  .lang-option-label {
-    flex: 1;
-  }
-
-  .lang-check {
-    font-size: 0.85rem;
-    color: #818cf8;
-    font-weight: 700;
   }
 
   /* ========== Base Layout ========== */
