@@ -9,7 +9,7 @@ if (process.env.ADAPTER === 'vercel') {
   config = {
     kit: {
       adapter: vercel({
-        runtime: 'nodejs20.x'
+        runtime: 'nodejs26.x'
       })
     }
   };
