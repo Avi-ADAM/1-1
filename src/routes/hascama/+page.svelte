@@ -34,6 +34,17 @@
     const langParam = page.url.searchParams.get('lang');
     console.log(langParam, nameParam);
 
+    // Invited through someone's personal link (bein.svelte): remember who,
+    // so the signature can be credited to them (see docs/growth-plan.md).
+    const invitedBy = page.url.searchParams.get('by');
+    if (invitedBy && /^[\w-]{1,64}$/.test(invitedBy)) {
+      try {
+        if (!localStorage.getItem('invitedBy')) {
+          localStorage.setItem('invitedBy', invitedBy);
+        }
+      } catch {}
+    }
+
     if (langParam) {
       lang.set(langParam);
       doesLang.set(true);

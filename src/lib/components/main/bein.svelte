@@ -1,319 +1,586 @@
 <script>
-  import { userName } from '../../stores/store.js';
-  import { show } from '../registration/store-show.js';
-  import Hello from '../registration/hello.svelte';
-  import Share from '$lib/components/share/shareButtons/index.svelte';
+  // After signing: the page is about one thing — passing the agreement on,
+  // person to person. Sister sites get two small rows at the bottom.
+  // Growth plan: docs/growth-plan.md
+  import { onMount } from 'svelte';
+  import { get } from 'svelte/store';
   import Confetti from 'svelte-confetti';
+  import { track } from '@vercel/analytics';
+  import { userName } from '../../stores/store.js';
+  import { fpval } from '../registration/fpval.js';
   import { lang } from '$lib/stores/lang.js';
   import { localeDir } from '$lib/config/locales.js';
   import { t } from '$lib/translations';
-let { idx = 1 } = $props();
-  let dir = $derived(localeDir($lang));
-  let confettiActive = true;
 
-  const shareProps = {
-    title: {
-      he: 'הצטרפתי להסכמה!',
-      en: 'I joined the agreement!',
-      ar: 'انضممت إلى الاتفاقية!',
-      fa: 'به پیمان پیوستم!',
-      es: '¡Me uní al acuerdo!',
-      fr: "J'ai rejoint l'accord !",
-      de: 'Ich habe mich der Vereinbarung angeschlossen!',
-      hu: 'Csatlakoztam a megállapodáshoz!',
-      ru: 'Я присоединился к соглашению!',
-      zh: '我加入了这份协议！',
-      ja: '合意に加わりました！'
+  let { idx = 1 } = $props();
+
+  let dir = $derived(localeDir($lang));
+  let confettiActive = $state(true);
+
+  // ── copy, per language (English is the fallback) ───────────────────────
+  const T = {
+    hello: {
+      he: 'שלום', en: 'Hello', ar: 'مرحبا', fa: 'درود', es: 'Hola', fr: 'Bonjour',
+      de: 'Hallo', hu: 'Szia', ru: 'Здравствуйте', zh: '你好', ja: 'こんにちは'
     },
-    body: {
-      he: 'הצטרפתי להסכמה לחירות ושלום בעולם. הצטרפו גם אתם!',
-      en: 'I joined the agreement for Freedom and peace in the world. Join us too!',
-      ar: 'انضممت إلى اتفاقية الحب والسلام في العالم. انضموا إلينا أيضاً!',
-      fa: 'به پیمان آزادی و صلح در جهان پیوستم. شما هم بپیوندید!',
-      es: 'Me uní al acuerdo por la libertad y la paz en el mundo. ¡Únete tú también!',
-      fr: "J'ai rejoint l'accord pour la liberté et la paix dans le monde. Rejoignez-nous aussi !",
-      de: 'Ich habe mich der Vereinbarung für Freiheit und Frieden in der Welt angeschlossen. Mach auch du mit!',
-      hu: 'Csatlakoztam a világ szabadságáért és békéjéért kötött megállapodáshoz. Tarts velünk te is!',
-      ru: 'Я присоединился к соглашению за свободу и мир во всём мире. Присоединяйтесь и вы!',
-      zh: '我加入了为世界自由与和平而立的协议。也来加入我们吧！',
-      ja: '世界の自由と平和のための合意に加わりました。あなたもぜひご一緒に！'
+    received: {
+      he: 'הסכמתך התקבלה 💗',
+      en: 'Your agreement was received 💗',
+      ar: 'تم استلام موافقتك 💗',
+      fa: 'موافقت شما ثبت شد 💗',
+      es: 'Recibimos tu acuerdo 💗',
+      fr: 'Votre accord a bien été reçu 💗',
+      de: 'Deine Zustimmung ist angekommen 💗',
+      hu: 'Megérkezett az egyetértésed 💗',
+      ru: 'Ваше согласие получено 💗',
+      zh: '我们已收到你的同意 💗',
+      ja: 'あなたの合意を受け取りました 💗'
+    },
+    number: {
+      he: 'מספר החתימה שלך: {n}',
+      en: 'You are signer #{n}',
+      ar: 'أنت الموقّع رقم {n}',
+      fa: 'شما امضاکنندهٔ شمارهٔ {n} هستید',
+      es: 'Eres la firma n.º {n}',
+      fr: 'Vous êtes la signature n° {n}',
+      de: 'Du bist Unterschrift Nr. {n}',
+      hu: 'Te vagy a(z) {n}. aláíró',
+      ru: 'Ваша подпись № {n}',
+      zh: '你是第 {n} 位签署者',
+      ja: 'あなたは {n} 人目の署名者です'
+    },
+    headline: {
+      he: 'הצעד הבא: להסביר לשני אנשים',
+      en: 'Next step: explain it to two people',
+      ar: 'الخطوة التالية: اشرحها لشخصين',
+      fa: 'گام بعدی: آن را برای دو نفر توضیح دهید',
+      es: 'Siguiente paso: explícaselo a dos personas',
+      fr: "Prochaine étape : l'expliquer à deux personnes",
+      de: 'Nächster Schritt: Erkläre es zwei Menschen',
+      hu: 'Következő lépés: magyarázd el két embernek',
+      ru: 'Следующий шаг: объясните это двум людям',
+      zh: '下一步：向两个人讲讲它',
+      ja: '次のステップ：ふたりに説明しよう'
+    },
+    sub: {
+      he: 'ההסכמה עוברת הכי טוב מאדם לאדם. כדאי לשלוח את הקישור האישי לשני אנשים קרובים — ולדבר איתם על זה. כך, שניים־שניים, מגיעים לכל 8 מיליארד בני האדם.',
+      en: 'The agreement travels best person to person. Send your personal link to two people close to you — and talk with them about it. Two by two, that is how we reach all 8 billion of us.',
+      ar: 'تنتقل الاتفاقية على أفضل وجه من شخص إلى شخص. أرسل رابطك الشخصي إلى شخصين قريبين منك، وتحدّث معهما عنها. اثنين اثنين، هكذا نصل إلى ثمانية مليارات إنسان.',
+      fa: 'این پیمان از آدمی به آدمی بهتر منتقل می‌شود. پیوند شخصی‌تان را برای دو نفر از نزدیکانتان بفرستید و دربارهٔ آن با آن‌ها گفت‌وگو کنید. دوتا دوتا، این‌گونه به هر هشت میلیارد نفر می‌رسیم.',
+      es: 'El acuerdo viaja mejor de persona a persona. Envía tu enlace personal a dos personas cercanas y habla con ellas sobre él. De dos en dos, así llegamos a los 8.000 millones.',
+      fr: "L'accord se transmet le mieux de personne à personne. Envoyez votre lien personnel à deux proches et parlez-en avec eux. Deux par deux, c'est ainsi que nous atteindrons les 8 milliards.",
+      de: 'Die Vereinbarung verbreitet sich am besten von Mensch zu Mensch. Schick deinen persönlichen Link an zwei Menschen, die dir nahestehen – und sprich mit ihnen darüber. Zwei und zwei, so erreichen wir alle 8 Milliarden.',
+      hu: 'A megállapodás emberről emberre terjed a legjobban. Küldd el a személyes linkedet két hozzád közel álló embernek, és beszélgess velük róla. Kettesével – így érjük el mind a 8 milliárdot.',
+      ru: 'Соглашение лучше всего передаётся от человека к человеку. Отправьте свою личную ссылку двум близким людям — и поговорите с ними об этом. По двое — так мы дойдём до всех 8 миллиардов.',
+      zh: '这份协议最好的传播方式是一个人传给一个人。把你的专属链接发给两位亲近的人，并和他们聊聊。两人接两人，我们就能抵达全部 80 亿人。',
+      ja: 'この合意は、人から人へと伝わるのがいちばんです。あなた専用のリンクを身近なふたりに送り、話してみてください。ふたりずつ — そうして80億人すべてに届きます。'
+    },
+    math: {
+      he: '33 סבבים של „כל אחד מביא שניים” = כל האנושות',
+      en: '33 rounds of “everyone brings two” = all of humanity',
+      ar: '33 جولة من «كلٌّ يُحضر اثنين» = البشرية كلها',
+      fa: '۳۳ دور «هر کس دو نفر می‌آورد» = همهٔ بشریت',
+      es: '33 rondas de «cada uno trae a dos» = toda la humanidad',
+      fr: '33 tours de « chacun en amène deux » = toute l’humanité',
+      de: '33 Runden „jeder bringt zwei“ = die ganze Menschheit',
+      hu: '33 kör „mindenki hoz kettőt” = az egész emberiség',
+      ru: '33 круга «каждый приводит двоих» = всё человечество',
+      zh: '33 轮“每人带来两人” = 全人类',
+      ja: '「ひとりがふたりを連れてくる」を33回 = 全人類'
+    },
+    message: {
+      he: 'חתמתי על ההסכמה העולמית לחירות ולשלום. חשוב לי לשמוע מה דעתך — קריאה של דקה:',
+      en: "I signed the global agreement for freedom and peace. I'd really like to hear what you think — it's a one-minute read:",
+      ar: 'وقّعتُ على الاتفاقية العالمية للحرية والسلام، ويهمّني أن أسمع رأيك — قراءتها تستغرق دقيقة:',
+      fa: 'پیمان جهانی آزادی و صلح را امضا کردم و دوست دارم نظر تو را هم بدانم — خواندنش یک دقیقه طول می‌کشد:',
+      es: 'Firmé el acuerdo mundial por la libertad y la paz. Me encantaría saber qué piensas — se lee en un minuto:',
+      fr: "J'ai signé l'accord mondial pour la liberté et la paix. J'aimerais vraiment savoir ce que tu en penses — ça se lit en une minute :",
+      de: 'Ich habe die weltweite Vereinbarung für Freiheit und Frieden unterschrieben. Mich interessiert sehr, was du denkst – in einer Minute gelesen:',
+      hu: 'Aláírtam a szabadságért és békéért szóló világméretű megállapodást. Nagyon kíváncsi vagyok, mit gondolsz róla – egy perc elolvasni:',
+      ru: 'Я подписал(а) всемирное соглашение за свободу и мир. Мне очень важно услышать твоё мнение — читается за минуту:',
+      zh: '我签署了为自由与和平而立的全球协议，很想听听你的看法——一分钟就能读完：',
+      ja: '自由と平和のための世界的な合意に署名しました。あなたの考えをぜひ聞かせてください — 1分で読めます：'
+    },
+    linkLabel: {
+      he: 'הקישור האישי שלך', en: 'Your personal link', ar: 'رابطك الشخصي', fa: 'پیوند شخصی شما',
+      es: 'Tu enlace personal', fr: 'Votre lien personnel', de: 'Dein persönlicher Link',
+      hu: 'A személyes linked', ru: 'Ваша личная ссылка', zh: '你的专属链接', ja: 'あなた専用のリンク'
+    },
+    whatsapp: {
+      he: 'שליחה בוואטסאפ', en: 'Send on WhatsApp', ar: 'إرسال عبر واتساب', fa: 'ارسال در واتس‌اپ',
+      es: 'Enviar por WhatsApp', fr: 'Envoyer sur WhatsApp', de: 'Per WhatsApp senden',
+      hu: 'Küldés WhatsAppon', ru: 'Отправить в WhatsApp', zh: '通过 WhatsApp 发送', ja: 'WhatsAppで送る'
+    },
+    telegram: { he: 'טלגרם', ar: 'تيليجرام', fa: 'تلگرام', en: 'Telegram' },
+    email: {
+      he: 'מייל', en: 'Email', ar: 'بريد إلكتروني', fa: 'ایمیل', es: 'Correo', fr: 'E-mail',
+      de: 'E-Mail', hu: 'E-mail', ru: 'Почта', zh: '邮件', ja: 'メール'
+    },
+    copy: {
+      he: 'העתקת הקישור', en: 'Copy link', ar: 'نسخ الرابط', fa: 'کپی پیوند', es: 'Copiar enlace',
+      fr: 'Copier le lien', de: 'Link kopieren', hu: 'Link másolása', ru: 'Скопировать ссылку',
+      zh: '复制链接', ja: 'リンクをコピー'
+    },
+    copied: {
+      he: 'הועתק ✓', en: 'Copied ✓', ar: 'تم النسخ ✓', fa: 'کپی شد ✓', es: 'Copiado ✓', fr: 'Copié ✓',
+      de: 'Kopiert ✓', hu: 'Másolva ✓', ru: 'Скопировано ✓', zh: '已复制 ✓', ja: 'コピーしました ✓'
+    },
+    more: {
+      he: 'שיתוף בדרך אחרת', en: 'Share another way', ar: 'مشاركة بطريقة أخرى', fa: 'اشتراک به روشی دیگر',
+      es: 'Compartir de otra forma', fr: 'Partager autrement', de: 'Anders teilen',
+      hu: 'Megosztás másképp', ru: 'Поделиться иначе', zh: '其他方式分享', ja: 'ほかの方法で共有'
+    },
+    progress: {
+      he: 'שיתופים: {n} מתוך 2', en: 'Shared: {n} of 2', ar: 'شاركت: {n} من 2', fa: 'اشتراک‌ها: {n} از ۲',
+      es: 'Compartido: {n} de 2', fr: 'Partagé : {n} sur 2', de: 'Geteilt: {n} von 2',
+      hu: 'Megosztva: {n} / 2', ru: 'Отправлено: {n} из 2', zh: '已分享：{n} / 2', ja: '共有：{n} / 2'
+    },
+    progressDone: {
+      he: 'מעולה — כל שיתוף נוסף מכפיל את המעגל.',
+      en: 'Wonderful — every extra share doubles the circle.',
+      ar: 'رائع — كل مشاركة إضافية تضاعف الدائرة.',
+      fa: 'عالی — هر اشتراک تازه دایره را دو برابر می‌کند.',
+      es: '¡Genial! Cada envío más duplica el círculo.',
+      fr: 'Bravo — chaque partage de plus double le cercle.',
+      de: 'Wunderbar – jedes weitere Teilen verdoppelt den Kreis.',
+      hu: 'Nagyszerű – minden újabb megosztás megduplázza a kört.',
+      ru: 'Отлично — каждая новая отправка удваивает круг.',
+      zh: '太好了——每多分享一次，圈子就扩大一倍。',
+      ja: 'すばらしい — 共有するたびに輪が倍になります。'
+    },
+    row1lev1: {
+      he: 'רוצים להתנהל בהסכמה כבר עכשיו — ביום־יום, בעסקים ובעבודה?',
+      en: 'Want to work by agreement already today — in daily life, business and work?',
+      ar: 'تريد أن تعمل بالتراضي منذ الآن — في الحياة اليومية والأعمال والعمل؟',
+      fa: 'می‌خواهید از همین حالا با رضایت متقابل کار کنید — در زندگی روزمره، کسب‌وکار و کار؟',
+      es: '¿Quieres actuar de mutuo acuerdo desde hoy, en el día a día, los negocios y el trabajo?',
+      fr: "Vous voulez fonctionner par consentement dès aujourd'hui — au quotidien, en affaires et au travail ?",
+      de: 'Du willst schon heute im Einvernehmen handeln – im Alltag, im Geschäft und bei der Arbeit?',
+      hu: 'Szeretnél már most egyetértésben működni – a hétköznapokban, az üzletben és a munkában?',
+      ru: 'Хотите жить по согласию уже сейчас — в повседневной жизни, в бизнесе и на работе?',
+      zh: '想从现在起就以共识方式生活——在日常、生意和工作中？',
+      ja: '今日から、日常・ビジネス・仕事で合意にもとづいて動きたいですか？'
+    },
+    rowConsensus: {
+      he: 'רוצים לפתור חילוקי דעות בהסכמה, לדון ולהגיע לקונצנזוס בנושאים גלובליים ומקומיים?',
+      en: 'Want to resolve disagreements by agreement, discuss and reach consensus on global and local issues?',
+      ar: 'تريد حلّ الخلافات بالتراضي، والنقاش والوصول إلى إجماع في القضايا العالمية والمحلية؟',
+      fa: 'می‌خواهید اختلاف‌ها را با توافق حل کنید، گفت‌وگو کنید و در موضوعات جهانی و محلی به اجماع برسید؟',
+      es: '¿Quieres resolver desacuerdos de común acuerdo, debatir y alcanzar consenso en temas globales y locales?',
+      fr: 'Vous voulez résoudre les désaccords par consentement, débattre et atteindre un consensus sur des sujets mondiaux et locaux ?',
+      de: 'Du willst Meinungsverschiedenheiten im Einvernehmen lösen, diskutieren und bei globalen und lokalen Themen Konsens erreichen?',
+      hu: 'Szeretnéd egyetértéssel feloldani a nézeteltéréseket, megvitatni és konszenzusra jutni globális és helyi kérdésekben?',
+      ru: 'Хотите решать разногласия по согласию, обсуждать и приходить к консенсусу по глобальным и местным вопросам?',
+      zh: '想以共识化解分歧，讨论并在全球和本地议题上达成共识？',
+      ja: '意見の違いを合意で解決し、世界や地域の課題について話し合い、コンセンサスに至りたいですか？'
+    },
+    consensus: { he: 'קונצנזוס', ar: 'Consensus', en: 'Consensus' },
+    volunteer: {
+      he: 'להתנדבות ותמיכה בעשייה',
+      en: 'Volunteer and support the initiative',
+      ar: 'للتطوع ودعم المبادرة'
     }
   };
+  const pick = (/** @type {Record<string,string>} */ map) => map[$lang] ?? map.en;
+  const fill = (/** @type {string} */ s, /** @type {Record<string, string|number>} */ v) =>
+    s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
 
-  // Signing opens consensus.1lev1.com — disagreements settled by agreement.
-  const consensusLink = {
-    he: 'לפתרון מחלוקות בהסכמה — Consensus',
-    en: 'Settle disagreements by agreement — Consensus',
-    ar: 'لحلّ الخلافات بالتراضي — Consensus'
-  };
-
-  // Fall back to English for languages without their own copy here.
-  const pick = (map) => map[$lang] ?? map.en;
-
-  function goToRegister() {
-    window.location.href = `https://www.1lev1.com/hascama?${localStorage.getItem('linkos')}`;
+  // ── personal link ──────────────────────────────────────────────────────
+  /** @param {string} key */
+  function readCookie(key) {
+    const row = document.cookie.split('; ').find((r) => r.startsWith(key + '='));
+    return row ? decodeURIComponent(row.split('=')[1]) : '';
   }
-  const levRecomend = {
-    he: 'ברכותינו על הצטרפותך להסכמה! כעת אנו מזמינים אותך להירשם לאתר 1💗1 - פלטפורמה ייחודית לניהול ויצירת שותפויות בהסכמה. כאן תוכל ליצור קשרים משמעותיים ולהשתתף בפרויקטים משותפים למען עולם טוב יותר.',
-    en: 'Congratulations on joining the agreement! Now we invite you to register to the  1💗1 website - a unique platform for managing and creating partnerships in agreement. Here you can create meaningful connections and participate in joint projects for a better world.',
-    ar: 'تهانينا على انضمامك إلى الاتفاقية! ندعوك الآن للتسجيل في موقع 1💗1 - منصة فريدة لإدارة وإنشاء الشراكات بالاتفاق. هنا يمكنك إنشاء اتصالات ذات معنى والمشاركة في مشاريع مشتركة من أجل عالم أفضل.',
-    fa: 'از پیوستن شما به این پیمان سپاسگزاریم! اکنون شما را به ثبت‌نام در وبگاه 1💗1 دعوت می‌کنیم — سکویی یگانه برای ساختن و اداره کردن همکاری‌ها بر پایهٔ رضایت متقابل. اینجا می‌توانید پیوندهای معنادار بسازید و در کارهای مشترک برای جهانی بهتر شریک شوید.',
-    es: '¡Felicidades por unirte al acuerdo! Ahora te invitamos a registrarte en el sitio 1💗1: una plataforma única para crear y gestionar asociaciones de mutuo acuerdo. Aquí podrás crear vínculos significativos y participar en proyectos conjuntos por un mundo mejor.',
-    fr: "Félicitations d'avoir rejoint l'accord ! Nous vous invitons maintenant à vous inscrire sur le site 1💗1 : une plateforme unique pour créer et gérer des partenariats par consentement mutuel. Vous pourrez y nouer des liens porteurs de sens et participer à des projets communs pour un monde meilleur.",
-    de: 'Herzlichen Glückwunsch zum Beitritt zur Vereinbarung! Wir laden dich nun ein, dich auf 1💗1 zu registrieren – einer einzigartigen Plattform, um Partnerschaften im gegenseitigen Einvernehmen zu schaffen und zu führen. Hier kannst du bedeutsame Verbindungen knüpfen und dich an gemeinsamen Projekten für eine bessere Welt beteiligen.',
-    hu: 'Köszönjük, hogy csatlakoztál a megállapodáshoz! Most arra hívunk, hogy regisztrálj az 1💗1 oldalon – ez egy különleges felület, ahol kölcsönös egyetértéssel lehet együttműködéseket létrehozni és működtetni. Itt valódi kapcsolatokat építhetsz, és bekapcsolódhatsz egy jobb világért indított közös munkákba.',
-    ru: 'Поздравляем с присоединением к соглашению! Теперь приглашаем вас зарегистрироваться на сайте 1💗1 — уникальной платформе для создания и ведения партнёрств по взаимному согласию. Здесь вы сможете создавать значимые связи и участвовать в совместных проектах ради лучшего мира.',
-    zh: '恭喜你加入这份协议！现在我们邀请你注册 1💗1 网站——一个以相互同意来创建和管理合作关系的独特平台。在这里，你可以建立有意义的联系，并参与共创更美好世界的合作项目。',
-    ja: '合意へのご参加おめでとうございます！次はぜひ 1💗1 に登録してください。相互の合意にもとづいてパートナーシップをつくり、運営するための独自のプラットフォームです。ここで意味のあるつながりを築き、より良い世界のための共同プロジェクトに参加できます。'
+
+  let signerId = $state('');
+  let origin = $state('https://www.1lev1.com');
+  let registerHref = $state('https://www.1lev1.com');
+
+  onMount(() => {
+    origin = window.location.origin;
+    let linkos = '';
+    try {
+      linkos = localStorage.getItem('linkos') || '';
+    } catch {}
+    const fromLinkos = new URLSearchParams(linkos).get('id') || '';
+    signerId = String(get(fpval) || readCookie('fpval') || fromLinkos || '');
+    if (linkos) registerHref = `https://www.1lev1.com/hascama?${linkos}`;
+    try {
+      shares = Number(localStorage.getItem('sharesSent')) || 0;
+    } catch {}
+    canNativeShare = typeof navigator.share === 'function';
+    setTimeout(() => (confettiActive = false), 5000);
+  });
+
+  // `by` attributes the next signature to this signer (captured in /hascama).
+  let link = $derived(
+    `${origin}/hascama?` +
+      new URLSearchParams({
+        ...(/^[\w-]+$/.test(signerId) ? { by: signerId } : {}),
+        lang: $lang
+      }).toString()
+  );
+  let message = $derived(pick(T.message));
+
+  // ── sharing ────────────────────────────────────────────────────────────
+  let shares = $state(0);
+  let copied = $state(false);
+  let canNativeShare = $state(false);
+
+  /** @param {string} channel */
+  function countShare(channel) {
+    shares += 1;
+    try {
+      localStorage.setItem('sharesSent', String(shares));
+    } catch {}
+    track('share', { channel, lang: $lang });
   }
-  function onProgres() {
-    confettiActive = true;
-    setTimeout(() => {
-      confettiActive = false;
-    }, 5000); // Confetti will be active for 5 seconds
+
+  let whatsappHref = $derived(
+    `https://wa.me/?text=${encodeURIComponent(`${message}\n${link}`)}`
+  );
+  let telegramHref = $derived(
+    `https://t.me/share/url?url=${encodeURIComponent(link)}&text=${encodeURIComponent(message)}`
+  );
+  let mailHref = $derived(
+    `mailto:?subject=${encodeURIComponent('1💗1')}&body=${encodeURIComponent(`${message}\n\n${link}`)}`
+  );
+
+  async function copyLink() {
+    try {
+      await navigator.clipboard.writeText(`${message}\n${link}`);
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = `${message}\n${link}`;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+    }
+    copied = true;
+    setTimeout(() => (copied = false), 2000);
+    countShare('copy');
+  }
+
+  async function nativeShare() {
+    try {
+      await navigator.share({ title: '1💗1', text: message, url: link });
+      countShare('native');
+    } catch {
+      /* dismissed */
+    }
   }
 </script>
-  {#if confettiActive}
-    <Confetti />
-  {/if}
+
+{#if confettiActive}
+  <div class="confetti" aria-hidden="true"><Confetti /></div>
+{/if}
+
 <main class="page" {dir}>
+  <section class="card">
+    <header class="greet">
+      <p class="hello">{pick(T.hello)} {$userName ?? ''}</p>
+      <p class="received">
+        {pick(T.received)}
+        {#if idx > 1}
+          <span class="num">· {fill(pick(T.number), { n: idx.toLocaleString() })}</span>
+        {/if}
+      </p>
+    </header>
 
-  <div class="card" {dir}>
-    <div class="card-inner bg-gold ">
-    <section class="hero" {dir}>
-      <div class="greeting">
-        <Hello {idx} {onProgres} />
-   
-      </div>
+    <h1 class="headline">{pick(T.headline)}</h1>
+    <p class="sub">{pick(T.sub)}</p>
 
-
-    </section>
-
-    <aside class="actions">
-      <div class="navigation-links">
-        <a href="/" class="nav-link about-link">
-          {$t('love.menu.about')}
-        </a>
-        <a href="/love" class="nav-link love-link">
-          {$t('love.menu.map')}
-        </a>
-        <a href="https://consensus.1lev1.com" class="nav-link love-link" target="_blank" rel="noopener noreferrer">
-          {pick(consensusLink)}
-        </a>
-        <a href="https://www.1lev1.com/project/15" class="nav-link volunteer-link" target="_blank" rel="noopener noreferrer">
-          {$lang === 'he' ? 'להתנדבות ותמיכה בעשיה' : $lang === 'en' ? 'Volunteer and support the initiative' : 'للتطوع ودعم المبادرة'}
-        </a>
-      </div>
-      <div class="p-4 shadow-xl shadow-barbi">
-            <div class="texts">
-        <p class={dir}>{pick(levRecomend)}</p>
-      </div>
-      <button class="register-button" onclick={goToRegister} aria-label="Register">
-        {$t('love.menu.register')}
-      </button>
+    <div class="pair" aria-hidden="true">
+      <span class="dot me">💗</span>
+      <span class="line"></span>
+      <span class="dot {shares >= 1 ? 'on' : ''}">1</span>
+      <span class="dot {shares >= 2 ? 'on' : ''}">2</span>
     </div>
- </aside>
-</div>
-  <div class="share-wrap" aria-hidden="false">
-        <Share 
-          title={pick(shareProps.title)}
-          desc={pick(shareProps.body)}
-          hashtags={['love', 'peace', 'agreement', '1lev1']}
-          quote={pick(shareProps.body)}
-          body={pick(shareProps.body)}/>
-      </div>
-   </div>
+    <p class="progress" aria-live="polite">
+      {shares >= 2 ? pick(T.progressDone) : fill(pick(T.progress), { n: shares })}
+    </p>
 
+    <a
+      class="btn whatsapp"
+      href={whatsappHref}
+      target="_blank"
+      rel="noopener noreferrer"
+      onclick={() => countShare('whatsapp')}
+    >
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"
+        ><path
+          fill="currentColor"
+          d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.36A9.9 9.9 0 1 0 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.82-.11a16.6 16.6 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.57-.36.77-.36h.55c.18 0 .42-.07.65.5.24.57.82 1.99.89 2.13.07.15.12.32.02.51-.1.2-.15.32-.29.49l-.44.51c-.15.15-.3.3-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.14.46.12.63-.08.17-.19.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.7.8 1.98.95.29.15.48.22.55.34.07.12.07.68-.17 1.36Z"
+        /></svg
+      >
+      {pick(T.whatsapp)}
+    </a>
 
+    <div class="row">
+      <a
+        class="btn small"
+        href={telegramHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        onclick={() => countShare('telegram')}>{pick(T.telegram)}</a
+      >
+      <a class="btn small" href={mailHref} onclick={() => countShare('email')}
+        >{pick(T.email)}</a
+      >
+      {#if canNativeShare}
+        <button class="btn small" onclick={nativeShare}>{pick(T.more)}</button>
+      {/if}
+    </div>
+
+    <label class="link-label" for="personal-link">{pick(T.linkLabel)}</label>
+    <div class="link-box">
+      <input id="personal-link" dir="ltr" readonly value={link} onfocus={(e) => e.currentTarget.select()} />
+      <button class="copy" onclick={copyLink}>{copied ? pick(T.copied) : pick(T.copy)}</button>
+    </div>
+
+    <p class="math">{pick(T.math)}</p>
+  </section>
+
+  <footer class="sisters">
+    <a class="sister" href={registerHref} target="_blank" rel="noopener noreferrer">
+      <span>{pick(T.row1lev1)}</span>
+      <strong dir="ltr">1💗1 →</strong>
+    </a>
+    <a class="sister" href="https://consensus.1lev1.com" target="_blank" rel="noopener noreferrer">
+      <span>{pick(T.rowConsensus)}</span>
+      <strong>{pick(T.consensus)} →</strong>
+    </a>
+    <nav class="tiny">
+      <a href="/">{$t('love.menu.about')}</a>
+      <span aria-hidden="true">·</span>
+      <a href="/love">{$t('love.menu.map')}</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.1lev1.com/project/15" target="_blank" rel="noopener noreferrer"
+        >{pick(T.volunteer)}</a
+      >
+    </nav>
+  </footer>
 </main>
 
 <style>
-.page {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
+  .page {
+    --pink: var(--barbi-pink, #ff0092);
+    --ink: #2a2333;
+    --muted: #5f5868;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.5rem 16px;
+    box-sizing: border-box;
     background-color: #bbf0f3;
     background-image: linear-gradient(315deg, #bbf0f3 0%, #f6d285 74%);
-    background-size: 100% 100%; 
-     box-sizing: border-box;
-}
-
-/* הכרטיס המרכזי */
-.card {
-  width: 100%;
-  background: rgba(255,255,255,0.95);
-  backdrop-filter: blur(6px);
-  border-radius: 14px;
-  box-shadow: 0 6px 30px rgba(0,0,0,0.08);
-  display: grid;
-  grid-template-columns: 3fr 1fr ;
-  padding: 3rem;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  overflow: hidden;
-}
-.card-inner {
-  width: 100%;
-  backdrop-filter: blur(6px);
-  border-radius: 14px;
-  box-shadow: 0 6px 30px rgba(0,0,0,0.08);
-  display: grid;
-  grid-template-columns: 1fr  ;
-  padding: 3rem;
-  justify-content: center; 
-  align-items: center;
-  position: relative;
-  overflow: hidden;
-}
-/* מבנה פנימי - בדסקטופ נעבור לעמודות */
-@media (min-width: 1200px) {
+    color: var(--ink);
+  }
+  .confetti {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    z-index: 10;
+    pointer-events: none;
+  }
   .card {
-    grid-template-columns: 4fr 1fr ;
+    width: 100%;
+    max-width: 560px;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 18px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    padding: 1.75rem 1.5rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    text-align: center;
   }
-  .card-inner {
-    grid-template-columns: 2fr 1fr ;
+  .greet p {
+    margin: 0;
   }
-}
-
-.hero {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  align-items: middle;
-}
-
-/* עבור RTL - יישור לימין */
-.hero[dir="rtl"] {
-  align-items: middle;
-}
-
-.greeting {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-}
-
-.name {
-  font-weight: 600;
-  color: var(--barbi-pink, #ff5c8a);
-  margin: 0;
-}
-
-.texts {
-  font-size: 1.05rem;
-  line-height: 1.5;
-  color: #333;
-}
-
-/* נפרד סגנון RTL עבור טקסטים בעברית/ערבית */
-.rtl { text-align: right; direction: rtl; }
-.ltr { text-align: left; direction: ltr; }
-
-/* אזור הפעולות והשתף */
-.actions {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  align-items: stretch;
-  justify-content: center;
-}
-
-.navigation-links {
-  display: flex;
-  gap: 0.75rem;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-.nav-link {
-  padding: 0.5rem 1rem;
-  background-color: rgba(255, 92, 138, 0.1);
-  color: var(--barbi-pink, #ff5c8a);
-  text-decoration: none;
-  border-radius: 20px;
-  font-size: 1.9rem;
-  font-weight: 500;
-  transition: all 0.2s ease;
-  border: 1px solid rgba(255, 92, 138, 0.2);
-}
-
-.nav-link:hover {
-  background-color: rgba(255, 92, 138, 0.2);
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(255, 92, 138, 0.15);
-}
-
-.register-button {
-  font-size: 1rem;
-  color: var(--barbi-pink, #ff5c8a);
-  background-color: var(--gold, #fff);
-  padding: 0.75rem 1rem;
-  border: 1px solid var(--barbi-pink, #ff5c8a);
-  border-radius: 8px;
-  cursor: pointer;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-  box-shadow: 0 6px 18px rgba(255,92,138,0.18);
-  width: 100%;
-}
-
-.register-button:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 24px rgba(255,92,138,0.22);
-}
-
-/* Share component wrapper */
-.share-wrap {
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  position: relative;
-  overflow: visible;
-  min-height: 50px;
-}
-
-/* מניעת גרירת אלמנטים כשהשיתוף נפתח */
-.share-wrap :global(.share-dropdown),
-.share-wrap :global(.share-menu) {
-  position: absolute !important;
-  top: 100% !important;
-  left: 50% !important;
-  transform: translateX(-50%) !important;
-  z-index: 1000 !important;
-  background: white !important;
-  border-radius: 8px !important;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.15) !important;
-  padding: 0.5rem !important;
-  margin-top: 0.5rem !important;
-  width: max-content !important;
-}
-
-.share-wrap :global(.share-button) {
-  background: rgba(255, 92, 138, 0.1) !important;
-  border: 1px solid rgba(255, 92, 138, 0.2) !important;
-  border-radius: 6px !important;
-  padding: 0.5rem 1rem !important;
-  color: var(--barbi-pink, #ff5c8a) !important;
-  font-weight: 500 !important;
-  transition: all 0.2s ease !important;
-}
-
-.share-wrap :global(.share-button:hover) {
-  background: rgba(255, 92, 138, 0.2) !important;
-  transform: translateY(-1px) !important;
-}
-
-/* ריספונסיביות נוספת למסכים קטנים */
-@media (max-width: 799px) {
-  .card {
-    padding: 1rem;
-    background-position: center bottom;
-    background-size: 90px;
+  .hello {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--pink);
   }
-
-  .texts { font-size: 1rem; }
-  .register-button { padding: 0.85rem; }
-}
+  .received {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .num {
+    white-space: nowrap;
+  }
+  .headline {
+    margin: 0.25rem 0 0;
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    line-height: 1.2;
+    font-weight: 800;
+    background: none;
+    color: var(--ink);
+    text-shadow: none;
+  }
+  .sub {
+    margin: 0;
+    font-size: 1.02rem;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .pair {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+  }
+  .dot {
+    width: 2.4rem;
+    height: 2.4rem;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    border: 2px dashed #cfc6d6;
+    color: #a59cae;
+    transition: all 0.3s ease;
+  }
+  .dot.me {
+    border: none;
+    font-size: 1.6rem;
+  }
+  .dot.on {
+    border: 2px solid var(--pink);
+    background: var(--pink);
+    color: #fff;
+  }
+  .line {
+    width: 1.5rem;
+    height: 2px;
+    background: #cfc6d6;
+  }
+  .progress {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+    min-height: 1.3em;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 12px;
+    padding: 0.7rem 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background: #fff;
+    color: var(--ink);
+    font-size: 1rem;
+    transition:
+      transform 0.15s ease,
+      box-shadow 0.15s ease;
+  }
+  .btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  }
+  .btn.whatsapp {
+    background: #25d366;
+    color: #fff;
+    border: none;
+    font-size: 1.15rem;
+    padding: 0.95rem 1rem;
+  }
+  .row {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  .btn.small {
+    flex: 1 1 0;
+    min-width: 7rem;
+    font-size: 0.95rem;
+  }
+  .link-label {
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-align: start;
+  }
+  .link-box {
+    display: flex;
+    gap: 0.4rem;
+    margin-top: -0.5rem;
+  }
+  .link-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.6rem 0.7rem;
+    border: 1px solid #ddd3e3;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    background: #faf7fc;
+    color: var(--ink);
+  }
+  .copy {
+    white-space: nowrap;
+    padding: 0.6rem 0.9rem;
+    border-radius: 10px;
+    border: 1px solid var(--pink);
+    background: #fff;
+    color: var(--pink);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .math {
+    margin: 0.2rem 0 0;
+    font-size: 0.8rem;
+    color: #8a8293;
+  }
+  .sisters {
+    width: 100%;
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  .sister {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.55rem 0.85rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.55);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 0.85rem;
+    line-height: 1.35;
+  }
+  .sister:hover {
+    background: rgba(255, 255, 255, 0.85);
+  }
+  .sister strong {
+    color: var(--pink);
+    white-space: nowrap;
+  }
+  .tiny {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 0.3rem;
+  }
+  .tiny a {
+    color: var(--muted);
+  }
 </style>

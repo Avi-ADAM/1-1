@@ -1,6 +1,7 @@
 <script>
   import { liUN } from '$lib/stores/liUN.js';
   import { agentReturnUrl } from '$lib/func/agentReturn.js';
+  import { invitedBy } from '$lib/func/invitedBy.js';
   import { rememberSignature, signatureSource, sisterReturnUrl } from '$lib/func/sisterReturn.js';
   import { Canvas } from '@threlte/core';
   import Scene from './globu.svelte';
@@ -449,6 +450,7 @@
           publishedAt: new Date().toISOString(),
           fullAgreement: true,
           source: signatureSource(),
+          invitedBy: invitedBy(),
           lang: $lang
         })
       });

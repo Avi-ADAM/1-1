@@ -1,6 +1,7 @@
 ﻿<script>
   import MultiSelect from 'svelte-multiselect';
   import { agentReturnUrl } from '$lib/func/agentReturn.js';
+  import { invitedBy } from '$lib/func/invitedBy.js';
   import { rememberSignature, signatureSource, sisterReturnUrl } from '$lib/func/sisterReturn.js';
   import { userName } from '../../stores/store.js';
   import { email } from '../registration/email.js';
@@ -462,6 +463,7 @@
               publishedAt: new Date().toISOString(),
               fullAgreement: true,
               source: signatureSource(),
+              invitedBy: invitedBy(),
               lang: $lang
             })
           })
