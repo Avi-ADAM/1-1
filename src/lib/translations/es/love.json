@@ -3,6 +3,44 @@
     "site_subtitle": "Consenso Global por la Libertad y Seguridad",
     "title": " 1💗1 | Consenso Global por la Libertad",
     "description": "El Consenso Global por la Libertad representa un acuerdo colectivo para defender la no violencia, el respeto mutuo y la bondad inherente de la humanidad. Al participar en este consenso, los individuos se comprometen a crear un mundo donde la coerción, el conflicto y la agresión ya no definan la comunicación humana. | Quienes acepten estos principios pueden unirse y registrarse en la plataforma 1💗1, donde pueden crear y gestionar asociaciones de manera consensuada. | Construyamos un mundo donde prevalezca la libertad y los desacuerdos encuentren resolución a través del consentimiento compartido.",
+    "tooltip": {
+        "Name": "Nombre",
+        "iso3": "ISO3",
+        "Agrees": "Acuerdos"
+    },
+    "legend": {
+        "title": "Leyenda",
+        "high": "Alto (100+)",
+        "medium": "Medio (10-99)",
+        "low": "Bajo (1-9)",
+        "none": "Aún ninguno"
+    },
+    "scroll": "Desplázate hacia abajo",
+    "cta": {
+        "header": "💗 ¿Quieres estar en el mapa?",
+        "sub": "Únete a miles de personas que eligen vivir por consentimiento mutuo",
+        "btn1": "Firmar el acuerdo",
+        "btn2": "Empezar a crear redes",
+        "footer": "¿Ya firmaste? ¡Genial! Ahora hagamos realidad la visión"
+    },
+    "stats": {
+        "title": "Estadísticas en vivo",
+        "total": "Total de acuerdos",
+        "top": "País líder",
+        "countries": "Países activos"
+    },
+    "loading": "Un momento, por favor",
+    "hero_title": "Consenso Global por la Libertad y Seguridad",
+    "hero_subtitle": "La puerta a la visión de un mundo basado en el amor, la libertad y la seguridad para todos los seres humanos. Elige tu próximo paso.",
+    "card_agreement_title": "El acuerdo 📜",
+    "card_agreement_desc": "Lee el documento completo del acuerdo y súmate al cambio histórico.",
+    "card_love_title": "Mapa del acuerdo 🗺️",
+    "card_love_desc": "Mira cuántas personas ya se han unido y han aceptado una visión de amor y libertad.",
+    "card_about_title": "Quiénes somos 🌍",
+    "card_about_desc": "Conócenos, conoce nuestra visión y por qué comenzamos este camino.",
+    "btn_agreement": "¡Al acuerdo!",
+    "btn_love": "Ver cuántos aceptaron",
+    "btn_about": "Entrar a leer",
     "form": {
         "name_label": "La Declaración de:",
         "name_placeholder": "mi nombre",
