@@ -115,5 +115,27 @@
         "explain_2": "The silent majority agrees. It has simply never been counted.",
         "explain_3_title": "The solution",
         "explain_3": "One page, one personal declaration — a journey of 9 billion steps. This one is yours."
+    },
+    "lovemap": {
+        "live": "Live · updates every minute",
+        "people_agreed": "people have already agreed to live without harming anyone,",
+        "in_countries": "across {{count}} countries",
+        "lead": "Every glowing point is a place where someone already chose agreement over force. This is what a movement looks like at its start — and every signature lights one more point.",
+        "be_first": "No one from here yet — will you be the first?",
+        "legend_few": "Few",
+        "legend_many": "Many",
+        "legend_beacon": "Signers here",
+        "rounds_value": "{{rounds}} rounds",
+        "rounds_label": "to all of humanity — if everyone brings just two",
+        "countries_title": "Where the movement already lives",
+        "more_countries": "and {{count}} more countries",
+        "milestone_label": "Next milestone",
+        "milestone": "{{left}} more to reach {{goal}} signers",
+        "two_text": "Change won't come from above. It passes from person to person: everyone who signs passes it to two, and each of them to two more.",
+        "share_btn": "Pass it to two 💗",
+        "share_text": "{{count}} people have already declared they will never harm anyone. Me too. Will you join?",
+        "copied": "Link copied ✓",
+        "strip_title": "The movement is growing",
+        "strip_cta": "See the live map"
     }
 }

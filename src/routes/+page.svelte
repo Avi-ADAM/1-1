@@ -1,6 +1,7 @@
 <script>
   import { t, locale } from '$lib/translations';
   import LanguageSelect from '$lib/components/LanguageSelect.svelte';
+  import MovementStrip from '$lib/components/love/MovementStrip.svelte';
   import { derived } from 'svelte/store';
   import {
     RTL_LOCALES,
@@ -131,6 +132,11 @@
     >
       {content.heroLead}
     </p>
+  </div>
+
+  <!-- ── The movement, live ─────────────────────────────────────────────── -->
+  <div class="max-w-5xl mx-auto px-4 pb-10">
+    <MovementStrip />
   </div>
 
   <!-- ── Vision / Mission / Principle cards ─────────────────────────────── -->

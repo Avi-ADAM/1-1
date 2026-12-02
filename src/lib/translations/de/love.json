@@ -115,5 +115,27 @@
         "explain_2": "Die schweigende Mehrheit ist einverstanden. Sie wurde nur nie gezählt.",
         "explain_3_title": "Die Lösung",
         "explain_3": "Eine Seite, eine persönliche Erklärung — eine Reise von 9 Milliarden Schritten. Dieser Schritt ist deiner."
+    },
+    "lovemap": {
+        "live": "Live · jede Minute aktualisiert",
+        "people_agreed": "Menschen haben schon zugestimmt, zu leben, ohne jemandem zu schaden,",
+        "in_countries": "in {{count}} Ländern",
+        "lead": "Jeder leuchtende Punkt ist ein Ort, an dem sich jemand bereits für Einvernehmen statt Gewalt entschieden hat. So sieht eine Bewegung am Anfang aus — und jede Unterschrift entzündet einen weiteren Punkt.",
+        "be_first": "Noch niemand von hier — wirst du die erste Person sein?",
+        "legend_few": "Wenige",
+        "legend_many": "Viele",
+        "legend_beacon": "Hier gibt es Unterzeichnende",
+        "rounds_value": "{{rounds}} Runden",
+        "rounds_label": "bis zur ganzen Menschheit — wenn jede Person nur zwei mitbringt",
+        "countries_title": "Wo die Bewegung schon lebt",
+        "more_countries": "und {{count}} weitere Länder",
+        "milestone_label": "Nächstes Ziel",
+        "milestone": "Noch {{left}} bis {{goal}} Unterzeichnende",
+        "two_text": "Veränderung kommt nicht von oben. Sie geht von Mensch zu Mensch: Wer unterschreibt, gibt es an zwei weiter, und jede von ihnen an zwei weitere.",
+        "share_btn": "An zwei weitergeben 💗",
+        "share_text": "{{count}} Menschen haben schon erklärt, niemals jemandem zu schaden. Ich auch. Machst du mit?",
+        "copied": "Link kopiert ✓",
+        "strip_title": "Die Bewegung wächst",
+        "strip_cta": "Zur Live-Karte"
     }
 }

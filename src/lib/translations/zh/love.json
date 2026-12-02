@@ -115,5 +115,27 @@
         "explain_2": "沉默的大多数是认同的。只是从来没有人统计过。",
         "explain_3_title": "解决方案",
         "explain_3": "一页纸，一份个人宣言——90亿步的旅程。这一步属于你。"
+    },
+    "lovemap": {
+        "live": "实时 · 每分钟更新",
+        "people_agreed": "人已同意过不伤害任何人的生活，",
+        "in_countries": "来自 {{count}} 个国家",
+        "lead": "每一个发光的点，都是有人已经选择以共识代替强迫的地方。这就是一场运动起步时的样子 —— 每一个签名都会再点亮一个点。",
+        "be_first": "这里还没有人 —— 你愿意成为第一个吗？",
+        "legend_few": "少",
+        "legend_many": "多",
+        "legend_beacon": "此处有签署者",
+        "rounds_value": "{{rounds}} 轮",
+        "rounds_label": "即可覆盖全人类 —— 只要每人带来两个人",
+        "countries_title": "运动已在这些地方生根",
+        "more_countries": "以及另外 {{count}} 个国家",
+        "milestone_label": "下一个里程碑",
+        "milestone": "再有 {{left}} 人即达 {{goal}} 名签署者",
+        "two_text": "改变不会自上而下到来。它在人与人之间传递：每位签署者传给两个人，他们每人再传给两个人。",
+        "share_btn": "传给两个人 💗",
+        "share_text": "已有 {{count}} 人宣布永不伤害任何人。我也是。你愿意加入吗？",
+        "copied": "链接已复制 ✓",
+        "strip_title": "运动正在壮大",
+        "strip_cta": "查看实时地图"
     }
 }

@@ -116,5 +116,27 @@
         "explain_2": "La mayoría silenciosa está de acuerdo. Simplemente nadie la ha contado nunca.",
         "explain_3_title": "La solución",
         "explain_3": "Una página, una declaración personal: un viaje de 9 mil millones de pasos. Este paso es tuyo."
+    },
+    "lovemap": {
+        "live": "En vivo · se actualiza cada minuto",
+        "people_agreed": "personas ya acordaron vivir sin hacer daño a nadie,",
+        "in_countries": "en {{count}} países",
+        "lead": "Cada punto luminoso es un lugar donde alguien ya eligió el acuerdo en lugar de la fuerza. Así se ve un movimiento en sus comienzos — y cada firma enciende un punto más.",
+        "be_first": "Aún nadie de aquí — ¿serás el primero?",
+        "legend_few": "Pocos",
+        "legend_many": "Muchos",
+        "legend_beacon": "Hay firmantes aquí",
+        "rounds_value": "{{rounds}} rondas",
+        "rounds_label": "hasta toda la humanidad — si cada uno trae solo a dos",
+        "countries_title": "Donde el movimiento ya vive",
+        "more_countries": "y {{count}} países más",
+        "milestone_label": "Próxima meta",
+        "milestone": "Faltan {{left}} para llegar a {{goal}} firmantes",
+        "two_text": "El cambio no vendrá de arriba. Pasa de persona a persona: cada quien que firma lo pasa a dos, y cada uno de ellos a dos más.",
+        "share_btn": "Pásalo a dos 💗",
+        "share_text": "{{count}} personas ya declararon que nunca harán daño a nadie. Yo también. ¿Te unes?",
+        "copied": "Enlace copiado ✓",
+        "strip_title": "El movimiento crece",
+        "strip_cta": "Ver el mapa en vivo"
     }
 }

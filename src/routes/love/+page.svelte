@@ -1,609 +1,654 @@
 <script>
-  import { RingLoader } from 'svelte-loading-spinners';
+  import { format } from 'd3-format';
+  import { page } from '$app/state';
+  import { t, loadTranslations } from '$lib/translations';
   import { lang } from '$lib/stores/lang.js';
   import { localeDir } from '$lib/config/locales.js';
-  import { t } from '$lib/translations';
+  import LanguageSelect from '$lib/components/LanguageSelect.svelte';
+  import WorldMap from '$lib/components/love/WorldMap.svelte';
+  import CountUp from '$lib/components/love/CountUp.svelte';
+  import {
+    nextMilestone,
+    prevMilestone,
+    roundsToHumanity
+  } from '$lib/func/loveMap.js';
 
-  import { LayerCake, Svg, Html } from 'layercake';
-  import { feature } from 'topojson-client';
-  import { geoMercator } from 'd3-geo';
-  import { scaleLinear } from 'd3-scale';
-  import { format } from 'd3-format';
-
-  import MapSvg from '../../lib/components/main/map.svg.svelte';
-  import Tooltip from '../../lib/components/main/tooltip.html.svelte';
-
-  // This example loads json data as json using @rollup/plugin-json
-  import world from '../../lib/components/main/countries110m.json';
-  import { onMount } from 'svelte';
-  /**
-   * @typedef {Object} Props
-   * @property {any} [data]
-   */
-
-  /** @type {Props} */
   let { data } = $props();
 
-  const colorKey = 'agrees';
-  /* --------------------------------------------
-   * Create lookups to more easily join our data
-   * `dataJoinKey` is the name of the field in the data
-   * `mapJoinKey` is the name of the field in the map file
-   */
-  const dataJoinKey = 'name';
-  const mapJoinKey = 'name';
-  const dataLookup = new Map();
-  let noof = $state(0);
-  let isok = $state(false);
+  const fmt = format(',');
+  let counts = $derived(data.counts);
+  let dir = $derived(localeDir($lang));
 
-  // Stats
-  let activeCountriesCount = $state(0);
-  let topCountry = $state({ name: '', count: 0 });
+  const country = (name) => $t('countries.' + name, { default: name });
 
-  onMount(() => {
-    data.streamed.data.then(function (data) {
-      isok = true;
-      noof = data.total;
-      console.log(noof, 'tesr');
+  let goal = $derived(nextMilestone(counts.total));
+  let base = $derived(prevMilestone(counts.total));
+  let pct = $derived(goal > base ? ((counts.total - base) / (goal - base)) * 100 : 0);
+  let rounds = $derived(roundsToHumanity(counts.total));
+  let top = $derived(counts.ranked.slice(0, 8));
+  let max = $derived(counts.ranked[0]?.agrees ?? 1);
 
-      let maxCount = 0;
-      let activeCount = 0;
-      let topC = { name: '', count: 0 };
-
-      data.forEach((d) => {
-        dataLookup.set(d[dataJoinKey], d);
-
-        // Calculate stats
-        if (d.agrees > 0) activeCount++;
-        if (d.agrees > maxCount) {
-          maxCount = d.agrees;
-          topC = { name: d.name, count: d.agrees };
-        }
-      });
-      console.log('Stats:', activeCount, topC);
-      activeCountriesCount = activeCount;
-      topCountry = topC;
-    });
-  });
-
-  const geojson = feature(world, world.objects.units);
-  const projection = geoMercator;
-
-  let evt = $state({ detail: {} });
-  let hideTooltip = $state(true);
-
-  // Create a flat array of objects that LayerCake can use to measure
-  // extents for the color scale
-  const flatData = geojson.features.map((d) => d.properties);
-
-  // Colors: Low (0) -> High (100+)
-  const colors = [
-    '#EEE8AA',
-    'rgb(209, 146, 255)',
-    'rgb(244, 114, 182)',
-    '#FF0092'
-  ];
-
-  const addCommas = format(',');
-
-  function handleFeatureClick({ e, props }) {
-    evt = { detail: { e, props } };
-    hideTooltip = false;
+  // ── pass it on ─────────────────────────────────────────────────────────
+  let copied = $state(false);
+  async function share() {
+    const url = `${page.url.origin}/hascama`;
+    const text = $t('love.lovemap.share_text', { count: fmt(counts.total) });
+    try {
+      if (navigator.share) {
+        await navigator.share({ title: $t('love.site_title'), text, url });
+        return;
+      }
+      await navigator.clipboard.writeText(`${text} ${url}`);
+      copied = true;
+      setTimeout(() => (copied = false), 2400);
+    } catch {
+      /* the visitor closed the share sheet */
+    }
   }
 </script>
 
-{#await data.streamed.data}
-  <div class="loading-container">
-    <h3 class="text-barbi">{$t('love.loading')}</h3>
-    <br />
-    <RingLoader size="260" color="#ff00ae" unit="px" duration="2s"></RingLoader>
+<svelte:head>
+  <title>{$t('love.site_title')} · {fmt(counts.total)}</title>
+</svelte:head>
+
+<main class="love" {dir}>
+  <div class="aurora" aria-hidden="true">
+    <span class="a1"></span><span class="a2"></span><span class="a3"></span>
   </div>
-{:then value}
-  <div class="page-wrapper">
-    <div class="map-section">
-      <header class="page-header">
-        <h1 class="main-title">{$t('love.site_title')}</h1>
-        <h2 class="secondary-title">{$t('love.site_subtitle')}</h2>
-        <p class="stats-count">{$t('love.title')}: {noof}</p>
-      </header>
 
-      {#if value.length > 0 && isok}
-        <div class="wwa">
-          <div class="chart-container">
-            <LayerCake
-              data={geojson}
-              z={(d) => dataLookup.get(d[mapJoinKey])?.[colorKey]}
-              zScale={scaleLinear()}
-              zRange={colors}
-              zDomain={[0, 1, 10, 100]}
-              {flatData}
-            >
-              <Svg>
-                <MapSvg
-                  {projection}
-                  onMouseout={() => (hideTooltip = true)}
-                  onFeatureMousemove={({ e, props }) => {
-                    evt = { detail: { e, props } };
-                    hideTooltip = false;
-                  }}
-                  onFeatureClick={handleFeatureClick}
-                />
-              </Svg>
+  <nav class="topbar">
+    <a class="brand" href="/home">1<span>💗</span>1</a>
+    <LanguageSelect
+      current={$lang}
+      onselect={(code) => loadTranslations(code, page.url.pathname)}
+    />
+  </nav>
 
-              <Html pointerEvents={false}>
-                {#if hideTooltip !== true}
-                  <Tooltip {evt}>
-                    {#snippet children({ detail })}
-                      {@const tooltipData = {
-                        ...detail,
-                        ...dataLookup.get(detail[mapJoinKey])
-                      }}
-                      <div
-                        class="tooltip-content"
-                        dir={localeDir($lang)}
-                      >
-                        <div class="tooltip-header">
-                          {$t('countries.' + tooltipData.name, {
-                            default: tooltipData.name
-                          })}
-                        </div>
-                        <div class="tooltip-row">
-                          <span class="tooltip-label"
-                            >{$t('love.tooltip.Agrees')}:</span
-                          >
-                          <span class="tooltip-value">
-                            {addCommas(tooltipData.agrees || 0)}
-                          </span>
-                        </div>
-                      </div>
-                    {/snippet}
-                  </Tooltip>
-                {/if}
-              </Html>
-            </LayerCake>
-          </div>
+  <!-- ── Hero ────────────────────────────────────────────────────────── -->
+  <header class="hero">
+    <div class="live"><span class="dot"></span>{$t('love.lovemap.live')}</div>
+    <h1>{$t('love.site_title')}</h1>
+    <div class="big"><CountUp value={counts.total} {fmt} duration={2200} /></div>
+    <p class="caption">
+      {$t('love.lovemap.people_agreed')}
+      <strong>{$t('love.lovemap.in_countries', { count: counts.countries })}</strong>
+    </p>
+    <p class="lead">{$t('love.lovemap.lead')}</p>
+  </header>
 
-          <!-- Legend -->
-          <div class="legend" role="complementary" aria-label="Map Legend">
-            <h3>{$t('love.legend.title')}</h3>
-            <div class="legend-item">
-              <span class="color-box" style="background-color: #FF0092;"></span>
-              <span>{$t('love.legend.high')}</span>
-            </div>
-            <div class="legend-item">
-              <span
-                class="color-box"
-                style="background-color: rgb(244, 114, 182);"
-              ></span>
-              <span>{$t('love.legend.medium')}</span>
-            </div>
-            <div class="legend-item">
-              <span
-                class="color-box"
-                style="background-color: rgb(209, 146, 255);"
-              ></span>
-              <span>{$t('love.legend.low')}</span>
-            </div>
-            <div class="legend-item">
-              <span class="color-box" style="background-color: #EEE8AA;"></span>
-              <span>{$t('love.legend.none')}</span>
-            </div>
-          </div>
-        </div>
+  <!-- ── Map ─────────────────────────────────────────────────────────── -->
+  <section class="map-card">
+    <WorldMap
+      {counts}
+      interactive
+      label={country}
+      {fmt}
+      {dir}
+      countLabel={$t('love.tooltip.Agrees')}
+      emptyLabel={$t('love.lovemap.be_first')}
+    />
+    <div class="legend">
+      <span>{$t('love.lovemap.legend_few')}</span>
+      <span class="ramp"></span>
+      <span>{$t('love.lovemap.legend_many')}</span>
+      <span class="sep"></span>
+      <span class="beacon"></span>
+      <span>{$t('love.lovemap.legend_beacon')}</span>
+    </div>
+  </section>
 
-        <!-- Mobile Scroll Indicator -->
-        <div class="scroll-indicator">
-          <div class="arrow">↓</div>
-          <small>{$t('love.scroll')}</small>
-        </div>
+  <!-- ── Numbers ─────────────────────────────────────────────────────── -->
+  <section class="stats">
+    <div class="stat">
+      <div class="value"><CountUp value={counts.total} {fmt} /></div>
+      <div class="cap">{$t('love.stats.total')}</div>
+    </div>
+    <div class="stat">
+      <div class="value"><CountUp value={counts.countries} {fmt} /></div>
+      <div class="cap">{$t('love.stats.countries')}</div>
+    </div>
+    <div class="stat accent">
+      <div class="value">{$t('love.lovemap.rounds_value', { rounds })}</div>
+      <div class="cap">{$t('love.lovemap.rounds_label')}</div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <!-- leaderboard -->
+    <div class="card board">
+      <h2>{$t('love.lovemap.countries_title')}</h2>
+      <ol>
+        {#each top as c, i (c.name)}
+          <li style:--d="{i * 70}ms">
+            <span class="rank">{i + 1}</span>
+            <span class="name">{country(c.name)}</span>
+            <span class="track">
+              <span class="fill" style:width="{Math.max(4, (c.agrees / max) * 100)}%"></span>
+            </span>
+            <span class="n">{fmt(c.agrees)}</span>
+          </li>
+        {/each}
+      </ol>
+      {#if counts.ranked.length > top.length}
+        <p class="more">
+          {$t('love.lovemap.more_countries', { count: counts.ranked.length - top.length })}
+        </p>
       {/if}
     </div>
 
-    <!-- Stats Section -->
-    <div class="stats-section" dir={localeDir($lang)}>
-      <div class="stat-card">
-        <div class="stat-value">{addCommas(noof)}</div>
-        <div class="stat-label">{$t('love.stats.total')}</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-value">
-          {$t('countries.' + topCountry.name, { default: topCountry.name })}
-          <small>({addCommas(topCountry.count)})</small>
-        </div>
-        <div class="stat-label">{$t('love.stats.top')}</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-value">{addCommas(activeCountriesCount)}</div>
-        <div class="stat-label">{$t('love.stats.countries')}</div>
-      </div>
+    <!-- next milestone + pass it on -->
+    <div class="card goal">
+      <div class="eyebrow">{$t('love.lovemap.milestone_label')}</div>
+      <div class="goal-num">{fmt(goal)}</div>
+      <div class="bar"><span style:width="{pct}%"></span></div>
+      <p class="goal-left">
+        {$t('love.lovemap.milestone', { left: fmt(goal - counts.total), goal: fmt(goal) })}
+      </p>
+      <p class="goal-text">{$t('love.lovemap.two_text')}</p>
+      <button class="btn primary" onclick={share}>
+        {copied ? $t('love.lovemap.copied') : $t('love.lovemap.share_btn')}
+      </button>
     </div>
+  </section>
 
-    <!-- CTA Section -->
-    <div class="cta-section">
-      <div class="cta-container">
-        <div class="cta-header">
-          <h2>{$t('love.cta.header')}</h2>
-          <p>{$t('love.cta.sub')}</p>
-        </div>
-
-        <div class="cta-buttons">
-          <a href="/" class="btn btn-primary">
-            <span class="btn-icon">✍️</span>
-            <span>{$t('love.cta.btn1')}</span>
-          </a>
-
-          <a href="https://www.1lev1.com" class="btn btn-secondary">
-            <span class="btn-icon">🚀</span>
-            <span>{$t('love.cta.btn2')}</span>
-          </a>
-        </div>
-
-        <div class="cta-footer">
-          <p class="small-text" style="color: rgba(255,255,255,0.7)">
-            {$t('love.cta.footer')}
-          </p>
-        </div>
-      </div>
+  <!-- ── Call to action ──────────────────────────────────────────────── -->
+  <section class="cta">
+    <h2>{$t('love.cta.header')}</h2>
+    <p>{$t('love.cta.sub')}</p>
+    <div class="cta-buttons">
+      <a href="/hascama" class="btn primary big-btn">{$t('love.cta.btn1')}</a>
+      <a href="https://www.1lev1.com" class="btn ghost big-btn">{$t('love.cta.btn2')}</a>
     </div>
-  </div>
-{/await}
+    <small>{$t('love.cta.footer')}</small>
+  </section>
+</main>
 
 <style>
-  /* Page Layout */
-  .page-wrapper {
-    width: 100%;
-    min-height: 100vh;
-    background-color: rgb(103, 232, 249);
-    display: flex;
-    flex-direction: column;
-  }
-
-  /* Map Section */
-  .map-section {
-    width: 100%;
-    height: 70vh;
-    min-height: 500px;
-    background-color: rgb(103, 232, 249);
+  .love {
+    --ink: #0b0920;
+    --pink: #ff2d95;
+    --violet: #7c3aed;
     position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    background: var(--ink);
+    color: #fff;
+    font-family: 'Heebo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    padding-bottom: 40px;
+  }
+  /* app.postcss sets a display face on every div/p/span; this page reads in Heebo */
+  .love :global(*) {
+    font-family: inherit;
+  }
+  .love :global(:is(h1, h2, li, a)) {
+    background-color: transparent;
   }
 
-  @media (min-width: 768px) {
-    .map-section {
-      height: 85vh;
-      min-height: 600px;
+  /* moving light behind everything */
+  .aurora {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .aurora span {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: 0.45;
+    animation: drift 22s ease-in-out infinite alternate;
+  }
+  .a1 {
+    width: 560px;
+    height: 560px;
+    background: #ff2d95;
+    top: -220px;
+    inset-inline-start: -140px;
+    opacity: 0.28 !important;
+  }
+  .a2 {
+    width: 620px;
+    height: 620px;
+    background: #6d28d9;
+    top: 280px;
+    inset-inline-end: -220px;
+    animation-delay: -8s !important;
+  }
+  .a3 {
+    width: 480px;
+    height: 480px;
+    background: #0891b2;
+    bottom: -200px;
+    inset-inline-start: 30%;
+    opacity: 0.22 !important;
+    animation-delay: -14s !important;
+  }
+  @keyframes drift {
+    to {
+      transform: translate(60px, 40px) scale(1.12);
     }
   }
 
-  .chart-container {
-    width: 100%;
-    height: 100%;
-  }
-
-  /* Map sizing constraints */
-  .wwa {
-    width: 100%;
-    height: 100%;
-    max-width: 1400px;
-    display: flex;
-    justify-content: center;
+  .love > :not(.aurora) {
     position: relative;
   }
 
-  /* Legend Styles */
-  .legend {
-    position: absolute;
-    bottom: 20px;
-    right: 20px;
-    background: rgba(255, 255, 255, 0.85);
-    padding: 15px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    direction: rtl;
-    backdrop-filter: blur(8px);
-    z-index: 10;
-    min-width: 160px;
-  }
-
-  .legend h3 {
-    margin: 0 0 12px 0;
-    font-size: 15px;
-    font-weight: bold;
-    color: #333;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-    padding-bottom: 5px;
-  }
-
-  .legend-item {
+  .topbar {
     display: flex;
+    justify-content: space-between;
     align-items: center;
-    gap: 10px;
-    margin-bottom: 8px;
-    font-size: 14px;
-    color: #444;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 18px 20px;
+    z-index: 20;
+  }
+  .brand {
+    font-weight: 900;
+    font-size: 22px;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .brand span {
+    display: inline-block;
+    margin: 0 2px;
+    animation: beat 1.6s ease-in-out infinite;
+  }
+  @keyframes beat {
+    0%,
+    100% {
+      transform: scale(1);
+    }
+    15% {
+      transform: scale(1.18);
+    }
+    30% {
+      transform: scale(1);
+    }
   }
 
-  .color-box {
-    width: 18px;
-    height: 18px;
-    border-radius: 4px;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  /* ── hero ── */
+  .hero {
+    text-align: center;
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 18px 20px 8px;
+  }
+  .live {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: rgba(255, 45, 149, 0.12);
+    border: 1px solid rgba(255, 45, 149, 0.35);
+    color: #ff9ccc;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--pink);
+    animation: pulse 1.8s infinite;
+  }
+  @keyframes pulse {
+    0% {
+      box-shadow: 0 0 0 0 rgba(255, 45, 149, 0.7);
+    }
+    70%,
+    100% {
+      box-shadow: 0 0 0 10px rgba(255, 45, 149, 0);
+    }
+  }
+  h1 {
+    margin: 18px 0 0;
+    font-size: clamp(1.1rem, 2.6vw, 1.4rem);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  .big {
+    margin-top: 4px;
+    font-size: clamp(4.5rem, 16vw, 9.5rem);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+    background: linear-gradient(115deg, #ffffff 15%, #ff9ccc 50%, #a78bfa 85%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 8px 40px rgba(255, 45, 149, 0.35));
+  }
+  .caption {
+    margin: 10px 0 0;
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.9);
+  }
+  .caption strong {
+    color: #ff7ab8;
+    white-space: nowrap;
+  }
+  .lead {
+    margin: 14px auto 0;
+    max-width: 600px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.62);
   }
 
-  /* Loading State */
-  .loading-container {
-    height: 100vh;
+  /* ── map ── */
+  .map-card {
+    max-width: 1200px;
+    margin: 26px auto 0;
+    padding: 18px 18px 14px;
+  }
+  .legend {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    background-color: rgb(103, 232, 249);
+    gap: 10px;
+    margin-top: 10px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+  .ramp {
+    width: 120px;
+    height: 8px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #1e1b3d, #6d28d9, #ff2d95);
+  }
+  [dir='rtl'] .ramp {
+    background: linear-gradient(270deg, #1e1b3d, #6d28d9, #ff2d95);
+  }
+  .sep {
+    width: 1px;
+    height: 14px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 0 6px;
+  }
+  .beacon {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #fff3fa;
+    box-shadow: 0 0 0 3px rgba(255, 45, 149, 0.6), 0 0 14px #ff2d95;
   }
 
-  /* Page Header */
-  .page-header {
+  /* ── stats ── */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+  }
+  .stat,
+  .card {
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(12px);
+  }
+  .stat {
+    padding: 22px 20px;
     text-align: center;
-    padding: 20px 16px 10px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
   }
-
-  .main-title {
-    font-size: clamp(1.75rem, 5vw, 2.75rem);
-    font-weight: 800;
-    margin: 0 0 4px;
-    color: #ff0092;
-    text-shadow: 0 2px 4px rgba(255, 0, 146, 0.2);
-    letter-spacing: -0.01em;
+  .stat:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 45, 149, 0.35);
   }
-
-  .secondary-title {
-    font-size: clamp(0.9rem, 2.5vw, 1.15rem);
-    font-weight: 500;
-    margin: 0 0 8px;
-    color: rgba(0, 0, 0, 0.6);
+  .stat .value {
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    color: #fff;
+  }
+  .stat .cap {
+    margin-top: 4px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.6);
     line-height: 1.4;
   }
-
-  .stats-count {
-    font-size: clamp(0.85rem, 2vw, 1rem);
-    font-weight: 600;
-    margin: 0;
-    color: #667eea;
-    background: rgba(255, 255, 255, 0.7);
-    padding: 6px 16px;
-    border-radius: 999px;
-    display: inline-block;
-    backdrop-filter: blur(8px);
+  .stat.accent {
+    background: linear-gradient(140deg, rgba(255, 45, 149, 0.22), rgba(124, 58, 237, 0.22));
+    border-color: rgba(255, 45, 149, 0.35);
+  }
+  .stat.accent .value {
+    color: #ffd1e8;
   }
 
-  /* Stats Section */
-  .stats-section {
-    width: 100%;
-    padding: 30px 20px;
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    background: rgba(255, 255, 255, 0.3);
-    backdrop-filter: blur(10px);
-    flex-wrap: wrap;
-    position: relative;
-    z-index: 2;
-    margin-top: -20px; /* Slight overlap or pull depending on layout */
-    direction: rtl;
+  /* ── leaderboard + goal ── */
+  .grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 16px;
+    max-width: 1000px;
+    margin: 16px auto 0;
+    padding: 0 20px;
   }
-
-  .stat-card {
-    background: white;
-    padding: 20px 25px;
-    border-radius: 16px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-    text-align: center;
-    min-width: 160px;
-    flex: 1;
-    max-width: 300px;
-    transition: transform 0.3s ease;
+  .card {
+    padding: 24px;
   }
-
-  .stat-card:hover {
-    transform: translateY(-5px);
-  }
-
-  .stat-value {
-    font-size: 28px;
-    font-weight: 800;
-    color: #ff0092;
-    margin-bottom: 5px;
-  }
-
-  .stat-label {
-    font-size: 14px;
-    color: #64748b;
-    font-weight: 500;
-  }
-
-  .stat-value small {
-    font-size: 0.6em;
-    color: #888;
-    font-weight: normal;
-    display: block; /* or inline depending on pref */
-  }
-
-  /* CTA Section Styles */
-  .cta-section {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    padding: 60px 20px;
-    width: 100%;
-    margin-top: auto;
-    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.1);
-  }
-
-  .cta-container {
-    max-width: 700px;
-    margin: 0 auto;
-    text-align: center;
-    color: white;
-    direction: rtl;
-  }
-
-  .cta-header h2 {
-    font-size: 28px;
-    margin-bottom: 10px;
-    font-weight: 800;
-  }
-
-  .cta-header p {
+  .card h2 {
+    color: #fff;
+    margin: 0 0 16px;
     font-size: 18px;
-    opacity: 0.95;
-    margin-bottom: 30px;
-    font-weight: 300;
+    font-weight: 800;
+  }
+  ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+  li {
+    display: grid;
+    grid-template-columns: 22px minmax(90px, 180px) 1fr auto;
+    align-items: center;
+    gap: 12px;
+    font-size: 14.5px;
+    animation: rise 0.6s both cubic-bezier(0.2, 0.8, 0.2, 1);
+    animation-delay: var(--d);
+  }
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  }
+  .rank {
+    color: rgba(255, 255, 255, 0.4);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .track {
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    overflow: hidden;
+  }
+  .fill {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--violet), var(--pink));
+    box-shadow: 0 0 10px rgba(255, 45, 149, 0.5);
+    transform-origin: left;
+    animation: grow 1.2s both cubic-bezier(0.2, 0.8, 0.2, 1);
+    animation-delay: var(--d);
+  }
+  [dir='rtl'] .fill {
+    background: linear-gradient(270deg, var(--violet), var(--pink));
+    transform-origin: right;
+  }
+  @keyframes grow {
+    from {
+      transform: scaleX(0);
+    }
+  }
+  .n {
+    font-weight: 800;
+    color: #ff9ccc;
+    font-variant-numeric: tabular-nums;
+  }
+  .more {
+    margin: 14px 0 0;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
   }
 
-  .cta-buttons {
+  .goal {
     display: flex;
-    gap: 20px;
-    justify-content: center;
-    flex-wrap: wrap;
-    margin-bottom: 25px;
+    flex-direction: column;
+    background: linear-gradient(160deg, rgba(124, 58, 237, 0.18), rgba(255, 255, 255, 0.03));
+  }
+  .eyebrow {
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #c4b5fd;
+  }
+  .goal-num {
+    margin-top: 4px;
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+  }
+  .bar {
+    margin-top: 12px;
+    height: 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+  }
+  .bar span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--violet), var(--pink));
+    box-shadow: 0 0 14px rgba(255, 45, 149, 0.7);
+  }
+  [dir='rtl'] .bar span {
+    background: linear-gradient(270deg, var(--violet), var(--pink));
+  }
+  .goal-left {
+    margin: 8px 0 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.75);
+  }
+  .goal-text {
+    margin: 14px 0 18px;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.62);
+    flex: 1;
   }
 
+  /* ── buttons ── */
   .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    padding: 12px 30px;
-    border-radius: 50px;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: bold;
-    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-    cursor: pointer;
-  }
-
-  .btn-primary {
-    background: white;
-    color: #667eea;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-  }
-
-  .btn-primary:hover {
-    transform: translateY(-3px) scale(1.02);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
-  }
-
-  .btn-secondary {
-    background: rgba(255, 255, 255, 0.15);
-    color: white;
-    border: 2px solid rgba(255, 255, 255, 0.8);
-    backdrop-filter: blur(5px);
-  }
-
-  .btn-secondary:hover {
-    background: rgba(255, 255, 255, 0.25);
-    transform: translateY(-3px) scale(1.02);
-    border-color: white;
-  }
-
-  .cta-footer .small-text {
-    font-size: 14px;
-    opacity: 0.8;
-  }
-
-  /* Scroll Indicator */
-  .scroll-indicator {
-    position: absolute;
-    bottom: 15px;
-    left: 50%;
-    transform: translateX(-50%);
-    text-align: center;
-    color: rgba(0, 0, 0, 0.6);
-    animation: bounce 2s infinite;
-    z-index: 5;
-    pointer-events: none;
-    font-weight: bold;
-  }
-
-  .scroll-indicator .arrow {
-    font-size: 24px;
-    line-height: 1;
-  }
-
-  .scroll-indicator small {
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-  }
-
-  @keyframes bounce {
-    0%,
-    20%,
-    50%,
-    80%,
-    100% {
-      transform: translateX(-50%) translateY(0);
-    }
-    40% {
-      transform: translateX(-50%) translateY(-10px);
-    }
-    60% {
-      transform: translateX(-50%) translateY(-5px);
-    }
-  }
-
-  /* Tooltip Row */
-  .tooltip-header {
-    font-weight: bold;
-    font-size: 16px;
-    margin-bottom: 8px;
-    border-bottom: 2px solid #ff0092;
-    padding-bottom: 4px;
-    color: #333;
-    text-align: center;
-  }
-  .tooltip-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    padding: 3px 0;
-  }
-  .tooltip-label {
-    font-weight: 600;
-    color: #555;
-  }
-  .tooltip-value {
-    font-weight: bold;
-    color: #000;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 999px;
+    border: 0;
+    font: inherit;
     font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+  .primary {
+    color: #fff;
+    background: linear-gradient(120deg, var(--pink), #a855f7);
+    box-shadow: 0 10px 28px rgba(255, 45, 149, 0.35);
+  }
+  .primary:hover {
+    box-shadow: 0 14px 34px rgba(255, 45, 149, 0.55);
+  }
+  .ghost {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+  }
+  .ghost:hover {
+    background: rgba(255, 255, 255, 0.12);
+  }
+  .big-btn {
+    padding: 15px 32px;
+    font-size: 16.5px;
   }
 
-  @media (min-width: 768px) {
-    .scroll-indicator {
-      display: none;
-    }
-    .legend {
-      bottom: 30px;
-      right: 30px;
-    }
-  }
-
-  @media (max-width: 600px) {
-    .stats-section {
-      flex-direction: column;
-      align-items: center;
-    }
-    .stat-card {
-      width: 100%;
-      max-width: 100%;
-    }
-  }
-
-  /* Utilities */
-  .text-barbi {
-    color: #ff0092;
-  }
-  .text-center {
+  /* ── cta ── */
+  .cta {
+    max-width: 760px;
+    margin: 56px auto 0;
+    padding: 0 20px;
     text-align: center;
+  }
+  .cta h2 {
+    margin: 0;
+    font-size: clamp(1.6rem, 4vw, 2.3rem);
+    font-weight: 900;
+  }
+  .cta p {
+    margin: 10px 0 24px;
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  .cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+  .cta small {
+    display: block;
+    margin-top: 18px;
+    font-size: 13.5px;
+    color: rgba(255, 255, 255, 0.5);
+  }
+
+  @media (max-width: 760px) {
+    .stats {
+      grid-template-columns: 1fr 1fr;
+    }
+    .stat.accent {
+      grid-column: 1 / -1;
+    }
+    .grid {
+      grid-template-columns: 1fr;
+    }
+    .map-card {
+      padding: 8px 4px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .aurora span,
+    .brand span,
+    li,
+    .fill {
+      animation: none;
+    }
   }
 </style>

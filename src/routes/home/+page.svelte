@@ -4,49 +4,12 @@
   import LanguageSelect from '$lib/components/LanguageSelect.svelte';
   import { onMount } from 'svelte';
   import { fly, fade, scale } from 'svelte/transition';
-  import { format } from 'd3-format';
   import { page } from '$app/stores';
-
-  /**
-   * @typedef {Object} Props
-   * @property {any} [data]
-   */
-
-  /** @type {Props} */
-  let { data } = $props();
-
-  const addCommas = format(',');
+  import MovementStrip from '$lib/components/love/MovementStrip.svelte';
 
   let visible = $state(false);
-  let noof = $state(0);
-  let activeCountriesCount = $state(0);
-  let topCountry = $state({ name: '', count: 0 });
-  let statsLoaded = $state(false);
-
-
-
   onMount(() => {
     visible = true;
-
-    data.streamed.data.then(function (result) {
-      noof = result.total;
-
-      let maxCount = 0;
-      let activeCount = 0;
-      let topC = { name: '', count: 0 };
-
-      result.forEach((d) => {
-        if (d.agrees > 0) activeCount++;
-        if (d.agrees > maxCount) {
-          maxCount = d.agrees;
-          topC = { name: d.name, count: d.agrees };
-        }
-      });
-
-      activeCountriesCount = activeCount;
-      topCountry = topC;
-      statsLoaded = true;
-    });
   });
 </script>
 
@@ -67,40 +30,6 @@
     <!-- Hero Section -->
     {#if visible}
       <header class="hero" in:fly={{ y: 40, duration: 800, delay: 100 }}>
-        <div class="hero-badge">
-          <span class="badge-icon">🌍</span>
-          <span class="badge-text">{$t('love.stats.title')}</span>
-          {#if statsLoaded}
-            <span class="badge-live-dot"></span>
-          {/if}
-        </div>
-
-        <!-- Live Stats Section -->
-        {#if statsLoaded}
-          <div class="stats-strip" in:scale={{ duration: 600, delay: 200 }}>
-            <div class="stat-item">
-              <span class="stat-number">{addCommas(noof)}</span>
-              <span class="stat-label">{$t('love.stats.total')}</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-number">{$t('countries.' + topCountry.name, { default: topCountry.name })}</span>
-              <span class="stat-sub">({addCommas(topCountry.count)})</span>
-              <span class="stat-label">{$t('love.stats.top')}</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-number">{addCommas(activeCountriesCount)}</span>
-              <span class="stat-label">{$t('love.stats.countries')}</span>
-            </div>
-          </div>
-        {:else}
-          <div class="stats-loading" in:fade={{ duration: 300 }}>
-            <div class="loading-dots">
-              <span></span><span></span><span></span>
-            </div>
-          </div>
-        {/if}
 
         <h1 class="hero-title">
           {$t('love.site_title')}
@@ -117,6 +46,13 @@
           <div class="divider-line"></div>
         </div>
       </header>
+    {/if}
+
+    <!-- The movement, live: map + count, links to /love -->
+    {#if visible}
+      <div class="movement" in:fly={{ y: 50, duration: 700, delay: 200 }}>
+        <MovementStrip showJoin={false} />
+      </div>
     {/if}
 
     <!-- Cards Section -->
@@ -234,6 +170,12 @@
 </main>
 
 <style>
+  .movement {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 2.5rem;
+  }
+
   /* ========== Language Switcher ========== */
   .lang-switcher {
     position: fixed;

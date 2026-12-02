@@ -115,5 +115,27 @@
         "explain_2": "A csendes többség egyetért. Csak eddig soha senki nem számolta meg.",
         "explain_3_title": "A megoldás",
         "explain_3": "Egy oldal, egy személyes nyilatkozat — kilencmilliárd lépésnyi út. Ez a lépés a tiéd."
+    },
+    "lovemap": {
+        "live": "Élő · percenként frissül",
+        "people_agreed": "ember már beleegyezett, hogy senkinek sem árt,",
+        "in_countries": "{{count}} országban",
+        "lead": "Minden világító pont egy hely, ahol valaki már az egyetértést választotta az erő helyett. Így néz ki egy mozgalom az elején — és minden aláírás egy újabb pontot gyújt meg.",
+        "be_first": "Innen még senki — te leszel az első?",
+        "legend_few": "Kevés",
+        "legend_many": "Sok",
+        "legend_beacon": "Itt vannak aláírók",
+        "rounds_value": "{{rounds}} kör",
+        "rounds_label": "az egész emberiségig — ha mindenki csak kettőt hoz",
+        "countries_title": "Ahol a mozgalom már él",
+        "more_countries": "és még {{count}} ország",
+        "milestone_label": "Következő cél",
+        "milestone": "Még {{left}} a(z) {{goal}} aláíróig",
+        "two_text": "A változás nem felülről jön. Emberről emberre terjed: aki aláír, továbbadja kettőnek, és mindegyikük további kettőnek.",
+        "share_btn": "Add tovább kettőnek 💗",
+        "share_text": "{{count}} ember már kijelentette, hogy soha senkinek nem árt. Én is. Csatlakozol?",
+        "copied": "Link másolva ✓",
+        "strip_title": "A mozgalom növekszik",
+        "strip_cta": "Az élő térképhez"
     }
 }
