@@ -1,94 +1,49 @@
 import datai from '$lib/components/main/data.json';
-const baseUrl = import.meta.env.VITE_URL;
-console.log(baseUrl)
 
-export const load = async ({fetch}) => {
-    let error, country,data
+// Signer counts per country come from 1lev1.com's API, which reads them as the
+// service. This page is anonymous, and Strapi does not answer it directly.
+const LOVE_MAP_URL = 'https://www.1lev1.com/api/love-map';
 
-    const res =  fetch(baseUrl+'/graphql', {
-      //api/cuntries?pagination[page]=1&pagination[pageSize]=280
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify({
-        query: `query {
-  cuntries {
-    data{
-      id
-      attributes {name free_people{data{id
-    }
-    }
-    } 
-    }
+/** Strapi country names that differ from the map's names in data.json. */
+const ALIASES = {
+  'Russian Federation': 'Russia',
+  'United States': 'United States of America'
+};
+/** Country rows in Strapi that are counted as Palestine on the map. */
+const PALESTINE_IDS = new Set([167, 246]);
+
+function mapName(country) {
+  if (PALESTINE_IDS.has(country.id)) return 'Palestine';
+  return ALIASES[country.name] ?? country.name;
 }
-}   `
-      })
+
+/** The map's countries with `agrees` filled in, plus `total` on the array. */
+function withCounts(countries) {
+  const counts = new Map();
+  let total = 0;
+  for (const c of countries) {
+    const name = mapName(c);
+    counts.set(name, (counts.get(name) ?? 0) + c.agrees);
+    total += c.agrees;
+  }
+  const data = datai.map((d) =>
+    counts.has(d.name) ? { ...d, agrees: counts.get(d.name) } : { ...d }
+  );
+  data.total = total;
+  return data;
+}
+
+export const load = async ({ fetch }) => {
+  const data = fetch(LOVE_MAP_URL)
+    .then((res) => {
+      if (!res.ok) throw new Error(`love-map ${res.status}`);
+      return res.json();
     })
-      .then((data) => {
-        return data.json();
-      })
-      .catch(() => {
-        console.log(error);
-        return error;
-      });
-   
-  
- 
- return {
-   streamed: {
-     data: new Promise((resolve) => {
-       res
-         .then((data) => {
-          console.log("43",data)
-          console.log("API Response:", data); // Added console.log to inspect the response
-            country = data.data.cuntries.data;
-            let total =0
-            data = datai;
-            for (let j = 0; j < country.length; j++) {
-              for (let i = 0; i < data.length; i++) {
-                if (data[i].name === country[j].attributes.name) {
-                  data[i].agrees =
-                    country[j].attributes.free_people.data.length;
-                    total += country[j].attributes.free_people.data.length
-                } else if (
-                  (data[i].name === 'Palestine' && country[j].id === 167) ||
-                  (data[i].name === 'Palestine' && country[j].id === 246)
-                ) {
-                  if (data[i].agrees > 0) {
-                    data[i].agrees +=
-                      country[j].attributes.free_people.data.length;
-                      total += country[j].attributes.free_people.data.length
-                  } else {
-                    data[i].agrees =
-                      country[j].attributes.free_people.data.length;
-                      total += country[j].attributes.free_people.data.length
-                  }
-                } else if (
-                  data[i].name === 'Russia' &&
-                  country[j].attributes.name === 'Russian Federation'
-                ) {
-                  data[i].agrees =
-                    country[j].attributes.free_people.data.length;
-                    total += country[j].attributes.free_people.data.length
-                } else if (
-                  data[i].name === 'United States of America' &&
-                  country[j].attributes.name === 'United States'
-                ) {
-                  data[i].agrees =
-                    country[j].attributes.free_people.data.length;
-                    total += country[j].attributes.free_people.data.length
-                }
-              }
-            }
-            data.total = total
-            console.log(data,data.total);
-           return resolve(data);
-         })
-         .catch((error) => {
-           console.log(error);
-         });
-     })
-   }
- };
+    .then((body) => withCounts(body.countries ?? []))
+    .catch((e) => {
+      console.error('[love] signer counts failed:', e);
+      return withCounts([]);
+    });
+
+  return { streamed: { data } };
 };
