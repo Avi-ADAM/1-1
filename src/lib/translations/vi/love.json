@@ -1,0 +1,141 @@
+{
+    "site_title": "Bản đồ Hòa bình",
+    "site_subtitle": "Đồng thuận Toàn cầu về Tự do và An ninh",
+    "title": "Tổng số đồng thuận",
+    "tooltip": {
+        "Name": "Tên",
+        "iso3": "ISO3",
+        "Agrees": "Đồng thuận"
+    },
+    "legend": {
+        "title": "Chú giải",
+        "high": "Cao (100+)",
+        "medium": "Trung bình (10-99)",
+        "low": "Thấp (1-9)",
+        "none": "Chưa có"
+    },
+    "scroll": "Cuộn xuống",
+    "cta": {
+        "header": "💗 Bạn muốn góp mặt trên bản đồ?",
+        "sub": "Cùng hàng nghìn người chọn sống bằng sự đồng thuận lẫn nhau",
+        "btn1": "Ký bản đồng thuận",
+        "btn2": "Bắt đầu tạo mạng lưới",
+        "footer": "Đã ký rồi? Tuyệt vời! Giờ hãy biến tầm nhìn thành hiện thực"
+    },
+    "stats": {
+        "title": "Số liệu trực tiếp",
+        "total": "Tổng số đồng thuận",
+        "top": "Quốc gia dẫn đầu",
+        "countries": "Quốc gia tham gia"
+    },
+    "loading": "Xin chờ một chút",
+    "hero_title": "Đồng thuận Toàn cầu về Tự do và An ninh",
+    "hero_subtitle": "Cánh cửa dẫn đến tầm nhìn về một thế giới dựa trên tình yêu thương, tự do và an ninh cho mọi người. Hãy chọn bước tiếp theo của bạn.",
+    "card_agreement_title": "Bản đồng thuận 📜",
+    "card_agreement_desc": "Đọc toàn văn bản đồng thuận và tham gia vào sự thay đổi lịch sử.",
+    "card_love_title": "Bản đồ đồng thuận 🗺️",
+    "card_love_desc": "Xem đã có bao nhiêu người tham gia và đồng ý với tầm nhìn về tình yêu thương và tự do.",
+    "card_about_title": "Về chúng tôi 🌍",
+    "card_about_desc": "Tìm hiểu về chúng tôi, tầm nhìn của chúng tôi và lý do chúng tôi bắt đầu hành trình này.",
+    "btn_agreement": "Đến bản đồng thuận!",
+    "btn_love": "Xem bao nhiêu người đã đồng ý",
+    "btn_about": "Vào đọc",
+    "form": {
+        "name_label": "Tuyên bố của:",
+        "name_placeholder": "tên tôi",
+        "country_label": "đến từ:",
+        "country_placeholder": "Nơi của tôi",
+        "email_label": "Email:",
+        "email_placeholder": "email của tôi",
+        "submit_title": "nhấn vì tự do",
+        "error_name": "Cần nhập tên",
+        "error_email": "Cần một email hợp lệ",
+        "error_country": "Hãy chọn ít nhất một nơi",
+        "error_name_taken": "Tên này đã có người dùng",
+        "submit_button": "Tôi đồng ý 💗"
+    },
+    "declaration": {
+        "title": "Tuyên ngôn Độc lập của {{name}}:",
+        "body_1": "Tôi, {{name}}, sẽ không bao giờ dùng bạo lực hay làm hại bất kỳ ai.",
+        "body_2": "Bởi vì tôi, {{name}}, không muốn trở thành nạn nhân của bạo lực, và bởi vì không có quyền lực, giá trị, mục đích, đức tin, tiền bạc hay lợi ích nào biện minh được cho việc dùng bạo lực hay cưỡng ép để làm hại cuộc sống của một con người.",
+        "body_3_start": "Hơn nữa, tôi cam kết tạo lập, quản lý và giải quyết các bất đồng trên nền tảng ",
+        "body_3_end": " bằng sự đồng thuận lẫn nhau.",
+        "body_4": "Khi toàn thể {{countries}} cùng ký Công ước này, tôi, {{name}}, sẽ từ bỏ vũ khí của mình và lực lượng cảnh sát vũ trang hoạt động nhân danh nhà nước {{countries}}.",
+        "body_5": "Tôi cũng sẽ từ bỏ vũ khí của quân đội {{countries}} khi toàn nhân loại cùng ký Công ước này.",
+        "body_6": "Tôi tin vào bản chất tốt đẹp vốn có của con người, và tôi hy vọng rằng khi toàn nhân loại ký Công ước này, bạo lực, xung đột và cưỡng ép sẽ không còn là cách con người giao tiếp với nhau.",
+        "title_empty": "Tuyên bố của tôi:",
+        "default_name": "người ký tên dưới đây",
+        "step1_title": "Bước một — Bắt đầu từ hôm nay",
+        "step2_title": "Bước hai — Khi cả đất nước tôi tham gia",
+        "step3_title": "Bước ba — Khi toàn nhân loại tham gia",
+        "mutual_badge": "Chỉ có hiệu lực khi có sự có đi có lại đầy đủ và đồng thời",
+        "reassurance": "Một lưu ý nhỏ nhưng quan trọng: bước hai và bước ba chỉ có hiệu lực khi có sự có đi có lại đầy đủ. Cho đến lúc đó, bạn chưa từ bỏ điều gì cả. Bạn chỉ ký cho con người mà bạn vốn đã là hôm nay."
+    },
+    "status": {
+        "loading": "xin chờ một chút",
+        "success": "thành công! chúng tôi sẽ liên lạc",
+        "error": "lỗi",
+        "try_again": "thử lại"
+    },
+    "menu": {
+        "suggest_change": "đề xuất sửa văn bản",
+        "translate": "dịch",
+        "about": "giới thiệu",
+        "map": "Bản đồ đồng thuận",
+        "register": "Đăng ký 1💗1"
+    },
+    "maze": {
+        "title": "Bối rối? Cùng làm rõ nhé!",
+        "site_intro": "Trang này là trang chủ của",
+        "agreement_name": "Đồng thuận Toàn cầu vì Tự do",
+        "is_fabric": "một \"tấm dệt\" được quản lý trên trang",
+        "prerequisite": "Trang này cũng là điều kiện bắt buộc để đăng ký trên",
+        "after_agreement": "Sau khi hoàn tất bản đồng thuận và nhấn nút, việc đăng ký sẽ mở trên",
+        "details_title": "Chi tiết hơn:",
+        "about_1lev1_title": "1💗1 là gì?",
+        "about_1lev1_body": "1💗1 là một trang web riêng để quản lý các thỏa thuận. Nó có thể tập hợp và quản lý các nhóm gọi là \"tấm dệt\" quanh bất kỳ ước mơ hay mục tiêu nào. Trong một tấm dệt, bạn có thể thương lượng các thỏa thuận và cùng đi đến quyết định chung. Thỏa thuận bao gồm mọi việc tấm dệt làm — phân công nhiệm vụ, nguồn lực và thu nhập.",
+        "about_fabric_title": "Đồng thuận Toàn cầu vì Tự do",
+        "about_fabric_body": "Một trong những tấm dệt trên 1💗1 là Đồng thuận Toàn cầu vì Tự do. Mục tiêu của nó là gom lại sự đồng thuận của nhân loại về một cách sống tự do. Vì các tấm dệt trên 1💗1 vận hành tự do, việc đồng ý với điều này là điều kiện để đăng ký.",
+        "how_works": "Hoạt động thế nào?",
+        "step1": "Điền tên, nơi ở và email của bạn ở trên — văn bản sẽ được cá nhân hóa",
+        "step2": "Nhấn nút quả địa cầu để gửi bản đồng thuận",
+        "step3": "Việc đăng ký 1💗1 sẽ mở ngay sau đó",
+        "visit_1lev1": "Truy cập 1💗1",
+        "label": "Ngôn ngữ"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Tất cả chúng ta đều đã đồng ý về một thế giới không bạo lực. Hãy cùng chứng minh điều đó.",
+        "counter": "{{count}} người đã tuyên bố",
+        "explain_1_title": "Vấn đề",
+        "explain_1": "Ở mọi ngôn ngữ và nền văn hóa, con người đều muốn cùng một điều: một cuộc sống không bạo lực và không cưỡng ép. Vậy mà vẫn có chiến tranh.",
+        "explain_2_title": "Sự thật giản dị",
+        "explain_2": "Số đông thầm lặng đều đồng ý. Chỉ là chưa ai từng đếm họ.",
+        "explain_3_title": "Giải pháp",
+        "explain_3": "Một trang, một lời tuyên bố cá nhân — hành trình 9 tỷ bước chân. Bước này là của bạn."
+    },
+    "lovemap": {
+        "live": "Trực tiếp · cập nhật mỗi phút",
+        "people_agreed": "người đã đồng ý sống mà không làm hại ai,",
+        "in_countries": "tại {{count}} quốc gia",
+        "lead": "Mỗi điểm sáng là một nơi có người đã chọn đồng thuận thay cho vũ lực. Một phong trào lúc khởi đầu trông như thế này — và mỗi chữ ký thắp thêm một điểm sáng.",
+        "be_first": "Chưa có ai từ nơi này — bạn sẽ là người đầu tiên chứ?",
+        "legend_few": "Ít",
+        "legend_many": "Nhiều",
+        "legend_beacon": "Có người ký ở đây",
+        "rounds_value": "{{rounds}} vòng",
+        "rounds_label": "để đến với toàn nhân loại — nếu mỗi người chỉ mời thêm hai người",
+        "countries_title": "Nơi phong trào đã có mặt",
+        "more_countries": "và thêm {{count}} quốc gia",
+        "milestone_label": "Cột mốc tiếp theo",
+        "milestone": "Còn {{left}} người nữa để đạt {{goal}} chữ ký",
+        "two_text": "Thay đổi sẽ không đến từ bên trên. Nó lan từ người sang người: mỗi người ký trao nó cho hai người, và mỗi người trong số họ lại trao cho hai người nữa.",
+        "share_btn": "Trao cho hai người 💗",
+        "share_text": "{{count}} người đã tuyên bố sẽ không bao giờ làm hại ai. Tôi cũng vậy. Bạn tham gia nhé?",
+        "copied": "Đã sao chép liên kết ✓",
+        "strip_title": "Phong trào đang lớn dần",
+        "strip_cta": "Xem bản đồ trực tiếp"
+    }
+}

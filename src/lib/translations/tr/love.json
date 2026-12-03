@@ -1,0 +1,141 @@
+{
+    "site_title": "Barış Haritası",
+    "site_subtitle": "Özgürlük ve Güvenlik için Dünya Uzlaşısı",
+    "title": "Toplam uzlaşı",
+    "tooltip": {
+        "Name": "Ad",
+        "iso3": "ISO3",
+        "Agrees": "Uzlaşılar"
+    },
+    "legend": {
+        "title": "Gösterge",
+        "high": "Yüksek (100+)",
+        "medium": "Orta (10-99)",
+        "low": "Düşük (1-9)",
+        "none": "Henüz yok"
+    },
+    "scroll": "Aşağı kaydırın",
+    "cta": {
+        "header": "💗 Haritaya katılmak ister misiniz?",
+        "sub": "Karşılıklı rızayla yaşamayı seçen binlerce kişiye katılın",
+        "btn1": "Uzlaşıyı imzala",
+        "btn2": "Ağlar kurmaya başla",
+        "footer": "Zaten imzaladınız mı? Harika! Şimdi bu vizyonu gerçeğe dönüştürün"
+    },
+    "stats": {
+        "title": "Canlı İstatistikler",
+        "total": "Toplam Uzlaşı",
+        "top": "Önde Gelen Ülke",
+        "countries": "Etkin Ülkeler"
+    },
+    "loading": "Bir saniye lütfen",
+    "hero_title": "Özgürlük ve Güvenlik için Dünya Uzlaşısı",
+    "hero_subtitle": "Tüm insanlar için sevgi, özgürlük ve güvenliğe dayanan bir dünya vizyonunun kapısı. Bir sonraki adımınızı seçin.",
+    "card_agreement_title": "Uzlaşı Metni 📜",
+    "card_agreement_desc": "Uzlaşının tam metnini okuyun ve tarihî değişime katılın.",
+    "card_love_title": "Uzlaşı Haritası 🗺️",
+    "card_love_desc": "Sevgi ve özgürlük vizyonuna şimdiden kaç kişinin katılıp onay verdiğini görün.",
+    "card_about_title": "Hakkımızda 🌍",
+    "card_about_desc": "Bizi, vizyonumuzu ve bu yolculuğa neden çıktığımızı tanıyın.",
+    "btn_agreement": "Uzlaşıya git!",
+    "btn_love": "Kaç kişi katıldı, görün",
+    "btn_about": "Okumak için girin",
+    "form": {
+        "name_label": "Bildiren:",
+        "name_placeholder": "adım",
+        "country_label": "nereden:",
+        "country_placeholder": "Yerim",
+        "email_label": "E-posta:",
+        "email_placeholder": "e-postam",
+        "submit_title": "özgürlük için tıkla",
+        "error_name": "Ad gerekli",
+        "error_email": "Geçerli bir e-posta gerekli",
+        "error_country": "En az bir yer seçin",
+        "error_name_taken": "Bu ad zaten alınmış",
+        "submit_button": "Kabul ediyorum 💗"
+    },
+    "declaration": {
+        "title": "{{name}} — Bağımsızlık Bildirgesi:",
+        "body_1": "Ben, {{name}}, asla şiddete başvurmayacağım ve kimseye zarar vermeyeceğim.",
+        "body_2": "Çünkü ben, {{name}}, şiddetin kurbanı olmak istemiyorum; ve hiçbir otorite, değer, amaç, inanç, para ya da çıkar, bir insanın hayatına şiddet veya zorlamayla zarar vermeyi haklı kılamaz.",
+        "body_3_start": "Ayrıca anlaşmazlıkları ",
+        "body_3_end": " platformunda karşılıklı rızayla oluşturmayı, yönetmeyi ve çözmeyi taahhüt ediyorum.",
+        "body_4": "{{countries}} halkının tamamı bu Sözleşme'yi imzaladığında, ben, {{name}}, silahlarımdan ve {{countries}} devleti adına görev yapan silahlı polisten vazgeçeceğim.",
+        "body_5": "Tüm insanlık bu Sözleşme'yi imzaladığında {{countries}} ordusunun silahlarından da vazgeçeceğim.",
+        "body_6": "İnsanlığın özündeki iyiliğe güveniyorum ve umuyorum ki tüm insanlık bu Sözleşme'yi imzaladığında şiddet, çatışma ve zorlama artık insanlar arasında bir iletişim biçimi olmaktan çıkacak.",
+        "title_empty": "Bildirgem:",
+        "default_name": "aşağıda imzası bulunan",
+        "step1_title": "Birinci Adım — Bugünden İtibaren",
+        "step2_title": "İkinci Adım — Bütün Ülkem Katıldığında",
+        "step3_title": "Üçüncü Adım — Tüm İnsanlık Katıldığında",
+        "mutual_badge": "Yalnızca tam ve eşzamanlı karşılıklılıkla geçerli olur",
+        "reassurance": "Küçük ama önemli bir not: ikinci ve üçüncü adımlar yalnızca tam karşılıklılıkla geçerli olur. O zamana kadar hiçbir şeyden vazgeçmiş olmazsınız. Sadece bugün zaten olduğunuz kişi için imza atmış olursunuz."
+    },
+    "status": {
+        "loading": "bir saniye lütfen",
+        "success": "başarılı! sizinle iletişime geçeceğiz",
+        "error": "hata",
+        "try_again": "tekrar deneyin"
+    },
+    "menu": {
+        "suggest_change": "metin değişikliği öner",
+        "translate": "çevir",
+        "about": "hakkında",
+        "map": "Uzlaşı haritası",
+        "register": "1💗1'e kaydol"
+    },
+    "maze": {
+        "title": "Kafanız mı karıştı? Hadi netleştirelim!",
+        "site_intro": "Bu sayfa şunun ana sayfasıdır:",
+        "agreement_name": "Özgürlük için Dünya Uzlaşısı",
+        "is_fabric": "bu, sitede yönetilen bir \"dokuma\"dır",
+        "prerequisite": "Bu sayfa aynı zamanda şuraya kaydolmanın zorunlu ön koşuludur:",
+        "after_agreement": "Uzlaşıyı tamamlayıp düğmeye tıkladıktan sonra şurada kayıt açılır:",
+        "details_title": "Daha ayrıntılı:",
+        "about_1lev1_title": "1💗1 nedir?",
+        "about_1lev1_body": "1💗1, uzlaşıları yönetmek için ayrı bir sitedir. Her türlü hayal ya da hedef etrafında \"dokuma\" denen grupları bir araya getirip yönetebilir. Bir dokuma içinde uzlaşılar üzerine müzakere edip ortak bir karara varabilirsiniz. Uzlaşılar dokumanın yaptığı her şeyi kapsar — görev paylaşımı, kaynaklar ve kazançlar.",
+        "about_fabric_title": "Özgürlük için Dünya Uzlaşısı",
+        "about_fabric_body": "1💗1'deki dokumalardan biri Özgürlük için Dünya Uzlaşısı'dır. Amacı, insanlığın özgür bir yaşam biçimi üzerindeki uzlaşısını bir araya getirmektir. 1💗1'deki dokumalar özgürce işlediği için bu uzlaşıyı kabul etmek kaydın ön koşuludur.",
+        "how_works": "Nasıl işliyor?",
+        "step1": "Yukarıya adınızı, yerinizi ve e-postanızı yazın — metin size göre kişiselleşecek",
+        "step2": "Uzlaşıyı göndermek için dünya düğmesine tıklayın",
+        "step3": "Hemen ardından 1💗1 kaydı açılacak",
+        "visit_1lev1": "1💗1'i ziyaret et",
+        "label": "Dil"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Hepimiz zaten şiddetsiz bir dünya üzerinde uzlaşıyoruz. Hadi bunu kanıtlayalım.",
+        "counter": "{{count}} kişi şimdiden bildirdi",
+        "explain_1_title": "Sorun",
+        "explain_1": "Her dilde ve her kültürde insanlar aynı şeyi ister: şiddetsiz ve zorlamasız bir hayat. Yine de savaşlar var.",
+        "explain_2_title": "Basit gerçek",
+        "explain_2": "Sessiz çoğunluk hemfikir. Sadece hiç sayılmadı.",
+        "explain_3_title": "Çözüm",
+        "explain_3": "Tek bir sayfa, tek bir kişisel bildiri — 9 milyar adımlık bir yolculuk. Bu adım sizin."
+    },
+    "lovemap": {
+        "live": "Canlı · her dakika güncellenir",
+        "people_agreed": "kişi kimseye zarar vermeden yaşamayı şimdiden kabul etti,",
+        "in_countries": "{{count}} ülkede",
+        "lead": "Parlayan her nokta, birinin zor yerine uzlaşıyı seçtiği bir yer. Bir hareket başlangıcında böyle görünür — ve her imza bir nokta daha yakar.",
+        "be_first": "Buradan henüz kimse yok — ilk siz olur musunuz?",
+        "legend_few": "Az",
+        "legend_many": "Çok",
+        "legend_beacon": "Burada imzalayanlar",
+        "rounds_value": "{{rounds}} tur",
+        "rounds_label": "tüm insanlığa — herkes sadece iki kişi getirirse",
+        "countries_title": "Hareketin şimdiden yaşadığı yerler",
+        "more_countries": "ve {{count}} ülke daha",
+        "milestone_label": "Sonraki hedef",
+        "milestone": "{{goal}} imzaya ulaşmak için {{left}} kişi daha",
+        "two_text": "Değişim yukarıdan gelmeyecek. İnsandan insana geçer: imzalayan herkes onu iki kişiye aktarır, onların her biri de iki kişiye daha.",
+        "share_btn": "İki kişiye aktar 💗",
+        "share_text": "{{count}} kişi asla kimseye zarar vermeyeceğini şimdiden bildirdi. Ben de. Sen de katılır mısın?",
+        "copied": "Bağlantı kopyalandı ✓",
+        "strip_title": "Hareket büyüyor",
+        "strip_cta": "Canlı haritayı gör"
+    }
+}

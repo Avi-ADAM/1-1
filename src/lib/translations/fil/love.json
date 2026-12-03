@@ -1,0 +1,141 @@
+{
+    "site_title": "Mapa ng Kapayapaan",
+    "site_subtitle": "Pandaigdigang Kasunduan para sa Kalayaan at Seguridad",
+    "title": "Kabuuang kasunduan",
+    "tooltip": {
+        "Name": "Pangalan",
+        "iso3": "ISO3",
+        "Agrees": "Mga kasunduan"
+    },
+    "legend": {
+        "title": "Gabay",
+        "high": "Mataas (100+)",
+        "medium": "Katamtaman (10-99)",
+        "low": "Mababa (1-9)",
+        "none": "Wala pa"
+    },
+    "scroll": "Mag-scroll pababa",
+    "cta": {
+        "header": "💗 Gusto mo bang mapasama sa mapa?",
+        "sub": "Sumama sa libu-libong pumipiling mamuhay sa pagkakasundo ng isa't isa",
+        "btn1": "Pirmahan ang kasunduan",
+        "btn2": "Magsimulang bumuo ng mga network",
+        "footer": "Nakapirma ka na? Ayos! Ngayon, gawin nating totoo ang bisyon"
+    },
+    "stats": {
+        "title": "Live na Estadistika",
+        "total": "Kabuuang Kasunduan",
+        "top": "Nangungunang Bansa",
+        "countries": "Aktibong Bansa"
+    },
+    "loading": "Sandali lang po",
+    "hero_title": "Pandaigdigang Kasunduan para sa Kalayaan at Seguridad",
+    "hero_subtitle": "Ang pintuan tungo sa bisyon ng isang mundong nakasandig sa pagmamahal, kalayaan at seguridad para sa lahat ng tao. Piliin ang susunod mong hakbang.",
+    "card_agreement_title": "Ang Kasunduan 📜",
+    "card_agreement_desc": "Basahin ang buong teksto ng kasunduan at sumama sa makasaysayang pagbabago.",
+    "card_love_title": "Mapa ng Kasunduan 🗺️",
+    "card_love_desc": "Tingnan kung ilan na ang sumama at sumang-ayon sa bisyon ng pagmamahal at kalayaan.",
+    "card_about_title": "Tungkol sa Amin 🌍",
+    "card_about_desc": "Kilalanin kami, ang aming bisyon, at kung bakit namin sinimulan ang paglalakbay na ito.",
+    "btn_agreement": "Sa Kasunduan!",
+    "btn_love": "Tingnan kung ilan ang sumang-ayon",
+    "btn_about": "Pumasok at magbasa",
+    "form": {
+        "name_label": "Ang pahayag ni/ng:",
+        "name_placeholder": "pangalan ko",
+        "country_label": "mula sa:",
+        "country_placeholder": "Aking lugar",
+        "email_label": "Email:",
+        "email_placeholder": "email ko",
+        "submit_title": "i-click para sa kalayaan",
+        "error_name": "Kailangan ang pangalan",
+        "error_email": "Kailangan ng wastong email",
+        "error_country": "Pumili ng kahit isang lugar",
+        "error_name_taken": "May gumagamit na ng pangalang ito",
+        "submit_button": "Sumasang-ayon ako 💗"
+    },
+    "declaration": {
+        "title": "Pahayag ng Kalayaan ni {{name}}:",
+        "body_1": "Ako, si {{name}}, ay hindi kailanman gagamit ng dahas o mananakit ng sinuman.",
+        "body_2": "Sapagkat ako, si {{name}}, ay ayaw maging biktima ng dahas, at sapagkat walang kapangyarihan, pagpapahalaga, layunin, pananampalataya, pera o interes na makapagbibigay-katwiran sa pananakit sa buhay ng isang tao sa pamamagitan ng dahas o pamimilit.",
+        "body_3_start": "Bukod dito, nangangako akong bumuo, mamahala at lumutas ng mga hindi pagkakasundo sa platapormang ",
+        "body_3_end": " sa pamamagitan ng pagkakasundo ng isa't isa.",
+        "body_4": "Kapag ang buong {{countries}} ay lumagda na sa Kumbensyong ito, ako, si {{name}}, ay bibitaw sa aking mga armas at sa armadong pulis na kumikilos sa ngalan ng Estado ng {{countries}}.",
+        "body_5": "Bibitaw rin ako sa mga armas ng hukbo ng {{countries}} kapag ang buong sangkatauhan ay lumagda na sa Kumbensyong ito.",
+        "body_6": "Nagtitiwala ako sa likas na kabutihan ng sangkatauhan, at umaasa akong kapag lumagda na ang buong sangkatauhan sa Kumbensyong ito, ang dahas, alitan at pamimilit ay hindi na magiging paraan ng pakikipag-ugnayan ng tao sa kapwa.",
+        "title_empty": "Ang Aking Pahayag:",
+        "default_name": "ang nakalagda sa ibaba",
+        "step1_title": "Unang Hakbang — Simula Ngayon",
+        "step2_title": "Ikalawang Hakbang — Kapag Sumama ang Buong Bansa Ko",
+        "step3_title": "Ikatlong Hakbang — Kapag Sumama ang Buong Sangkatauhan",
+        "mutual_badge": "Magkakabisa lamang kapag buo at sabay-sabay ang pagtutumbasan",
+        "reassurance": "Isang maliit pero mahalagang paalala: ang ikalawa at ikatlong hakbang ay magkakabisa lamang kapag buo ang pagtutumbasan. Hanggang doon, wala kang isinusuko. Pumirma ka lamang para sa kung sino ka na ngayon."
+    },
+    "status": {
+        "loading": "sandali lang po",
+        "success": "tagumpay! makikipag-ugnayan kami",
+        "error": "error",
+        "try_again": "subukang muli"
+    },
+    "menu": {
+        "suggest_change": "magmungkahi ng pagbabago sa teksto",
+        "translate": "isalin",
+        "about": "tungkol",
+        "map": "Mapa ng kasunduan",
+        "register": "Magparehistro sa 1💗1"
+    },
+    "maze": {
+        "title": "Nalilito? Ayusin natin!",
+        "site_intro": "Ang pahinang ito ang home page ng",
+        "agreement_name": "Pandaigdigang Pagkakasundo para sa Kalayaan",
+        "is_fabric": "na isang \"habi\" na pinamamahalaan sa site na",
+        "prerequisite": "Ang pahinang ito rin ay kailangang tapusin bago magparehistro sa",
+        "after_agreement": "Pagkatapos makumpleto ang kasunduan at i-click ang button, magbubukas ang pagpaparehistro sa",
+        "details_title": "Mas detalyado:",
+        "about_1lev1_title": "Ano ang 1💗1?",
+        "about_1lev1_body": "Ang 1💗1 ay hiwalay na website para sa pamamahala ng mga kasunduan. Kaya nitong magtipon at mamahala ng mga grupong tinatawag na \"habi\" sa paligid ng anumang pangarap o layunin. Sa loob ng isang habi, maaari kayong makipagnegosasyon ng mga kasunduan at magkaisa sa isang desisyon. Saklaw ng mga kasunduan ang lahat ng ginagawa ng habi — hatian ng gawain, mga kagamitan, at kita.",
+        "about_fabric_title": "Pandaigdigang Pagkakasundo para sa Kalayaan",
+        "about_fabric_body": "Isa sa mga habi sa 1💗1 ang Pandaigdigang Pagkakasundo para sa Kalayaan. Layunin nitong pag-isahin ang pagsang-ayon ng sangkatauhan sa malayang pamumuhay. Dahil malayang tumatakbo ang mga habi sa 1💗1, kailangang sumang-ayon dito bago magparehistro.",
+        "how_works": "Paano ito gumagana?",
+        "step1": "Ilagay sa itaas ang iyong pangalan, lugar at email — iaangkop sa iyo ang teksto",
+        "step2": "I-click ang button na globo para ipadala ang kasunduan",
+        "step3": "Agad pagkatapos, magbubukas ang pagpaparehistro sa 1💗1",
+        "visit_1lev1": "Bisitahin ang 1💗1",
+        "label": "Wika"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Sang-ayon na tayong lahat sa mundong walang dahas. Patunayan natin.",
+        "counter": "{{count}} tao na ang nagpahayag",
+        "explain_1_title": "Ang problema",
+        "explain_1": "Sa bawat wika at kultura, iisa ang gusto ng tao: buhay na walang dahas at pamimilit. Pero may digmaan pa rin.",
+        "explain_2_title": "Ang simpleng katotohanan",
+        "explain_2": "Sang-ayon ang tahimik na nakararami. Hindi lang sila kailanman nabilang.",
+        "explain_3_title": "Ang solusyon",
+        "explain_3": "Isang pahina, isang personal na pahayag — paglalakbay ng 9 bilyong hakbang. Iyo ang hakbang na ito."
+    },
+    "lovemap": {
+        "live": "Live · nag-a-update bawat minuto",
+        "people_agreed": "tao na ang sumang-ayong mamuhay nang walang sinasaktan,",
+        "in_countries": "sa {{count}} bansa",
+        "lead": "Bawat kumikinang na tuldok ay lugar kung saan may pumili na ng kasunduan sa halip na dahas. Ganito ang hitsura ng isang kilusan sa simula nito — at bawat pirma ay nagsisindi ng isa pang tuldok.",
+        "be_first": "Wala pang nagmula rito — ikaw ba ang mauuna?",
+        "legend_few": "Kaunti",
+        "legend_many": "Marami",
+        "legend_beacon": "May pumirma rito",
+        "rounds_value": "{{rounds}} ikot",
+        "rounds_label": "papunta sa buong sangkatauhan — kung bawat isa ay magdadala lang ng dalawa",
+        "countries_title": "Kung saan buhay na ang kilusan",
+        "more_countries": "at {{count}} pang bansa",
+        "milestone_label": "Susunod na yugto",
+        "milestone": "{{left}} pa para umabot sa {{goal}} pirma",
+        "two_text": "Hindi manggagaling sa itaas ang pagbabago. Dumadaan ito sa tao patungo sa tao: bawat pumirma ay ipinapasa ito sa dalawa, at bawat isa sa kanila ay sa dalawa pa.",
+        "share_btn": "Ipasa sa dalawa 💗",
+        "share_text": "{{count}} tao na ang nagpahayag na hindi sila kailanman mananakit ng sinuman. Ako rin. Sasama ka ba?",
+        "copied": "Nakopya ang link ✓",
+        "strip_title": "Lumalaki ang kilusan",
+        "strip_cta": "Tingnan ang live na mapa"
+    }
+}

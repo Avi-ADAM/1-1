@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Tungkol | Kasunduan para sa Kapayapaan at Seguridad",
+  "metaDescription": "Isang pandaigdigang plataporma para sa personal na pahayag ng walang-dahas at walang-pamimilit",
+  "dir": "ltr",
+  "heroTitle": "Ang simpleng katotohanan:",
+  "heroSubtitle": "Sang-ayon na tayo sa isang mapayapang mundo",
+  "heroLead": "Sa bawat wika, kultura at bansa, iisa ang pinakamalalim na hangarin ng tao — ang mamuhay nang malaya sa dahas at pamimilit. Gayunman, nagpapatuloy ang digmaan, pang-aapi at alitan. Isang pinag-isang pahayag ang makapagbabago ng lahat.",
+  "visionTitle": "Bisyon",
+  "visionText": "Isang pandaigdigang digital na plataporma kung saan ang mga mamamayan ng bawat bansa ay personal na nagpapahayag ng kanilang pangako sa walang-dahas at walang-pamimilit — at sama-samang nagpapatunay na ang tahimik na nakararami ay naghahangad ng iisang mapayapang mundo.",
+  "missionTitle": "Misyon",
+  "missionText": "Maging praktikal na kasangkapan sa muling pagbuo ng tiwala sa pagitan ng magkakalabang komunidad at bansa. Nilalampasan namin ang pormal na diplomasya upang lumikha ng tunay na pagkakasundo mula sa mamamayan — kapayapaan mula sa ibaba pataas.",
+  "principleTitle": "Gabay na Prinsipyo",
+  "principleText": "Isang database ng mga kasunduan ang magpapatunay na ang tahimik na nakararami sa mundo ay may iisang hangarin para sa buhay na walang dahas at pamimilit, sa kabila ng malalalim na pagkakaiba sa pulitika at kultura.",
+  "audienceTabs": [
+    {
+      "id": "edsa",
+      "label": "EDSA 1986",
+      "title": "Bulaklak at rosaryo sa harap ng tangke",
+      "text": "Noong Pebrero 1986, milyun-milyong Pilipino ang lumabas sa EDSA nang walang armas. May dalang bulaklak, rosaryo at pagkain para sa mga sundalo — at ang mga tangke ay huminto. Pinatunayan ng People Power na kayang baguhin ang isang bansa nang hindi pinipilit ang sinuman sa pamamagitan ng dahas. Ang kasunduang ito ay humihiling lamang ng ganoon, sa unang panauhan: hindi ako ang unang gagamit ng dahas."
+    },
+    {
+      "id": "bayanihan",
+      "label": "Bayanihan",
+      "title": "Sama-samang pagbuhat, walang pinipilit",
+      "text": "Sa bayanihan, nagtutulungan ang buong baryo para buhatin ang bahay ng kapitbahay — hindi dahil may nag-utos, kundi dahil kusang-loob. Ganyan din ang kasunduang ito: walang pinipilit na magbago ng paniniwala o pananaw. Bawat isa ay kusang nagsasabi, sa sarili niyang pangalan, ng bagay na pinaniniwalaan na niya — at sama-sama nating binubuhat ang mundo."
+    }
+  ],
+  "infographic1Alt": "Ang simpleng katotohanan - sang-ayon na tayo",
+  "infographic2Alt": "Iisang sangkatauhan, iisang kasunduan - ang landas tungo sa pandaigdigang kapayapaan",
+  "infographic1Caption": "Ang mga prinsipyo ng kasunduang 1💗1",
+  "infographic2Caption": "Ang landas tungo sa pandaigdigang kapayapaan at kalayaan",
+  "peaceTitle": "Saligang Batas ng Pilipinas, 1987 — Artikulo II, Seksyon 2",
+  "peaceText": "Itinatakwil ng Pilipinas ang digmaan bilang kasangkapan ng patakarang pambansa,\nat pinaninindigan nito ang patakaran ng kapayapaan, pagkakapantay-pantay, katarungan,\nkalayaan, pakikipagtulungan, at pakikipagkaibigan sa lahat ng bansa.",
+  "journeyTitle": "Paglalakbay ng 9 bilyong hakbang",
+  "journeyText": "Darating lamang ang tunay na kapayapaan kapag ang 9 bilyong tao ay sapat nang nagtitiwala sa isa't isa upang ibaba ang mga armas na ginawa para pilitin at pasunurin ang iba.\nAng platapormang ito ay hindi pagtakas sa moralidad — ito ang lugar kung saan natutuklasan natin na ang mga tao sa kabilang panig ng bakod ay buong-pusong sang-ayon din sa parehong sagradong pagpapahalaga sa kalayaan at kapayapaan.\nIto ay paglalakbay ng 9 bilyong hakbang. Bawat isa ay makagagawa lamang ng sarili niyang hakbang, at mahalagang gawin mo ito — dahil walang ibang makagagawa nito para sa iyo.",
+  "ctaTitle": "Sumama sa Kasunduan",
+  "ctaText": "Ipahayag ang iyong pangako sa isang mapayapang mundo",
+  "ctaButton": "Pirmahan ang Kasunduan",
+  "contactText": "Mga tanong at pakikipag-ugnayan:",
+  "communityLinkText": "Ang Pandaigdigang Kasunduan",
+  "teamLinkText": "Sumali sa team o suportahan ang gawain sa 1💗1"
+}

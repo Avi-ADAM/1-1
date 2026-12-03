@@ -26,7 +26,12 @@
       id: "Halo",
       hi: "नमस्ते",
       bn: "হ্যালো",
-      ur: "السلام علیکم"
+      ur: "السلام علیکم",
+      tr: "Merhaba",
+      vi: "Xin chào",
+      it: "Ciao",
+      ko: "안녕하세요",
+      fil: "Kumusta"
     },
     received: {
       he: 'הסכמתך התקבלה 💗',
@@ -44,7 +49,12 @@
       id: "Kesepakatan Anda sudah diterima 💗",
       hi: "आपकी सहमति मिल गई 💗",
       bn: "আপনার সম্মতি পৌঁছেছে 💗",
-      ur: "آپ کی رضامندی موصول ہو گئی 💗"
+      ur: "آپ کی رضامندی موصول ہو گئی 💗",
+      tr: "Uzlaşınız alındı 💗",
+      vi: "Đã nhận được sự đồng thuận của bạn 💗",
+      it: "Abbiamo ricevuto la tua adesione 💗",
+      ko: "당신의 합의가 접수되었습니다 💗",
+      fil: "Natanggap na ang iyong pagsang-ayon 💗"
     },
     number: {
       he: 'מספר החתימה שלך: {n}',
@@ -62,7 +72,12 @@
       id: "Anda penanda tangan ke-{n}",
       hi: "आप हस्ताक्षर करने वाले {n}वें व्यक्ति हैं",
       bn: "আপনি {n} নম্বর স্বাক্ষরকারী",
-      ur: "آپ دستخط کرنے والے {n}ویں فرد ہیں"
+      ur: "آپ دستخط کرنے والے {n}ویں فرد ہیں",
+      tr: "{n}. imzacı sizsiniz",
+      vi: "Bạn là người ký thứ {n}",
+      it: "Sei la firma n. {n}",
+      ko: "당신은 {n}번째 서명자입니다",
+      fil: "Ikaw ang ika-{n} na lumagda"
     },
     headline: {
       he: 'הצעד הבא: להסביר לשני אנשים',
@@ -80,7 +95,12 @@
       id: "Langkah berikutnya: jelaskan kepada dua orang",
       hi: "अगला कदम: इसे दो लोगों को समझाएँ",
       bn: "পরের ধাপ: দুজনকে বুঝিয়ে বলুন",
-      ur: "اگلا قدم: اسے دو لوگوں کو سمجھائیں"
+      ur: "اگلا قدم: اسے دو لوگوں کو سمجھائیں",
+      tr: "Sonraki adım: bunu iki kişiye anlatın",
+      vi: "Bước tiếp theo: giải thích cho hai người",
+      it: "Prossimo passo: spiegalo a due persone",
+      ko: "다음 걸음: 두 사람에게 설명해 주세요",
+      fil: "Susunod na hakbang: ipaliwanag ito sa dalawang tao"
     },
     sub: {
       he: 'ההסכמה עוברת הכי טוב מאדם לאדם. כדאי לשלוח את הקישור האישי לשני אנשים קרובים — ולדבר איתם על זה. כך, שניים־שניים, מגיעים לכל 8 מיליארד בני האדם.',
@@ -98,7 +118,12 @@
       id: "Kesepakatan ini paling baik menyebar dari orang ke orang. Kirim tautan pribadi Anda kepada dua orang terdekat — dan bicarakan bersama mereka. Dua demi dua, begitulah kita menjangkau 8 miliar manusia.",
       hi: "यह सहमति इंसान से इंसान तक सबसे अच्छी तरह पहुँचती है। अपना निजी लिंक अपने दो करीबी लोगों को भेजें — और उनसे इस बारे में बात करें। दो-दो करके ही हम सभी 8 अरब लोगों तक पहुँचेंगे।",
       bn: "এই সম্মতি মানুষ থেকে মানুষে সবচেয়ে ভালো ছড়ায়। আপনার ব্যক্তিগত লিংকটি কাছের দুজনকে পাঠান — এবং তাদের সঙ্গে এ নিয়ে কথা বলুন। দুজন-দুজন করেই আমরা ৮০০ কোটি মানুষের কাছে পৌঁছাব।",
-      ur: "یہ رضامندی انسان سے انسان تک سب سے اچھی طرح پہنچتی ہے۔ اپنا ذاتی لنک اپنے دو قریبی لوگوں کو بھیجیں — اور ان سے اس بارے میں بات کریں۔ دو دو کر کے ہی ہم تمام 8 ارب انسانوں تک پہنچیں گے۔"
+      ur: "یہ رضامندی انسان سے انسان تک سب سے اچھی طرح پہنچتی ہے۔ اپنا ذاتی لنک اپنے دو قریبی لوگوں کو بھیجیں — اور ان سے اس بارے میں بات کریں۔ دو دو کر کے ہی ہم تمام 8 ارب انسانوں تک پہنچیں گے۔",
+      tr: "Bu uzlaşı en iyi insandan insana yayılır. Kişisel bağlantınızı size yakın iki kişiye gönderin — ve onlarla bunun hakkında konuşun. İkişer ikişer, 8 milyarın hepsine böyle ulaşırız.",
+      vi: "Bản đồng thuận lan tỏa tốt nhất từ người sang người. Hãy gửi liên kết cá nhân của bạn cho hai người thân thiết — và trò chuyện với họ về điều này. Cứ hai người một, đó là cách chúng ta đến được với cả 8 tỷ người.",
+      it: "L'accordo viaggia meglio da persona a persona. Manda il tuo link personale a due persone a te vicine — e parlane con loro. Due alla volta, è così che arriviamo a tutti gli 8 miliardi.",
+      ko: "이 합의는 사람에서 사람으로 가장 잘 전해집니다. 개인 링크를 가까운 두 사람에게 보내고, 이에 대해 이야기를 나눠 보세요. 두 명씩, 그렇게 우리는 80억 모두에게 닿습니다.",
+      fil: "Pinakamabisang kumakalat ang kasunduan mula tao patungo sa tao. Ipadala ang iyong personal na link sa dalawang taong malapit sa iyo — at kausapin sila tungkol dito. Dalawa-dalawa, ganyan natin maaabot ang lahat ng 8 bilyon."
     },
     math: {
       he: '33 סבבים של „כל אחד מביא שניים” = כל האנושות',
@@ -116,7 +141,12 @@
       id: "33 putaran “setiap orang mengajak dua” = seluruh umat manusia",
       hi: "“हर कोई दो को लाए” के 33 चक्र = पूरी मानवता",
       bn: "“প্রত্যেকে দুজনকে আনুন”-এর ৩৩ দফা = সমগ্র মানবজাতি",
-      ur: "“ہر کوئی دو کو لائے” کے 33 دور = پوری انسانیت"
+      ur: "“ہر کوئی دو کو لائے” کے 33 دور = پوری انسانیت",
+      tr: "33 tur “herkes iki kişi getirsin” = tüm insanlık",
+      vi: "33 vòng “mỗi người mời hai người” = toàn nhân loại",
+      it: "33 giri di “ognuno ne porta due” = tutta l'umanità",
+      ko: "“모두가 두 명씩” 33단계 = 온 인류",
+      fil: "33 ikot ng “bawat isa ay magdala ng dalawa” = buong sangkatauhan"
     },
     message: {
       he: 'חתמתי על ההסכמה העולמית לחירות ולשלום. חשוב לי לשמוע מה דעתך — קריאה של דקה:',
@@ -134,7 +164,12 @@
       id: "Saya sudah menandatangani kesepakatan global untuk kebebasan dan perdamaian. Saya ingin sekali tahu pendapatmu — cuma satu menit untuk dibaca:",
       hi: "मैंने स्वतंत्रता और शांति के लिए विश्वव्यापी सहमति पर हस्ताक्षर किए हैं। मैं सच में जानना चाहता/चाहती हूँ कि आप क्या सोचते हैं — पढ़ने में बस एक मिनट लगेगा:",
       bn: "আমি স্বাধীনতা ও শান্তির জন্য বিশ্বব্যাপী সম্মতিতে স্বাক্ষর করেছি। আপনি কী ভাবেন, তা জানতে খুব ইচ্ছে করছে — পড়তে মাত্র এক মিনিট লাগবে:",
-      ur: "میں نے آزادی اور امن کے لیے عالمی رضامندی پر دستخط کیے ہیں۔ مجھے واقعی جاننا ہے کہ آپ کیا سوچتے ہیں — پڑھنے میں بس ایک منٹ لگے گا:"
+      ur: "میں نے آزادی اور امن کے لیے عالمی رضامندی پر دستخط کیے ہیں۔ مجھے واقعی جاننا ہے کہ آپ کیا سوچتے ہیں — پڑھنے میں بس ایک منٹ لگے گا:",
+      tr: "Özgürlük ve barış için dünya uzlaşısını imzaladım. Ne düşündüğünü gerçekten merak ediyorum — okuması bir dakika:",
+      vi: "Mình vừa ký bản đồng thuận toàn cầu vì tự do và hòa bình. Mình rất muốn biết bạn nghĩ gì — đọc chỉ mất một phút:",
+      it: "Ho firmato l'accordo mondiale per la libertà e la pace. Mi piacerebbe davvero sapere cosa ne pensi — si legge in un minuto:",
+      ko: "자유와 평화를 위한 세계 합의에 서명했어요. 네 생각이 정말 궁금해 — 1분이면 읽을 수 있어:",
+      fil: "Pumirma ako sa pandaigdigang kasunduan para sa kalayaan at kapayapaan. Gusto ko talagang malaman ang iniisip mo — isang minuto lang basahin:"
     },
     linkLabel: {
       he: 'הקישור האישי שלך', en: 'Your personal link', ar: 'رابطك الشخصي', fa: 'پیوند شخصی شما',
@@ -144,7 +179,12 @@
       id: "Tautan pribadi Anda",
       hi: "आपका निजी लिंक",
       bn: "আপনার ব্যক্তিগত লিংক",
-      ur: "آپ کا ذاتی لنک"
+      ur: "آپ کا ذاتی لنک",
+      tr: "Kişisel bağlantınız",
+      vi: "Liên kết cá nhân của bạn",
+      it: "Il tuo link personale",
+      ko: "개인 링크",
+      fil: "Ang iyong personal na link"
     },
     whatsapp: {
       he: 'שליחה בוואטסאפ', en: 'Send on WhatsApp', ar: 'إرسال عبر واتساب', fa: 'ارسال در واتس‌اپ',
@@ -154,7 +194,12 @@
       id: "Kirim lewat WhatsApp",
       hi: "WhatsApp पर भेजें",
       bn: "হোয়াটসঅ্যাপে পাঠান",
-      ur: "واٹس ایپ پر بھیجیں"
+      ur: "واٹس ایپ پر بھیجیں",
+      tr: "WhatsApp'ta gönder",
+      vi: "Gửi qua WhatsApp",
+      it: "Invia su WhatsApp",
+      ko: "WhatsApp으로 보내기",
+      fil: "Ipadala sa WhatsApp"
     },
     telegram: { he: 'טלגרם', ar: 'تيليجرام', fa: 'تلگرام', en: 'Telegram' },
     email: {
@@ -164,7 +209,12 @@
       id: "Email",
       hi: "ईमेल",
       bn: "ইমেইল",
-      ur: "ای میل"
+      ur: "ای میل",
+      tr: "E-posta",
+      vi: "Email",
+      it: "Email",
+      ko: "이메일",
+      fil: "Email"
     },
     copy: {
       he: 'העתקת הקישור', en: 'Copy link', ar: 'نسخ الرابط', fa: 'کپی پیوند', es: 'Copiar enlace',
@@ -174,7 +224,12 @@
       id: "Salin tautan",
       hi: "लिंक कॉपी करें",
       bn: "লিংক কপি করুন",
-      ur: "لنک کاپی کریں"
+      ur: "لنک کاپی کریں",
+      tr: "Bağlantıyı kopyala",
+      vi: "Sao chép liên kết",
+      it: "Copia il link",
+      ko: "링크 복사",
+      fil: "Kopyahin ang link"
     },
     copied: {
       he: 'הועתק ✓', en: 'Copied ✓', ar: 'تم النسخ ✓', fa: 'کپی شد ✓', es: 'Copiado ✓', fr: 'Copié ✓',
@@ -183,7 +238,12 @@
       id: "Tersalin ✓",
       hi: "कॉपी हो गया ✓",
       bn: "কপি হয়েছে ✓",
-      ur: "کاپی ہو گیا ✓"
+      ur: "کاپی ہو گیا ✓",
+      tr: "Kopyalandı ✓",
+      vi: "Đã sao chép ✓",
+      it: "Copiato ✓",
+      ko: "복사됨 ✓",
+      fil: "Nakopya ✓"
     },
     more: {
       he: 'שיתוף בדרך אחרת', en: 'Share another way', ar: 'مشاركة بطريقة أخرى', fa: 'اشتراک به روشی دیگر',
@@ -193,7 +253,12 @@
       id: "Bagikan dengan cara lain",
       hi: "दूसरे तरीके से साझा करें",
       bn: "অন্যভাবে শেয়ার করুন",
-      ur: "کسی اور طریقے سے شیئر کریں"
+      ur: "کسی اور طریقے سے شیئر کریں",
+      tr: "Başka yolla paylaş",
+      vi: "Chia sẻ cách khác",
+      it: "Condividi in un altro modo",
+      ko: "다른 방법으로 공유",
+      fil: "Ibahagi sa ibang paraan"
     },
     progress: {
       he: 'שיתופים: {n} מתוך 2', en: 'Shared: {n} of 2', ar: 'شاركت: {n} من 2', fa: 'اشتراک‌ها: {n} از ۲',
@@ -203,7 +268,12 @@
       id: "Dibagikan: {n} dari 2",
       hi: "साझा किया: 2 में से {n}",
       bn: "শেয়ার করা হয়েছে: ২-এর মধ্যে {n}",
-      ur: "شیئر کیا: 2 میں سے {n}"
+      ur: "شیئر کیا: 2 میں سے {n}",
+      tr: "Paylaşılan: 2'de {n}",
+      vi: "Đã chia sẻ: {n} / 2",
+      it: "Condiviso: {n} su 2",
+      ko: "공유함: 2명 중 {n}명",
+      fil: "Naibahagi: {n} sa 2"
     },
     progressDone: {
       he: 'מעולה — כל שיתוף נוסף מכפיל את המעגל.',
@@ -221,7 +291,12 @@
       id: "Luar biasa — setiap bagikan tambahan melipatgandakan lingkaran.",
       hi: "बहुत बढ़िया — हर अतिरिक्त शेयर इस घेरे को दोगुना कर देता है।",
       bn: "চমৎকার — প্রতিটি বাড়তি শেয়ার বৃত্তটিকে দ্বিগুণ করে।",
-      ur: "بہت خوب — ہر اضافی شیئر اس دائرے کو دگنا کر دیتا ہے۔"
+      ur: "بہت خوب — ہر اضافی شیئر اس دائرے کو دگنا کر دیتا ہے۔",
+      tr: "Harika — her ek paylaşım çemberi ikiye katlar.",
+      vi: "Tuyệt vời — mỗi lần chia sẻ thêm lại nhân đôi vòng tròn.",
+      it: "Splendido — ogni condivisione in più raddoppia il cerchio.",
+      ko: "멋져요 — 공유할 때마다 원이 두 배로 커집니다.",
+      fil: "Ang galing — bawat dagdag na pagbabahagi ay nagdodoble sa bilog."
     },
     row1lev1: {
       he: 'רוצים להתנהל בהסכמה כבר עכשיו — ביום־יום, בעסקים ובעבודה?',
@@ -239,7 +314,12 @@
       id: "Ingin bertindak atas dasar kesepakatan mulai hari ini — dalam keseharian, bisnis, dan pekerjaan?",
       hi: "क्या आप आज से ही सहमति से काम करना चाहते हैं — रोज़मर्रा की ज़िंदगी, व्यापार और काम में?",
       bn: "আজ থেকেই কি সম্মতির ভিত্তিতে চলতে চান — দৈনন্দিন জীবনে, ব্যবসায় ও কাজে?",
-      ur: "کیا آپ آج ہی سے رضامندی سے کام کرنا چاہتے ہیں — روزمرہ زندگی، کاروبار اور کام میں؟"
+      ur: "کیا آپ آج ہی سے رضامندی سے کام کرنا چاہتے ہیں — روزمرہ زندگی، کاروبار اور کام میں؟",
+      tr: "Bugünden itibaren uzlaşıyla çalışmak ister misiniz — günlük hayatta, işte ve ticarette?",
+      vi: "Bạn muốn làm việc bằng sự đồng thuận ngay từ hôm nay — trong cuộc sống hằng ngày, kinh doanh và công việc?",
+      it: "Vuoi agire nel consenso già da oggi — nella vita quotidiana, negli affari e nel lavoro?",
+      ko: "오늘부터 일상과 사업과 일에서 합의로 일하고 싶으신가요?",
+      fil: "Gusto mo bang kumilos sa pamamagitan ng pagkakasundo simula ngayon — sa araw-araw, sa negosyo at sa trabaho?"
     },
     rowConsensus: {
       he: 'רוצים לפתור חילוקי דעות בהסכמה, לדון ולהגיע לקונצנזוס בנושאים גלובליים ומקומיים?',
@@ -257,13 +337,23 @@
       id: "Ingin menyelesaikan perbedaan pendapat lewat kesepakatan, berdiskusi, dan mencapai mufakat tentang isu global dan lokal?",
       hi: "क्या आप मतभेदों को सहमति से सुलझाना, चर्चा करना और वैश्विक व स्थानीय मुद्दों पर आम सहमति तक पहुँचना चाहते हैं?",
       bn: "মতভেদ কি সম্মতির মাধ্যমে মেটাতে, আলোচনা করতে এবং বৈশ্বিক ও স্থানীয় বিষয়ে ঐকমত্যে পৌঁছাতে চান?",
-      ur: "کیا آپ اختلافات کو رضامندی سے حل کرنا، گفتگو کرنا اور عالمی و مقامی مسائل پر اتفاقِ رائے تک پہنچنا چاہتے ہیں؟"
+      ur: "کیا آپ اختلافات کو رضامندی سے حل کرنا، گفتگو کرنا اور عالمی و مقامی مسائل پر اتفاقِ رائے تک پہنچنا چاہتے ہیں؟",
+      tr: "Anlaşmazlıkları uzlaşıyla çözmek, tartışmak ve küresel ve yerel konularda ortak karara varmak ister misiniz?",
+      vi: "Bạn muốn giải quyết bất đồng bằng đồng thuận, thảo luận và đi đến nhất trí về các vấn đề toàn cầu và địa phương?",
+      it: "Vuoi risolvere i disaccordi con il consenso, discutere e arrivare a un'intesa su temi globali e locali?",
+      ko: "의견 차이를 합의로 해결하고, 토론하고, 세계와 지역의 문제에 대해 공감대에 이르고 싶으신가요?",
+      fil: "Gusto mo bang lutasin ang mga hindi pagkakasundo sa pagkakasundo, makipagtalakayan at magkaisa sa mga isyung pandaigdig at lokal?"
     },
     consensus: { he: 'קונצנזוס', ar: 'Consensus', en: 'Consensus' },
     volunteer: {
       he: 'להתנדבות ותמיכה בעשייה',
       en: 'Volunteer and support the initiative',
-      ar: 'للتطوع ودعم المبادرة'
+      ar: 'للتطوع ودعم المبادرة',
+      tr: "Gönüllü olun ve girişimi destekleyin",
+      vi: "Tình nguyện và ủng hộ sáng kiến",
+      it: "Fai volontariato e sostieni l'iniziativa",
+      ko: "자원봉사하고 이 활동을 지원하기",
+      fil: "Magboluntaryo at suportahan ang inisyatiba"
     }
   };
   const pick = (/** @type {Record<string,string>} */ map) => map[$lang] ?? map.en;

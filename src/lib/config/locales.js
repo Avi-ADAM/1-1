@@ -39,7 +39,12 @@ export const LANGUAGES = [
   { code: 'id', name: 'Indonesian', label: 'Bahasa Indonesia', flag: '🇮🇩', dir: 'ltr', htmlLang: 'id-ID' },
   { code: 'hi', name: 'Hindi', label: 'हिन्दी', flag: '🇮🇳', dir: 'ltr', htmlLang: 'hi-IN', font: 'Noto Sans Devanagari' },
   { code: 'bn', name: 'Bengali', label: 'বাংলা', flag: '🌍', dir: 'ltr', htmlLang: 'bn-BD', font: 'Noto Sans Bengali' },
-  { code: 'ur', name: 'Urdu', label: 'اردو', flag: '🌍', dir: 'rtl', htmlLang: 'ur-PK', font: 'Noto Nastaliq Urdu', lineHeight: 1.9 }
+  { code: 'ur', name: 'Urdu', label: 'اردو', flag: '🌍', dir: 'rtl', htmlLang: 'ur-PK', font: 'Noto Nastaliq Urdu', lineHeight: 1.9 },
+  { code: 'tr', name: 'Turkish', label: 'Türkçe', flag: '🇹🇷', dir: 'ltr', htmlLang: 'tr-TR' },
+  { code: 'vi', name: 'Vietnamese', label: 'Tiếng Việt', flag: '🇻🇳', dir: 'ltr', htmlLang: 'vi-VN' },
+  { code: 'it', name: 'Italian', label: 'Italiano', flag: '🇮🇹', dir: 'ltr', htmlLang: 'it-IT' },
+  { code: 'ko', name: 'Korean', label: '한국어', flag: '🇰🇷', dir: 'ltr', htmlLang: 'ko-KR', font: 'Noto Sans KR' },
+  { code: 'fil', name: 'Filipino Tagalog', label: 'Filipino', flag: '🇵🇭', dir: 'ltr', htmlLang: 'fil-PH' }
 ];
 
 export const DEFAULT_LOCALE = 'he';
@@ -79,6 +84,13 @@ export function localeDir(code) {
 }
 
 /**
+ * Older or alternative codes browsers send for a language we list under
+ * another code: Tagalog for Filipino, the legacy `jw` for Javanese.
+ * @type {Record<string, string>}
+ */
+const LOCALE_ALIASES = { tl: 'fil', jw: 'jv' };
+
+/**
  * Pick the best supported locale out of an `Accept-Language` header
  * (or any comma separated list of language tags), honouring q-weights.
  *
@@ -106,7 +118,7 @@ export function detectLocale(header, fallback = 'en') {
     .sort((a, b) => b.quality - a.quality || a.index - b.index);
 
   for (const { tag } of ranked) {
-    const primary = tag.split('-')[0];
+    const primary = LOCALE_ALIASES[tag.split('-')[0]] ?? tag.split('-')[0];
     if (isSupportedLocale(primary)) return primary;
   }
 

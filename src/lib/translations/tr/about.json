@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Hakkında | Barış ve Güvenlik için Uzlaşı",
+  "metaDescription": "Şiddetsizlik ve zorlamasızlık üzerine kişisel bildiri için küresel bir platform",
+  "dir": "ltr",
+  "heroTitle": "Basit gerçek:",
+  "heroSubtitle": "Barış içinde bir dünya üzerinde zaten uzlaşıyoruz",
+  "heroLead": "Her dilde, her kültürde ve her ülkede insanlar aynı temel özlemi paylaşır — şiddetten ve zorlamadan uzak yaşamak. Yine de savaşlar, baskı ve çatışmalar sürüyor. Ortak tek bir bildiri her şeyi değiştirir.",
+  "visionTitle": "Vizyon",
+  "visionText": "Her ülkeden yurttaşların şiddetsizlik ve zorlamasızlık taahhütlerini kişisel olarak bildirdiği küresel bir dijital platform — ve sessiz çoğunluğun aynı barışçıl dünyayı özlediğini birlikte kanıtlamak.",
+  "missionTitle": "Amaç",
+  "missionText": "Birbirine düşman topluluklar ve uluslar arasında güveni yeniden kurmak için pratik bir araç olmak. Kurumsal diplomasinin yanından geçerek gerçek, tabandan bir uzlaşı yaratıyoruz — aşağıdan yukarıya barış.",
+  "principleTitle": "Yol gösteren ilke",
+  "principleText": "Bir uzlaşılar veritabanı, derin siyasi ve kültürel farklara rağmen dünyanın sessiz çoğunluğunun şiddetten ve zorlamadan uzak bir hayat özlemini paylaştığını kanıtlayacak.",
+  "audienceTabs": [
+    {
+      "id": "yunus",
+      "label": "Yaratılanı sev",
+      "title": "Yaratılanı severiz, Yaratan'dan ötürü",
+      "text": "Yunus Emre yedi yüz yıl önce Anadolu'da şöyle dedi: yaratılan her canı Yaratan'ından ötürü severiz. Sevilen birine zorla bir şey yaptırılmaz, ona silah doğrultulmaz. Bu uzlaşı yalnızca bunu ister, kendi adınızla: hiçbir insana zorla bir şey dayatmayacağım. İnancınızı değiştirmenizi istemez; zaten inandığınızı yüksek sesle söylemenizi ister."
+    },
+    {
+      "id": "gel",
+      "label": "Gel, ne olursan ol",
+      "title": "Kim olursan ol, yine gel",
+      "text": "Mevlânâ'ya atfedilen o çağrı — \"Gel, ne olursan ol yine gel\" — kimsenin önce değişmesini şart koşmaz. Konya'dan bütün dünyaya yayılan bu kapı, farklı olanı zorla benzetmeden kabul etmektir. Burada da kimse kimseyi değiştirmeye çalışmaz: her insan, hangi görüşten ve inançtan olursa olsun, zorlamasız bir dünyaya kendi adıyla \"evet\" der."
+    }
+  ],
+  "infographic1Alt": "Basit gerçek - zaten uzlaşıyoruz",
+  "infographic2Alt": "Tek insanlık, tek uzlaşı - dünya barışına giden yol",
+  "infographic1Caption": "1💗1 uzlaşısının ilkeleri",
+  "infographic2Caption": "Dünya barışına ve özgürlüğe giden yol",
+  "peaceTitle": "Yurtta sulh, cihanda sulh — Mustafa Kemal Atatürk",
+  "peaceText": "\"Yurtta sulh, cihanda sulh.\"\nYurtta barış, dünyada barış: önce kendi evimizde, sonra bütün dünyada —\nkimsenin kimseye zorla boyun eğdirmediği bir hayat.",
+  "journeyTitle": "9 milyar adımlık bir yolculuk",
+  "journeyText": "Gerçek barış ancak 9 milyar insan birbirine, başkalarını zorlamak ve hizaya sokmak için yapılmış silahları bırakacak kadar güvendiğinde gelecek.\nBu platform ahlaki bir kaçış değil — çitin öbür tarafındaki insanların da özgürlük ve huzurun aynı kutsal değerleri üzerinde tam olarak uzlaştığını keşfettiğimiz yer.\nBu 9 milyar adımlık bir yolculuk. Herkes yalnızca kendi tek adımını atabilir ve onu atmanız önemli — çünkü sizin yerinize kimse atamaz.",
+  "ctaTitle": "Uzlaşıya katılın",
+  "ctaText": "Barışçıl bir dünyaya bağlılığınızı bildirin",
+  "ctaButton": "Uzlaşıyı imzala",
+  "contactText": "Sorular ve iletişim:",
+  "communityLinkText": "Dünya Uzlaşısı",
+  "teamLinkText": "Ekibe katılın ya da 1💗1'deki çalışmayı destekleyin"
+}
