@@ -14,7 +14,7 @@ const countryFiles = import.meta.glob('./*/countries.json', {
   import: 'default'
 });
 
-const LOVE_ROUTES = ['/love', '/home', '/hascama', '/convention', '/'];
+const LOVE_ROUTES = ['/love', '/quotes', '/home', '/hascama', '/convention', '/'];
 
 /** Endonyms of every language, available to each locale as `lang.<code>`. */
 const lang = Object.fromEntries(LANGUAGES.map((l) => [l.code, l.label]));

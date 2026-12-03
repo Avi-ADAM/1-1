@@ -32,6 +32,7 @@
 
   const shapes = features.map((f) => ({
     name: f.properties.name,
+    iso3: f.properties.iso3,
     d: path(f),
     c: mainCentroid(f)
   }));
@@ -52,6 +53,10 @@
    * @property {string} [countLabel] word after the number in the tooltip
    * @property {string} [emptyLabel] tooltip text for a country without signers
    * @property {string} [dir]
+   * @property {(iso3: string) => ({ text: string, source: string } | null)} [quoteFor]
+   *   a voice of peace from this country, shown in the tooltip
+   * @property {string[]} [highlight] countries to outline (the quote shown below the map)
+   * @property {(iso3: string) => void} [onpick] a country was clicked or tapped
    */
 
   /** @type {Props} */
@@ -63,8 +68,13 @@
     fmt = (n) => String(n),
     countLabel = '',
     emptyLabel = '',
-    dir = 'ltr'
+    dir = 'ltr',
+    quoteFor = () => null,
+    highlight = [],
+    onpick = () => {}
   } = $props();
+
+  let lit = $derived(new Set(highlight));
 
   const id = `lm${++uid}`;
 
@@ -109,10 +119,21 @@
   // ── tooltip ────────────────────────────────────────────────────────────
   let wrap = $state();
   let hover = $state(null);
+  let quote = $state(null);
+
+  /** @param {PointerEvent} e @param {typeof shapes[number]} s */
+  function pick(e, s) {
+    if (!interactive) return;
+    onpick(s.iso3);
+    quote = null; // re-read: the pick may change which quote this country shows
+    hover = null;
+    show(e, s);
+  }
 
   function show(e, s) {
     if (!interactive || !wrap) return;
     const r = wrap.getBoundingClientRect();
+    if (hover?.name !== s.name) quote = quoteFor(s.iso3);
     hover = {
       name: s.name,
       n: counts?.byName.get(s.name) ?? 0,
@@ -129,9 +150,17 @@
   bind:this={wrap}
   role="img"
   aria-label={counts ? `${fmt(counts.total)} · ${counts.countries}` : ''}
-  onpointerleave={() => (hover = null)}
+  onpointerleave={(e) => {
+    // A finger lifting also "leaves": keep the tapped country's card up.
+    if (e.pointerType === 'mouse') hover = null;
+  }}
 >
-  <svg viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid meet">
+  <!-- svelte-ignore a11y_no_static_element_interactions -->
+  <svg
+    onpointerdown={(e) => {
+      if (e.target === e.currentTarget) hover = null;
+    }}
+    viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid meet">
     <defs>
       <filter id="{id}-glow" x="-200%" y="-200%" width="500%" height="500%">
         <feGaussianBlur stdDeviation="5" result="b" />
@@ -154,9 +183,10 @@
           d={s.d}
           class:joined={!!f}
           class:hovered={hover?.name === s.name}
+          class:voice={lit.has(s.iso3)}
           style:fill={f}
-          onpointermove={(e) => show(e, s)}
-          onpointerdown={(e) => show(e, s)}
+          onpointermove={(e) => e.pointerType === 'mouse' && show(e, s)}
+          onpointerdown={(e) => pick(e, s)}
         />
       {/each}
     </g>
@@ -203,6 +233,12 @@
       {:else}
         <div class="tip-empty">{emptyLabel}</div>
       {/if}
+      {#if quote}
+        <div class="tip-quote">
+          <p>{quote.text}</p>
+          <small>— {quote.source}</small>
+        </div>
+      {/if}
     </div>
   {/if}
 </div>
@@ -240,6 +276,21 @@
   }
   .interactive .land path:not(.joined):hover {
     fill: #2c2860;
+  }
+  /* the countries whose voice is shown under the map */
+  .land path.voice {
+    stroke: #ffd36e;
+    stroke-width: 1.1;
+    animation: voice 2.6s ease-in-out infinite;
+  }
+  .land path.voice:not(.joined) {
+    fill: #3a2f5e;
+  }
+  @keyframes voice {
+    50% {
+      stroke: #fff3c4;
+      stroke-width: 1.6;
+    }
   }
 
   .halo {
@@ -295,6 +346,7 @@
 
   @media (prefers-reduced-motion: reduce) {
     .threads path,
+    .land path.voice,
     .beacons .ripple {
       animation: none;
     }
@@ -338,5 +390,30 @@
     color: rgba(255, 255, 255, 0.6);
     white-space: normal;
     max-width: 200px;
+  }
+  .tip-quote {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    white-space: normal;
+    width: max-content;
+    max-width: min(270px, 62vw);
+  }
+  .tip-quote p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, 0.92);
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .tip-quote small {
+    display: block;
+    margin-top: 4px;
+    font-size: 11.5px;
+    color: #ffd36e;
   }
 </style>

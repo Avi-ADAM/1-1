@@ -53,7 +53,12 @@
       ig: "Nnọọ",
       om: "Akkam",
       uz: "Salom",
-      az: "Salam"
+      az: "Salam",
+      my: "မင်္ဂလာပါ",
+      or: "ନମସ୍କାର",
+      ml: "നമസ്കാരം",
+      ne: "नमस्ते",
+      si: "ආයුබෝවන්"
     },
     received: {
       he: 'הסכמתך התקבלה 💗',
@@ -98,7 +103,12 @@
       ig: "Anyị natara nkwenye gị 💗",
       om: "Walii galtee kee fudhanneerra 💗",
       uz: "Roziligingizni oldik 💗",
-      az: "Razılığınızı aldıq 💗"
+      az: "Razılığınızı aldıq 💗",
+      my: "သင့်သဘောတူညီမှုကို ရရှိပါပြီ 💗",
+      or: "ଆମେ ଆପଣଙ୍କ ସହମତି ପାଇଲୁ 💗",
+      ml: "നിങ്ങളുടെ സമ്മതം ഞങ്ങൾക്ക് ലഭിച്ചു 💗",
+      ne: "हामीले तपाईंको सहमति पायौँ 💗",
+      si: "ඔබේ එකඟතාව අපට ලැබුණා 💗"
     },
     number: {
       he: 'מספר החתימה שלך: {n}',
@@ -143,7 +153,12 @@
       ig: "Mbinye aka gị bụ nọmba {n}",
       om: "Mallattoon kee lakkoofsa {n}",
       uz: "Imzoingiz raqami {n}",
-      az: "İmzanızın nömrəsi {n}"
+      az: "İmzanızın nömrəsi {n}",
+      my: "သင့်လက်မှတ် နံပါတ်မှာ {n}",
+      or: "ଆପଣଙ୍କ ଦସ୍ତଖତର ନମ୍ବର {n}",
+      ml: "നിങ്ങളുടെ ഒപ്പിന്റെ നമ്പർ {n}",
+      ne: "तपाईंको हस्ताक्षर नम्बर {n} हो",
+      si: "ඔබේ අත්සනේ අංකය {n}"
     },
     headline: {
       he: 'הצעד הבא: להסביר לשני אנשים',
@@ -188,7 +203,12 @@
       ig: "Nzọụkwụ ọzọ: kọwaara mmadụ abụọ ya",
       om: "Tarkaanfii itti aanu: kana nama lamaaf ibsi",
       uz: "Keyingi qadam: buni ikki kishiga tushuntiring",
-      az: "Növbəti addım: bunu iki nəfərə izah edin"
+      az: "Növbəti addım: bunu iki nəfərə izah edin",
+      my: "နောက်တစ်လှမ်း: လူနှစ်ဦးကို ရှင်းပြပါ",
+      or: "ପରବର୍ତ୍ତୀ ପଦକ୍ଷେପ: ଏହା ଦୁଇ ଜଣଙ୍କୁ ବୁଝାନ୍ତୁ",
+      ml: "അടുത്ത ചുവട്: ഇത് രണ്ടു പേർക്ക് വിശദീകരിക്കുക",
+      ne: "अर्को कदम: यो कुरा दुई जनालाई बुझाउनुहोस्",
+      si: "ඊළඟ පියවර: මෙය දෙදෙනෙකුට පැහැදිලි කරන්න"
     },
     sub: {
       he: 'ההסכמה עוברת הכי טוב מאדם לאדם. כדאי לשלוח את הקישור האישי לשני אנשים קרובים — ולדבר איתם על זה. כך, שניים־שניים, מגיעים לכל 8 מיליארד בני האדם.',
@@ -233,7 +253,12 @@
       ig: "Nkwenye na-aga nke ọma site n'aka mmadụ gaa n'aka mmadụ. Ziga njikọ gị nye mmadụ abụọ dị gị nso — ma soro ha kparịta ya. Abụọ abụọ, anyị ga-eru mmadụ ijeri 8 niile.",
       om: "Walii galteen nama irraa gara namaatti haala gaariin deema. Liinkii dhuunfaa kee nama lama siif dhiyoo ta'aniif ergi — waa'ee isaas isaan waliin haasa'i. Lama lamaan, namoota biiliyoona 8 hunda ni geenya.",
       uz: "Rozilik odamdan odamga eng yaxshi tarqaladi. Shaxsiy havolangizni ikki yaqin kishiga yuboring — va ular bilan bu haqda gaplashing. Ikkitadan-ikkitadan, biz barcha 8 milliardga yetamiz.",
-      az: "Razılıq insandan insana ən yaxşı yayılır. Şəxsi keçidinizi iki yaxın insana göndərin — və onlarla bu barədə danışın. İki-iki, bütün 8 milyarda çatacağıq."
+      az: "Razılıq insandan insana ən yaxşı yayılır. Şəxsi keçidinizi iki yaxın insana göndərin — və onlarla bu barədə danışın. İki-iki, bütün 8 milyarda çatacağıq.",
+      my: "သဘောတူညီမှုသည် လူတစ်ဦးမှ လူတစ်ဦးသို့ အကောင်းဆုံး ကူးစက်သည်။ သင့်ကိုယ်ပိုင်လင့်ခ်ကို ရင်းနှီးသူ နှစ်ဦးထံ ပို့ပါ — ၎င်းတို့နှင့် ဤအကြောင်း စကားပြောပါ။ နှစ်ဦးစီ၊ နှစ်ဦးစီဖြင့် လူ ကုဋေ 800 လုံးဆီ ရောက်မည်။",
+      or: "ସହମତି ମଣିଷରୁ ମଣିଷକୁ ସବୁଠାରୁ ଭଲ ଯାଏ। ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ଲିଙ୍କ୍ ଦୁଇ ଜଣ ନିକଟ ଲୋକଙ୍କୁ ପଠାନ୍ତୁ — ଏବଂ ସେମାନଙ୍କ ସହ ଏ ବିଷୟରେ କଥା ହୁଅନ୍ତୁ। ଦୁଇ ଦୁଇ କରି ଆମେ ସମସ୍ତ 8 ଶହ କୋଟିଙ୍କ ପାଖରେ ପହଞ୍ଚିବା।",
+      ml: "സമ്മതം ഏറ്റവും നന്നായി പകരുന്നത് മനുഷ്യനിൽനിന്ന് മനുഷ്യനിലേക്കാണ്. നിങ്ങളുടെ വ്യക്തിഗത ലിങ്ക് അടുപ്പമുള്ള രണ്ടു പേർക്ക് അയയ്ക്കുക — അവരോട് ഇതിനെക്കുറിച്ച് സംസാരിക്കുക. രണ്ടു രണ്ടായി, നാം 800 കോടി പേരിലും എത്തും.",
+      ne: "सहमति मान्छेबाट मान्छेमा सबैभन्दा राम्रोसँग फैलिन्छ। आफ्नो व्यक्तिगत लिङ्क दुई नजिकका मानिसलाई पठाउनुहोस् — र उनीहरूसँग यसबारे कुरा गर्नुहोस्। दुई-दुई गर्दै हामी सबै 8 अर्बसम्म पुग्ने छौँ।",
+      si: "එකඟතාව වඩාත් හොඳින් ගමන් කරන්නේ මිනිසාගෙන් මිනිසාටයි. ඔබේ පුද්ගලික සබැඳිය ඔබට සමීප දෙදෙනෙකුට යවන්න — ඔවුන් සමඟ ඒ ගැන කතා කරන්න. දෙක දෙක, අපි බිලියන 8 දෙනාටම ළඟා වන්නෙමු."
     },
     math: {
       he: '33 סבבים של „כל אחד מביא שניים” = כל האנושות',
@@ -278,7 +303,12 @@
       ig: "Agba 33 nke «onye ọ bụla akpọta abụọ» = mmadụ niile nọ n'ụwa",
       om: "Marsaa 33 «namni hundi nama lama fida» = dhala namaa hunda",
       uz: "33 davra «har kim ikki kishini olib keladi» = butun insoniyat",
-      az: "33 dövrə «hər kəs iki nəfər gətirir» = bütün bəşəriyyət"
+      az: "33 dövrə «hər kəs iki nəfər gətirir» = bütün bəşəriyyət",
+      my: "«လူတိုင်း နှစ်ဦးစီ ခေါ်လာ» 33 ကြိမ် = လူသားအားလုံး",
+      or: "«ପ୍ରତ୍ୟେକ ଦୁଇ ଜଣଙ୍କୁ ଆଣନ୍ତି»ର 33 ପର୍ଯ୍ୟାୟ = ସମଗ୍ର ମାନବଜାତି",
+      ml: "«ഓരോരുത്തരും രണ്ടു പേരെ കൊണ്ടുവരുന്ന» 33 ഘട്ടങ്ങൾ = മനുഷ്യരാശി മുഴുവൻ",
+      ne: "«हरेकले दुई जना ल्याउने» 33 चरण = सम्पूर्ण मानवजाति",
+      si: "«සෑම කෙනෙක්ම දෙදෙනෙකු ගෙනෙන» වට 33 = මුළු මනුෂ්‍ය වර්ගයාම"
     },
     message: {
       he: 'חתמתי על ההסכמה העולמית לחירות ולשלום. חשוב לי לשמוע מה דעתך — קריאה של דקה:',
@@ -323,7 +353,12 @@
       ig: "Ana m esonye na nkwekọrịta ụwa maka nnwere onwe na udo. Achọrọ m ịma ihe ị chere banyere ya — ọ na-ewe otu nkeji ịgụ:",
       om: "Waliigaltee addunyaa bilisummaa fi nagaaf waliin makamaa jira. Waan ati itti yaaddu beekuu baay'een barbaada — daqiiqaa tokkotti dubbifama:",
       uz: "Men erkinlik va tinchlik uchun jahon kelishuviga qoʻshilyapman. Siz bu haqda nima deb oʻylashingizni juda bilgim keladi — bir daqiqada oʻqiladi:",
-      az: "Mən azadlıq və sülh üçün dünya razılaşmasına qoşuluram. Bu barədə nə düşündüyünüzü çox bilmək istəyirəm — bir dəqiqəyə oxunur:"
+      az: "Mən azadlıq və sülh üçün dünya razılaşmasına qoşuluram. Bu barədə nə düşündüyünüzü çox bilmək istəyirəm — bir dəqiqəyə oxunur:",
+      my: "လွတ်လပ်မှုနှင့် ငြိမ်းချမ်းရေးအတွက် ကမ္ဘာ့သဘောတူညီချက်တွင် ကျွန်ုပ် ပူးပေါင်းနေပါသည်။ သင် ဘယ်လိုထင်လဲ သိချင်ပါသည် — တစ်မိနစ်ဖြင့် ဖတ်နိုင်သည်:",
+      or: "ମୁଁ ସ୍ୱାଧୀନତା ଓ ଶାନ୍ତି ପାଇଁ ବିଶ୍ୱ ସହମତିରେ ଯୋଗ ଦେଉଛି। ଆପଣ ଏ ବିଷୟରେ କ'ଣ ଭାବନ୍ତି ଜାଣିବାକୁ ଚାହେଁ — ଏକ ମିନିଟରେ ପଢ଼ିହେବ:",
+      ml: "സ്വാതന്ത്ര്യത്തിനും സമാധാനത്തിനുമുള്ള ലോക ഉടമ്പടിയിൽ ഞാൻ ചേരുന്നു. നിങ്ങൾ ഇതിനെക്കുറിച്ച് എന്തു കരുതുന്നുവെന്ന് അറിയാൻ ആഗ്രഹമുണ്ട് — ഒരു മിനിറ്റിൽ വായിക്കാം:",
+      ne: "म स्वतन्त्रता र शान्तिका लागि विश्व सहमतिमा जोडिँदैछु। तपाईं यसबारे के सोच्नुहुन्छ, जान्न धेरै मन छ — एक मिनेटमा पढिन्छ:",
+      si: "මම නිදහස සහ සාමය සඳහා ලෝක එකඟතාවකට එක්වෙනවා. ඔබ ඒ ගැන සිතන්නේ කුමක්දැයි දැනගන්න කැමතියි — මිනිත්තුවකින් කියවිය හැක:"
     },
     linkLabel: {
       he: 'הקישור האישי שלך', en: 'Your personal link', ar: 'رابطك الشخصي', fa: 'پیوند شخصی شما',
@@ -360,7 +395,12 @@
       ig: "Njikọ gị",
       om: "Liinkii dhuunfaa kee",
       uz: "Shaxsiy havolangiz",
-      az: "Şəxsi keçidiniz"
+      az: "Şəxsi keçidiniz",
+      my: "သင့်ကိုယ်ပိုင်လင့်ခ်",
+      or: "ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ଲିଙ୍କ୍",
+      ml: "നിങ്ങളുടെ വ്യക്തിഗത ലിങ്ക്",
+      ne: "तपाईंको व्यक्तिगत लिङ्क",
+      si: "ඔබේ පුද්ගලික සබැඳිය"
     },
     whatsapp: {
       he: 'שליחה בוואטסאפ', en: 'Send on WhatsApp', ar: 'إرسال عبر واتساب', fa: 'ارسال در واتس‌اپ',
@@ -397,7 +437,12 @@
       ig: "Ziga na WhatsApp",
       om: "WhatsApp irratti ergi",
       uz: "WhatsApp orqali yuborish",
-      az: "WhatsApp ilə göndərin"
+      az: "WhatsApp ilə göndərin",
+      my: "WhatsApp ဖြင့် ပို့ပါ",
+      or: "WhatsApp ରେ ପଠାନ୍ତୁ",
+      ml: "WhatsApp-ൽ അയയ്ക്കുക",
+      ne: "WhatsApp मा पठाउनुहोस्",
+      si: "WhatsApp හරහා යවන්න"
     },
     telegram: { he: 'טלגרם', ar: 'تيليجرام', fa: 'تلگرام', en: 'Telegram' },
     email: {
@@ -434,7 +479,12 @@
       ig: "Email",
       om: "Imeelii",
       uz: "E-pochta",
-      az: "E-poçt"
+      az: "E-poçt",
+      my: "အီးမေးလ်",
+      or: "ଇମେଲ୍",
+      ml: "ഇമെയിൽ",
+      ne: "इमेल",
+      si: "ඊමේල්"
     },
     copy: {
       he: 'העתקת הקישור', en: 'Copy link', ar: 'نسخ الرابط', fa: 'کپی پیوند', es: 'Copiar enlace',
@@ -471,7 +521,12 @@
       ig: "Depụtaghachi njikọ",
       om: "Liinkii garagalchi",
       uz: "Havolani nusxalash",
-      az: "Keçidi kopyalayın"
+      az: "Keçidi kopyalayın",
+      my: "လင့်ခ် ကူးယူပါ",
+      or: "ଲିଙ୍କ୍ କପି କରନ୍ତୁ",
+      ml: "ലിങ്ക് പകർത്തുക",
+      ne: "लिङ्क प्रतिलिपि गर्नुहोस्",
+      si: "සබැඳිය පිටපත් කරන්න"
     },
     copied: {
       he: 'הועתק ✓', en: 'Copied ✓', ar: 'تم النسخ ✓', fa: 'کپی شد ✓', es: 'Copiado ✓', fr: 'Copié ✓',
@@ -507,7 +562,12 @@
       ig: "E depụtaghachila ✓",
       om: "Garagalfameera ✓",
       uz: "Nusxalandi ✓",
-      az: "Kopyalandı ✓"
+      az: "Kopyalandı ✓",
+      my: "ကူးယူပြီး ✓",
+      or: "କପି ହେଲା ✓",
+      ml: "പകർത്തി ✓",
+      ne: "प्रतिलिपि भयो ✓",
+      si: "පිටපත් විය ✓"
     },
     more: {
       he: 'שיתוף בדרך אחרת', en: 'Share another way', ar: 'مشاركة بطريقة أخرى', fa: 'اشتراک به روشی دیگر',
@@ -544,7 +604,12 @@
       ig: "Kesaa n'ụzọ ọzọ",
       om: "Karaa biraan qoodi",
       uz: "Boshqacha ulashish",
-      az: "Başqa yolla paylaşın"
+      az: "Başqa yolla paylaşın",
+      my: "အခြားနည်းဖြင့် မျှဝေပါ",
+      or: "ଅନ୍ୟ ଉପାୟରେ ସେୟାର କରନ୍ତୁ",
+      ml: "മറ്റൊരു വിധത്തിൽ പങ്കിടുക",
+      ne: "अर्को तरिकाले साझा गर्नुहोस्",
+      si: "වෙනත් ආකාරයකින් බෙදාගන්න"
     },
     progress: {
       he: 'שיתופים: {n} מתוך 2', en: 'Shared: {n} of 2', ar: 'شاركت: {n} من 2', fa: 'اشتراک‌ها: {n} از ۲',
@@ -581,7 +646,12 @@
       ig: "E kesaala: {n} n'ime 2",
       om: "Qoodame: {n} 2 keessaa",
       uz: "Ulashildi: 2 tadan {n} ta",
-      az: "Paylaşıldı: 2-dən {n}"
+      az: "Paylaşıldı: 2-dən {n}",
+      my: "မျှဝေပြီး: 2 ခုအနက် {n}",
+      or: "ସେୟାର ହେଲା: 2 ରୁ {n}",
+      ml: "പങ്കിട്ടത്: 2-ൽ {n}",
+      ne: "साझा गरियो: 2 मध्ये {n}",
+      si: "බෙදාගත්: 2න් {n}"
     },
     progressDone: {
       he: 'מעולה — כל שיתוף נוסף מכפיל את המעגל.',
@@ -626,7 +696,12 @@
       ig: "Ọ dị mma — nkesa ọhụrụ ọ bụla na-eme ka gburugburu ahụ dị okpukpu abụọ.",
       om: "Baay'ee gaarii — qoodinsi haaraan hundi geengoo dachaa godha.",
       uz: "Ajoyib — har bir yangi ulashish doirani ikki barobar oshiradi.",
-      az: "Əla — hər yeni paylaşım dairəni ikiqat artırır."
+      az: "Əla — hər yeni paylaşım dairəni ikiqat artırır.",
+      my: "အလွန်ကောင်းပါတယ် — မျှဝေမှု အသစ်တိုင်းက စက်ဝိုင်းကို နှစ်ဆ တိုးစေသည်။",
+      or: "ଚମତ୍କାର — ପ୍ରତ୍ୟେକ ନୂଆ ସେୟାର ବୃତ୍ତକୁ ଦୁଇଗୁଣ କରେ।",
+      ml: "മനോഹരം — ഓരോ പുതിയ പങ്കിടലും വൃത്തത്തെ ഇരട്ടിയാക്കുന്നു.",
+      ne: "अद्भुत — हरेक नयाँ साझेदारीले घेरा दोब्बर बनाउँछ।",
+      si: "අපූරුයි — සෑම නව බෙදාගැනීමක්ම කවය දෙගුණ කරයි."
     },
     row1lev1: {
       he: 'רוצים להתנהל בהסכמה כבר עכשיו — ביום־יום, בעסקים ובעבודה?',
@@ -671,7 +746,12 @@
       ig: "Ị chọrọ ime ihe site na nkwekọrịta site taa — na ndụ kwa ụbọchị, azụmahịa na ọrụ?",
       om: "Har'aa jalqabee walii galteedhaan hojjechuu barbaaddaa — jireenya guyyaa guyyaa, daldalaa fi hojii keessatti?",
       uz: "Bugundan rozilik asosida harakat qilishni xohlaysizmi — kundalik hayotda, biznesda va ishda?",
-      az: "Bu gündən razılıq əsasında hərəkət etmək istəyirsiniz — gündəlik həyatda, biznesdə və işdə?"
+      az: "Bu gündən razılıq əsasında hərəkət etmək istəyirsiniz — gündəlik həyatda, biznesdə və işdə?",
+      my: "ယနေ့မှစ၍ သဘောတူညီမှုဖြင့် လုပ်ဆောင်လိုပါသလား — နေ့စဉ်ဘဝ၊ စီးပွားရေးနှင့် အလုပ်တွင်?",
+      or: "ଆଜିଠାରୁ ସହମତି ଦ୍ୱାରା କାମ କରିବାକୁ ଚାହାଁନ୍ତି କି — ଦୈନନ୍ଦିନ ଜୀବନ, ବ୍ୟବସାୟ ଓ କାମରେ?",
+      ml: "ഇന്നുമുതൽ തന്നെ സമ്മതത്തിലൂടെ പ്രവർത്തിക്കണോ — ദൈനംദിന ജീവിതത്തിലും ബിസിനസിലും ജോലിയിലും?",
+      ne: "आजैदेखि सहमतिद्वारा काम गर्न चाहनुहुन्छ — दैनिक जीवन, व्यवसाय र काममा?",
+      si: "අද සිටම එකඟතාවෙන් ක්‍රියා කිරීමට කැමතිද — එදිනෙදා ජීවිතයේ, ව්‍යාපාරයේ සහ රැකියාවේ?"
     },
     rowConsensus: {
       he: 'רוצים לפתור חילוקי דעות בהסכמה, לדון ולהגיע לקונצנזוס בנושאים גלובליים ומקומיים?',
@@ -716,7 +796,12 @@
       ig: "Ị chọrọ idozi esemokwu site na nkwekọrịta, ịkparịta ụka na iru nkwekọrịta n'okwu ụwa na nke obodo?",
       om: "Waldhabdee walii galteedhaan furuu, mari'achuu fi dhimmoota addunyaa fi naannoo irratti walii galtee irra ga'uu barbaaddaa?",
       uz: "Nizolarni rozilik orqali hal qilish, muhokama qilish va jahon hamda mahalliy masalalarda konsensusga kelishni xohlaysizmi?",
-      az: "Mübahisələri razılıqla həll etmək, müzakirə etmək və qlobal və yerli məsələlərdə konsensusa gəlmək istəyirsiniz?"
+      az: "Mübahisələri razılıqla həll etmək, müzakirə etmək və qlobal və yerli məsələlərdə konsensusa gəlmək istəyirsiniz?",
+      my: "အငြင်းပွားမှုများကို သဘောတူညီမှုဖြင့် ဖြေရှင်းရန်၊ ဆွေးနွေးရန်နှင့် ကမ္ဘာ့နှင့် ဒေသဆိုင်ရာ ကိစ္စများတွင် သဘောတူညီမှုသို့ ရောက်ရန် လိုလားပါသလား?",
+      or: "ବିବାଦକୁ ସହମତି ଦ୍ୱାରା ସମାଧାନ କରିବା, ଆଲୋଚନା କରିବା ଓ ବିଶ୍ୱ ତଥା ସ୍ଥାନୀୟ ପ୍ରସଙ୍ଗରେ ସହମତିରେ ପହଞ୍ଚିବାକୁ ଚାହାଁନ୍ତି କି?",
+      ml: "തർക്കങ്ങൾ സമ്മതത്തിലൂടെ പരിഹരിക്കാനും ചർച്ച ചെയ്യാനും ആഗോള, പ്രാദേശിക വിഷയങ്ങളിൽ സമവായത്തിലെത്താനും ആഗ്രഹിക്കുന്നുണ്ടോ?",
+      ne: "विवादहरू सहमतिद्वारा समाधान गर्न, छलफल गर्न र विश्व तथा स्थानीय विषयमा सहमतिमा पुग्न चाहनुहुन्छ?",
+      si: "ආරවුල් එකඟතාවෙන් විසඳීමට, සාකච්ඡා කිරීමට සහ ගෝලීය හා දේශීය කරුණු පිළිබඳ සම්මුතියකට පැමිණීමට කැමතිද?"
     },
     consensus: { he: 'קונצנזוס', ar: 'Consensus', en: 'Consensus' },
     volunteer: {
@@ -749,7 +834,12 @@
       ig: "Bụrụ onye ọrụ afọ ofufo ma kwado atụmatụ a",
       om: "Tola ooltummaan hirmaadhu, jalqabbii kana deeggari",
       uz: "Koʻngilli boʻling va tashabbusni qoʻllab-quvvatlang",
-      az: "Könüllü olun və təşəbbüsü dəstəkləyin"
+      az: "Könüllü olun və təşəbbüsü dəstəkləyin",
+      my: "စေတနာ့ဝန်ထမ်းအဖြစ် ပါဝင်ပြီး ဤအစပျိုးမှုကို ကူညီပါ",
+      or: "ସ୍ୱେଚ୍ଛାସେବା କରନ୍ତୁ ଏବଂ ଏହି ପଦକ୍ଷେପକୁ ସମର୍ଥନ କରନ୍ତୁ",
+      ml: "സന്നദ്ധസേവനം ചെയ്ത് ഈ സംരംഭത്തെ പിന്തുണയ്ക്കുക",
+      ne: "स्वयंसेवा गर्नुहोस् र यो पहललाई सहयोग गर्नुहोस्",
+      si: "ස්වේච්ඡාවෙන් සේවය කර මෙම මුලපිරීමට සහාය වන්න"
     }
   };
   const pick = (/** @type {Record<string,string>} */ map) => map[$lang] ?? map.en;

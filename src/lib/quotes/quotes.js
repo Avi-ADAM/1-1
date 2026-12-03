@@ -1,0 +1,362 @@
+/**
+ * Voices of peace: one saying or text per culture the site speaks, each in its
+ * own words, placed on the map where that culture lives.
+ *
+ * The originals are taken from the `peace*` block of each language's
+ * `about.json`, cut down to the quote itself. The site shows every quote in
+ * its original script, and a translation in the reader's language from
+ * `$lib/translations/<code>/quotes.json` (key `q.<id>`: `[text, source]`).
+ * The reader's own culture is shown only in the original.
+ *
+ * To add a quote: add its row here and its `q.<id>` to every quotes.json.
+ * `npm run i18n:check` lists any that are missing.
+ */
+
+/**
+ * @typedef {Object} Quote
+ * @property {string} id
+ * @property {string[]} langs  site locales whose culture this is (first one = the original's language)
+ * @property {string} text     the original, lines split with "\n"
+ * @property {string} [alt]    the same original in a second script (Punjabi in Shahmukhi)
+ * @property {string} [altLang] locale of `alt`
+ * @property {string} source   attribution, in the original's language
+ * @property {string[]} iso3   countries where it lives, as in countries110m.json
+ */
+
+/** @type {Quote[]} */
+export const QUOTES = [
+  {
+    id: 'nachman',
+    langs: ['he'],
+    text: 'יהי רצון מלפניך שתבטל מלחמות ושפיכות דמים מן העולם,\nותמשיך שלום גדול ונפלא בעולם.',
+    source: 'רבי נחמן מברסלב, תפילה לשלום',
+    iso3: ['ISR']
+  },
+  {
+    id: 'muste',
+    langs: ['en'],
+    text: 'There is no way to peace;\npeace is the way.',
+    source: 'A. J. Muste',
+    iso3: ['USA', 'GBR', 'CAN', 'AUS', 'NZL', 'IRL', 'JAM', 'GHA', 'ZAF', 'ZMB', 'ZWE', 'BWA', 'LBR', 'SLE']
+  },
+  {
+    id: 'anfal',
+    langs: ['ar'],
+    text: '«وَإِنْ جَنَحُوا لِلسَّلْمِ فَاجْنَحْ لَهَا»',
+    source: 'القرآن الكريم، سورة الأنفال ٦١',
+    iso3: ['EGY', 'SAU', 'JOR', 'IRQ', 'SYR', 'LBN', 'PSX', 'ARE', 'KWT', 'QAT', 'OMN', 'BHR', 'YEM', 'LBY', 'TUN', 'DZA', 'MAR', 'SDN', 'MRT', 'ESH', 'TCD', 'DJI', 'COM']
+  },
+  {
+    id: 'saadi',
+    langs: ['fa'],
+    text: 'بنی‌آدم اعضای یک پیکرند\nکه در آفرینش ز یک گوهرند\nچو عضوی به درد آورد روزگار\nدگر عضوها را نماند قرار',
+    source: 'سعدی شیرازی، گلستان',
+    iso3: ['IRN', 'AFG', 'TJK']
+  },
+  {
+    id: 'cervantes',
+    langs: ['es'],
+    text: '«El fin y paradero de las armas es la paz,\nque es el mayor bien que los hombres pueden desear en esta vida.»',
+    source: 'Miguel de Cervantes, Don Quijote (1605)',
+    iso3: ['ESP', 'MEX', 'ARG', 'COL', 'PER', 'VEN', 'CHL', 'ECU', 'GTM', 'CUB', 'BOL', 'DOM', 'HND', 'PRY', 'SLV', 'NIC', 'CRI', 'PAN', 'URY', 'PRI', 'GNQ']
+  },
+  {
+    id: 'hugo',
+    langs: ['fr'],
+    text: '« Un jour viendra où les armes vous tomberont des mains, à vous aussi !\nUn jour viendra où la guerre paraîtra aussi absurde et sera aussi impossible\nentre Paris et Londres qu’elle serait impossible aujourd’hui entre Rouen et Amiens. »',
+    source: 'Victor Hugo, Congrès de la Paix, Paris 1849',
+    iso3: ['FRA', 'BEL', 'LUX', 'MCO', 'SEN', 'CIV', 'MLI', 'BFA', 'GIN', 'TGO', 'GAB', 'COG', 'COD', 'CMR', 'CAF', 'MDG', 'HTI', 'BDI']
+  },
+  {
+    id: 'kant',
+    langs: ['de'],
+    text: '„Es soll kein Krieg sein;\ndenn das ist nicht die Art, wie jedermann sein Recht suchen soll.“',
+    source: 'Immanuel Kant, Die Metaphysik der Sitten (1797)',
+    iso3: ['DEU', 'AUT', 'CHE', 'LIE']
+  },
+  {
+    id: 'madach',
+    langs: ['hu'],
+    text: '„Mondottam, ember: küzdj és bízva bízzál!”',
+    source: 'Madách Imre, Az ember tragédiája (1861)',
+    iso3: ['HUN']
+  },
+  {
+    id: 'tolstoy',
+    langs: ['ru'],
+    text: '«Люди думают, что есть положения, в которых можно обращаться\nс человеком без любви. Но таких положений нет.»',
+    source: 'Лев Толстой, «Воскресение» (1899)',
+    iso3: ['RUS', 'BLR', 'KAZ', 'KGZ', 'TKM']
+  },
+  {
+    id: 'mozi',
+    langs: ['zh'],
+    text: '「若使天下兼相爱，\n国与国不相攻，家与家不相乱，\n强不执弱，众不劫寡。」',
+    source: '《墨子·兼爱》，墨翟，公元前五世纪',
+    iso3: ['CHN', 'TWN', 'HKG', 'MAC', 'SGP']
+  },
+  {
+    id: 'shotoku',
+    langs: ['ja'],
+    text: '「和を以て貴しと為し、\n忤ふること無きを宗とせよ。」',
+    source: '聖徳太子『十七条憲法』第一条（604年）',
+    iso3: ['JPN']
+  },
+  {
+    id: 'francis',
+    langs: ['pt'],
+    text: 'Senhor, fazei de mim um instrumento da vossa paz.\nOnde houver ódio, que eu leve o amor;\nonde houver discórdia, que eu leve a união.',
+    source: 'Oração pela paz, atribuída a São Francisco de Assis',
+    iso3: ['PRT', 'BRA', 'AGO', 'MOZ', 'GNB', 'TLS', 'CPV', 'STP']
+  },
+  {
+    id: 'uud1945',
+    langs: ['id'],
+    text: '“…ikut melaksanakan ketertiban dunia\nyang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial.”',
+    source: 'Pembukaan Undang-Undang Dasar 1945',
+    iso3: ['IDN']
+  },
+  {
+    id: 'sarve',
+    langs: ['hi'],
+    text: 'सर्वे भवन्तु सुखिनः, सर्वे सन्तु निरामयाः।\nसर्वे भद्राणि पश्यन्तु, मा कश्चिद् दुःखभाग्भवेत्॥',
+    source: 'शांति मंत्र, प्राचीन भारतीय प्रार्थना',
+    iso3: ['IND', 'NPL']
+  },
+  {
+    id: 'tagore',
+    langs: ['bn'],
+    text: 'চিত্ত যেথা ভয়শূন্য, উচ্চ যেথা শির,\nজ্ঞান যেথা মুক্ত…',
+    source: 'রবীন্দ্রনাথ ঠাকুর',
+    iso3: ['BGD', 'IND']
+  },
+  {
+    id: 'maidah',
+    langs: ['ur'],
+    text: '"جس نے کسی ایک جان کو ناحق قتل کیا، گویا اس نے تمام انسانوں کو قتل کیا؛\nاور جس نے کسی ایک جان کو بچایا، گویا اس نے تمام انسانوں کو زندگی بخشی۔"',
+    source: 'قرآنِ کریم، سورۃ المائدہ، آیت 32',
+    iso3: ['PAK', 'IND']
+  },
+  {
+    id: 'ataturk',
+    langs: ['tr'],
+    text: '“Yurtta sulh, cihanda sulh.”',
+    source: 'Mustafa Kemal Atatürk',
+    iso3: ['TUR', 'CYN']
+  },
+  {
+    id: 'nguyentrai',
+    langs: ['vi'],
+    text: '“Đem đại nghĩa để thắng hung tàn,\nLấy chí nhân để thay cường bạo.”',
+    source: 'Nguyễn Trãi, Bình Ngô đại cáo (1428)',
+    iso3: ['VNM']
+  },
+  {
+    id: 'costituzione',
+    langs: ['it'],
+    text: '“L’Italia ripudia la guerra come strumento di offesa alla libertà degli altri popoli\ne come mezzo di risoluzione delle controversie internazionali.”',
+    source: 'Costituzione della Repubblica Italiana, Articolo 11',
+    iso3: ['ITA', 'SMR', 'VAT', 'CHE']
+  },
+  {
+    id: 'kimgu',
+    langs: ['ko'],
+    text: '"나는 우리나라가 세계에서 가장 아름다운 나라가 되기를 원한다.\n가장 부강한 나라가 되기를 원하는 것은 아니다.\n내가 남의 침략에 가슴이 아팠으니,\n내 나라가 남을 침략하는 것을 원치 아니한다."',
+    source: '백범 김구, 「나의 소원」',
+    iso3: ['KOR', 'PRK']
+  },
+  {
+    id: 'saligang',
+    langs: ['fil'],
+    text: 'Itinatakwil ng Pilipinas ang digmaan bilang kasangkapan ng patakarang pambansa,\nat pinaninindigan nito ang patakaran ng kapayapaan at pakikipagkaibigan sa lahat ng bansa.',
+    source: 'Saligang Batas ng Pilipinas (1987), Artikulo II, Seksyon 2',
+    iso3: ['PHL']
+  },
+  {
+    id: 'eemungu',
+    langs: ['sw'],
+    text: 'Ee Mungu nguvu yetu, ilete baraka kwetu.\nHaki iwe ngao na mlinzi,\nnatukae na undugu, amani na uhuru.',
+    source: 'Wimbo wa Taifa wa Kenya',
+    iso3: ['KEN', 'TZA', 'UGA', 'RWA']
+  },
+  {
+    id: 'zamanlafiya',
+    langs: ['ha'],
+    text: '“Zaman lafiya ya fi zama ɗan sarki.”',
+    source: 'Karin magana na Hausa',
+    iso3: ['NGA', 'NER']
+  },
+  {
+    id: 'suradira',
+    langs: ['jv'],
+    text: '“Sura dira jayaningrat,\nlebur dening pangastuti.”',
+    source: 'Pitutur Jawa',
+    iso3: ['IDN']
+  },
+  {
+    id: 'dhammapada',
+    langs: ['th'],
+    text: '"เวรทั้งหลายในโลกนี้ ย่อมไม่ระงับด้วยการจองเวรเลย\nแต่ย่อมระงับด้วยการไม่จองเวร\nนี้เป็นธรรมเก่า"',
+    source: 'ธรรมบท คาถาที่ 5',
+    iso3: ['THA', 'LAO', 'KHM', 'MMR']
+  },
+  {
+    id: 'dirbiyabir',
+    langs: ['am'],
+    text: '“ድር ቢያብር አንበሳ ያስር።”',
+    source: 'የኢትዮጵያ ምሳሌያዊ አነጋገር',
+    iso3: ['ETH', 'ERI']
+  },
+  {
+    id: 'pasaydan',
+    langs: ['mr'],
+    text: 'जे खळांची व्यंकटी सांडो।\nतयां सत्कर्मी रती वाढो।\nभूतां परस्परे जडो।\nमैत्र जीवांचे॥',
+    source: 'संत ज्ञानेश्वर, पसायदान',
+    iso3: ['IND']
+  },
+  {
+    id: 'gurajada',
+    langs: ['te'],
+    text: '"దేశమంటే మట్టి కాదోయ్,\nదేశమంటే మనుషులోయ్."',
+    source: 'గురజాడ అప్పారావు, దేశభక్తి',
+    iso3: ['IND']
+  },
+  {
+    id: 'kural314',
+    langs: ['ta'],
+    text: 'இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண\nநன்னயஞ் செய்து விடல்.',
+    source: 'திருவள்ளுவர், திருக்குறள் 314',
+    iso3: ['IND', 'LKA']
+  },
+  {
+    id: 'vaishnav',
+    langs: ['gu'],
+    text: 'વૈષ્ણવ જન તો તેને કહીએ, જે પીડ પરાઈ જાણે રે;\nપર દુઃખે ઉપકાર કરે તોયે, મન અભિમાન ન આણે રે.',
+    source: 'નરસિંહ મહેતા, વૈષ્ણવ જન',
+    iso3: ['IND']
+  },
+  {
+    id: 'basavanna',
+    langs: ['kn'],
+    text: 'ಕಳಬೇಡ, ಕೊಲಬೇಡ, ಹುಸಿಯ ನುಡಿಯಲು ಬೇಡ,\nಮುನಿಯಬೇಡ, ಅನ್ಯರಿಗೆ ಅಸಹ್ಯಪಡಬೇಡ.',
+    source: 'ಬಸವಣ್ಣ, ವಚನ',
+    iso3: ['IND']
+  },
+  {
+    id: 'farid',
+    langs: ['pa', 'pnb'],
+    text: 'ਫਰੀਦਾ ਬੁਰੇ ਦਾ ਭਲਾ ਕਰਿ ਗੁਸਾ ਮਨਿ ਨ ਹਢਾਇ ॥\nਦੇਹੀ ਰੋਗੁ ਨ ਲਗਈ ਪਲੈ ਸਭੁ ਕਿਛੁ ਪਾਇ ॥',
+    alt: 'فریدا برے دا بھلا کر، غصہ من نہ ہنڈھا\nدیہی روگ نہ لگئی، پلے سبھ کجھ پا',
+    altLang: 'pnb',
+    source: 'ਬਾਬਾ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ, ਸਲੋਕ',
+    iso3: ['IND', 'PAK']
+  },
+  {
+    id: 'wlodkowic',
+    langs: ['pl'],
+    text: 'Wiary nie wolno narzucać mieczem.\nKażdy naród, także ten innej wiary, ma prawo do swojej ziemi i do pokoju.',
+    source: 'Paweł Włodkowic, Sobór w Konstancji (1415)',
+    iso3: ['POL']
+  },
+  {
+    id: 'shevchenko',
+    langs: ['uk'],
+    text: 'І на оновленій землі\nврага не буде, супостата,\nа буде син, і буде мати,\nі будуть люди на землі.',
+    source: 'Тарас Шевченко, «Юродивий»',
+    iso3: ['UKR']
+  },
+  {
+    id: 'erasmus',
+    langs: ['nl'],
+    text: 'Dulce bellum inexpertis.\nOorlog is zoet voor wie hem niet kent.',
+    source: 'Desiderius Erasmus, Adagia (1515)',
+    iso3: ['NLD', 'BEL', 'SUR']
+  },
+  {
+    id: 'brancusi',
+    langs: ['ro'],
+    text: 'O masă rotundă de piatră și douăsprezece scaune în jurul ei.\nNimeni nu stă în capul mesei — toți sunt egali, față în față, în tăcere și în pace.',
+    source: 'Constantin Brâncuși, Masa Tăcerii, Târgu Jiu',
+    iso3: ['ROU', 'MDA']
+  },
+  {
+    id: 'muafakat',
+    langs: ['ms'],
+    text: 'Bulat air kerana pembetung,\nbulat manusia kerana muafakat.',
+    source: 'Peribahasa Melayu',
+    iso3: ['MYS', 'BRN', 'SGP']
+  },
+  {
+    id: 'ororere',
+    langs: ['yo'],
+    text: 'Ọ̀rọ̀ rere ń yọ obì lápò,\nọ̀rọ̀ burúkú ń yọ ọfà lápó.',
+    source: 'Òwe Yorùbá',
+    iso3: ['NGA', 'BEN']
+  },
+  {
+    id: 'egbebere',
+    langs: ['ig'],
+    text: 'Egbe bere, ugo bere;\nnke sị ibe ya ebela, nku kwaa ya.',
+    source: 'Ilu Igbo',
+    iso3: ['NGA']
+  },
+  {
+    id: 'tokkummaan',
+    langs: ['om'],
+    text: 'Tokkummaan humna.\nQuba tokkoon fuula hin dhiqatan.',
+    source: 'Mammaaksa Oromoo',
+    iso3: ['ETH', 'KEN']
+  },
+  {
+    id: 'navoiy',
+    langs: ['uz'],
+    text: 'Odamiy ersang, demagil odami\nOniki, yoʻq xalq gʻamidin gʻami.',
+    source: 'Alisher Navoiy',
+    iso3: ['UZB']
+  },
+  {
+    id: 'birlik',
+    langs: ['az'],
+    text: 'Birlik olan yerdə dirilik olar.',
+    source: 'Azərbaycan atalar sözü',
+    iso3: ['AZE']
+  }
+];
+
+/** Quotes by country code, for the map. */
+export const QUOTES_BY_ISO3 = QUOTES.reduce((m, q) => {
+  for (const c of q.iso3) {
+    if (!m.has(c)) m.set(c, []);
+    m.get(c).push(q);
+  }
+  return m;
+}, /** @type {Map<string, Quote[]>} */ (new Map()));
+
+/** Whether this is the reader's own culture, shown in the original only. */
+export const isOwn = (/** @type {Quote} */ q, /** @type {string} */ code) =>
+  q.langs.includes(code);
+
+/**
+ * What the reader sees of a quote: the translation in their language, or the
+ * original alone when it is their own culture (Punjabi readers get it in their
+ * own script).
+ *
+ * @param {Quote} q
+ * @param {string} code reader's locale
+ * @param {{ q: Record<string, [string, string]> } | null} copy
+ */
+export function viewOf(q, code, copy) {
+  const own = isOwn(q, code);
+  const useAlt = own && q.alt && q.altLang === code;
+  const original = useAlt ? /** @type {string} */ (q.alt) : q.text;
+  const originalLang = useAlt ? /** @type {string} */ (q.altLang) : q.langs[0];
+  const tr = own ? null : copy?.q?.[q.id];
+  return {
+    own,
+    original,
+    originalLang,
+    text: tr ? tr[0] : original,
+    source: tr ? tr[1] : q.source,
+    translated: !!tr
+  };
+}

@@ -15,6 +15,7 @@ export async function GET() {
     '/': '1.00',
     '/hascama': '0.95',
     '/love': '0.85',
+    '/quotes': '0.80',
     '/home': '0.70'
   };
 
@@ -22,6 +23,7 @@ export async function GET() {
     '/': 'weekly',
     '/hascama': 'weekly',
     '/love': 'daily',
+    '/quotes': 'monthly',
     '/home': 'weekly'
   };
 

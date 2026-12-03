@@ -7,6 +7,7 @@
   import LanguageSelect from '$lib/components/LanguageSelect.svelte';
   import WorldMap from '$lib/components/love/WorldMap.svelte';
   import CountUp from '$lib/components/love/CountUp.svelte';
+  import VoicesOfPeace from '$lib/components/love/VoicesOfPeace.svelte';
   import {
     nextMilestone,
     prevMilestone,
@@ -27,6 +28,59 @@
   let rounds = $derived(roundsToHumanity(counts.total));
   let top = $derived(counts.ranked.slice(0, 8));
   let max = $derived(counts.ranked[0]?.agrees ?? 1);
+
+  // ── voices of peace ────────────────────────────────────────────────────
+  // Loaded after the page is up, so the quotes never delay the map.
+  /** @type {typeof import('$lib/quotes/quotes.js') | null} */
+  let qmod = $state(null);
+  let qcopy = $state(null);
+  let qindex = $state(0);
+
+  $effect(() => {
+    const code = $lang;
+    Promise.all([import('$lib/quotes/quotes.js'), import('$lib/quotes/copy.js')]).then(
+      async ([m, c]) => {
+        const copy = await c.loadQuoteCopy(code);
+        if (code !== $lang) return;
+        qcopy = copy;
+        qmod = m;
+      }
+    );
+  });
+
+  /** Other cultures in a fresh order every visit; ?q=<id> opens on that one. */
+  let qlist = $derived.by(() => {
+    if (!qmod) return [];
+    const others = qmod.QUOTES.filter((q) => !qmod.isOwn(q, $lang));
+    const shuffled = others
+      .map((q) => [Math.random(), q])
+      .sort((a, b) => a[0] - b[0])
+      .map(([, q]) => q);
+    const want = page.url.searchParams.get('q');
+    const at = shuffled.findIndex((q) => q.id === want);
+    if (at > 0) shuffled.unshift(...shuffled.splice(at, 1));
+    return shuffled;
+  });
+  let activeQuote = $derived(qlist[qindex]);
+
+  /** The voice a country speaks with in the tooltip: the one shown below if it is one of its own. */
+  function quoteFor(iso3) {
+    const own = qmod?.QUOTES_BY_ISO3.get(iso3);
+    if (!own?.length) return null;
+    const q = own.includes(activeQuote) ? activeQuote : own[0];
+    const v = qmod.viewOf(q, $lang, qcopy);
+    return { text: v.text, source: v.source };
+  }
+
+  /** Tapping a country brings its voice under the map; tapping again, its next one. */
+  function pickCountry(iso3) {
+    const own = qmod?.QUOTES_BY_ISO3.get(iso3)?.filter((q) => qlist.includes(q));
+    if (!own?.length) return;
+    const next = own.includes(activeQuote)
+      ? own[(own.indexOf(activeQuote) + 1) % own.length]
+      : own[0];
+    qindex = qlist.indexOf(next);
+  }
 
   // ── pass it on ─────────────────────────────────────────────────────────
   let copied = $state(false);
@@ -86,6 +140,9 @@
       {dir}
       countLabel={$t('love.tooltip.Agrees')}
       emptyLabel={$t('love.lovemap.be_first')}
+      {quoteFor}
+      highlight={activeQuote?.iso3 ?? []}
+      onpick={pickCountry}
     />
     <div class="legend">
       <span>{$t('love.lovemap.legend_few')}</span>
@@ -96,6 +153,13 @@
       <span>{$t('love.lovemap.legend_beacon')}</span>
     </div>
   </section>
+
+  <!-- ── Voices of peace ─────────────────────────────────────────────── -->
+  <div class="voices-wrap">
+    {#if qmod && qcopy && qlist.length}
+      <VoicesOfPeace list={qlist} bind:index={qindex} code={$lang} copy={qcopy} {dir} />
+    {/if}
+  </div>
 
   <!-- ── Numbers ─────────────────────────────────────────────────────── -->
   <section class="stats">
@@ -164,6 +228,11 @@
 </main>
 
 <style>
+  .voices-wrap {
+    position: relative;
+    margin: 34px 0 10px;
+    min-height: 330px;
+  }
   .love {
     --ink: #0b0920;
     --pink: #ff2d95;

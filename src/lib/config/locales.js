@@ -66,7 +66,12 @@ export const LANGUAGES = [
   { code: 'ig', name: 'Igbo', label: 'Asụsụ Igbo', flag: '🇳🇬', dir: 'ltr', htmlLang: 'ig-NG' },
   { code: 'om', name: 'Oromo', label: 'Afaan Oromoo', flag: '🇪🇹', dir: 'ltr', htmlLang: 'om-ET' },
   { code: 'uz', name: 'Uzbek', label: 'Oʻzbek', flag: '🇺🇿', dir: 'ltr', htmlLang: 'uz-Latn-UZ' },
-  { code: 'az', name: 'Azerbaijani', label: 'Azərbaycanca', flag: '🇦🇿', dir: 'ltr', htmlLang: 'az-AZ' }
+  { code: 'az', name: 'Azerbaijani', label: 'Azərbaycanca', flag: '🇦🇿', dir: 'ltr', htmlLang: 'az-AZ' },
+  { code: 'my', name: 'Burmese', label: 'မြန်မာ', flag: '🇲🇲', dir: 'ltr', htmlLang: 'my-MM', font: 'Noto Sans Myanmar', lineHeight: 1.9 },
+  { code: 'or', name: 'Odia', label: 'ଓଡ଼ିଆ', flag: '🇮🇳', dir: 'ltr', htmlLang: 'or-IN', font: 'Noto Sans Oriya' },
+  { code: 'ml', name: 'Malayalam', label: 'മലയാളം', flag: '🇮🇳', dir: 'ltr', htmlLang: 'ml-IN', font: 'Noto Sans Malayalam' },
+  { code: 'ne', name: 'Nepali', label: 'नेपाली', flag: '🇳🇵', dir: 'ltr', htmlLang: 'ne-NP', font: 'Noto Sans Devanagari' },
+  { code: 'si', name: 'Sinhala', label: 'සිංහල', flag: '🇱🇰', dir: 'ltr', htmlLang: 'si-LK', font: 'Noto Sans Sinhala' }
 ];
 
 export const DEFAULT_LOCALE = 'he';

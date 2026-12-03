@@ -57,6 +57,16 @@ const ABOUT = Object.fromEntries(
   ).map(([path, json]) => [path.split('/').at(-2), json])
 );
 
+/** `quotes.json` for every locale: the page titles of /quotes. */
+const QUOTES = Object.fromEntries(
+  Object.entries(
+    import.meta.glob('../translations/*/quotes.json', {
+      eager: true,
+      import: 'default'
+    })
+  ).map(([path, json]) => [path.split('/').at(-2), json])
+);
+
 /** @param {string} code */
 const about = (code) => ABOUT[code] ?? ABOUT[BARE_URL_LOCALE];
 
@@ -73,7 +83,7 @@ const plain = (/** @type {string} */ text) =>
  * shows. Every route needs its own pair: one title repeated across a site is
  * the single most common on-page SEO defect.
  *
- * @type {Record<string, (c: any, a: any) => { title: string, description: string }>}
+ * @type {Record<string, (c: any, a: any, q: any) => { title: string, description: string }>}
  */
 const PAGES = {
   '/': (c, a) => ({
@@ -91,6 +101,10 @@ const PAGES = {
   '/home': (c) => ({
     title: `${c.hero_title} | ${c.site_title}`,
     description: c.hero_subtitle
+  }),
+  '/quotes': (c, a, q) => ({
+    title: `${q.ui.page_title} | ${c.site_title}`,
+    description: q.ui.page_lead
   })
 };
 
@@ -138,7 +152,8 @@ export function alternates(path) {
 export function pageSeo(code, pathname) {
   const path = canonicalPath(pathname);
   const c = copy(code);
-  const page = (PAGES[path] ?? PAGES['/'])(c, about(code));
+  const q = QUOTES[code] ?? QUOTES[BARE_URL_LOCALE];
+  const page = (PAGES[path] ?? PAGES['/'])(c, about(code), q);
 
   return {
     ...page,
@@ -154,4 +169,4 @@ export function pageSeo(code, pathname) {
 }
 
 /** Routes worth offering to a crawler, in the order they matter. */
-export const INDEXED_PATHS = ['/', '/hascama', '/love', '/home'];
+export const INDEXED_PATHS = ['/', '/hascama', '/love', '/quotes', '/home'];
