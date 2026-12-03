@@ -624,6 +624,9 @@ const lines = document.getElementById("lines")
     if ($lang === 'ja' || $lang === 'zh') {
       return list.join('、');
     }
+    if ($lang === 'ur') {
+      return list.join('، ');
+    }
     return list.join(', ');
   });
 
@@ -640,6 +643,9 @@ const lines = document.getElementById("lines")
     }
     if ($lang === 'ja' || $lang === 'zh') {
       return list.join('、');
+    }
+    if ($lang === 'ur') {
+      return list.join('، ');
     }
     return list.join(', ');
   });

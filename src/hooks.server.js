@@ -1,5 +1,4 @@
 import {
-  DEFAULT_LOCALE,
   SUPPORTED_LOCALES,
   detectLocale,
   isSupportedLocale
@@ -101,7 +100,6 @@ ${ogAlternates
   )}</script>`;
 }
 
-let lang = DEFAULT_LOCALE; // Default language set to Hebrew
 
 // Helper function to get language from URL or cookies
 function getLanguage(event) {
@@ -122,7 +120,9 @@ function getLanguage(event) {
 }
 /** @type {import('@sveltejs/kit').Handle} */
 export async function handle({ event, resolve }) {
-  lang = getLanguage(event);
+  // Per request: a module-level variable here was shared by concurrent
+  // requests, so a slow page could render with another visitor's language.
+  const lang = getLanguage(event);
 
   event.locals.lang = lang;
   event.locals.userAgent = event.request.headers.get('accept-language');

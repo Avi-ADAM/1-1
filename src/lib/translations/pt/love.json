@@ -1,0 +1,141 @@
+{
+    "site_title": "Mapa da Paz",
+    "site_subtitle": "Acordo Mundial pela Liberdade e Segurança",
+    "title": "Total de acordos",
+    "tooltip": {
+        "Name": "Nome",
+        "iso3": "ISO3",
+        "Agrees": "Acordos"
+    },
+    "legend": {
+        "title": "Legenda",
+        "high": "Alto (100+)",
+        "medium": "Médio (10-99)",
+        "low": "Baixo (1-9)",
+        "none": "Ainda nenhum"
+    },
+    "scroll": "Role para baixo",
+    "cta": {
+        "header": "💗 Quer entrar no mapa?",
+        "sub": "Junte-se a milhares de pessoas que escolhem viver por consentimento mútuo",
+        "btn1": "Assinar o acordo",
+        "btn2": "Começar a criar redes",
+        "footer": "Já assinou? Ótimo! Agora transforme a visão em realidade"
+    },
+    "stats": {
+        "title": "Estatísticas ao vivo",
+        "total": "Total de acordos",
+        "top": "País líder",
+        "countries": "Países ativos"
+    },
+    "loading": "Só um momento, por favor",
+    "hero_title": "Acordo Mundial pela Liberdade e Segurança",
+    "hero_subtitle": "A porta de entrada para a visão de um mundo baseado no amor, na liberdade e na segurança para todos os seres humanos. Escolha seu próximo passo.",
+    "card_agreement_title": "O Acordo 📜",
+    "card_agreement_desc": "Leia o documento completo do acordo e faça parte da mudança histórica.",
+    "card_love_title": "Mapa do Acordo 🗺️",
+    "card_love_desc": "Veja quantas pessoas já aderiram e concordaram com uma visão de amor e liberdade.",
+    "card_about_title": "Quem somos 🌍",
+    "card_about_desc": "Conheça a gente, a nossa visão e por que começamos esta jornada.",
+    "btn_agreement": "Para o acordo!",
+    "btn_love": "Veja quantos concordaram",
+    "btn_about": "Entrar e ler",
+    "form": {
+        "name_label": "A declaração de:",
+        "name_placeholder": "meu nome",
+        "country_label": "de:",
+        "country_placeholder": "Meu lugar",
+        "email_label": "E-mail:",
+        "email_placeholder": "meu e-mail",
+        "submit_title": "clique pela liberdade",
+        "error_name": "O nome é obrigatório",
+        "error_email": "Informe um e-mail válido",
+        "error_country": "Escolha pelo menos um lugar",
+        "error_name_taken": "Este nome já está em uso",
+        "submit_button": "Eu concordo 💗"
+    },
+    "declaration": {
+        "title": "Declaração de Independência de {{name}}:",
+        "body_1": "Eu, {{name}}, nunca usarei violência nem farei mal a ninguém.",
+        "body_2": "Porque eu, {{name}}, não quero ser vítima de violência, e porque não existe autoridade, valor, propósito, fé, dinheiro ou interesse que justifique ferir a vida de uma pessoa por meio de violência ou coerção.",
+        "body_3_start": "Além disso, comprometo-me a criar, administrar e resolver divergências na plataforma ",
+        "body_3_end": " por meio de acordo mútuo.",
+        "body_4": "Quando todo(a) {{countries}} se tornar signatário(a) desta Convenção, eu, {{name}}, abrirei mão das minhas armas e dos policiais armados que atuam em nome do Estado de {{countries}}.",
+        "body_5": "Também abrirei mão das armas do exército de {{countries}} quando toda a humanidade se tornar signatária desta Convenção.",
+        "body_6": "Confio na bondade inerente da humanidade e espero que, quando toda a humanidade assinar esta Convenção, a violência, o conflito e a coerção deixem de ser formas de comunicação humana.",
+        "title_empty": "Minha declaração:",
+        "default_name": "o(a) abaixo-assinado(a)",
+        "step1_title": "Primeiro passo — a partir de hoje",
+        "step2_title": "Segundo passo — quando todo o meu país aderir",
+        "step3_title": "Terceiro passo — quando toda a humanidade aderir",
+        "mutual_badge": "Só vale com reciprocidade plena e simultânea",
+        "reassurance": "Uma observação pequena e importante: o segundo e o terceiro passos só valem com reciprocidade plena. Até lá, você não abriu mão de nada. Você só assinou por quem você já é hoje."
+    },
+    "status": {
+        "loading": "só um momento",
+        "success": "sucesso! entraremos em contato",
+        "error": "erro",
+        "try_again": "tente de novo"
+    },
+    "menu": {
+        "suggest_change": "sugerir mudança no texto",
+        "translate": "traduzir",
+        "about": "sobre",
+        "map": "Mapa do acordo",
+        "register": "Cadastrar-se no 1💗1"
+    },
+    "maze": {
+        "title": "Confuso? Vamos esclarecer!",
+        "site_intro": "Esta página é a página inicial do",
+        "agreement_name": "Consenso Mundial pela Liberdade",
+        "is_fabric": "que é uma \"rede\" administrada no site",
+        "prerequisite": "Esta página também é um pré-requisito obrigatório para se cadastrar no",
+        "after_agreement": "Depois de concluir o acordo e clicar no botão, o cadastro abre no",
+        "details_title": "Em mais detalhes:",
+        "about_1lev1_title": "O que é o 1💗1?",
+        "about_1lev1_body": "O 1💗1 é um site separado para administrar acordos. Ele pode reunir e administrar grupos, chamados redes, em torno de qualquer sonho ou objetivo. Dentro de uma rede é possível negociar acordos e chegar a uma decisão conjunta. Os acordos cobrem tudo o que a rede faz — divisão de tarefas, recursos e ganhos.",
+        "about_fabric_title": "Consenso Mundial pela Liberdade",
+        "about_fabric_body": "Uma das redes do 1💗1 é o Consenso Mundial pela Liberdade. Seu objetivo é unir o acordo da humanidade em torno de uma convivência livre. Como as redes do 1💗1 funcionam em liberdade, concordar com ele é pré-requisito para o cadastro.",
+        "how_works": "Como funciona?",
+        "step1": "Preencha seu nome, local e e-mail acima — o texto será personalizado",
+        "step2": "Clique no botão do globo para enviar o acordo",
+        "step3": "O cadastro no 1💗1 abrirá logo em seguida",
+        "visit_1lev1": "Visitar o 1💗1",
+        "label": "Idioma"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Todos nós já concordamos com um mundo sem violência. Vamos provar isso.",
+        "counter": "{{count}} pessoas já declararam",
+        "explain_1_title": "O problema",
+        "explain_1": "Em todas as línguas e culturas, as pessoas querem a mesma coisa: uma vida sem violência e sem coerção. E mesmo assim existem guerras.",
+        "explain_2_title": "A verdade simples",
+        "explain_2": "A maioria silenciosa concorda. Ela só nunca foi contada.",
+        "explain_3_title": "A solução",
+        "explain_3": "Uma página, uma declaração pessoal — uma jornada de 9 bilhões de passos. Este é o seu."
+    },
+    "lovemap": {
+        "live": "Ao vivo · atualiza a cada minuto",
+        "people_agreed": "pessoas já concordaram em viver sem fazer mal a ninguém,",
+        "in_countries": "em {{count}} países",
+        "lead": "Cada ponto brilhante é um lugar onde alguém já escolheu o acordo em vez da força. É assim que um movimento se parece no começo — e cada assinatura acende mais um ponto.",
+        "be_first": "Ninguém daqui ainda — você será a primeira pessoa?",
+        "legend_few": "Poucos",
+        "legend_many": "Muitos",
+        "legend_beacon": "Signatários aqui",
+        "rounds_value": "{{rounds}} rodadas",
+        "rounds_label": "até toda a humanidade — se cada pessoa trouxer só duas",
+        "countries_title": "Onde o movimento já vive",
+        "more_countries": "e mais {{count}} países",
+        "milestone_label": "Próxima meta",
+        "milestone": "Faltam {{left}} para chegar a {{goal}} signatários",
+        "two_text": "A mudança não virá de cima. Ela passa de pessoa para pessoa: quem assina passa para duas, e cada uma delas para mais duas.",
+        "share_btn": "Passe para duas pessoas 💗",
+        "share_text": "{{count}} pessoas já declararam que nunca farão mal a ninguém. Eu também. Você vem junto?",
+        "copied": "Link copiado ✓",
+        "strip_title": "O movimento está crescendo",
+        "strip_cta": "Ver o mapa ao vivo"
+    }
+}

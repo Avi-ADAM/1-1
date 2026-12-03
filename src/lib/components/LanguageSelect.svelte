@@ -231,7 +231,7 @@
             onclick={() => choose(l.code)}
             onpointermove={() => (activeIndex = i)}
           >
-            <span class="ls-flag" aria-hidden="true">{l.flag}</span>
+            <span class="ls-code" aria-hidden="true">{l.code}</span>
             <span class="ls-label" lang={l.code} dir={l.dir}>{l.label}</span>
             {#if l.name && l.name !== l.label}
               <span class="ls-name">{l.name}</span>
@@ -398,9 +398,21 @@
     font-weight: 600;
   }
 
-  .ls-flag {
-    font-size: 1.1rem;
+  /* A language is not a country, and Windows renders flag emoji as letters
+     anyway — so the list shows the language code instead. */
+  .ls-code {
     flex: none;
+    min-width: 2.1em;
+    padding: 0.1em 0.35em;
+    border: 1px solid var(--ls-border);
+    border-radius: 4px;
+    color: var(--ls-muted);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-align: center;
+    text-transform: uppercase;
+    direction: ltr;
   }
 
   .ls-label {

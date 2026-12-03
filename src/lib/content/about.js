@@ -623,5 +623,279 @@ Kilencmilliárd lépésnyi út. Neked csak a saját egy lépésed jut, és fonto
     contactText: 'お問い合わせ：',
     communityLinkText: `世界の合意`,
     teamLinkText: `チームに加わる、または 1💗1 での活動を支援する`
+  },
+
+  // ── PORTUGUESE ───────────────────────────────────────────────────────────
+  pt: {
+    pageTitle: 'Sobre | Acordo pela Paz e Segurança',
+    metaDescription:
+      'Uma plataforma mundial para a declaração pessoal de não violência e não coerção',
+    dir: 'ltr',
+    heroTitle: 'A verdade simples:',
+    heroSubtitle: 'Nós já concordamos com um mundo em paz',
+    heroLead: `Em todas as línguas, culturas e nações, as pessoas compartilham o mesmo desejo fundamental — viver livres da violência e da coerção. Mesmo assim, guerras, opressão e conflitos continuam. Uma declaração em comum muda tudo.`,
+    visionTitle: 'Visão',
+    visionText: `Uma plataforma digital mundial onde cidadãos de todas as nações declaram pessoalmente o seu compromisso com a não violência e a não coerção — e provam, juntos, que a maioria silenciosa deseja o mesmo mundo em paz.`,
+    missionTitle: 'Missão',
+    missionText: `Ser uma ferramenta prática para reconstruir a confiança entre comunidades e nações em conflito. Contornamos a diplomacia institucional para criar um consenso verdadeiro, vindo das pessoas — a paz de baixo para cima.`,
+    principleTitle: 'Princípio orientador',
+    principleText: `Um banco de dados de acordos vai provar que a maioria silenciosa do mundo compartilha o desejo fundamental de uma vida sem violência e sem coerção, apesar de profundas diferenças políticas e culturais.`,
+
+    audienceTabs: [
+      {
+        id: 'cravos',
+        label: 'Cravos nos fuzis',
+        title: 'Quando a força recua sem disparar',
+        text: `Em 25 de abril de 1974, uma ditadura de quase meio século caiu em Lisboa praticamente sem tiros. As pessoas puseram cravos nos canos das espingardas, e os soldados deixaram. A história da língua portuguesa guarda esta prova: é possível mudar tudo sem obrigar ninguém pela força. Este acordo pede apenas isso, em primeira pessoa — eu não serei o primeiro a usar a força.`
+      },
+      {
+        id: 'fraternidade',
+        label: 'Fé e fraternidade',
+        title: 'Amar o próximo, sem impor nada a ninguém',
+        text: `Para milhões de pessoas no Brasil, em Portugal, em Angola e em Moçambique, a fé fala de amar o próximo como a si mesmo. E amar o próximo começa por não o forçar — nem pela arma, nem pela ameaça, nem pelo dinheiro. Este acordo não pede que ninguém mude de crença; pede só que cada pessoa diga em seu próprio nome aquilo que já acredita.`
+      }
+    ],
+
+    infographic1Alt: 'A verdade simples - nós já concordamos',
+    infographic2Alt: 'Uma humanidade, um acordo - o caminho para a paz mundial',
+    infographic1Caption: 'Os princípios do acordo 1💗1',
+    infographic2Caption: 'O caminho para a paz e a liberdade no mundo',
+
+    peaceTitle: 'Oração pela paz — atribuída a São Francisco de Assis',
+    peaceText: `Senhor, fazei de mim um instrumento da vossa paz.
+Onde houver ódio, que eu leve o amor;
+onde houver ofensa, que eu leve o perdão;
+onde houver discórdia, que eu leve a união.`,
+
+    journeyTitle: 'Uma jornada de 9 bilhões de passos',
+    journeyText: `A verdadeira paz só virá quando 9 bilhões de pessoas confiarem umas nas outras o bastante para largar as armas feitas para coagir e enquadrar os outros.
+Esta plataforma não é uma fuga moral — é o lugar onde descobrimos que as pessoas do outro lado da cerca concordam, com entusiasmo, com os mesmos valores sagrados de liberdade e paz.
+É uma jornada de 9 bilhões de passos. Você só pode dar o seu próprio passo, e é essencial que o dê — porque ninguém pode dá-lo por você.`,
+
+    ctaTitle: 'Junte-se ao acordo',
+    ctaText: 'Declare o seu compromisso com um mundo em paz',
+    ctaButton: 'Assinar o acordo',
+    contactText: 'Dúvidas e contato:',
+    communityLinkText: `O Acordo Mundial`,
+    teamLinkText: `Entre para a equipe ou apoie o trabalho no 1💗1`
+  },
+
+  // ── INDONESIAN ───────────────────────────────────────────────────────────
+  id: {
+    pageTitle: 'Tentang | Kesepakatan untuk Perdamaian & Keamanan',
+    metaDescription:
+      'Platform global untuk pernyataan pribadi anti-kekerasan dan anti-paksaan',
+    dir: 'ltr',
+    heroTitle: 'Kebenaran sederhana:',
+    heroSubtitle: 'Kita sudah sepakat tentang dunia yang damai',
+    heroLead: `Di setiap bahasa, budaya, dan bangsa, orang memiliki cita-cita dasar yang sama — hidup bebas dari kekerasan dan paksaan. Namun perang, penindasan, dan konflik masih terus terjadi. Satu pernyataan bersama mengubah segalanya.`,
+    visionTitle: 'Visi',
+    visionText: `Sebuah platform digital global tempat warga dari setiap bangsa menyatakan secara pribadi komitmen mereka pada prinsip anti-kekerasan dan anti-paksaan — dan bersama-sama membuktikan bahwa mayoritas yang diam mendambakan dunia damai yang sama.`,
+    missionTitle: 'Misi',
+    missionText: `Menjadi alat yang praktis untuk membangun kembali kepercayaan antara komunitas dan bangsa yang saling berseberangan. Kami melampaui diplomasi kelembagaan untuk menciptakan mufakat sejati dari akar rumput — perdamaian dari bawah ke atas.`,
+    principleTitle: 'Prinsip Panduan',
+    principleText: `Kumpulan kesepakatan ini akan membuktikan bahwa mayoritas yang diam di seluruh dunia memiliki cita-cita dasar yang sama akan hidup tanpa kekerasan dan paksaan, meskipun ada perbedaan politik dan budaya yang mendalam.`,
+
+    audienceTabs: [
+      {
+        id: 'musyawarah',
+        label: 'Musyawarah untuk mufakat',
+        title: 'Memutuskan bersama, bukan memaksakan',
+        text: `Jauh sebelum kata "konsensus" populer, desa-desa di Nusantara sudah memutuskan urusan bersama lewat musyawarah untuk mufakat: setiap suara didengar, dan keputusan diambil ketika semua bisa menerimanya — bukan ketika yang kuat menang. Kesepakatan ini membawa cara itu ke tingkat dunia, dimulai dari satu janji pribadi: saya tidak akan memaksakan kehendak dengan kekerasan.`
+      },
+      {
+        id: 'bhinneka',
+        label: 'Bhinneka Tunggal Ika',
+        title: 'Berbeda-beda tetapi tetap satu',
+        text: `Ratusan suku, ratusan bahasa, banyak agama — dan tetap satu bangsa. "Kemanusiaan yang adil dan beradab" bukan hanya sila kedua Pancasila; ia adalah pengalaman sehari-hari hidup bersama dalam perbedaan. Perbedaan tidak pernah menjadi alasan untuk memaksa orang lain. Di sini setiap orang bisa menyatakannya atas namanya sendiri, dan dihitung bersama jutaan orang lain.`
+      }
+    ],
+
+    infographic1Alt: 'Kebenaran sederhana - kita sudah sepakat',
+    infographic2Alt: 'Satu umat manusia, satu kesepakatan - jalan menuju perdamaian dunia',
+    infographic1Caption: 'Prinsip-prinsip Kesepakatan 1💗1',
+    infographic2Caption: 'Jalan menuju perdamaian dan kebebasan dunia',
+
+    peaceTitle: 'Pembukaan Undang-Undang Dasar 1945',
+    peaceText: `"Bahwa sesungguhnya kemerdekaan itu ialah hak segala bangsa…"
+
+…dan ikut melaksanakan ketertiban dunia
+yang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial.`,
+
+    journeyTitle: 'Perjalanan 9 Miliar Langkah',
+    journeyText: `Perdamaian sejati baru akan datang ketika 9 miliar orang cukup saling percaya untuk meletakkan senjata yang dibuat untuk memaksa dan menundukkan orang lain.
+Platform ini bukan pelarian moral — inilah tempat kita menemukan bahwa orang-orang di seberang pagar dengan sepenuh hati menyetujui nilai-nilai suci yang sama: kebebasan dan perdamaian.
+Ini adalah perjalanan 9 miliar langkah. Anda hanya bisa mengambil satu langkah Anda sendiri, dan sangat penting Anda melakukannya — karena tidak ada orang lain yang bisa melangkah untuk Anda.`,
+
+    ctaTitle: 'Bergabunglah dengan Kesepakatan',
+    ctaText: 'Nyatakan komitmen Anda untuk dunia yang damai',
+    ctaButton: 'Tanda tangani kesepakatan',
+    contactText: 'Pertanyaan & kontak:',
+    communityLinkText: `Kesepakatan Sedunia`,
+    teamLinkText: `Bergabung dengan tim atau dukung kerja kami di 1💗1`
+  },
+
+  // ── HINDI ────────────────────────────────────────────────────────────────
+  hi: {
+    pageTitle: 'परिचय | शांति और सुरक्षा के लिए सहमति',
+    metaDescription:
+      'अहिंसा और ज़बरदस्ती-मुक्त जीवन की निजी घोषणा के लिए एक विश्वव्यापी मंच',
+    dir: 'ltr',
+    heroTitle: 'सीधा सच:',
+    heroSubtitle: 'हम सब पहले से ही एक शांतिपूर्ण दुनिया पर सहमत हैं',
+    heroLead: `हर भाषा, हर संस्कृति और हर देश में लोग एक ही बुनियादी आकांक्षा रखते हैं — हिंसा और ज़बरदस्ती से मुक्त जीवन। फिर भी युद्ध, दमन और संघर्ष जारी हैं। एक साझा घोषणा सब कुछ बदल सकती है।`,
+    visionTitle: 'सपना',
+    visionText: `एक विश्वव्यापी डिजिटल मंच, जहाँ हर देश के नागरिक अहिंसा और ज़बरदस्ती न करने के सिद्धांत के प्रति अपनी प्रतिबद्धता की निजी घोषणा करें — और मिलकर साबित करें कि ख़ामोश बहुमत उसी शांतिपूर्ण दुनिया की कामना करता है।`,
+    missionTitle: 'लक्ष्य',
+    missionText: `विरोधी समुदायों और देशों के बीच भरोसा फिर से बनाने का एक व्यावहारिक साधन बनना। हम संस्थागत कूटनीति से आगे बढ़कर जनता के बीच से सच्ची सहमति बनाते हैं — नीचे से ऊपर की ओर शांति।`,
+    principleTitle: 'मार्गदर्शक सिद्धांत',
+    principleText: `सहमतियों का यह संग्रह साबित करेगा कि दुनिया का ख़ामोश बहुमत, गहरे राजनीतिक और सांस्कृतिक मतभेदों के बावजूद, हिंसा और ज़बरदस्ती से मुक्त जीवन की एक ही बुनियादी आकांक्षा रखता है।`,
+
+    audienceTabs: [
+      {
+        id: 'ahimsa',
+        label: 'अहिंसा परमो धर्मः',
+        title: 'अहिंसा — सबसे बड़ा धर्म',
+        text: `महाभारत कहता है: "अहिंसा परमो धर्मः" — अहिंसा सबसे बड़ा धर्म है। बुद्ध और महावीर ने इसे जीवन का आधार बनाया, और गांधी ने दिखाया कि बिना हथियार उठाए एक साम्राज्य को भी रोका जा सकता है। यह सहमति उसी बात को पहले पुरुष में कहती है: मैं पहले बल का प्रयोग नहीं करूँगा/करूँगी। यह कमज़ोरी नहीं — यह वह साहस है जिस पर यह धरती पहले भी भरोसा कर चुकी है।`
+      },
+      {
+        id: 'vasudhaiva',
+        label: 'वसुधैव कुटुम्बकम्',
+        title: 'पूरी धरती एक परिवार है',
+        text: `"अयं निजः परो वेति गणना लघुचेतसाम्। उदारचरितानां तु वसुधैव कुटुम्बकम्॥" — यह मेरा है, वह पराया है, ऐसा छोटे मन वाले गिनते हैं; उदार हृदय वालों के लिए पूरी धरती ही परिवार है। परिवार में कोई किसी पर ज़बरदस्ती नहीं करता। यहाँ आप वही बात अपने नाम से कह सकते हैं — और करोड़ों दूसरों के साथ गिने जा सकते हैं।`
+      }
+    ],
+
+    infographic1Alt: 'सीधा सच - हम पहले से सहमत हैं',
+    infographic2Alt: 'एक मानवता, एक सहमति - विश्व शांति का मार्ग',
+    infographic1Caption: '1💗1 सहमति के सिद्धांत',
+    infographic2Caption: 'विश्व शांति और स्वतंत्रता का मार्ग',
+
+    peaceTitle: 'शांति मंत्र — प्राचीन भारतीय प्रार्थना',
+    peaceText: `सर्वे भवन्तु सुखिनः, सर्वे सन्तु निरामयाः।
+सर्वे भद्राणि पश्यन्तु, मा कश्चिद् दुःखभाग्भवेत्॥
+
+— सभी सुखी हों, सभी निरोग हों,
+सभी शुभ देखें, किसी को भी दुःख न मिले।`,
+
+    journeyTitle: '9 अरब कदमों की यात्रा',
+    journeyText: `सच्ची शांति तभी आएगी जब 9 अरब लोग एक-दूसरे पर इतना भरोसा करें कि दूसरों को झुकाने और मजबूर करने के लिए बने हथियार नीचे रख दें।
+यह मंच नैतिक पलायन नहीं है — यह वह जगह है जहाँ हमें पता चलता है कि बाड़ के उस पार के लोग भी स्वतंत्रता और शांति के उन्हीं पवित्र मूल्यों पर पूरे मन से सहमत हैं।
+यह 9 अरब कदमों की यात्रा है। आप केवल अपना एक कदम उठा सकते हैं, और उसे उठाना बहुत ज़रूरी है — क्योंकि आपकी जगह कोई और उसे नहीं उठा सकता।`,
+
+    ctaTitle: 'सहमति से जुड़ें',
+    ctaText: 'एक शांतिपूर्ण दुनिया के प्रति अपनी प्रतिबद्धता की घोषणा करें',
+    ctaButton: 'सहमति पर हस्ताक्षर करें',
+    contactText: 'प्रश्न और संपर्क:',
+    communityLinkText: `विश्वव्यापी सहमति`,
+    teamLinkText: `टीम से जुड़ें या 1💗1 पर इस काम का समर्थन करें`
+  },
+
+  // ── BENGALI ──────────────────────────────────────────────────────────────
+  bn: {
+    pageTitle: 'পরিচিতি | শান্তি ও নিরাপত্তার জন্য সম্মতি',
+    metaDescription:
+      'অহিংসা ও জবরদস্তিহীন জীবনের ব্যক্তিগত ঘোষণার জন্য একটি বিশ্বব্যাপী প্ল্যাটফর্ম',
+    dir: 'ltr',
+    heroTitle: 'সহজ সত্য:',
+    heroSubtitle: 'আমরা সবাই ইতিমধ্যে একটি শান্তিপূর্ণ পৃথিবীতে সম্মত',
+    heroLead: `প্রতিটি ভাষা, সংস্কৃতি ও জাতির মানুষ একই মৌলিক আকাঙ্ক্ষা লালন করে — সহিংসতা ও জবরদস্তিমুক্ত জীবন। তবুও যুদ্ধ, নিপীড়ন ও সংঘাত চলছেই। একটি অভিন্ন ঘোষণা সবকিছু বদলে দিতে পারে।`,
+    visionTitle: 'স্বপ্ন',
+    visionText: `একটি বিশ্বব্যাপী ডিজিটাল প্ল্যাটফর্ম, যেখানে প্রতিটি দেশের নাগরিক অহিংসা ও জবরদস্তি না করার নীতির প্রতি নিজের অঙ্গীকার ব্যক্তিগতভাবে ঘোষণা করেন — এবং একসঙ্গে প্রমাণ করেন যে নীরব সংখ্যাগরিষ্ঠ একই শান্তিপূর্ণ পৃথিবী চায়।`,
+    missionTitle: 'লক্ষ্য',
+    missionText: `বিরোধী সম্প্রদায় ও জাতিগুলোর মধ্যে আস্থা পুনর্গঠনের একটি বাস্তব উপায় হয়ে ওঠা। আমরা প্রাতিষ্ঠানিক কূটনীতিকে পাশ কাটিয়ে সাধারণ মানুষের ভেতর থেকে সত্যিকারের সম্মতি গড়ি — নিচ থেকে উপরে শান্তি।`,
+    principleTitle: 'পথনির্দেশক নীতি',
+    principleText: `সম্মতির এই ভাণ্ডার প্রমাণ করবে যে, গভীর রাজনৈতিক ও সাংস্কৃতিক পার্থক্য সত্ত্বেও, পৃথিবীর নীরব সংখ্যাগরিষ্ঠ সহিংসতা ও জবরদস্তিমুক্ত জীবনের একই মৌলিক আকাঙ্ক্ষা লালন করে।`,
+
+    audienceTabs: [
+      {
+        id: 'manush',
+        label: 'সবার উপরে মানুষ সত্য',
+        title: 'মানুষই সবচেয়ে বড় সত্য',
+        text: `"সবার উপরে মানুষ সত্য, তাহার উপরে নাই।" চণ্ডীদাস থেকে লালন ফকির পর্যন্ত বাংলার মাটি বারবার একই কথা বলেছে — জাত, ধর্ম বা দলের চেয়ে মানুষ বড়। যে মানুষকে সবার উপরে রাখে, সে মানুষের উপর জোর খাটায় না। এই সম্মতি সেই পুরনো কথাটিই প্রথম পুরুষে বলে: আমি আগে বল প্রয়োগ করব না।`
+      },
+      {
+        id: 'bhasha',
+        label: 'মাতৃভাষার মর্যাদা',
+        title: 'নিজের ভাষায়, নিজের নামে',
+        text: `১৯৫২ সালের ২১শে ফেব্রুয়ারি মানুষ প্রাণ দিয়েছিল নিজের ভাষায় কথা বলার অধিকারের জন্য — আর আজ সারা বিশ্ব সেই দিনটিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে পালন করে। কাউকে তার ভাষা, বিশ্বাস বা জীবনযাপনে জোর না করা — এটাই এই সম্মতির মূল কথা। তাই এটি আপনার নিজের ভাষায়, আপনার নিজের নামে।`
+      }
+    ],
+
+    infographic1Alt: 'সহজ সত্য - আমরা ইতিমধ্যে সম্মত',
+    infographic2Alt: 'এক মানবজাতি, এক সম্মতি - বিশ্বশান্তির পথ',
+    infographic1Caption: '1💗1 সম্মতির নীতিমালা',
+    infographic2Caption: 'বিশ্বশান্তি ও স্বাধীনতার পথ',
+
+    peaceTitle: 'চিত্ত যেথা ভয়শূন্য — রবীন্দ্রনাথ ঠাকুর',
+    peaceText: `চিত্ত যেথা ভয়শূন্য, উচ্চ যেথা শির,
+জ্ঞান যেথা মুক্ত, যেথা গৃহের প্রাচীর
+আপন প্রাঙ্গণতলে দিবসশর্বরী
+বসুধারে রাখে নাই খণ্ড ক্ষুদ্র করি…`,
+
+    journeyTitle: '৯০০ কোটি পদক্ষেপের যাত্রা',
+    journeyText: `সত্যিকারের শান্তি তখনই আসবে, যখন ৯০০ কোটি মানুষ একে অপরকে এতটা বিশ্বাস করবে যে অন্যকে বাধ্য ও বশ করার জন্য তৈরি অস্ত্র নামিয়ে রাখবে।
+এই প্ল্যাটফর্ম নৈতিক পলায়ন নয় — এখানে আমরা আবিষ্কার করি যে বেড়ার ওপারের মানুষও স্বাধীনতা ও শান্তির সেই একই পবিত্র মূল্যবোধে মন থেকে সম্মত।
+এটি ৯০০ কোটি পদক্ষেপের যাত্রা। আপনি কেবল নিজের একটি পদক্ষেপ নিতে পারেন, এবং সেটি নেওয়া খুবই জরুরি — কারণ আপনার হয়ে আর কেউ তা নিতে পারবে না।`,
+
+    ctaTitle: 'সম্মতিতে যোগ দিন',
+    ctaText: 'একটি শান্তিপূর্ণ পৃথিবীর প্রতি আপনার অঙ্গীকার ঘোষণা করুন',
+    ctaButton: 'সম্মতিপত্রে স্বাক্ষর করুন',
+    contactText: 'প্রশ্ন ও যোগাযোগ:',
+    communityLinkText: `বিশ্বব্যাপী সম্মতি`,
+    teamLinkText: `দলে যোগ দিন বা 1💗1-এ এই কাজে সহায়তা করুন`
+  },
+
+  // ── URDU ─────────────────────────────────────────────────────────────────
+  ur: {
+    pageTitle: 'تعارف | امن اور تحفظ کے لیے رضامندی',
+    metaDescription:
+      'عدم تشدد اور جبر سے پاک زندگی کے ذاتی اعلان کے لیے ایک عالمی پلیٹ فارم',
+    dir: 'rtl',
+    heroTitle: 'سیدھی سچائی:',
+    heroSubtitle: 'ہم سب پہلے ہی ایک پُرامن دنیا پر متفق ہیں',
+    heroLead: `ہر زبان، ہر ثقافت اور ہر قوم کے لوگ ایک ہی بنیادی آرزو رکھتے ہیں — تشدد اور جبر سے آزاد زندگی۔ پھر بھی جنگیں، ظلم اور تنازعات جاری ہیں۔ ایک مشترکہ اعلان سب کچھ بدل سکتا ہے۔`,
+    visionTitle: 'خواب',
+    visionText: `ایک عالمی ڈیجیٹل پلیٹ فارم جہاں ہر قوم کے شہری عدم تشدد اور عدم جبر کے اصول سے اپنی وابستگی کا ذاتی طور پر اعلان کریں — اور مل کر ثابت کریں کہ خاموش اکثریت اسی پُرامن دنیا کی آرزو رکھتی ہے۔`,
+    missionTitle: 'مقصد',
+    missionText: `مخالف برادریوں اور قوموں کے درمیان اعتماد کی بحالی کا ایک عملی ذریعہ بننا۔ ہم سرکاری سفارت کاری سے آگے بڑھ کر عوام کے اندر سے حقیقی اتفاقِ رائے پیدا کرتے ہیں — نیچے سے اوپر کی طرف امن۔`,
+    principleTitle: 'رہنما اصول',
+    principleText: `رضامندیوں کا یہ ذخیرہ ثابت کرے گا کہ دنیا کی خاموش اکثریت، گہرے سیاسی اور ثقافتی اختلافات کے باوجود، تشدد اور جبر سے پاک زندگی کی ایک ہی بنیادی آرزو رکھتی ہے۔`,
+
+    audienceTabs: [
+      {
+        id: 'la-ikraha',
+        label: 'لَا إِكْرَاهَ فِي الدِّينِ',
+        title: 'دین میں کوئی جبر نہیں',
+        text: `قرآنِ کریم کہتا ہے: "لَا إِكْرَاهَ فِي الدِّينِ" — دین میں کوئی زبردستی نہیں (البقرہ: 256)۔ جب ایمان جیسی عزیز چیز پر بھی جبر جائز نہیں تو کسی اور بات پر کیسے ہو سکتا ہے؟ اور فرمایا کہ جس نے ایک جان بچائی، گویا اس نے پوری انسانیت کو بچا لیا (المائدہ: 32)۔ یہ رضامندی اسی بات کو اپنے نام سے کہتی ہے: میں پہل کر کے طاقت استعمال نہیں کروں گا/گی۔`
+      },
+      {
+        id: 'sulh-e-kul',
+        label: 'صلحِ کل',
+        title: 'سب سے صلح — صوفیوں کی راہ',
+        text: `داتا گنج بخشؒ سے بلھے شاہؒ تک، اس خطے کے صوفیوں نے صلحِ کل سکھائی — ہر انسان سے صلح، چاہے وہ کسی بھی مذہب، زبان یا قوم کا ہو۔ ان کے مزاروں پر آج بھی ہر طرح کے لوگ ایک ساتھ بیٹھتے ہیں۔ جو ہر انسان سے صلح رکھتا ہے وہ کسی پر زور نہیں ڈالتا۔ یہاں آپ یہی بات اپنے نام سے کہہ سکتے ہیں، اور کروڑوں دوسروں کے ساتھ گنے جا سکتے ہیں۔`
+      }
+    ],
+
+    infographic1Alt: 'سیدھی سچائی - ہم پہلے ہی متفق ہیں',
+    infographic2Alt: 'ایک انسانیت، ایک رضامندی - عالمی امن کا راستہ',
+    infographic1Caption: '1💗1 رضامندی کے اصول',
+    infographic2Caption: 'عالمی امن اور آزادی کا راستہ',
+
+    peaceTitle: 'قرآنِ کریم — سورۃ المائدہ، آیت 32',
+    peaceText: `"جس نے کسی ایک جان کو ناحق قتل کیا، گویا اس نے تمام انسانوں کو قتل کیا؛
+اور جس نے کسی ایک جان کو بچایا، گویا اس نے تمام انسانوں کو زندگی بخشی۔"`,
+
+    journeyTitle: '9 ارب قدموں کا سفر',
+    journeyText: `سچا امن تب ہی آئے گا جب 9 ارب لوگ ایک دوسرے پر اتنا بھروسہ کریں کہ دوسروں کو مجبور اور مطیع کرنے کے لیے بنے ہتھیار رکھ دیں۔
+یہ پلیٹ فارم اخلاقی فرار نہیں — یہ وہ جگہ ہے جہاں ہمیں پتا چلتا ہے کہ باڑ کے اُس پار کے لوگ بھی آزادی اور امن کی انہی مقدس اقدار پر پورے دل سے متفق ہیں۔
+یہ 9 ارب قدموں کا سفر ہے۔ آپ صرف اپنا ایک قدم اٹھا سکتے ہیں، اور اسے اٹھانا بہت ضروری ہے — کیونکہ آپ کی جگہ کوئی اور اسے نہیں اٹھا سکتا۔`,
+
+    ctaTitle: 'رضامندی میں شامل ہوں',
+    ctaText: 'ایک پُرامن دنیا سے اپنی وابستگی کا اعلان کریں',
+    ctaButton: 'معاہدے پر دستخط کریں',
+    contactText: 'سوالات اور رابطہ:',
+    communityLinkText: `عالمی رضامندی`,
+    teamLinkText: `ٹیم میں شامل ہوں یا 1💗1 پر اس کام کی مدد کریں`
   }
 };

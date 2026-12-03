@@ -1,145 +1,60 @@
 import i18n from 'sveltekit-i18n';
-import lang from './lang.json';
+import { LANGUAGES } from '$lib/config/locales.js';
+
+/**
+ * Translations are registered from `LANGUAGES` in `$lib/config/locales.js`.
+ *
+ * To add a language: add its row to `LANGUAGES` and drop its files in
+ * `./<code>/love.json` (required) and `./<code>/countries.json` (optional —
+ * falls back to English). Nothing here needs editing.
+ */
+
+const loveFiles = import.meta.glob('./*/love.json', { import: 'default' });
+const countryFiles = import.meta.glob('./*/countries.json', {
+  import: 'default'
+});
+
+const LOVE_ROUTES = ['/love', '/home', '/hascama', '/convention', '/'];
+
+/** Endonyms of every language, available to each locale as `lang.<code>`. */
+const lang = Object.fromEntries(LANGUAGES.map((l) => [l.code, l.label]));
+
+/**
+ * The locale's own file, or the English one when it has none.
+ * @param {Record<string, () => Promise<any>>} files
+ * @param {string} code
+ */
+const fileFor = (files, code) => {
+  const name = files === loveFiles ? 'love' : 'countries';
+  return files[`./${code}/${name}.json`] ?? files[`./en/${name}.json`];
+};
 
 export const config = {
-    translations: {
-        en: { lang },
-        he: { lang },
-        ar: { lang },
-        fa: { lang },
-        fr: { lang },
-        ru: { lang },
-        es: { lang },
-        zh: { lang },
-        ja: { lang },
-        de: { lang },
-        hu: { lang },
+  translations: Object.fromEntries(LANGUAGES.map((l) => [l.code, { lang }])),
+  loaders: LANGUAGES.flatMap(({ code }) => [
+    {
+      locale: code,
+      key: 'love',
+      routes: LOVE_ROUTES,
+      loader: fileFor(loveFiles, code)
     },
-    loaders: [
-        {
-            locale: 'en',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"], 
-            loader: async () => (await import('./en/love.json')).default,
-        },
-        {
-            locale: 'en',
-            key: 'countries',
-            loader: async () => (await import('./en/countries.json')).default,
-        },
-        {
-            locale: 'he',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"], 
-            loader: async () => (await import('./he/love.json')).default,
-        },
-        {
-            locale: 'he',
-            key: 'countries',
-            routes: ['/love'], 
-            loader: async () => (await import('./he/countries.json')).default,
-        },
-        {
-            locale: 'ar',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"], 
-            loader: async () => (await import('./ar/love.json')).default,
-        },
-        {
-            locale: 'ar',
-            key: 'countries',
-            loader: async () => (await import('./ar/countries.json')).default,
-        },
-        {
-            locale: 'fa',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"],
-            loader: async () => (await import('./fa/love.json')).default,
-        },
-        {
-            locale: 'fa',
-            key: 'countries',
-            loader: async () => (await import('./en/countries.json')).default,
-        },
-        {
-            locale: 'fr',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"], 
-            loader: async () => (await import('./fr/love.json')).default,
-        },
-        {
-            locale: 'fr',
-            key: 'countries',
-            loader: async () => (await import('./en/countries.json')).default,
-        },
-        {
-            locale: 'ru',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"], 
-            loader: async () => (await import('./ru/love.json')).default,
-        },
-        {
-            locale: 'ru',
-            key: 'countries',
-            loader: async () => (await import('./en/countries.json')).default,
-        },
-        {
-            locale: 'es',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"], 
-            loader: async () => (await import('./es/love.json')).default,
-        },
-        {
-            locale: 'es',
-            key: 'countries',
-            loader: async () => (await import('./en/countries.json')).default,
-        },
-        {
-            locale: 'zh',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"], 
-            loader: async () => (await import('./zh/love.json')).default,
-        },
-        {
-            locale: 'zh',
-            key: 'countries',
-            loader: async () => (await import('./en/countries.json')).default,
-        },
-        {
-            locale: 'ja',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"],
-            loader: async () => (await import('./ja/love.json')).default,
-        },
-        {
-            locale: 'ja',
-            key: 'countries',
-            loader: async () => (await import('./en/countries.json')).default,
-        },
-        {
-            locale: 'de',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"],
-            loader: async () => (await import('./de/love.json')).default,
-        },
-        {
-            locale: 'de',
-            key: 'countries',
-            loader: async () => (await import('./en/countries.json')).default,
-        },
-        {
-            locale: 'hu',
-            key: 'love',
-            routes: ['/love', '/home', '/hascama', '/convention', "/"],
-            loader: async () => (await import('./hu/love.json')).default,
-        },
-        {
-            locale: 'hu',
-            key: 'countries',
-            loader: async () => (await import('./en/countries.json')).default,
-        },
-    ],
+    {
+      locale: code,
+      key: 'countries',
+      loader: fileFor(countryFiles, code)
+    }
+  ])
 };
+
+if (import.meta.env.DEV) {
+  for (const { code } of LANGUAGES) {
+    if (!loveFiles[`./${code}/love.json`]) {
+      console.warn(
+        `[i18n] "${code}" is in LANGUAGES but has no translations/${code}/love.json — showing English.`
+      );
+    }
+  }
+}
 
 export const { t, loading, locales, locale, loadTranslations } = new i18n(config);
 

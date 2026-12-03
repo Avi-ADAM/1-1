@@ -1,10 +1,10 @@
 /**
  * Single source of truth for the site languages.
  *
- * Add a language here (plus its `love.json` under `src/lib/translations/<code>/`
- * and its loaders in `src/lib/translations/index.js`) and every language
- * switcher, the `<html lang>` attribute and the accept-language detection pick
- * it up automatically.
+ * Add a language here (plus its `love.json` under `src/lib/translations/<code>/`)
+ * and the translation loaders, every language switcher, the `<html lang>`
+ * attribute and the accept-language detection pick it up automatically.
+ * `npm run i18n:check` lists anything still missing.
  */
 
 /**
@@ -15,6 +15,11 @@
  * @property {string} flag   Emoji shown next to the label
  * @property {'ltr'|'rtl'} dir
  * @property {string} htmlLang  Value for `<html lang>` / og:locale
+ * @property {string} [font] Google Font for a script the site fonts lack
+ *   (Rubik/Heebo cover Latin, Hebrew, Cyrillic and Arabic). Loaded only while
+ *   this language is active — see `+layout.svelte`.
+ * @property {number} [lineHeight] Minimum line height that `font` needs
+ *   (Nastaliq's tall, sloping words collide at the site's tight leading).
  */
 
 /** @type {LocaleMeta[]} */
@@ -29,7 +34,12 @@ export const LANGUAGES = [
   { code: 'hu', name: 'Hungarian', label: 'Magyar', flag: '🇭🇺', dir: 'ltr', htmlLang: 'hu-HU' },
   { code: 'ru', name: 'Russian', label: 'Русский', flag: '🇷🇺', dir: 'ltr', htmlLang: 'ru-RU' },
   { code: 'zh', name: 'Chinese', label: '中文', flag: '🇨🇳', dir: 'ltr', htmlLang: 'zh-CN' },
-  { code: 'ja', name: 'Japanese', label: '日本語', flag: '🇯🇵', dir: 'ltr', htmlLang: 'ja-JP' }
+  { code: 'ja', name: 'Japanese', label: '日本語', flag: '🇯🇵', dir: 'ltr', htmlLang: 'ja-JP' },
+  { code: 'pt', name: 'Portuguese', label: 'Português', flag: '🌍', dir: 'ltr', htmlLang: 'pt-BR' },
+  { code: 'id', name: 'Indonesian', label: 'Bahasa Indonesia', flag: '🇮🇩', dir: 'ltr', htmlLang: 'id-ID' },
+  { code: 'hi', name: 'Hindi', label: 'हिन्दी', flag: '🇮🇳', dir: 'ltr', htmlLang: 'hi-IN', font: 'Noto Sans Devanagari' },
+  { code: 'bn', name: 'Bengali', label: 'বাংলা', flag: '🌍', dir: 'ltr', htmlLang: 'bn-BD', font: 'Noto Sans Bengali' },
+  { code: 'ur', name: 'Urdu', label: 'اردو', flag: '🌍', dir: 'rtl', htmlLang: 'ur-PK', font: 'Noto Nastaliq Urdu', lineHeight: 1.9 }
 ];
 
 export const DEFAULT_LOCALE = 'he';

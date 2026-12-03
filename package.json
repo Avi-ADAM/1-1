@@ -4,7 +4,8 @@
   "scripts": {
     "dev": "vite dev --host --port 5973",
     "build": "vite build ",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "i18n:check": "node scripts/i18n-check.js"
   },
   "engines": {
     "node": "26.x"

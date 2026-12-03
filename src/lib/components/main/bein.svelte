@@ -21,7 +21,12 @@
   const T = {
     hello: {
       he: 'שלום', en: 'Hello', ar: 'مرحبا', fa: 'درود', es: 'Hola', fr: 'Bonjour',
-      de: 'Hallo', hu: 'Szia', ru: 'Здравствуйте', zh: '你好', ja: 'こんにちは'
+      de: 'Hallo', hu: 'Szia', ru: 'Здравствуйте', zh: '你好', ja: 'こんにちは',
+      pt: "Olá",
+      id: "Halo",
+      hi: "नमस्ते",
+      bn: "হ্যালো",
+      ur: "السلام علیکم"
     },
     received: {
       he: 'הסכמתך התקבלה 💗',
@@ -34,7 +39,12 @@
       hu: 'Megérkezett az egyetértésed 💗',
       ru: 'Ваше согласие получено 💗',
       zh: '我们已收到你的同意 💗',
-      ja: 'あなたの合意を受け取りました 💗'
+      ja: 'あなたの合意を受け取りました 💗',
+      pt: "Seu acordo foi recebido 💗",
+      id: "Kesepakatan Anda sudah diterima 💗",
+      hi: "आपकी सहमति मिल गई 💗",
+      bn: "আপনার সম্মতি পৌঁছেছে 💗",
+      ur: "آپ کی رضامندی موصول ہو گئی 💗"
     },
     number: {
       he: 'מספר החתימה שלך: {n}',
@@ -47,7 +57,12 @@
       hu: 'Te vagy a(z) {n}. aláíró',
       ru: 'Ваша подпись № {n}',
       zh: '你是第 {n} 位签署者',
-      ja: 'あなたは {n} 人目の署名者です'
+      ja: 'あなたは {n} 人目の署名者です',
+      pt: "Você é a pessoa signatária nº {n}",
+      id: "Anda penanda tangan ke-{n}",
+      hi: "आप हस्ताक्षर करने वाले {n}वें व्यक्ति हैं",
+      bn: "আপনি {n} নম্বর স্বাক্ষরকারী",
+      ur: "آپ دستخط کرنے والے {n}ویں فرد ہیں"
     },
     headline: {
       he: 'הצעד הבא: להסביר לשני אנשים',
@@ -60,7 +75,12 @@
       hu: 'Következő lépés: magyarázd el két embernek',
       ru: 'Следующий шаг: объясните это двум людям',
       zh: '下一步：向两个人讲讲它',
-      ja: '次のステップ：ふたりに説明しよう'
+      ja: '次のステップ：ふたりに説明しよう',
+      pt: "Próximo passo: explique para duas pessoas",
+      id: "Langkah berikutnya: jelaskan kepada dua orang",
+      hi: "अगला कदम: इसे दो लोगों को समझाएँ",
+      bn: "পরের ধাপ: দুজনকে বুঝিয়ে বলুন",
+      ur: "اگلا قدم: اسے دو لوگوں کو سمجھائیں"
     },
     sub: {
       he: 'ההסכמה עוברת הכי טוב מאדם לאדם. כדאי לשלוח את הקישור האישי לשני אנשים קרובים — ולדבר איתם על זה. כך, שניים־שניים, מגיעים לכל 8 מיליארד בני האדם.',
@@ -73,7 +93,12 @@
       hu: 'A megállapodás emberről emberre terjed a legjobban. Küldd el a személyes linkedet két hozzád közel álló embernek, és beszélgess velük róla. Kettesével – így érjük el mind a 8 milliárdot.',
       ru: 'Соглашение лучше всего передаётся от человека к человеку. Отправьте свою личную ссылку двум близким людям — и поговорите с ними об этом. По двое — так мы дойдём до всех 8 миллиардов.',
       zh: '这份协议最好的传播方式是一个人传给一个人。把你的专属链接发给两位亲近的人，并和他们聊聊。两人接两人，我们就能抵达全部 80 亿人。',
-      ja: 'この合意は、人から人へと伝わるのがいちばんです。あなた専用のリンクを身近なふたりに送り、話してみてください。ふたりずつ — そうして80億人すべてに届きます。'
+      ja: 'この合意は、人から人へと伝わるのがいちばんです。あなた専用のリンクを身近なふたりに送り、話してみてください。ふたりずつ — そうして80億人すべてに届きます。',
+      pt: "O acordo viaja melhor de pessoa para pessoa. Envie o seu link pessoal para duas pessoas próximas — e converse com elas sobre isso. De duas em duas, é assim que chegamos a todos os 8 bilhões.",
+      id: "Kesepakatan ini paling baik menyebar dari orang ke orang. Kirim tautan pribadi Anda kepada dua orang terdekat — dan bicarakan bersama mereka. Dua demi dua, begitulah kita menjangkau 8 miliar manusia.",
+      hi: "यह सहमति इंसान से इंसान तक सबसे अच्छी तरह पहुँचती है। अपना निजी लिंक अपने दो करीबी लोगों को भेजें — और उनसे इस बारे में बात करें। दो-दो करके ही हम सभी 8 अरब लोगों तक पहुँचेंगे।",
+      bn: "এই সম্মতি মানুষ থেকে মানুষে সবচেয়ে ভালো ছড়ায়। আপনার ব্যক্তিগত লিংকটি কাছের দুজনকে পাঠান — এবং তাদের সঙ্গে এ নিয়ে কথা বলুন। দুজন-দুজন করেই আমরা ৮০০ কোটি মানুষের কাছে পৌঁছাব।",
+      ur: "یہ رضامندی انسان سے انسان تک سب سے اچھی طرح پہنچتی ہے۔ اپنا ذاتی لنک اپنے دو قریبی لوگوں کو بھیجیں — اور ان سے اس بارے میں بات کریں۔ دو دو کر کے ہی ہم تمام 8 ارب انسانوں تک پہنچیں گے۔"
     },
     math: {
       he: '33 סבבים של „כל אחד מביא שניים” = כל האנושות',
@@ -86,7 +111,12 @@
       hu: '33 kör „mindenki hoz kettőt” = az egész emberiség',
       ru: '33 круга «каждый приводит двоих» = всё человечество',
       zh: '33 轮“每人带来两人” = 全人类',
-      ja: '「ひとりがふたりを連れてくる」を33回 = 全人類'
+      ja: '「ひとりがふたりを連れてくる」を33回 = 全人類',
+      pt: "33 rodadas de “cada um traz dois” = toda a humanidade",
+      id: "33 putaran “setiap orang mengajak dua” = seluruh umat manusia",
+      hi: "“हर कोई दो को लाए” के 33 चक्र = पूरी मानवता",
+      bn: "“প্রত্যেকে দুজনকে আনুন”-এর ৩৩ দফা = সমগ্র মানবজাতি",
+      ur: "“ہر کوئی دو کو لائے” کے 33 دور = پوری انسانیت"
     },
     message: {
       he: 'חתמתי על ההסכמה העולמית לחירות ולשלום. חשוב לי לשמוע מה דעתך — קריאה של דקה:',
@@ -99,41 +129,81 @@
       hu: 'Aláírtam a szabadságért és békéért szóló világméretű megállapodást. Nagyon kíváncsi vagyok, mit gondolsz róla – egy perc elolvasni:',
       ru: 'Я подписал(а) всемирное соглашение за свободу и мир. Мне очень важно услышать твоё мнение — читается за минуту:',
       zh: '我签署了为自由与和平而立的全球协议，很想听听你的看法——一分钟就能读完：',
-      ja: '自由と平和のための世界的な合意に署名しました。あなたの考えをぜひ聞かせてください — 1分で読めます：'
+      ja: '自由と平和のための世界的な合意に署名しました。あなたの考えをぜひ聞かせてください — 1分で読めます：',
+      pt: "Assinei o acordo mundial pela liberdade e pela paz. Queria muito saber o que você acha — é uma leitura de um minuto:",
+      id: "Saya sudah menandatangani kesepakatan global untuk kebebasan dan perdamaian. Saya ingin sekali tahu pendapatmu — cuma satu menit untuk dibaca:",
+      hi: "मैंने स्वतंत्रता और शांति के लिए विश्वव्यापी सहमति पर हस्ताक्षर किए हैं। मैं सच में जानना चाहता/चाहती हूँ कि आप क्या सोचते हैं — पढ़ने में बस एक मिनट लगेगा:",
+      bn: "আমি স্বাধীনতা ও শান্তির জন্য বিশ্বব্যাপী সম্মতিতে স্বাক্ষর করেছি। আপনি কী ভাবেন, তা জানতে খুব ইচ্ছে করছে — পড়তে মাত্র এক মিনিট লাগবে:",
+      ur: "میں نے آزادی اور امن کے لیے عالمی رضامندی پر دستخط کیے ہیں۔ مجھے واقعی جاننا ہے کہ آپ کیا سوچتے ہیں — پڑھنے میں بس ایک منٹ لگے گا:"
     },
     linkLabel: {
       he: 'הקישור האישי שלך', en: 'Your personal link', ar: 'رابطك الشخصي', fa: 'پیوند شخصی شما',
       es: 'Tu enlace personal', fr: 'Votre lien personnel', de: 'Dein persönlicher Link',
-      hu: 'A személyes linked', ru: 'Ваша личная ссылка', zh: '你的专属链接', ja: 'あなた専用のリンク'
+      hu: 'A személyes linked', ru: 'Ваша личная ссылка', zh: '你的专属链接', ja: 'あなた専用のリンク',
+      pt: "Seu link pessoal",
+      id: "Tautan pribadi Anda",
+      hi: "आपका निजी लिंक",
+      bn: "আপনার ব্যক্তিগত লিংক",
+      ur: "آپ کا ذاتی لنک"
     },
     whatsapp: {
       he: 'שליחה בוואטסאפ', en: 'Send on WhatsApp', ar: 'إرسال عبر واتساب', fa: 'ارسال در واتس‌اپ',
       es: 'Enviar por WhatsApp', fr: 'Envoyer sur WhatsApp', de: 'Per WhatsApp senden',
-      hu: 'Küldés WhatsAppon', ru: 'Отправить в WhatsApp', zh: '通过 WhatsApp 发送', ja: 'WhatsAppで送る'
+      hu: 'Küldés WhatsAppon', ru: 'Отправить в WhatsApp', zh: '通过 WhatsApp 发送', ja: 'WhatsAppで送る',
+      pt: "Enviar pelo WhatsApp",
+      id: "Kirim lewat WhatsApp",
+      hi: "WhatsApp पर भेजें",
+      bn: "হোয়াটসঅ্যাপে পাঠান",
+      ur: "واٹس ایپ پر بھیجیں"
     },
     telegram: { he: 'טלגרם', ar: 'تيليجرام', fa: 'تلگرام', en: 'Telegram' },
     email: {
       he: 'מייל', en: 'Email', ar: 'بريد إلكتروني', fa: 'ایمیل', es: 'Correo', fr: 'E-mail',
-      de: 'E-Mail', hu: 'E-mail', ru: 'Почта', zh: '邮件', ja: 'メール'
+      de: 'E-Mail', hu: 'E-mail', ru: 'Почта', zh: '邮件', ja: 'メール',
+      pt: "E-mail",
+      id: "Email",
+      hi: "ईमेल",
+      bn: "ইমেইল",
+      ur: "ای میل"
     },
     copy: {
       he: 'העתקת הקישור', en: 'Copy link', ar: 'نسخ الرابط', fa: 'کپی پیوند', es: 'Copiar enlace',
       fr: 'Copier le lien', de: 'Link kopieren', hu: 'Link másolása', ru: 'Скопировать ссылку',
-      zh: '复制链接', ja: 'リンクをコピー'
+      zh: '复制链接', ja: 'リンクをコピー',
+      pt: "Copiar link",
+      id: "Salin tautan",
+      hi: "लिंक कॉपी करें",
+      bn: "লিংক কপি করুন",
+      ur: "لنک کاپی کریں"
     },
     copied: {
       he: 'הועתק ✓', en: 'Copied ✓', ar: 'تم النسخ ✓', fa: 'کپی شد ✓', es: 'Copiado ✓', fr: 'Copié ✓',
-      de: 'Kopiert ✓', hu: 'Másolva ✓', ru: 'Скопировано ✓', zh: '已复制 ✓', ja: 'コピーしました ✓'
+      de: 'Kopiert ✓', hu: 'Másolva ✓', ru: 'Скопировано ✓', zh: '已复制 ✓', ja: 'コピーしました ✓',
+      pt: "Copiado ✓",
+      id: "Tersalin ✓",
+      hi: "कॉपी हो गया ✓",
+      bn: "কপি হয়েছে ✓",
+      ur: "کاپی ہو گیا ✓"
     },
     more: {
       he: 'שיתוף בדרך אחרת', en: 'Share another way', ar: 'مشاركة بطريقة أخرى', fa: 'اشتراک به روشی دیگر',
       es: 'Compartir de otra forma', fr: 'Partager autrement', de: 'Anders teilen',
-      hu: 'Megosztás másképp', ru: 'Поделиться иначе', zh: '其他方式分享', ja: 'ほかの方法で共有'
+      hu: 'Megosztás másképp', ru: 'Поделиться иначе', zh: '其他方式分享', ja: 'ほかの方法で共有',
+      pt: "Compartilhar de outro jeito",
+      id: "Bagikan dengan cara lain",
+      hi: "दूसरे तरीके से साझा करें",
+      bn: "অন্যভাবে শেয়ার করুন",
+      ur: "کسی اور طریقے سے شیئر کریں"
     },
     progress: {
       he: 'שיתופים: {n} מתוך 2', en: 'Shared: {n} of 2', ar: 'شاركت: {n} من 2', fa: 'اشتراک‌ها: {n} از ۲',
       es: 'Compartido: {n} de 2', fr: 'Partagé : {n} sur 2', de: 'Geteilt: {n} von 2',
-      hu: 'Megosztva: {n} / 2', ru: 'Отправлено: {n} из 2', zh: '已分享：{n} / 2', ja: '共有：{n} / 2'
+      hu: 'Megosztva: {n} / 2', ru: 'Отправлено: {n} из 2', zh: '已分享：{n} / 2', ja: '共有：{n} / 2',
+      pt: "Compartilhado: {n} de 2",
+      id: "Dibagikan: {n} dari 2",
+      hi: "साझा किया: 2 में से {n}",
+      bn: "শেয়ার করা হয়েছে: ২-এর মধ্যে {n}",
+      ur: "شیئر کیا: 2 میں سے {n}"
     },
     progressDone: {
       he: 'מעולה — כל שיתוף נוסף מכפיל את המעגל.',
@@ -146,7 +216,12 @@
       hu: 'Nagyszerű – minden újabb megosztás megduplázza a kört.',
       ru: 'Отлично — каждая новая отправка удваивает круг.',
       zh: '太好了——每多分享一次，圈子就扩大一倍。',
-      ja: 'すばらしい — 共有するたびに輪が倍になります。'
+      ja: 'すばらしい — 共有するたびに輪が倍になります。',
+      pt: "Maravilha — cada compartilhamento a mais dobra o círculo.",
+      id: "Luar biasa — setiap bagikan tambahan melipatgandakan lingkaran.",
+      hi: "बहुत बढ़िया — हर अतिरिक्त शेयर इस घेरे को दोगुना कर देता है।",
+      bn: "চমৎকার — প্রতিটি বাড়তি শেয়ার বৃত্তটিকে দ্বিগুণ করে।",
+      ur: "بہت خوب — ہر اضافی شیئر اس دائرے کو دگنا کر دیتا ہے۔"
     },
     row1lev1: {
       he: 'רוצים להתנהל בהסכמה כבר עכשיו — ביום־יום, בעסקים ובעבודה?',
@@ -159,7 +234,12 @@
       hu: 'Szeretnél már most egyetértésben működni – a hétköznapokban, az üzletben és a munkában?',
       ru: 'Хотите жить по согласию уже сейчас — в повседневной жизни, в бизнесе и на работе?',
       zh: '想从现在起就以共识方式生活——在日常、生意和工作中？',
-      ja: '今日から、日常・ビジネス・仕事で合意にもとづいて動きたいですか？'
+      ja: '今日から、日常・ビジネス・仕事で合意にもとづいて動きたいですか？',
+      pt: "Quer agir por acordo já hoje — no dia a dia, nos negócios e no trabalho?",
+      id: "Ingin bertindak atas dasar kesepakatan mulai hari ini — dalam keseharian, bisnis, dan pekerjaan?",
+      hi: "क्या आप आज से ही सहमति से काम करना चाहते हैं — रोज़मर्रा की ज़िंदगी, व्यापार और काम में?",
+      bn: "আজ থেকেই কি সম্মতির ভিত্তিতে চলতে চান — দৈনন্দিন জীবনে, ব্যবসায় ও কাজে?",
+      ur: "کیا آپ آج ہی سے رضامندی سے کام کرنا چاہتے ہیں — روزمرہ زندگی، کاروبار اور کام میں؟"
     },
     rowConsensus: {
       he: 'רוצים לפתור חילוקי דעות בהסכמה, לדון ולהגיע לקונצנזוס בנושאים גלובליים ומקומיים?',
@@ -172,7 +252,12 @@
       hu: 'Szeretnéd egyetértéssel feloldani a nézeteltéréseket, megvitatni és konszenzusra jutni globális és helyi kérdésekben?',
       ru: 'Хотите решать разногласия по согласию, обсуждать и приходить к консенсусу по глобальным и местным вопросам?',
       zh: '想以共识化解分歧，讨论并在全球和本地议题上达成共识？',
-      ja: '意見の違いを合意で解決し、世界や地域の課題について話し合い、コンセンサスに至りたいですか？'
+      ja: '意見の違いを合意で解決し、世界や地域の課題について話し合い、コンセンサスに至りたいですか？',
+      pt: "Quer resolver divergências por acordo, debater e chegar a consenso sobre temas globais e locais?",
+      id: "Ingin menyelesaikan perbedaan pendapat lewat kesepakatan, berdiskusi, dan mencapai mufakat tentang isu global dan lokal?",
+      hi: "क्या आप मतभेदों को सहमति से सुलझाना, चर्चा करना और वैश्विक व स्थानीय मुद्दों पर आम सहमति तक पहुँचना चाहते हैं?",
+      bn: "মতভেদ কি সম্মতির মাধ্যমে মেটাতে, আলোচনা করতে এবং বৈশ্বিক ও স্থানীয় বিষয়ে ঐকমত্যে পৌঁছাতে চান?",
+      ur: "کیا آپ اختلافات کو رضامندی سے حل کرنا، گفتگو کرنا اور عالمی و مقامی مسائل پر اتفاقِ رائے تک پہنچنا چاہتے ہیں؟"
     },
     consensus: { he: 'קונצנזוס', ar: 'Consensus', en: 'Consensus' },
     volunteer: {
