@@ -56,7 +56,12 @@ export const LANGUAGES = [
   { code: 'gu', name: 'Gujarati', label: 'ગુજરાતી', flag: '🇮🇳', dir: 'ltr', htmlLang: 'gu-IN', font: 'Noto Sans Gujarati' },
   { code: 'kn', name: 'Kannada', label: 'ಕನ್ನಡ', flag: '🇮🇳', dir: 'ltr', htmlLang: 'kn-IN', font: 'Noto Sans Kannada' },
   { code: 'pa', name: 'Punjabi Gurmukhi', label: 'ਪੰਜਾਬੀ', flag: '🇮🇳', dir: 'ltr', htmlLang: 'pa-IN', font: 'Noto Sans Gurmukhi' },
-  { code: 'pnb', name: 'Punjabi Shahmukhi', label: 'پنجابی', flag: '🇵🇰', dir: 'rtl', htmlLang: 'pnb-PK', font: 'Noto Nastaliq Urdu', lineHeight: 1.9 }
+  { code: 'pnb', name: 'Punjabi Shahmukhi', label: 'پنجابی', flag: '🇵🇰', dir: 'rtl', htmlLang: 'pnb-PK', font: 'Noto Nastaliq Urdu', lineHeight: 1.9 },
+  { code: 'pl', name: 'Polish', label: 'Polski', flag: '🇵🇱', dir: 'ltr', htmlLang: 'pl-PL' },
+  { code: 'uk', name: 'Ukrainian', label: 'Українська', flag: '🇺🇦', dir: 'ltr', htmlLang: 'uk-UA' },
+  { code: 'nl', name: 'Dutch', label: 'Nederlands', flag: '🇳🇱', dir: 'ltr', htmlLang: 'nl-NL' },
+  { code: 'ro', name: 'Romanian', label: 'Română', flag: '🇷🇴', dir: 'ltr', htmlLang: 'ro-RO' },
+  { code: 'ms', name: 'Malay', label: 'Bahasa Melayu', flag: '🇲🇾', dir: 'ltr', htmlLang: 'ms-MY' }
 ];
 
 export const DEFAULT_LOCALE = 'he';

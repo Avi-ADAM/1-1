@@ -43,7 +43,12 @@
       gu: "નમસ્તે",
       kn: "ನಮಸ್ಕಾರ",
       pa: "ਸਤ ਸ੍ਰੀ ਅਕਾਲ",
-      pnb: "السلام علیکم"
+      pnb: "السلام علیکم",
+      pl: "Cześć",
+      uk: "Вітаємо",
+      nl: "Hallo",
+      ro: "Bună",
+      ms: "Hai"
     },
     received: {
       he: 'הסכמתך התקבלה 💗',
@@ -78,7 +83,12 @@
       gu: "તમારી સંમતિ મળી ગઈ 💗",
       kn: "ನಿಮ್ಮ ಒಪ್ಪಿಗೆ ತಲುಪಿದೆ 💗",
       pa: "ਤੁਹਾਡੀ ਸਹਿਮਤੀ ਮਿਲ ਗਈ 💗",
-      pnb: "تہاڈی رضامندی مل گئی 💗"
+      pnb: "تہاڈی رضامندی مل گئی 💗",
+      pl: "Otrzymaliśmy twoją zgodę 💗",
+      uk: "Ми отримали вашу згоду 💗",
+      nl: "We hebben je instemming ontvangen 💗",
+      ro: "Am primit acordul tău 💗",
+      ms: "Kami telah menerima persetujuan anda 💗"
     },
     number: {
       he: 'מספר החתימה שלך: {n}',
@@ -113,7 +123,12 @@
       gu: "તમે {n}મા સહી કરનાર છો",
       kn: "ನೀವು {n}ನೇ ಸಹಿದಾರರು",
       pa: "ਤੁਸੀਂ {n}ਵੇਂ ਦਸਤਖ਼ਤ ਕਰਨ ਵਾਲੇ ਹੋ",
-      pnb: "تُسیں {n}ویں دستخط کرن والے او"
+      pnb: "تُسیں {n}ویں دستخط کرن والے او",
+      pl: "Twój podpis ma numer {n}",
+      uk: "Ваш підпис має номер {n}",
+      nl: "Je handtekening heeft nummer {n}",
+      ro: "Semnătura ta are numărul {n}",
+      ms: "Tandatangan anda bernombor {n}"
     },
     headline: {
       he: 'הצעד הבא: להסביר לשני אנשים',
@@ -148,7 +163,12 @@
       gu: "આગળનું પગલું: બે જણને સમજાવો",
       kn: "ಮುಂದಿನ ಹೆಜ್ಜೆ: ಇಬ್ಬರಿಗೆ ವಿವರಿಸಿ",
       pa: "ਅਗਲਾ ਕਦਮ: ਇਹ ਦੋ ਜਣਿਆਂ ਨੂੰ ਸਮਝਾਓ",
-      pnb: "اگلا قدم: ایہہ دو بندیاں نوں سمجھاؤ"
+      pnb: "اگلا قدم: ایہہ دو بندیاں نوں سمجھاؤ",
+      pl: "Następny krok: wyjaśnij to dwóm osobom",
+      uk: "Наступний крок: поясніть це двом людям",
+      nl: "Volgende stap: leg het uit aan twee mensen",
+      ro: "Pasul următor: explică asta la două persoane",
+      ms: "Langkah seterusnya: terangkan kepada dua orang"
     },
     sub: {
       he: 'ההסכמה עוברת הכי טוב מאדם לאדם. כדאי לשלוח את הקישור האישי לשני אנשים קרובים — ולדבר איתם על זה. כך, שניים־שניים, מגיעים לכל 8 מיליארד בני האדם.',
@@ -183,7 +203,12 @@
       gu: "આ સંમતિ માણસથી માણસ સુધી સૌથી સારી રીતે પહોંચે છે. તમારી વ્યક્તિગત લિંક તમારી નજીકના બે જણને મોકલો — અને તેમની સાથે આ વિશે વાત કરો. બે-બે કરીને, આ રીતે જ આપણે બધા 8 અબજ લોકો સુધી પહોંચીશું.",
       kn: "ಈ ಒಪ್ಪಂದ ಮನುಷ್ಯನಿಂದ ಮನುಷ್ಯನಿಗೆ ಅತ್ಯುತ್ತಮವಾಗಿ ತಲುಪುತ್ತದೆ. ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಲಿಂಕನ್ನು ನಿಮಗೆ ಹತ್ತಿರದ ಇಬ್ಬರಿಗೆ ಕಳುಹಿಸಿ — ಮತ್ತು ಅವರೊಂದಿಗೆ ಇದರ ಬಗ್ಗೆ ಮಾತನಾಡಿ. ಇಬ್ಬಿಬ್ಬರಾಗಿ, ಹೀಗೆಯೇ ನಾವು ಎಲ್ಲ 800 ಕೋಟಿ ಜನರನ್ನು ತಲುಪುತ್ತೇವೆ.",
       pa: "ਇਹ ਸਹਿਮਤੀ ਇਨਸਾਨ ਤੋਂ ਇਨਸਾਨ ਤੱਕ ਸਭ ਤੋਂ ਵਧੀਆ ਪਹੁੰਚਦੀ ਹੈ। ਆਪਣਾ ਨਿੱਜੀ ਲਿੰਕ ਆਪਣੇ ਦੋ ਨੇੜਲੇ ਜਣਿਆਂ ਨੂੰ ਭੇਜੋ — ਅਤੇ ਉਨ੍ਹਾਂ ਨਾਲ ਇਸ ਬਾਰੇ ਗੱਲ ਕਰੋ। ਦੋ-ਦੋ ਕਰਕੇ, ਇਸੇ ਤਰ੍ਹਾਂ ਅਸੀਂ ਸਾਰੇ 8 ਅਰਬ ਲੋਕਾਂ ਤੱਕ ਪਹੁੰਚਾਂਗੇ।",
-      pnb: "ایہہ رضامندی انسان توں انسان تیک سب توں چنگی طرح اپڑدی اے۔ اپنا ذاتی لنک اپنے دو نیڑلے بندیاں نوں بھیجو — تے اوہناں نال ایس بارے گل کرو۔ دو دو کر کے، انج ای اسیں سارے 8 ارب لوکاں تیک اپڑاں گے۔"
+      pnb: "ایہہ رضامندی انسان توں انسان تیک سب توں چنگی طرح اپڑدی اے۔ اپنا ذاتی لنک اپنے دو نیڑلے بندیاں نوں بھیجو — تے اوہناں نال ایس بارے گل کرو۔ دو دو کر کے، انج ای اسیں سارے 8 ارب لوکاں تیک اپڑاں گے۔",
+      pl: "Porozumienie najlepiej wędruje od człowieka do człowieka. Wyślij swój osobisty link dwóm bliskim osobom — i porozmawiaj z nimi o tym. Dwójkami, tak dotrzemy do wszystkich 8 miliardów.",
+      uk: "Згода найкраще мандрує від людини до людини. Надішліть своє особисте посилання двом близьким людям — і поговоріть із ними про це. Двійками ми дійдемо до всіх 8 мільярдів.",
+      nl: "Instemming reist het best van mens tot mens. Stuur je persoonlijke link naar twee mensen die je na staan — en praat er met hen over. Twee aan twee bereiken we alle 8 miljard.",
+      ro: "Acordul călătorește cel mai bine de la om la om. Trimite linkul tău personal la două persoane apropiate — și vorbește cu ele despre asta. Doi câte doi, ajungem la toți cei 8 miliarde.",
+      ms: "Persetujuan paling baik bergerak dari orang ke orang. Hantar pautan peribadi anda kepada dua orang yang rapat — dan berbual dengan mereka tentangnya. Dua demi dua, kita akan sampai kepada kesemua 8 bilion."
     },
     math: {
       he: '33 סבבים של „כל אחד מביא שניים” = כל האנושות',
@@ -218,7 +243,12 @@
       gu: "“દરેક બે જણને લાવે” ના 33 ફેરા = સમગ્ર માનવજાત",
       kn: "“ಪ್ರತಿಯೊಬ್ಬರೂ ಇಬ್ಬರನ್ನು ತರಲಿ” 33 ಸುತ್ತುಗಳು = ಇಡೀ ಮಾನವಕುಲ",
       pa: "“ਹਰ ਕੋਈ ਦੋ ਲਿਆਵੇ” ਦੇ 33 ਗੇੜ = ਸਾਰੀ ਮਨੁੱਖਤਾ",
-      pnb: "“ہر کوئی دو لیاوے” دے 33 گیڑے = ساری انسانیت"
+      pnb: "“ہر کوئی دو لیاوے” دے 33 گیڑے = ساری انسانیت",
+      pl: "33 rundy „każda osoba przyprowadza dwie” = cała ludzkość",
+      uk: "33 кола «кожна людина приводить двох» = все людство",
+      nl: "33 rondes van „ieder brengt er twee mee” = de hele mensheid",
+      ro: "33 de runde de „fiecare persoană aduce două” = întreaga omenire",
+      ms: "33 pusingan \"setiap orang membawa dua\" = seluruh umat manusia"
     },
     message: {
       he: 'חתמתי על ההסכמה העולמית לחירות ולשלום. חשוב לי לשמוע מה דעתך — קריאה של דקה:',
@@ -253,7 +283,12 @@
       gu: "મેં સ્વતંત્રતા અને શાંતિ માટેની વૈશ્વિક સંમતિ પર સહી કરી છે. તમે શું વિચારો છો તે મારે ખરેખર જાણવું છે — વાંચતાં ફક્ત એક મિનિટ લાગશે:",
       kn: "ಸ್ವಾತಂತ್ರ್ಯ ಮತ್ತು ಶಾಂತಿಗಾಗಿ ವಿಶ್ವ ಒಪ್ಪಂದಕ್ಕೆ ನಾನು ಸಹಿ ಮಾಡಿದ್ದೇನೆ. ನೀವು ಏನು ಯೋಚಿಸುತ್ತೀರಿ ಎಂದು ನಿಜವಾಗಿಯೂ ತಿಳಿಯಬೇಕಿದೆ — ಓದಲು ಒಂದೇ ನಿಮಿಷ ಸಾಕು:",
       pa: "ਮੈਂ ਆਜ਼ਾਦੀ ਅਤੇ ਅਮਨ ਲਈ ਵਿਸ਼ਵ ਸਹਿਮਤੀ 'ਤੇ ਦਸਤਖ਼ਤ ਕੀਤੇ ਹਨ। ਮੈਂ ਸੱਚਮੁੱਚ ਜਾਣਨਾ ਚਾਹੁੰਦਾ/ਚਾਹੁੰਦੀ ਹਾਂ ਕਿ ਤੁਸੀਂ ਕੀ ਸੋਚਦੇ ਹੋ — ਪੜ੍ਹਨ ਵਿੱਚ ਬੱਸ ਇੱਕ ਮਿੰਟ ਲੱਗੇਗਾ:",
-      pnb: "میں آزادی تے امن لئی عالمی رضامندی اُتے دستخط کیتے نیں۔ میں سچی جاننا چاہندا/چاہندی آں کہ تُسیں کی سوچدے او — پڑھن وچ بس اک منٹ لگے گا:"
+      pnb: "میں آزادی تے امن لئی عالمی رضامندی اُتے دستخط کیتے نیں۔ میں سچی جاننا چاہندا/چاہندی آں کہ تُسیں کی سوچدے او — پڑھن وچ بس اک منٹ لگے گا:",
+      pl: "Dołączam do światowego porozumienia na rzecz wolności i pokoju. Bardzo chcę wiedzieć, co o tym myślisz — czyta się w minutę:",
+      uk: "Я долучаюся до світової згоди за свободу і мир. Дуже хочу знати, що ви про це думаєте — читається за хвилину:",
+      nl: "Ik doe mee aan een wereldwijde overeenkomst voor vrijheid en vrede. Ik ben erg benieuwd wat jij ervan vindt — het leest in een minuut:",
+      ro: "Mă alătur unui acord mondial pentru libertate și pace. Chiar vreau să știu ce crezi — se citește într-un minut:",
+      ms: "Saya menyertai persetujuan sedunia untuk kebebasan dan keamanan. Saya ingin tahu pendapat anda — boleh dibaca dalam seminit:"
     },
     linkLabel: {
       he: 'הקישור האישי שלך', en: 'Your personal link', ar: 'رابطك الشخصي', fa: 'پیوند شخصی شما',
@@ -280,7 +315,12 @@
       gu: "તમારી વ્યક્તિગત લિંક",
       kn: "ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಲಿಂಕ್",
       pa: "ਤੁਹਾਡਾ ਨਿੱਜੀ ਲਿੰਕ",
-      pnb: "تہاڈا ذاتی لنک"
+      pnb: "تہاڈا ذاتی لنک",
+      pl: "Twój osobisty link",
+      uk: "Ваше особисте посилання",
+      nl: "Je persoonlijke link",
+      ro: "Linkul tău personal",
+      ms: "Pautan peribadi anda"
     },
     whatsapp: {
       he: 'שליחה בוואטסאפ', en: 'Send on WhatsApp', ar: 'إرسال عبر واتساب', fa: 'ارسال در واتس‌اپ',
@@ -307,7 +347,12 @@
       gu: "WhatsApp પર મોકલો",
       kn: "WhatsApp ನಲ್ಲಿ ಕಳುಹಿಸಿ",
       pa: "WhatsApp 'ਤੇ ਭੇਜੋ",
-      pnb: "واٹس ایپ اُتے بھیجو"
+      pnb: "واٹس ایپ اُتے بھیجو",
+      pl: "Wyślij przez WhatsApp",
+      uk: "Надіслати у WhatsApp",
+      nl: "Verstuur via WhatsApp",
+      ro: "Trimite pe WhatsApp",
+      ms: "Hantar melalui WhatsApp"
     },
     telegram: { he: 'טלגרם', ar: 'تيليجرام', fa: 'تلگرام', en: 'Telegram' },
     email: {
@@ -334,7 +379,12 @@
       gu: "ઈમેલ",
       kn: "ಇಮೇಲ್",
       pa: "ਈਮੇਲ",
-      pnb: "ای میل"
+      pnb: "ای میل",
+      pl: "E-mail",
+      uk: "Ел. пошта",
+      nl: "E-mail",
+      ro: "E-mail",
+      ms: "E-mel"
     },
     copy: {
       he: 'העתקת הקישור', en: 'Copy link', ar: 'نسخ الرابط', fa: 'کپی پیوند', es: 'Copiar enlace',
@@ -361,7 +411,12 @@
       gu: "લિંક કૉપી કરો",
       kn: "ಲಿಂಕ್ ನಕಲಿಸಿ",
       pa: "ਲਿੰਕ ਕਾਪੀ ਕਰੋ",
-      pnb: "لنک کاپی کرو"
+      pnb: "لنک کاپی کرو",
+      pl: "Kopiuj link",
+      uk: "Копіювати посилання",
+      nl: "Kopieer link",
+      ro: "Copiază linkul",
+      ms: "Salin pautan"
     },
     copied: {
       he: 'הועתק ✓', en: 'Copied ✓', ar: 'تم النسخ ✓', fa: 'کپی شد ✓', es: 'Copiado ✓', fr: 'Copié ✓',
@@ -387,7 +442,12 @@
       gu: "કૉપી થઈ ✓",
       kn: "ನಕಲಾಯಿತು ✓",
       pa: "ਕਾਪੀ ਹੋ ਗਿਆ ✓",
-      pnb: "کاپی ہو گیا ✓"
+      pnb: "کاپی ہو گیا ✓",
+      pl: "Skopiowano ✓",
+      uk: "Скопійовано ✓",
+      nl: "Gekopieerd ✓",
+      ro: "Copiat ✓",
+      ms: "Disalin ✓"
     },
     more: {
       he: 'שיתוף בדרך אחרת', en: 'Share another way', ar: 'مشاركة بطريقة أخرى', fa: 'اشتراک به روشی دیگر',
@@ -414,7 +474,12 @@
       gu: "બીજી રીતે શેર કરો",
       kn: "ಬೇರೆ ರೀತಿಯಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳಿ",
       pa: "ਕਿਸੇ ਹੋਰ ਤਰੀਕੇ ਨਾਲ ਸਾਂਝਾ ਕਰੋ",
-      pnb: "کسے ہور طریقے نال سانجھا کرو"
+      pnb: "کسے ہور طریقے نال سانجھا کرو",
+      pl: "Udostępnij inaczej",
+      uk: "Поділитися інакше",
+      nl: "Op een andere manier delen",
+      ro: "Distribuie altfel",
+      ms: "Kongsi cara lain"
     },
     progress: {
       he: 'שיתופים: {n} מתוך 2', en: 'Shared: {n} of 2', ar: 'شاركت: {n} من 2', fa: 'اشتراک‌ها: {n} از ۲',
@@ -441,7 +506,12 @@
       gu: "શેર કર્યું: 2 માંથી {n}",
       kn: "ಹಂಚಿಕೊಂಡದ್ದು: 2 ರಲ್ಲಿ {n}",
       pa: "ਸਾਂਝਾ ਕੀਤਾ: 2 ਵਿੱਚੋਂ {n}",
-      pnb: "سانجھا کیتا: 2 وچوں {n}"
+      pnb: "سانجھا کیتا: 2 وچوں {n}",
+      pl: "Udostępniono: {n} z 2",
+      uk: "Поширено: {n} з 2",
+      nl: "Gedeeld: {n} van 2",
+      ro: "Distribuit: {n} din 2",
+      ms: "Dikongsi: {n} daripada 2"
     },
     progressDone: {
       he: 'מעולה — כל שיתוף נוסף מכפיל את המעגל.',
@@ -476,7 +546,12 @@
       gu: "અદ્ભુત — દરેક વધારાનો શેર વર્તુળને બમણું કરે છે.",
       kn: "ಅದ್ಭುತ — ಪ್ರತಿ ಹೆಚ್ಚುವರಿ ಹಂಚಿಕೆಯೂ ವೃತ್ತವನ್ನು ದುಪ್ಪಟ್ಟು ಮಾಡುತ್ತದೆ.",
       pa: "ਸ਼ਾਬਾਸ਼ — ਹਰ ਵਾਧੂ ਸਾਂਝ ਘੇਰੇ ਨੂੰ ਦੁੱਗਣਾ ਕਰ ਦਿੰਦੀ ਹੈ।",
-      pnb: "شاباش — ہر ودھیک سانجھ گھیرے نوں دُگنا کر دیندی اے۔"
+      pnb: "شاباش — ہر ودھیک سانجھ گھیرے نوں دُگنا کر دیندی اے۔",
+      pl: "Wspaniale — każde kolejne udostępnienie podwaja krąg.",
+      uk: "Чудово — кожне нове поширення подвоює коло.",
+      nl: "Prachtig — elke extra keer delen verdubbelt de kring.",
+      ro: "Minunat — fiecare nouă distribuire dublează cercul.",
+      ms: "Hebat — setiap perkongsian baharu menggandakan bulatan."
     },
     row1lev1: {
       he: 'רוצים להתנהל בהסכמה כבר עכשיו — ביום־יום, בעסקים ובעבודה?',
@@ -511,7 +586,12 @@
       gu: "આજથી જ સંમતિથી કામ કરવું છે — રોજિંદા જીવનમાં, વેપારમાં અને કામમાં?",
       kn: "ಇಂದಿನಿಂದಲೇ ಒಪ್ಪಿಗೆಯಿಂದ ಕೆಲಸ ಮಾಡಬೇಕೇ — ದಿನನಿತ್ಯದ ಬದುಕಿನಲ್ಲಿ, ವ್ಯಾಪಾರದಲ್ಲಿ ಮತ್ತು ಕೆಲಸದಲ್ಲಿ?",
       pa: "ਕੀ ਤੁਸੀਂ ਅੱਜ ਤੋਂ ਹੀ ਸਹਿਮਤੀ ਨਾਲ ਕੰਮ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ — ਰੋਜ਼ਾਨਾ ਜ਼ਿੰਦਗੀ, ਕਾਰੋਬਾਰ ਅਤੇ ਕੰਮ ਵਿੱਚ?",
-      pnb: "کی تُسیں اج توں ای رضامندی نال کم کرنا چاہندے او — روزانہ جیون، کاروبار تے کم وچ؟"
+      pnb: "کی تُسیں اج توں ای رضامندی نال کم کرنا چاہندے او — روزانہ جیون، کاروبار تے کم وچ؟",
+      pl: "Chcesz działać w porozumieniu już dziś — w codziennym życiu, biznesie i pracy?",
+      uk: "Хочете діяти за згодою вже сьогодні — у щоденному житті, бізнесі й роботі?",
+      nl: "Wil je vandaag al werken op basis van instemming — in je dagelijks leven, je bedrijf en je werk?",
+      ro: "Vrei să lucrezi prin acord încă de azi — în viața de zi cu zi, în afaceri și la muncă?",
+      ms: "Mahu bertindak melalui persetujuan mulai hari ini — dalam kehidupan harian, perniagaan dan kerja?"
     },
     rowConsensus: {
       he: 'רוצים לפתור חילוקי דעות בהסכמה, לדון ולהגיע לקונצנזוס בנושאים גלובליים ומקומיים?',
@@ -546,7 +626,12 @@
       gu: "મતભેદો સંમતિથી ઉકેલવા, ચર્ચા કરવી અને વૈશ્વિક તથા સ્થાનિક પ્રશ્નો પર સર્વસંમતિ સુધી પહોંચવું છે?",
       kn: "ಭಿನ್ನಾಭಿಪ್ರಾಯಗಳನ್ನು ಒಪ್ಪಿಗೆಯಿಂದ ಬಗೆಹರಿಸಲು, ಚರ್ಚಿಸಲು ಮತ್ತು ಜಾಗತಿಕ ಹಾಗೂ ಸ್ಥಳೀಯ ವಿಷಯಗಳಲ್ಲಿ ಸರ್ವಸಮ್ಮತಿಗೆ ಬರಲು ಬಯಸುತ್ತೀರಾ?",
       pa: "ਕੀ ਤੁਸੀਂ ਮਤਭੇਦ ਸਹਿਮਤੀ ਨਾਲ ਸੁਲਝਾਉਣਾ, ਗੱਲਬਾਤ ਕਰਨਾ ਅਤੇ ਆਲਮੀ ਤੇ ਸਥਾਨਕ ਮਸਲਿਆਂ 'ਤੇ ਇੱਕਮਤ ਹੋਣਾ ਚਾਹੁੰਦੇ ਹੋ?",
-      pnb: "کی تُسیں اختلاف رضامندی نال سلجھاونا، گل بات کرنا تے عالمی تے مقامی مسئلیاں اُتے اکمت ہونا چاہندے او؟"
+      pnb: "کی تُسیں اختلاف رضامندی نال سلجھاونا، گل بات کرنا تے عالمی تے مقامی مسئلیاں اُتے اکمت ہونا چاہندے او؟",
+      pl: "Chcesz rozwiązywać spory przez porozumienie, dyskutować i dochodzić do konsensusu w sprawach globalnych i lokalnych?",
+      uk: "Хочете розв'язувати суперечки через згоду, обговорювати й доходити консенсусу у світових і місцевих питаннях?",
+      nl: "Wil je geschillen oplossen door instemming, discussiëren en tot consensus komen over wereldwijde en lokale vraagstukken?",
+      ro: "Vrei să rezolvi disputele prin acord, să discuți și să ajungi la consens în problemele globale și locale?",
+      ms: "Mahu menyelesaikan pertikaian melalui persetujuan, berbincang dan mencapai konsensus tentang isu global dan tempatan?"
     },
     consensus: { he: 'קונצנזוס', ar: 'Consensus', en: 'Consensus' },
     volunteer: {
@@ -569,7 +654,12 @@
       gu: "સ્વયંસેવક બનો અને આ પહેલને ટેકો આપો",
       kn: "ಸ್ವಯಂಸೇವಕರಾಗಿ ಈ ಪ್ರಯತ್ನಕ್ಕೆ ಬೆಂಬಲ ನೀಡಿ",
       pa: "ਸਵੈ-ਸੇਵਕ ਬਣੋ ਅਤੇ ਇਸ ਪਹਿਲਕਦਮੀ ਦੀ ਹਮਾਇਤ ਕਰੋ",
-      pnb: "رضاکار بنو تے ایس اُپرالے دی حمایت کرو"
+      pnb: "رضاکار بنو تے ایس اُپرالے دی حمایت کرو",
+      pl: "Dołącz do wolontariatu i wesprzyj inicjatywę",
+      uk: "Долучайтеся до волонтерства й підтримайте ініціативу",
+      nl: "Doe mee als vrijwilliger en steun het initiatief",
+      ro: "Implică-te în voluntariat și sprijină inițiativa",
+      ms: "Jadi sukarelawan dan sokong inisiatif ini"
     }
   };
   const pick = (/** @type {Record<string,string>} */ map) => map[$lang] ?? map.en;

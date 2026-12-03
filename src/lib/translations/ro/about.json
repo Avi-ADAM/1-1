@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Despre noi | Acordul pentru Pace și Siguranță",
+  "metaDescription": "O platformă mondială pentru o declarație personală de non-violență și renunțare la constrângere",
+  "dir": "ltr",
+  "heroTitle": "Un adevăr simplu:",
+  "heroSubtitle": "Suntem deja de acord cu o lume în pace",
+  "heroLead": "În fiecare limbă, cultură și popor, oamenii au aceeași dorință de bază — să trăiască liberi de violență și constrângere. Și totuși războaiele, opresiunea și conflictele continuă. O singură declarație comună schimbă totul.",
+  "visionTitle": "Viziune",
+  "visionText": "O platformă digitală mondială pe care cetățenii fiecărui popor își declară personal angajamentul față de non-violență și renunțarea la constrângere — și dovedesc împreună că majoritatea tăcută își dorește aceeași lume în pace.",
+  "missionTitle": "Misiune",
+  "missionText": "Să fim un instrument practic de refacere a încrederii între comunități și popoare dușmane. Ocolim diplomația instituțională pentru a crea un consens real de jos — pace de la oameni în sus.",
+  "principleTitle": "Principiul călăuzitor",
+  "principleText": "Baza de acorduri va dovedi că majoritatea tăcută a lumii împărtășește dorința de bază de a trăi fără violență și constrângere, în ciuda diferențelor politice și culturale profunde.",
+  "audienceTabs": [
+    {
+      "id": "claca",
+      "label": "Clacă",
+      "title": "Împreună, munca e ușoară",
+      "text": "La clacă, satul întreg se adună să ajute o familie: la cules, la ridicarea unei case, la tors. Nimeni nu e obligat — oamenii vin pentru că așa e bine să trăiești. Acest acord cere doar atât, la persoana întâi: nu voi constrânge pe nimeni prin forță. Nu îți cere să-ți schimbi părerile sau credința — doar să rostești ceea ce crezi deja."
+    },
+    {
+      "id": "omul-sfinteste-locul",
+      "label": "Omul sfințește locul",
+      "title": "Pacea începe de la fiecare",
+      "text": "Vorba veche spune că nu locul îl face pe om, ci omul sfințește locul. Pacea nu vine din ordine de sus, ci din alegerea fiecăruia acolo unde trăiește. O semnătură aici este un pas mic în același spirit — te alături oamenilor care preferă acordul în locul forței."
+    }
+  ],
+  "infographic1Alt": "Un adevăr simplu - suntem deja de acord",
+  "infographic2Alt": "O singură omenire, un singur acord - drumul spre pacea mondială",
+  "infographic1Caption": "Principiile acordului 1💗1",
+  "infographic2Caption": "Drumul spre pace și libertate mondială",
+  "peaceTitle": "Constantin Brâncuși — Masa Tăcerii, Târgu Jiu",
+  "peaceText": "O masă rotundă de piatră și douăsprezece scaune în jurul ei.\nNimeni nu stă în capul mesei —\ntoți sunt egali, față în față, în tăcere și în pace.",
+  "journeyTitle": "O călătorie de 9 miliarde de pași",
+  "journeyText": "Pacea adevărată va veni abia când 9 miliarde de oameni vor avea destulă încredere unii în alții încât să lase jos armele făcute pentru a-i constrânge și supune pe alții.\nAceastă platformă nu este o evadare morală — este un loc unde descoperim că oamenii de partea cealaltă a gardului sunt din toată inima de acord cu aceleași valori sfinte ale libertății și liniștii.\nEste o călătorie de 9 miliarde de pași. Fiecare persoană poate face doar propriul pas, și e important să-l facă — pentru că nimeni altcineva nu îl va face în locul tău.",
+  "ctaTitle": "Alătură-te acordului",
+  "ctaText": "Declară-ți angajamentul pentru o lume în pace",
+  "ctaButton": "Semnează acordul",
+  "contactText": "Întrebări și contact:",
+  "communityLinkText": "Acordul Mondial",
+  "teamLinkText": "Alătură-te echipei sau sprijină munca la 1💗1"
+}

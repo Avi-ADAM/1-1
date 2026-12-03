@@ -1,0 +1,141 @@
+{
+    "site_title": "Mapa Pokoju",
+    "site_subtitle": "Światowe Porozumienie na rzecz Wolności i Bezpieczeństwa",
+    "title": "Łącznie porozumień",
+    "tooltip": {
+        "Name": "Nazwa",
+        "iso3": "ISO3",
+        "Agrees": "Porozumienia"
+    },
+    "legend": {
+        "title": "Legenda",
+        "high": "Dużo (100+)",
+        "medium": "Średnio (10-99)",
+        "low": "Mało (1-9)",
+        "none": "Jeszcze brak"
+    },
+    "scroll": "Przewiń w dół",
+    "cta": {
+        "header": "💗 Chcesz znaleźć się na mapie?",
+        "sub": "Dołącz do tysięcy osób, które wybierają życie oparte na wzajemnej zgodzie",
+        "btn1": "Podpisz porozumienie",
+        "btn2": "Zacznij tworzyć sieci",
+        "footer": "Już podpisano? Świetnie! Teraz zamieńmy tę wizję w rzeczywistość"
+    },
+    "stats": {
+        "title": "Statystyki na żywo",
+        "total": "Łącznie porozumień",
+        "top": "Kraj na czele",
+        "countries": "Aktywne kraje"
+    },
+    "loading": "Chwileczkę",
+    "hero_title": "Światowe Porozumienie na rzecz Wolności i Bezpieczeństwa",
+    "hero_subtitle": "Brama do wizji świata opartego na miłości, wolności i bezpieczeństwie dla wszystkich ludzi. Wybierz swój następny krok.",
+    "card_agreement_title": "Porozumienie 📜",
+    "card_agreement_desc": "Przeczytaj pełny tekst porozumienia i dołącz do historycznej zmiany.",
+    "card_love_title": "Mapa porozumienia 🗺️",
+    "card_love_desc": "Zobacz, ile osób już dołączyło do wizji miłości i wolności.",
+    "card_about_title": "O nas 🌍",
+    "card_about_desc": "Poznaj nas, naszą wizję i powód, dla którego zaczęliśmy tę podróż.",
+    "btn_agreement": "Do porozumienia!",
+    "btn_love": "Zobacz, ile osób się zgodziło",
+    "btn_about": "Wejdź i czytaj",
+    "form": {
+        "name_label": "Deklaracja:",
+        "name_placeholder": "moje imię",
+        "country_label": "skąd:",
+        "country_placeholder": "Moje miejsce",
+        "email_label": "E-mail:",
+        "email_placeholder": "mój e-mail",
+        "submit_title": "kliknij dla wolności",
+        "error_name": "Imię jest wymagane",
+        "error_email": "Wymagany jest poprawny e-mail",
+        "error_country": "Wybierz co najmniej jedno miejsce",
+        "error_name_taken": "To imię jest już zajęte",
+        "submit_button": "Zgadzam się 💗"
+    },
+    "declaration": {
+        "title": "Deklaracja Niepodległości — {{name}}:",
+        "body_1": "Ja, {{name}}, nigdy nie użyję przemocy ani nikogo nie skrzywdzę.",
+        "body_2": "Ponieważ ja, {{name}}, nie chcę być ofiarą przemocy, i ponieważ nie istnieje władza, wartość, cel, wiara, pieniądze ani interes, które usprawiedliwiałyby krzywdzenie życia człowieka przemocą lub przymusem.",
+        "body_3_start": "Ponadto zobowiązuję się tworzyć, prowadzić i rozwiązywać spory na platformie ",
+        "body_3_end": " w drodze wzajemnej zgody.",
+        "body_4": "Gdy cały {{countries}} podpisze tę Konwencję, ja, {{name}}, zrezygnuję z mojej broni i z uzbrojonej policji działającej w imieniu państwa {{countries}}.",
+        "body_5": "Zrezygnuję także z broni armii {{countries}}, gdy cała ludzkość podpisze tę Konwencję.",
+        "body_6": "Ufam wrodzonej dobroci ludzkości i mam nadzieję, że gdy cała ludzkość podpisze tę Konwencję, przemoc, konflikt i przymus przestaną być sposobami porozumiewania się między ludźmi.",
+        "title_empty": "Moja deklaracja:",
+        "default_name": "osoba niżej podpisana",
+        "step1_title": "Krok pierwszy — od dziś",
+        "step2_title": "Krok drugi — gdy dołączy cały mój kraj",
+        "step3_title": "Krok trzeci — gdy dołączy cała ludzkość",
+        "mutual_badge": "Wchodzi w życie tylko przy pełnej i jednoczesnej wzajemności",
+        "reassurance": "Mała, ale ważna uwaga: krok drugi i trzeci wchodzą w życie tylko przy pełnej wzajemności. Do tego czasu z niczego nie rezygnujesz. Podpisujesz tylko to, kim już dziś jesteś."
+    },
+    "status": {
+        "loading": "chwileczkę",
+        "success": "gotowe! odezwiemy się",
+        "error": "błąd",
+        "try_again": "spróbuj ponownie"
+    },
+    "menu": {
+        "suggest_change": "zaproponuj zmianę tekstu",
+        "translate": "tłumacz",
+        "about": "o nas",
+        "map": "Mapa porozumienia",
+        "register": "Zarejestruj się w 1💗1"
+    },
+    "maze": {
+        "title": "Zagubienie? Uporządkujmy to!",
+        "site_intro": "Ta strona jest stroną główną",
+        "agreement_name": "Światowego Konsensusu na rzecz Wolności",
+        "is_fabric": "który jest \"tkaniną\" prowadzoną w serwisie",
+        "prerequisite": "Ta strona jest też obowiązkowym warunkiem rejestracji w",
+        "after_agreement": "Po wypełnieniu porozumienia i kliknięciu przycisku otworzy się rejestracja w",
+        "details_title": "Bardziej szczegółowo:",
+        "about_1lev1_title": "Czym jest 1💗1?",
+        "about_1lev1_body": "1💗1 to osobny serwis do zarządzania porozumieniami. Może gromadzić i prowadzić grupy zwane tkaninami wokół dowolnego marzenia lub celu. W ramach tkaniny można negocjować porozumienia i dochodzić do wspólnej decyzji. Porozumienia obejmują wszystko, co robi tkanina — podział zadań, zasoby i zarobki.",
+        "about_fabric_title": "Światowy Konsensus na rzecz Wolności",
+        "about_fabric_body": "Jedną z tkanin w 1💗1 jest Światowy Konsensus na rzecz Wolności. Jego celem jest połączenie zgody ludzkości co do wolnego życia. Ponieważ tkaniny w 1💗1 działają swobodnie, zgoda na to jest warunkiem rejestracji.",
+        "how_works": "Jak to działa?",
+        "step1": "Wpisz powyżej imię, miejsce i e-mail — tekst zostanie spersonalizowany",
+        "step2": "Kliknij przycisk z globusem, aby wysłać porozumienie",
+        "step3": "Zaraz potem otworzy się rejestracja w 1💗1",
+        "visit_1lev1": "Odwiedź 1💗1",
+        "label": "Język"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Wszyscy już zgadzamy się na świat bez przemocy. Udowodnijmy to.",
+        "counter": "{{count}} osób już złożyło deklarację",
+        "explain_1_title": "Problem",
+        "explain_1": "W każdym języku i kulturze ludzie chcą tego samego: życia bez przemocy i przymusu. A jednak są wojny.",
+        "explain_2_title": "Prosta prawda",
+        "explain_2": "Milcząca większość się zgadza. Po prostu nikt jej nigdy nie policzył.",
+        "explain_3_title": "Rozwiązanie",
+        "explain_3": "Jedna strona, jedna osobista deklaracja — podróż 9 miliardów kroków. Ten krok jest twój."
+    },
+    "lovemap": {
+        "live": "Na żywo · aktualizacja co minutę",
+        "people_agreed": "osób już zgodziło się żyć, nikogo nie krzywdząc,",
+        "in_countries": "w {{count}} krajach",
+        "lead": "Każdy świecący punkt to miejsce, gdzie ktoś już wybrał porozumienie zamiast siły. Tak wygląda ruch na początku — a każdy podpis zapala kolejny punkt.",
+        "be_first": "Stąd jeszcze nikt — będziesz pierwszą osobą?",
+        "legend_few": "Mało",
+        "legend_many": "Dużo",
+        "legend_beacon": "Podpisy tutaj",
+        "rounds_value": "{{rounds}} rund",
+        "rounds_label": "do całej ludzkości — jeśli każdy przyprowadzi tylko dwie osoby",
+        "countries_title": "Gdzie ruch już żyje",
+        "more_countries": "i jeszcze {{count}} krajów",
+        "milestone_label": "Następny cel",
+        "milestone": "Jeszcze {{left}} do {{goal}} podpisów",
+        "two_text": "Zmiana nie przyjdzie z góry. Przechodzi od człowieka do człowieka: każda osoba, która podpisze, przekazuje ją dwóm, a każda z nich kolejnym dwóm.",
+        "share_btn": "Przekaż dwóm osobom 💗",
+        "share_text": "{{count}} osób już zadeklarowało, że nigdy nikogo nie skrzywdzi. Ja też. Dołączysz?",
+        "copied": "Link skopiowany ✓",
+        "strip_title": "Ruch rośnie",
+        "strip_cta": "Zobacz mapę na żywo"
+    }
+}

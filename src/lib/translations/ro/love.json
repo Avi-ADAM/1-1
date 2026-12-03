@@ -1,0 +1,141 @@
+{
+    "site_title": "Harta Păcii",
+    "site_subtitle": "Acordul Mondial pentru Libertate și Siguranță",
+    "title": "Total acorduri",
+    "tooltip": {
+        "Name": "Nume",
+        "iso3": "ISO3",
+        "Agrees": "Acorduri"
+    },
+    "legend": {
+        "title": "Legendă",
+        "high": "Multe (100+)",
+        "medium": "Mediu (10-99)",
+        "low": "Puține (1-9)",
+        "none": "Încă niciunul"
+    },
+    "scroll": "Derulați în jos",
+    "cta": {
+        "header": "💗 Vrei să apari pe hartă?",
+        "sub": "Alătură-te miilor de oameni care aleg o viață bazată pe acord reciproc",
+        "btn1": "Semnează acordul",
+        "btn2": "Începe să construiești rețele",
+        "footer": "Ai semnat deja? Minunat! Acum hai să transformăm viziunea în realitate"
+    },
+    "stats": {
+        "title": "Statistici în direct",
+        "total": "Total acorduri",
+        "top": "Țara din frunte",
+        "countries": "Țări active"
+    },
+    "loading": "Un moment",
+    "hero_title": "Acordul Mondial pentru Libertate și Siguranță",
+    "hero_subtitle": "O poartă către viziunea unei lumi bazate pe iubire, libertate și siguranță pentru toți oamenii. Alege-ți pasul următor.",
+    "card_agreement_title": "Acordul 📜",
+    "card_agreement_desc": "Citește textul complet al acordului și alătură-te unei schimbări istorice.",
+    "card_love_title": "Harta acordului 🗺️",
+    "card_love_desc": "Vezi câți oameni s-au alăturat deja viziunii iubirii și libertății.",
+    "card_about_title": "Despre noi 🌍",
+    "card_about_desc": "Cunoaște-ne pe noi, viziunea noastră și motivul pentru care am pornit în această călătorie.",
+    "btn_agreement": "Spre acord!",
+    "btn_love": "Vezi câți oameni au fost de acord",
+    "btn_about": "Intră și citește",
+    "form": {
+        "name_label": "Declarație:",
+        "name_placeholder": "numele meu",
+        "country_label": "din:",
+        "country_placeholder": "Locul meu",
+        "email_label": "E-mail:",
+        "email_placeholder": "e-mailul meu",
+        "submit_title": "apasă pentru libertate",
+        "error_name": "Numele este obligatoriu",
+        "error_email": "Este necesar un e-mail valid",
+        "error_country": "Alege cel puțin un loc",
+        "error_name_taken": "Acest nume este deja folosit",
+        "submit_button": "Sunt de acord 💗"
+    },
+    "declaration": {
+        "title": "Declarație de Independență — {{name}}:",
+        "body_1": "Eu, {{name}}, nu voi folosi niciodată violența și nu voi face rău nimănui.",
+        "body_2": "Pentru că eu, {{name}}, nu vreau să fiu victimă a violenței, și pentru că nu există putere, valoare, scop, credință, bani sau interes care să justifice vătămarea vieții unui om prin violență sau constrângere.",
+        "body_3_start": "În plus, mă angajez să creez, să port și să rezolv disputele pe platforma ",
+        "body_3_end": " prin acord reciproc.",
+        "body_4": "Când toți locuitorii din {{countries}} vor semna această Convenție, eu, {{name}}, voi renunța la armele mele și la poliția înarmată care acționează în numele statului {{countries}}.",
+        "body_5": "Voi renunța și la armele armatei din {{countries}} când întreaga omenire va semna această Convenție.",
+        "body_6": "Am încredere în bunătatea înnăscută a omenirii și sper că, atunci când întreaga omenire va semna această Convenție, violența, conflictul și constrângerea nu vor mai fi moduri de comunicare între oameni.",
+        "title_empty": "Declarația mea:",
+        "default_name": "persoana semnatară",
+        "step1_title": "Pasul unu — de azi",
+        "step2_title": "Pasul doi — când se alătură toată țara mea",
+        "step3_title": "Pasul trei — când se alătură întreaga omenire",
+        "mutual_badge": "Intră în vigoare doar cu reciprocitate deplină și simultană",
+        "reassurance": "O notă mică, dar importantă: pașii doi și trei intră în vigoare doar cu reciprocitate deplină. Până atunci nu renunți la nimic. Semnezi doar ceea ce ești deja astăzi."
+    },
+    "status": {
+        "loading": "un moment",
+        "success": "gata! te vom contacta",
+        "error": "eroare",
+        "try_again": "încearcă din nou"
+    },
+    "menu": {
+        "suggest_change": "propune o modificare a textului",
+        "translate": "traduce",
+        "about": "despre noi",
+        "map": "Harta acordului",
+        "register": "Înregistrează-te la 1💗1"
+    },
+    "maze": {
+        "title": "Te-ai rătăcit? Hai să lămurim!",
+        "site_intro": "Acest site este pagina principală a",
+        "agreement_name": "Consensului Mondial pentru Libertate",
+        "is_fabric": "care este o \"țesătură\" ce funcționează în serviciul",
+        "prerequisite": "Acest site este și o condiție obligatorie pentru înregistrarea la",
+        "after_agreement": "După completarea acordului și apăsarea butonului, se deschide înregistrarea la",
+        "details_title": "Mai în detaliu:",
+        "about_1lev1_title": "Ce este 1💗1?",
+        "about_1lev1_body": "1💗1 este un serviciu separat pentru gestionarea acordurilor. Poate aduna și conduce grupuri numite țesături în jurul oricărui vis sau scop. În cadrul unei țesături se pot negocia acorduri și se poate ajunge la o decizie comună. Acordurile cuprind tot ce face țesătura: împărțirea sarcinilor, resursele și câștigurile.",
+        "about_fabric_title": "Consensul Mondial pentru Libertate",
+        "about_fabric_body": "Una dintre țesăturile din 1💗1 este Consensul Mondial pentru Libertate. Scopul ei este să unească acordul omenirii asupra unei vieți libere. Pentru că țesăturile din 1💗1 funcționează în libertate, acordul cu aceasta este o condiție pentru înregistrare.",
+        "how_works": "Cum funcționează?",
+        "step1": "Completează mai sus numele, locul și e-mailul — textul devine personal",
+        "step2": "Apasă butonul cu globul pentru a trimite acordul",
+        "step3": "Imediat după, se deschide înregistrarea la 1💗1",
+        "visit_1lev1": "Vizitează 1💗1",
+        "label": "Limbă"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Suntem deja de acord cu o lume fără violență. Hai să o dovedim.",
+        "counter": "{{count}} de oameni au semnat deja declarația",
+        "explain_1_title": "Problema",
+        "explain_1": "În fiecare limbă și cultură, oamenii vor același lucru: o viață fără violență și constrângere. Și totuși există războaie.",
+        "explain_2_title": "Un adevăr simplu",
+        "explain_2": "Majoritatea tăcută este de acord. Doar că nimeni nu a numărat-o vreodată.",
+        "explain_3_title": "Soluția",
+        "explain_3": "O pagină, o declarație personală — o călătorie de 9 miliarde de pași. Acest pas este al tău."
+    },
+    "lovemap": {
+        "live": "În direct · actualizat în fiecare minut",
+        "people_agreed": "oameni au fost deja de acord să trăiască fără să facă rău nimănui,",
+        "in_countries": "în {{count}} țări",
+        "lead": "Fiecare punct luminos este un loc unde cineva a ales deja acordul în locul forței. Așa arată o mișcare la început — și fiecare semnătură aprinde încă un punct.",
+        "be_first": "Încă nimeni de aici — vrei să fii prima persoană?",
+        "legend_few": "Puține",
+        "legend_many": "Multe",
+        "legend_beacon": "Semnături aici",
+        "rounds_value": "{{rounds}} runde",
+        "rounds_label": "până la întreaga omenire — dacă fiecare persoană aduce doar două",
+        "countries_title": "Unde mișcarea trăiește deja",
+        "more_countries": "și încă {{count}} țări",
+        "milestone_label": "Următorul obiectiv",
+        "milestone": "Încă {{left}} până la {{goal}} de semnături",
+        "two_text": "Schimbarea nu vine de sus. Trece de la om la om: fiecare persoană care semnează o transmite la două, iar fiecare dintre ele la alte două.",
+        "share_btn": "Transmite la două persoane 💗",
+        "share_text": "{{count}} de oameni au declarat deja că nu vor face niciodată rău nimănui. Și eu. Te alături?",
+        "copied": "Link copiat ✓",
+        "strip_title": "Mișcarea crește",
+        "strip_cta": "Vezi harta în direct"
+    }
+}

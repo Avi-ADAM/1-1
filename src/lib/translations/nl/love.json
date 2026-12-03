@@ -1,0 +1,141 @@
+{
+    "site_title": "Vredeskaart",
+    "site_subtitle": "Wereldwijde Overeenkomst voor Vrijheid en Veiligheid",
+    "title": "Totaal aantal instemmingen",
+    "tooltip": {
+        "Name": "Naam",
+        "iso3": "ISO3",
+        "Agrees": "Instemmingen"
+    },
+    "legend": {
+        "title": "Legenda",
+        "high": "Veel (100+)",
+        "medium": "Gemiddeld (10-99)",
+        "low": "Weinig (1-9)",
+        "none": "Nog geen"
+    },
+    "scroll": "Scroll naar beneden",
+    "cta": {
+        "header": "💗 Wil je op de kaart staan?",
+        "sub": "Sluit je aan bij duizenden mensen die kiezen voor een leven op basis van wederzijdse instemming",
+        "btn1": "Onderteken de overeenkomst",
+        "btn2": "Begin met netwerken bouwen",
+        "footer": "Al ondertekend? Geweldig! Laten we deze visie nu werkelijkheid maken"
+    },
+    "stats": {
+        "title": "Live statistieken",
+        "total": "Totaal aantal instemmingen",
+        "top": "Koploper",
+        "countries": "Actieve landen"
+    },
+    "loading": "Even geduld",
+    "hero_title": "Wereldwijde Overeenkomst voor Vrijheid en Veiligheid",
+    "hero_subtitle": "Een toegangspoort tot een visie op een wereld gebaseerd op liefde, vrijheid en veiligheid voor alle mensen. Kies je volgende stap.",
+    "card_agreement_title": "De overeenkomst 📜",
+    "card_agreement_desc": "Lees de volledige tekst van de overeenkomst en doe mee aan een historische verandering.",
+    "card_love_title": "Kaart van instemming 🗺️",
+    "card_love_desc": "Zie hoeveel mensen zich al hebben aangesloten bij de visie van liefde en vrijheid.",
+    "card_about_title": "Over ons 🌍",
+    "card_about_desc": "Leer ons kennen, onze visie en waarom we aan deze reis zijn begonnen.",
+    "btn_agreement": "Naar de overeenkomst!",
+    "btn_love": "Bekijk hoeveel mensen instemden",
+    "btn_about": "Kom binnen en lees",
+    "form": {
+        "name_label": "Verklaring:",
+        "name_placeholder": "mijn naam",
+        "country_label": "uit:",
+        "country_placeholder": "Mijn plek",
+        "email_label": "E-mail:",
+        "email_placeholder": "mijn e-mail",
+        "submit_title": "klik voor vrijheid",
+        "error_name": "Naam is verplicht",
+        "error_email": "Een geldig e-mailadres is verplicht",
+        "error_country": "Kies minstens één plek",
+        "error_name_taken": "Deze naam is al in gebruik",
+        "submit_button": "Ik stem in 💗"
+    },
+    "declaration": {
+        "title": "Onafhankelijkheidsverklaring — {{name}}:",
+        "body_1": "Ik, {{name}}, zal nooit geweld gebruiken en niemand kwaad doen.",
+        "body_2": "Omdat ik, {{name}}, geen slachtoffer van geweld wil zijn, en omdat er geen macht, waarde, doel, geloof, geld of belang bestaat dat het rechtvaardigt een mensenleven te schaden met geweld of dwang.",
+        "body_3_start": "Daarnaast verbind ik me ertoe geschillen te creëren, te voeren en op te lossen op het platform ",
+        "body_3_end": " door wederzijdse instemming.",
+        "body_4": "Wanneer heel {{countries}} dit Verdrag ondertekent, zal ik, {{name}}, afstand doen van mijn wapens en van de gewapende politie die optreedt namens de staat {{countries}}.",
+        "body_5": "Ik zal ook afstand doen van de wapens van het leger van {{countries}} wanneer de hele mensheid dit Verdrag ondertekent.",
+        "body_6": "Ik vertrouw op de aangeboren goedheid van de mensheid en hoop dat, wanneer de hele mensheid dit Verdrag ondertekent, geweld, conflict en dwang niet langer manieren zullen zijn waarop mensen met elkaar omgaan.",
+        "title_empty": "Mijn verklaring:",
+        "default_name": "de ondertekenaar",
+        "step1_title": "Stap één — vanaf vandaag",
+        "step2_title": "Stap twee — wanneer mijn hele land meedoet",
+        "step3_title": "Stap drie — wanneer de hele mensheid meedoet",
+        "mutual_badge": "Treedt alleen in werking bij volledige en gelijktijdige wederkerigheid",
+        "reassurance": "Een kleine maar belangrijke opmerking: stap twee en drie treden alleen in werking bij volledige wederkerigheid. Tot die tijd geef je niets op. Je ondertekent alleen wie je vandaag al bent."
+    },
+    "status": {
+        "loading": "even geduld",
+        "success": "gelukt! we nemen contact op",
+        "error": "fout",
+        "try_again": "probeer opnieuw"
+    },
+    "menu": {
+        "suggest_change": "stel een tekstwijziging voor",
+        "translate": "vertalen",
+        "about": "over ons",
+        "map": "Kaart van instemming",
+        "register": "Registreer bij 1💗1"
+    },
+    "maze": {
+        "title": "Verdwaald? Laten we het ophelderen!",
+        "site_intro": "Deze site is de startpagina van",
+        "agreement_name": "de Wereldwijde Consensus voor Vrijheid",
+        "is_fabric": "een \"weefsel\" dat draait op de dienst",
+        "prerequisite": "Deze site is ook een verplichte voorwaarde voor registratie bij",
+        "after_agreement": "Na het invullen van de overeenkomst en een klik op de knop opent de registratie bij",
+        "details_title": "Meer in detail:",
+        "about_1lev1_title": "Wat is 1💗1?",
+        "about_1lev1_body": "1💗1 is een aparte dienst voor het beheren van overeenkomsten. Hij kan groepen, weefsels genoemd, samenbrengen en begeleiden rond elke droom of elk doel. Binnen een weefsel kun je overeenkomsten onderhandelen en tot een gezamenlijk besluit komen. De overeenkomsten omvatten alles wat het weefsel doet: taakverdeling, middelen en inkomsten.",
+        "about_fabric_title": "De Wereldwijde Consensus voor Vrijheid",
+        "about_fabric_body": "Een van de weefsels in 1💗1 is de Wereldwijde Consensus voor Vrijheid. Het doel is de instemming van de mensheid over een vrij leven te bundelen. Omdat weefsels in 1💗1 in vrijheid werken, is instemming hiermee een voorwaarde voor registratie.",
+        "how_works": "Hoe werkt het?",
+        "step1": "Vul hierboven naam, plek en e-mail in — de tekst wordt persoonlijk",
+        "step2": "Klik op de knop met de wereldbol om de overeenkomst te versturen",
+        "step3": "Direct daarna opent de registratie bij 1💗1",
+        "visit_1lev1": "Bezoek 1💗1",
+        "label": "Taal"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "We zijn het al eens over een wereld zonder geweld. Laten we het bewijzen.",
+        "counter": "{{count}} mensen hebben de verklaring al ondertekend",
+        "explain_1_title": "Het probleem",
+        "explain_1": "In elke taal en cultuur willen mensen hetzelfde: een leven zonder geweld en dwang. Toch zijn er oorlogen.",
+        "explain_2_title": "Een eenvoudige waarheid",
+        "explain_2": "De zwijgende meerderheid is het al eens. Alleen heeft niemand haar ooit geteld.",
+        "explain_3_title": "De oplossing",
+        "explain_3": "Eén pagina, één persoonlijke verklaring — een reis van 9 miljard stappen. Deze stap is van jou."
+    },
+    "lovemap": {
+        "live": "Live · elke minuut bijgewerkt",
+        "people_agreed": "mensen stemden al in om te leven zonder iemand kwaad te doen,",
+        "in_countries": "in {{count}} landen",
+        "lead": "Elk lichtend punt is een plek waar iemand al koos voor instemming in plaats van macht. Zo ziet een beweging eruit aan het begin — en elke handtekening laat een nieuw punt oplichten.",
+        "be_first": "Nog niemand van hier — word jij de eerste?",
+        "legend_few": "Weinig",
+        "legend_many": "Veel",
+        "legend_beacon": "Handtekeningen hier",
+        "rounds_value": "{{rounds}} rondes",
+        "rounds_label": "tot de hele mensheid — als ieder persoon er maar twee meebrengt",
+        "countries_title": "Waar de beweging al leeft",
+        "more_countries": "en nog {{count}} landen",
+        "milestone_label": "Volgende mijlpaal",
+        "milestone": "Nog {{left}} tot {{goal}} handtekeningen",
+        "two_text": "Verandering komt niet van bovenaf. Ze gaat van mens tot mens: ieder die tekent, geeft haar door aan twee, en elk van hen weer aan twee.",
+        "share_btn": "Geef het door aan twee mensen 💗",
+        "share_text": "{{count}} mensen hebben al verklaard nooit iemand kwaad te doen. Ik ook. Doe je mee?",
+        "copied": "Link gekopieerd ✓",
+        "strip_title": "De beweging groeit",
+        "strip_cta": "Bekijk de live kaart"
+    }
+}

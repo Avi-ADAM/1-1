@@ -1,0 +1,141 @@
+{
+    "site_title": "Peta Keamanan",
+    "site_subtitle": "Persetujuan Sedunia untuk Kebebasan dan Keselamatan",
+    "title": "Jumlah persetujuan",
+    "tooltip": {
+        "Name": "Nama",
+        "iso3": "ISO3",
+        "Agrees": "Persetujuan"
+    },
+    "legend": {
+        "title": "Petunjuk",
+        "high": "Banyak (100+)",
+        "medium": "Sederhana (10-99)",
+        "low": "Sedikit (1-9)",
+        "none": "Belum ada"
+    },
+    "scroll": "Tatal ke bawah",
+    "cta": {
+        "header": "💗 Mahu berada di peta?",
+        "sub": "Sertai ribuan orang yang memilih kehidupan berasaskan persetujuan bersama",
+        "btn1": "Tandatangani persetujuan",
+        "btn2": "Mula membina rangkaian",
+        "footer": "Sudah menandatangani? Hebat! Mari jadikan wawasan ini kenyataan"
+    },
+    "stats": {
+        "title": "Statistik langsung",
+        "total": "Jumlah persetujuan",
+        "top": "Negara teratas",
+        "countries": "Negara aktif"
+    },
+    "loading": "Sebentar",
+    "hero_title": "Persetujuan Sedunia untuk Kebebasan dan Keselamatan",
+    "hero_subtitle": "Pintu masuk kepada wawasan dunia yang berasaskan kasih sayang, kebebasan dan keselamatan untuk semua manusia. Pilih langkah seterusnya.",
+    "card_agreement_title": "Persetujuan 📜",
+    "card_agreement_desc": "Baca teks penuh persetujuan dan sertai perubahan bersejarah.",
+    "card_love_title": "Peta persetujuan 🗺️",
+    "card_love_desc": "Lihat berapa ramai orang yang sudah menyertai wawasan kasih sayang dan kebebasan.",
+    "card_about_title": "Tentang kami 🌍",
+    "card_about_desc": "Kenali kami, wawasan kami dan sebab kami memulakan perjalanan ini.",
+    "btn_agreement": "Ke persetujuan!",
+    "btn_love": "Lihat berapa ramai yang bersetuju",
+    "btn_about": "Masuk dan baca",
+    "form": {
+        "name_label": "Pengisytiharan:",
+        "name_placeholder": "nama saya",
+        "country_label": "dari:",
+        "country_placeholder": "Tempat saya",
+        "email_label": "E-mel:",
+        "email_placeholder": "e-mel saya",
+        "submit_title": "klik untuk kebebasan",
+        "error_name": "Nama diperlukan",
+        "error_email": "E-mel yang sah diperlukan",
+        "error_country": "Pilih sekurang-kurangnya satu tempat",
+        "error_name_taken": "Nama ini sudah digunakan",
+        "submit_button": "Saya setuju 💗"
+    },
+    "declaration": {
+        "title": "Pengisytiharan Kemerdekaan — {{name}}:",
+        "body_1": "Saya, {{name}}, tidak akan sekali-kali menggunakan keganasan atau mencederakan sesiapa pun.",
+        "body_2": "Kerana saya, {{name}}, tidak mahu menjadi mangsa keganasan, dan kerana tiada kuasa, nilai, matlamat, kepercayaan, wang atau kepentingan yang mewajarkan mencederakan nyawa manusia dengan keganasan atau paksaan.",
+        "body_3_start": "Selain itu, saya berjanji untuk mencipta, mengendalikan dan menyelesaikan pertikaian di platform ",
+        "body_3_end": " melalui persetujuan bersama.",
+        "body_4": "Apabila seluruh {{countries}} menandatangani Konvensyen ini, saya, {{name}}, akan melepaskan senjata saya dan polis bersenjata yang bertindak bagi pihak negara {{countries}}.",
+        "body_5": "Saya juga akan melepaskan senjata tentera {{countries}} apabila seluruh umat manusia menandatangani Konvensyen ini.",
+        "body_6": "Saya percaya kepada kebaikan semula jadi manusia dan berharap apabila seluruh umat manusia menandatangani Konvensyen ini, keganasan, konflik dan paksaan tidak lagi menjadi cara manusia berhubung antara satu sama lain.",
+        "title_empty": "Pengisytiharan saya:",
+        "default_name": "penandatangan",
+        "step1_title": "Langkah pertama — mulai hari ini",
+        "step2_title": "Langkah kedua — apabila seluruh negara saya menyertai",
+        "step3_title": "Langkah ketiga — apabila seluruh umat manusia menyertai",
+        "mutual_badge": "Berkuat kuasa hanya dengan timbal balik yang penuh dan serentak",
+        "reassurance": "Nota kecil tetapi penting: langkah kedua dan ketiga berkuat kuasa hanya dengan timbal balik yang penuh. Sehingga itu, anda tidak melepaskan apa-apa. Anda hanya menandatangani siapa diri anda hari ini."
+    },
+    "status": {
+        "loading": "sebentar",
+        "success": "berjaya! kami akan hubungi",
+        "error": "ralat",
+        "try_again": "cuba lagi"
+    },
+    "menu": {
+        "suggest_change": "cadangkan perubahan teks",
+        "translate": "terjemah",
+        "about": "tentang kami",
+        "map": "Peta persetujuan",
+        "register": "Daftar di 1💗1"
+    },
+    "maze": {
+        "title": "Keliru? Mari kita jelaskan!",
+        "site_intro": "Laman ini ialah halaman utama",
+        "agreement_name": "Konsensus Sedunia untuk Kebebasan",
+        "is_fabric": "iaitu sebuah \"tenunan\" yang berjalan dalam perkhidmatan",
+        "prerequisite": "Laman ini juga merupakan syarat wajib untuk mendaftar di",
+        "after_agreement": "Selepas mengisi persetujuan dan menekan butang, pendaftaran akan dibuka di",
+        "details_title": "Lebih terperinci:",
+        "about_1lev1_title": "Apakah 1💗1?",
+        "about_1lev1_body": "1💗1 ialah perkhidmatan berasingan untuk mengurus persetujuan. Ia boleh menghimpun dan memimpin kumpulan yang dipanggil tenunan di sekitar apa-apa impian atau matlamat. Dalam sebuah tenunan, anda boleh berunding tentang persetujuan dan mencapai keputusan bersama. Persetujuan merangkumi segala yang dilakukan oleh tenunan: pembahagian tugas, sumber dan pendapatan.",
+        "about_fabric_title": "Konsensus Sedunia untuk Kebebasan",
+        "about_fabric_body": "Salah satu tenunan dalam 1💗1 ialah Konsensus Sedunia untuk Kebebasan. Matlamatnya adalah untuk menyatukan persetujuan umat manusia tentang kehidupan yang bebas. Oleh kerana tenunan dalam 1💗1 berjalan secara bebas, persetujuan dengannya menjadi syarat pendaftaran.",
+        "how_works": "Bagaimana ia berfungsi?",
+        "step1": "Isi nama, tempat dan e-mel di atas — teks akan menjadi peribadi",
+        "step2": "Klik butang glob untuk menghantar persetujuan",
+        "step3": "Sejurus selepas itu, pendaftaran di 1💗1 akan dibuka",
+        "visit_1lev1": "Lawati 1💗1",
+        "label": "Bahasa"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Kita semua sudah bersetuju dengan dunia tanpa keganasan. Mari buktikannya.",
+        "counter": "{{count}} orang sudah membuat pengisytiharan",
+        "explain_1_title": "Masalahnya",
+        "explain_1": "Dalam setiap bahasa dan budaya, manusia mahukan perkara yang sama: hidup tanpa keganasan dan paksaan. Namun peperangan masih berlaku.",
+        "explain_2_title": "Kebenaran yang mudah",
+        "explain_2": "Majoriti yang diam sudah bersetuju. Cuma tiada siapa pernah mengiranya.",
+        "explain_3_title": "Penyelesaiannya",
+        "explain_3": "Satu halaman, satu pengisytiharan peribadi — perjalanan 9 bilion langkah. Langkah ini milik anda."
+    },
+    "lovemap": {
+        "live": "Langsung · dikemas kini setiap minit",
+        "people_agreed": "orang sudah bersetuju untuk hidup tanpa mencederakan sesiapa,",
+        "in_countries": "di {{count}} negara",
+        "lead": "Setiap titik bercahaya ialah tempat seseorang sudah memilih persetujuan berbanding kekerasan. Beginilah rupa sebuah gerakan pada permulaannya — dan setiap tandatangan menyalakan satu titik lagi.",
+        "be_first": "Belum ada sesiapa dari sini — mahu menjadi yang pertama?",
+        "legend_few": "Sedikit",
+        "legend_many": "Banyak",
+        "legend_beacon": "Tandatangan di sini",
+        "rounds_value": "{{rounds}} pusingan",
+        "rounds_label": "ke seluruh umat manusia — jika setiap orang membawa dua orang sahaja",
+        "countries_title": "Di mana gerakan ini sudah hidup",
+        "more_countries": "dan {{count}} negara lagi",
+        "milestone_label": "Sasaran seterusnya",
+        "milestone": "{{left}} lagi untuk mencapai {{goal}} tandatangan",
+        "two_text": "Perubahan tidak datang dari atas. Ia berpindah dari orang ke orang: setiap orang yang menandatangani menyampaikannya kepada dua orang, dan setiap seorang daripada mereka kepada dua lagi.",
+        "share_btn": "Sampaikan kepada dua orang 💗",
+        "share_text": "{{count}} orang sudah mengisytiharkan tidak akan mencederakan sesiapa. Saya juga. Mahu sertai?",
+        "copied": "Pautan disalin ✓",
+        "strip_title": "Gerakan ini sedang berkembang",
+        "strip_cta": "Lihat peta langsung"
+    }
+}

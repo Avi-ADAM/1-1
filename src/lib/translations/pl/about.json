@@ -1,0 +1,42 @@
+{
+  "pageTitle": "O nas | Porozumienie na rzecz Pokoju i Bezpieczeństwa",
+  "metaDescription": "Światowa platforma osobistej deklaracji niestosowania przemocy i przymusu",
+  "dir": "ltr",
+  "heroTitle": "Prosta prawda:",
+  "heroSubtitle": "Już zgadzamy się na świat w pokoju",
+  "heroLead": "W każdym języku, kulturze i narodzie ludzie mają to samo podstawowe pragnienie — żyć wolni od przemocy i przymusu. A jednak wojny, ucisk i konflikty trwają. Jedna wspólna deklaracja zmienia wszystko.",
+  "visionTitle": "Wizja",
+  "visionText": "Światowa platforma cyfrowa, na której obywatele każdego narodu osobiście deklarują swoje zobowiązanie do niestosowania przemocy i przymusu — i wspólnie udowadniają, że milcząca większość pragnie tego samego świata w pokoju.",
+  "missionTitle": "Misja",
+  "missionText": "Być praktycznym narzędziem odbudowy zaufania między wrogimi społecznościami i narodami. Omijamy instytucjonalną dyplomację, by tworzyć prawdziwy oddolny konsensus — pokój od dołu do góry.",
+  "principleTitle": "Zasada przewodnia",
+  "principleText": "Baza porozumień udowodni, że milcząca większość świata podziela podstawowe pragnienie życia bez przemocy i przymusu, mimo głębokich różnic politycznych i kulturowych.",
+  "audienceTabs": [
+    {
+      "id": "solidarnosc",
+      "label": "Solidarność",
+      "title": "Siła bez przemocy",
+      "text": "W 1980 roku miliony ludzi w Polsce zorganizowały się bez broni — strajkiem, rozmową i solidarnością. Ruch, który zmienił pół kontynentu, był oparty na prostej zasadzie: nie odpowiadać przemocą na przemoc. To porozumienie prosi tylko o to, w pierwszej osobie: nie będę nikogo zmuszać siłą. Nie prosi o zmianę poglądów ani wiary — tylko o wypowiedzenie tego, w co już wierzysz."
+    },
+    {
+      "id": "okragly-stol",
+      "label": "Okrągły Stół",
+      "title": "Usiąść razem zamiast walczyć",
+      "text": "W 1989 roku przeciwnicy usiedli przy jednym stole i wynegocjowali zmianę ustroju bez rozlewu krwi. Nikt nie musiał przegrać, żeby kraj mógł wygrać. Podpis tutaj jest małym krokiem w tym samym duchu — dołączasz do ludzi, którzy wolą porozumienie od siły."
+    }
+  ],
+  "infographic1Alt": "Prosta prawda - już się zgadzamy",
+  "infographic2Alt": "Jedna ludzkość, jedno porozumienie - droga do pokoju na świecie",
+  "infographic1Caption": "Zasady porozumienia 1💗1",
+  "infographic2Caption": "Droga do światowego pokoju i wolności",
+  "peaceTitle": "Paweł Włodkowic — Sobór w Konstancji, 1415",
+  "peaceText": "Wiary nie wolno narzucać mieczem.\nKażdy naród, także ten innej wiary, ma prawo do swojej ziemi i do pokoju —\na nawracanie przemocą jest bezprawiem.",
+  "journeyTitle": "Podróż 9 miliardów kroków",
+  "journeyText": "Prawdziwy pokój nadejdzie dopiero wtedy, gdy 9 miliardów ludzi zaufa sobie na tyle, by złożyć broń stworzoną do zmuszania i podporządkowywania innych.\nTa platforma nie jest moralną ucieczką — to miejsce, w którym odkrywamy, że ludzie po drugiej stronie płotu z przekonaniem zgadzają się na te same święte wartości wolności i spokoju.\nTo podróż 9 miliardów kroków. Każdy może zrobić tylko swój jeden krok i ważne, żeby go zrobić — bo nikt nie zrobi go za ciebie.",
+  "ctaTitle": "Dołącz do porozumienia",
+  "ctaText": "Zadeklaruj swoje zaangażowanie na rzecz świata w pokoju",
+  "ctaButton": "Podpisz porozumienie",
+  "contactText": "Pytania i kontakt:",
+  "communityLinkText": "Światowe Porozumienie",
+  "teamLinkText": "Dołącz do zespołu lub wesprzyj pracę w 1💗1"
+}
