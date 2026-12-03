@@ -8,6 +8,8 @@
  *  - translations/<code>/love.json exists and has every key of en/love.json
  *    (and no keys English doesn't have)
  *  - translations/<code>/about.json exists and has every field of en/about.json
+ *  - translations/<code>/quotes.json exists, has every ui string of
+ *    en/quotes.json and a translation of every quote but the locale's own
  *
  * Exits with code 1 when anything required is missing, so it can gate CI.
  */
@@ -15,6 +17,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { LANGUAGES } from '../src/lib/config/locales.js';
+import { QUOTES } from '../src/lib/quotes/quotes.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const tdir = join(root, 'src/lib/translations');
@@ -31,6 +34,7 @@ function flatKeys(obj, prefix = '') {
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const enLove = new Set(flatKeys(readJson(join(tdir, 'en/love.json'))));
 const enAbout = Object.keys(readJson(join(tdir, 'en/about.json')));
+const enQuoteUi = Object.keys(readJson(join(tdir, 'en/quotes.json')).ui);
 
 let failed = false;
 const rows = [];
@@ -56,6 +60,21 @@ for (const { code, name } of LANGUAGES) {
     const about = readJson(aboutPath);
     const missing = enAbout.filter((k) => !(k in about));
     if (missing.length) problems.push(`about.json missing ${missing.length}: ${missing.join(', ')}`);
+  }
+
+  const quotesPath = join(tdir, code, 'quotes.json');
+  if (!existsSync(quotesPath)) {
+    problems.push('quotes.json missing (shows English)');
+  } else {
+    const { ui = {}, q = {} } = readJson(quotesPath);
+    const missingUi = enQuoteUi.filter((k) => !ui[k]);
+    const missingQ = QUOTES.filter(
+      (x) => !x.langs.includes(code) && !(Array.isArray(q[x.id]) && q[x.id].length === 2)
+    ).map((x) => x.id);
+    const unknown = Object.keys(q).filter((id) => !QUOTES.some((x) => x.id === id));
+    if (missingUi.length) problems.push(`quotes.json ui missing: ${missingUi.join(', ')}`);
+    if (missingQ.length) problems.push(`quotes.json missing ${missingQ.length}: ${missingQ.join(', ')}`);
+    if (unknown.length) problems.push(`quotes.json unknown ids: ${unknown.join(', ')}`);
   }
 
   const hasCountries = existsSync(join(tdir, code, 'countries.json'));
