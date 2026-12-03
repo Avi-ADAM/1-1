@@ -370,6 +370,286 @@ export const QUOTES = [
     text: 'Silih asah, silih asih, silih asuh.\nBengkung ngariung, bongkok ngaronyok.',
     source: 'Paribasa Sunda',
     iso3: ['IDN']
+  },
+  // Sayings from the about page tabs
+  {
+    id: 'manush',
+    langs: ['bn'],
+    text: 'সবার উপরে মানুষ সত্য,\nতাহার উপরে নাই।',
+    source: 'চণ্ডীদাস',
+    iso3: ['BGD', 'IND']
+  },
+  {
+    id: 'mevan',
+    langs: ['ckb', 'ku'],
+    text: 'میوان میوانی خوایە.',
+    source: 'پەندی کوردی',
+    alts: {
+      ku: ['Mêvan mêvanê Xwedê ye.', 'Gotina pêşiyan a kurdî']
+    },
+    iso3: ['IRQ']
+  },
+  {
+    id: 'wuerde',
+    langs: ['de'],
+    text: 'Die Würde des Menschen ist unantastbar.',
+    source: 'Grundgesetz, Artikel 1',
+    iso3: ['DEU', 'AUT', 'CHE']
+  },
+  {
+    id: 'niewieder',
+    langs: ['de'],
+    text: 'Nie wieder Krieg!',
+    source: 'Ruf der Friedensbewegung nach zwei Weltkriegen',
+    iso3: ['DEU']
+  },
+  {
+    id: 'ekrah',
+    langs: ['fa'],
+    text: 'دل را به زور نمی‌توان گرفت.',
+    source: 'ضرب‌المثل فارسی',
+    iso3: ['IRN', 'AFG', 'TJK']
+  },
+  {
+    id: 'liberte',
+    langs: ['fr'],
+    text: 'La liberté des uns s’arrête là où commence celle des autres.',
+    source: 'Maxime française',
+    iso3: ['FRA', 'BEL', 'CAN']
+  },
+  {
+    id: 'jivo',
+    langs: ['gu'],
+    text: 'જીવો અને જીવવા દો.',
+    source: 'ભગવાન મહાવીરનો ઉપદેશ',
+    iso3: ['IND']
+  },
+  {
+    id: 'hakuri',
+    langs: ['ha'],
+    text: 'Haƙuri maganin duniya.',
+    source: 'Karin maganar Hausa',
+    iso3: ['NGA', 'NER']
+  },
+  {
+    id: 'ahimsa',
+    langs: ['hi'],
+    text: 'अहिंसा परमो धर्मः',
+    source: 'महाभारत',
+    iso3: ['IND']
+  },
+  {
+    id: 'vasudhaiva',
+    langs: ['hi'],
+    text: 'वसुधैव कुटुम्बकम्',
+    source: 'महा उपनिषद्',
+    iso3: ['IND']
+  },
+  {
+    id: 'musyawarah',
+    langs: ['id'],
+    text: 'Musyawarah untuk mufakat.',
+    source: 'Asas musyawarah Indonesia',
+    iso3: ['IDN']
+  },
+  {
+    id: 'bhinneka',
+    langs: ['id'],
+    text: 'Bhinneka Tunggal Ika.',
+    source: 'Semboyan Indonesia, dari Kakawin Sutasoma karya Mpu Tantular',
+    iso3: ['IDN']
+  },
+  {
+    id: 'igwebuike',
+    langs: ['ig'],
+    text: 'Ìgwè bụ ike.',
+    source: 'Ilu Igbo',
+    iso3: ['NGA']
+  },
+  {
+    id: 'tepaselira',
+    langs: ['jv'],
+    text: 'Tepa selira:\nngrasakaké apa sing dirasakaké liyan.',
+    source: 'Piwulang Jawa',
+    iso3: ['IDN']
+  },
+  {
+    id: 'memayu',
+    langs: ['jv'],
+    text: 'Memayu hayuning bawana.',
+    source: 'Piwulang Jawa',
+    iso3: ['IDN']
+  },
+  {
+    id: 'vishwamanava',
+    langs: ['kn'],
+    text: 'ಹುಟ್ಟುವಾಗ ಎಲ್ಲರೂ ವಿಶ್ವಮಾನವರು.',
+    source: 'ಕುವೆಂಪು',
+    iso3: ['IND']
+  },
+  {
+    id: 'hongik',
+    langs: ['ko'],
+    text: '홍익인간 (弘益人間)',
+    source: '단군의 건국 이념',
+    iso3: ['KOR', 'PRK']
+  },
+  {
+    id: 'ekajati',
+    langs: ['ml'],
+    text: 'ഒരു ജാതി, ഒരു മതം,\nഒരു ദൈവം മനുഷ്യന്.',
+    source: 'ശ്രീനാരായണഗുരു',
+    iso3: ['IND']
+  },
+  {
+    id: 'onam',
+    langs: ['ml'],
+    text: 'മാവേലി നാടുവാണീടും കാലം\nമാനുഷരെല്ലാരുമൊന്നുപോലെ.',
+    source: 'ഓണപ്പാട്ട്',
+    iso3: ['IND']
+  },
+  {
+    id: 'bersatu',
+    langs: ['ms'],
+    text: 'Bersatu teguh, bercerai roboh.',
+    source: 'Peribahasa Melayu',
+    iso3: ['MYS', 'BRN']
+  },
+  {
+    id: 'phulbari',
+    langs: ['ne'],
+    text: 'चार जात छत्तीस वर्णको साझा फूलबारी।',
+    source: 'पृथ्वीनारायण शाह, दिव्य उपदेश',
+    iso3: ['NPL']
+  },
+  {
+    id: 'nakobairi',
+    langs: ['pa', 'pnb'],
+    text: 'ਨਾ ਕੋ ਬੈਰੀ ਨਹੀ ਬਿਗਾਨਾ\nਸਗਲ ਸੰਗਿ ਹਮ ਕਉ ਬਨਿ ਆਈ ॥',
+    source: 'ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ, ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ',
+    alts: {
+      pnb: ['نہ کو بیری نہیں بیگانہ\nسگل سنگ ہم کو بن آئی', 'گرو ارجن دیو جی، گرو گرنتھ صاحب']
+    },
+    iso3: ['IND', 'PAK']
+  },
+  {
+    id: 'omul',
+    langs: ['ro'],
+    text: 'Omul sfințește locul.',
+    source: 'Proverb românesc',
+    iso3: ['ROU', 'MDA']
+  },
+  {
+    id: 'neprotivlenie',
+    langs: ['ru'],
+    text: 'Непротивление злу насилием.',
+    source: 'Лев Толстой',
+    iso3: ['RUS']
+  },
+  {
+    id: 'someah',
+    langs: ['su'],
+    text: 'Someah hadé ka sémah.',
+    source: 'Paribasa Sunda',
+    iso3: ['IDN']
+  },
+  {
+    id: 'mtuniwatu',
+    langs: ['sw'],
+    text: 'Mtu ni watu.',
+    source: 'Methali ya Kiswahili',
+    iso3: ['KEN', 'TZA', 'UGA']
+  },
+  {
+    id: 'umoja',
+    langs: ['sw'],
+    text: 'Umoja ni nguvu, utengano ni udhaifu.',
+    source: 'Methali ya Kiswahili',
+    iso3: ['TZA', 'KEN']
+  },
+  {
+    id: 'kelir',
+    langs: ['ta'],
+    text: 'யாதும் ஊரே யாவரும் கேளிர்.',
+    source: 'கணியன் பூங்குன்றனார், புறநானூறு 192',
+    iso3: ['IND', 'LKA']
+  },
+  {
+    id: 'nidra',
+    langs: ['te'],
+    text: 'నిండార రాజు నిద్రించు నిద్రయు నొకటే\nఅండనే బంటు నిద్ర అదియు నొకటే.',
+    source: 'అన్నమయ్య, బ్రహ్మమొక్కటే',
+    iso3: ['IND']
+  },
+  {
+    id: 'yunus',
+    langs: ['tr'],
+    text: 'Yaratılanı severiz, Yaratan’dan ötürü.',
+    source: 'Yunus Emre',
+    iso3: ['TUR']
+  },
+  {
+    id: 'gel',
+    langs: ['tr'],
+    text: 'Gel, gel, ne olursan ol, yine gel.',
+    source: 'Mevlânâ’ya atfedilir',
+    iso3: ['TUR']
+  },
+  {
+    id: 'laikraha',
+    langs: ['ur'],
+    text: 'لَا إِكْرَاهَ فِي الدِّينِ',
+    source: 'قرآن مجید، سورۃ البقرہ 2:256',
+    iso3: ['PAK']
+  },
+  {
+    id: 'qoshni',
+    langs: ['uz'],
+    text: 'Qoʻshni haqqi — Tangri haqqi.',
+    source: 'Oʻzbek xalq maqoli',
+    iso3: ['UZB']
+  },
+  {
+    id: 'birlashgan',
+    langs: ['uz'],
+    text: 'Birlashgan oʻzar, birlashmagan toʻzar.',
+    source: 'Oʻzbek xalq maqoli',
+    iso3: ['UZB']
+  },
+  {
+    id: 'lalanh',
+    langs: ['vi'],
+    text: 'Lá lành đùm lá rách.',
+    source: 'Tục ngữ Việt Nam',
+    iso3: ['VNM']
+  },
+  {
+    id: 'thuongnguoi',
+    langs: ['vi'],
+    text: 'Thương người như thể thương thân.',
+    source: 'Tục ngữ Việt Nam',
+    iso3: ['VNM']
+  },
+  {
+    id: 'iwa',
+    langs: ['yo'],
+    text: 'Ìwà lẹ̀wà.',
+    source: 'Òwe Yorùbá',
+    iso3: ['NGA', 'BEN']
+  },
+  {
+    id: 'agbajowo',
+    langs: ['yo'],
+    text: 'Àgbájọ ọwọ́ la fi ń sọ̀yà.',
+    source: 'Òwe Yorùbá',
+    iso3: ['NGA', 'BEN']
+  },
+  {
+    id: 'heweigui',
+    langs: ['zh'],
+    text: '礼之用，和为贵。\n大道之行也，天下为公。',
+    source: '《论语》·《礼记》',
+    iso3: ['CHN', 'TWN']
   }
 ];
 
