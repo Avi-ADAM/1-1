@@ -17,8 +17,8 @@
  * @property {string} id
  * @property {string[]} langs  site locales whose culture this is (first one = the original's language)
  * @property {string} text     the original, lines split with "\n"
- * @property {string} [alt]    the same original in a second script (Punjabi in Shahmukhi)
- * @property {string} [altLang] locale of `alt`
+ * @property {Record<string, [string, string]>} [alts] the original as another of its own
+ *   locales reads it, [text, source] by locale (Punjabi in Shahmukhi, the Dhammapada in Nepali)
  * @property {string} source   attribution, in the original's language
  * @property {string[]} iso3   countries where it lives, as in countries110m.json
  */
@@ -195,10 +195,14 @@ export const QUOTES = [
   },
   {
     id: 'dhammapada',
-    langs: ['th'],
+    langs: ['th', 'ne', 'si'],
     text: '"เวรทั้งหลายในโลกนี้ ย่อมไม่ระงับด้วยการจองเวรเลย\nแต่ย่อมระงับด้วยการไม่จองเวร\nนี้เป็นธรรมเก่า"',
     source: 'ธรรมบท คาถาที่ 5',
-    iso3: ['THA', 'LAO', 'KHM', 'MMR']
+    alts: {
+      ne: ['वैरले वैर कहिल्यै शान्त हुँदैन,\nअवैरले मात्र वैर शान्त हुन्छ —\nयही सनातन नियम हो।', 'धम्मपद, गाथा ५'],
+      si: ['වෛරයෙන් වෛරය කිසිදා නොසංසිඳේ,\nඅවෛරයෙන්ම වෛරය සංසිඳේ —\nමෙය සනාතන ධර්මයයි.', 'ධම්මපදය, 5 වන ගාථාව']
+    },
+    iso3: ['THA', 'LAO', 'KHM', 'NPL', 'LKA']
   },
   {
     id: 'dirbiyabir',
@@ -246,9 +250,10 @@ export const QUOTES = [
     id: 'farid',
     langs: ['pa', 'pnb'],
     text: 'ਫਰੀਦਾ ਬੁਰੇ ਦਾ ਭਲਾ ਕਰਿ ਗੁਸਾ ਮਨਿ ਨ ਹਢਾਇ ॥\nਦੇਹੀ ਰੋਗੁ ਨ ਲਗਈ ਪਲੈ ਸਭੁ ਕਿਛੁ ਪਾਇ ॥',
-    alt: 'فریدا برے دا بھلا کر، غصہ من نہ ہنڈھا\nدیہی روگ نہ لگئی، پلے سبھ کجھ پا',
-    altLang: 'pnb',
     source: 'ਬਾਬਾ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ, ਸਲੋਕ',
+    alts: {
+      pnb: ['فریدا برے دا بھلا کر، غصہ من نہ ہنڈھا\nدیہی روگ نہ لگئی، پلے سبھ کجھ پا', 'بابا شیخ فرید، سلوک']
+    },
     iso3: ['IND', 'PAK']
   },
   {
@@ -320,6 +325,51 @@ export const QUOTES = [
     text: 'Birlik olan yerdə dirilik olar.',
     source: 'Azərbaycan atalar sözü',
     iso3: ['AZE']
+  },
+  {
+    id: 'metta',
+    langs: ['my'],
+    text: 'သတ္တဝါအပေါင်းတို့ ဘေးရန်ကင်းကြပါစေ၊\nစိတ်ဆင်းရဲ ကိုယ်ဆင်းရဲ ကင်းကြပါစေ၊\nကိုယ်စိတ်နှစ်ဖြာ ချမ်းသာစွာဖြင့် ကိုယ့်ကိုယ်ကို ရိုးရိုးဖြောင့်ဖြောင့် ရွက်ဆောင်နိုင်ကြပါစေ။',
+    source: 'မေတ္တာပို့ ဆုတောင်း',
+    iso3: ['MMR']
+  },
+  {
+    id: 'ashoka',
+    langs: ['or'],
+    text: 'ସମସ୍ତ ମଣିଷ ମୋର ସନ୍ତାନ।\nମୁଁ ମୋ ସନ୍ତାନଙ୍କ ପାଇଁ ଯେପରି ଚାହେଁ —\nସେମାନେ ଏହି ଲୋକ ଓ ପରଲୋକରେ ସୁଖୀ ରହନ୍ତୁ — ସେପରି ସମସ୍ତଙ୍କ ପାଇଁ ଚାହେଁ।',
+    source: 'ସମ୍ରାଟ ଅଶୋକ, ଧଉଳି ଶିଳାଲେଖ',
+    iso3: ['IND']
+  },
+  {
+    id: 'narayanaguru',
+    langs: ['ml'],
+    text: 'ജാതിഭേദം മതദ്വേഷം\nഏതുമില്ലാതെ സർവ്വരും\nസോദരത്വേന വാഴുന്ന\nമാതൃകാസ്ഥാനമാണിത്.',
+    source: 'ശ്രീനാരായണഗുരു',
+    iso3: ['IND']
+  },
+  {
+    id: 'rahmanbaba',
+    langs: ['ps'],
+    text: 'ګل دې ګل کړه چې سیمه دې ګلزار شي،\nازغي مه کره په پښو کې به دې خار شي.',
+    source: 'رحمان بابا',
+    iso3: ['AFG', 'PAK']
+  },
+  {
+    id: 'yekdest',
+    langs: ['ckb', 'ku'],
+    text: 'بە یەک دەست چەپڵە لێ نادرێت.\nیەک دەست دەنگی نییە، دوو دەست دەنگیان هەیە.',
+    source: 'پەندی پێشینانی کوردی',
+    alts: {
+      ku: ['Bi destekî çepik lê nade.\nYek dest deng nade, du dest deng didin.', 'Gotina pêşiyan a kurdî']
+    },
+    iso3: ['IRQ']
+  },
+  {
+    id: 'silihasah',
+    langs: ['su'],
+    text: 'Silih asah, silih asih, silih asuh.\nBengkung ngariung, bongkok ngaronyok.',
+    source: 'Paribasa Sunda',
+    iso3: ['IDN']
   }
 ];
 
@@ -338,8 +388,8 @@ export const isOwn = (/** @type {Quote} */ q, /** @type {string} */ code) =>
 
 /**
  * What the reader sees of a quote: the translation in their language, or the
- * original alone when it is their own culture (Punjabi readers get it in their
- * own script).
+ * original alone when it is their own culture, as their own locale reads it
+ * (Shahmukhi for pnb, the Nepali Dhammapada for ne).
  *
  * @param {Quote} q
  * @param {string} code reader's locale
@@ -347,16 +397,17 @@ export const isOwn = (/** @type {Quote} */ q, /** @type {string} */ code) =>
  */
 export function viewOf(q, code, copy) {
   const own = isOwn(q, code);
-  const useAlt = own && q.alt && q.altLang === code;
-  const original = useAlt ? /** @type {string} */ (q.alt) : q.text;
-  const originalLang = useAlt ? /** @type {string} */ (q.altLang) : q.langs[0];
+  const alt = own ? q.alts?.[code] : undefined;
+  const original = alt ? alt[0] : q.text;
+  const originalLang = alt ? code : q.langs[0];
+  const originalSource = alt ? alt[1] : q.source;
   const tr = own ? null : copy?.q?.[q.id];
   return {
     own,
     original,
     originalLang,
     text: tr ? tr[0] : original,
-    source: tr ? tr[1] : q.source,
+    source: tr ? tr[1] : originalSource,
     translated: !!tr
   };
 }
