@@ -387,7 +387,6 @@
   let { idx = 1 } = $props();
   let data;
   import Close from '$lib/celim/close.svelte';
-  import { scrolltotop } from 'svelte-scrollto-element';
   import Text1lev1 from '$lib/celim/ui/text1lev1.svelte';
   import { sendError } from '$lib/func/send/senError.svelte';
   let meData = [];
@@ -425,9 +424,7 @@
     track('tryToSign', {}, { flags: ['tryToSign'] });
 
     if (!validate()) {
-      setTimeout(() => {
-        scrolltotop();
-      }, 0);
+      setTimeout(scrollToFirstInvalid, 0);
       return;
     }
 
@@ -568,13 +565,29 @@ const lines = document.getElementById("lines")
   let w = $state(0);
   let wid = $state(0);
 
-  $effect(() => {
-    if (formErrors.name || formErrors.email) {
-      setTimeout(() => {
-        scrolltotop();
-      }, 0);
+  /**
+   * The fields sit at the top of the page and the agree button at the bottom,
+   * below the whole declaration. When the form stops on a missing field, bring
+   * that field into view — otherwise the press looks like it did nothing.
+   *
+   * (`scrolltotop` from svelte-scrollto-element, used here before, is a Svelte
+   * action `(node, options)`, not a function: calling it bare threw, so a
+   * signer with a missing field never saw why "I agree" did nothing.)
+   */
+  function scrollToFirstInvalid() {
+    try {
+      const id = formErrors.name ? 'name' : erorims ? 'country-field' : formErrors.email ? 'email' : null;
+      const el = id ? document.getElementById(id) : null;
+      if (!el) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (el instanceof HTMLInputElement) el.focus({ preventScroll: true });
+    } catch {
+      // scrolling is a courtesy; the errors next to the button still say what is missing
     }
-  });
+  }
 
   $effect(() => {
     if ($userName) {
@@ -818,7 +831,7 @@ const lines = document.getElementById("lines")
           <small style="color: red;">{$t('love.form.error_name')}</small>
         {/if}
       </div>
-      <div class="flexi1" style="white-space:nowrap;">
+      <div class="flexi1" id="country-field" style="white-space:nowrap;">
         <div>
           <h3
             class="amanat"
@@ -991,6 +1004,15 @@ const lines = document.getElementById("lines")
             >
               {$t('love.form.submit_button')}
             </button>
+            <!-- The same messages as above the declaration, repeated where the
+                 press happened, so a missing field is never a silent no-op. -->
+            {#if formErrors.name || erorims || formErrors.email}
+              <div class="missing-fields" role="alert">
+                {#if formErrors.name}<small>{$t('love.form.error_name')}</small>{/if}
+                {#if erorims}<small>{$t('love.form.error_country')}</small>{/if}
+                {#if formErrors.email}<small>{$t('love.form.error_email')}</small>{/if}
+              </div>
+            {/if}
           {:else if g == true}
             <div class="sp text-center">
               <h3 class="text-barbi">{$t('love.status.loading')}</h3>
@@ -2301,5 +2323,14 @@ left: 47.9%;
       min-height: 170px;
       min-width: 170px;
     }
+  }
+  .missing-fields {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    margin-top: 0.75rem;
+    color: red;
+    text-align: center;
   }
 </style>
