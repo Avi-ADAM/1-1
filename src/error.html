@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>%sveltekit.status% · 1💗1</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      padding: 1.5rem; box-sizing: border-box; font-family: 'Rubik', 'Heebo', system-ui, sans-serif; color: #1f2937;
+      background: linear-gradient(135deg, #fff1f5 0%, #f5f3ff 100%); }
+    .card { max-width: 34rem; width: 100%; text-align: center; background: #fff; border-radius: 1.5rem;
+      padding: 2.5rem 1.75rem; box-shadow: 0 20px 45px -15px rgba(190, 24, 93, 0.25); }
+    .brand { font-size: 1.6rem; font-weight: 800; color: #be185d; text-decoration: none; }
+    .status { margin: 1rem 0 0; font-size: 5.5rem; font-weight: 900; line-height: 1; color: #a855f7; }
+    h1 { margin: .5rem 0 .25rem; font-size: 1.5rem; }
+    h2 { margin: 0 0 1.5rem; font-size: 1.05rem; font-weight: 500; color: #6b7280; }
+    .links { display: flex; flex-direction: column; gap: .75rem; }
+    .links a { display: block; padding: .85rem 1.25rem; border-radius: 999px; font-weight: 600; color: #fff;
+      text-decoration: none; background: linear-gradient(135deg, #ec4899, #8b5cf6); }
+    .links a span { display: block; font-size: .85rem; font-weight: 400; opacity: .9; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <a class="brand" href="/">1💗1</a>
+    <p class="status">%sveltekit.status%</p>
+    <h1>משהו השתבש</h1>
+    <h2 dir="ltr">Something went wrong</h2>
+    <nav class="links">
+      <a href="/">🏠 לדף הבית <span>Home page</span></a>
+      <a href="/hascama">✍️ לחתימה על ההסכמה <span>Sign the agreement</span></a>
+      <a href="/love">🗺️ למפת האהבה <span>Love map</span></a>
+    </nav>
+  </main>
+</body>
+</html>
