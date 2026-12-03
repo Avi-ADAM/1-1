@@ -1,0 +1,141 @@
+{
+    "site_title": "Peta Katengtreman",
+    "site_subtitle": "Kasapukan Dunya pikeun Kabébasan jeung Kaamanan",
+    "title": "Jumlah kasapukan",
+    "tooltip": {
+        "Name": "Ngaran",
+        "iso3": "ISO3",
+        "Agrees": "Kasapukan"
+    },
+    "legend": {
+        "title": "Katerangan",
+        "high": "Loba (100+)",
+        "medium": "Sedeng (10-99)",
+        "low": "Saeutik (1-9)",
+        "none": "Can aya"
+    },
+    "scroll": "Gulirkeun ka handap",
+    "cta": {
+        "header": "💗 Hayang aya dina peta?",
+        "sub": "Gabung jeung rébuan jalma anu milih hirup dumasar kana kasapukan babarengan",
+        "btn1": "Tandatanganan kasapukan",
+        "btn2": "Mimitian ngawangun jaringan",
+        "footer": "Geus nandatanganan? Saé pisan! Ayeuna hayu urang wujudkeun impian ieu"
+    },
+    "stats": {
+        "title": "Statistik langsung",
+        "total": "Jumlah kasapukan",
+        "top": "Nagara pangheulana",
+        "countries": "Nagara aktif"
+    },
+    "loading": "Antosan sakedap",
+    "hero_title": "Kasapukan Dunya pikeun Kabébasan jeung Kaamanan",
+    "hero_subtitle": "Panto ka impian dunya anu dumasar kana kanyaah, kabébasan jeung kaamanan pikeun sakabéh manusa. Pilih léngkah salajengna.",
+    "card_agreement_title": "Kasapukan 📜",
+    "card_agreement_desc": "Baca téks lengkep kasapukan sarta gabung dina parobahan sajarah.",
+    "card_love_title": "Peta kasapukan 🗺️",
+    "card_love_desc": "Tingali sabaraha jalma anu geus gabung kana impian kanyaah jeung kabébasan.",
+    "card_about_title": "Ngeunaan kami 🌍",
+    "card_about_desc": "Wawuh ka kami, impian kami jeung naha kami ngamimitian perjalanan ieu.",
+    "btn_agreement": "Ka kasapukan!",
+    "btn_love": "Tingali sabaraha anu satuju",
+    "btn_about": "Lebet tur maca",
+    "form": {
+        "name_label": "Pernyataan:",
+        "name_placeholder": "ngaran abdi",
+        "country_label": "ti:",
+        "country_placeholder": "Tempat abdi",
+        "email_label": "Surélék:",
+        "email_placeholder": "surélék abdi",
+        "submit_title": "klik pikeun kabébasan",
+        "error_name": "Ngaran kudu dieusian",
+        "error_email": "Surélék anu bener kudu dieusian",
+        "error_country": "Pilih sahenteuna hiji tempat",
+        "error_name_taken": "Ngaran ieu geus dipaké",
+        "submit_button": "Abdi satuju 💗"
+    },
+    "declaration": {
+        "title": "Pernyataan Kamerdékaan — {{name}}:",
+        "body_1": "Abdi, {{name}}, moal pernah ngagunakeun kekerasan atawa nganyenyeri saha waé.",
+        "body_2": "Sabab abdi, {{name}}, teu hayang jadi korban kekerasan, sarta teu aya kakawasaan, ajén, tujuan, kapercayaan, duit atawa kapentingan anu bisa ngabenerkeun nganyenyeri nyawa manusa ku kekerasan atawa paksaan.",
+        "body_3_start": "Salian ti éta, abdi jangji pikeun nyieun, ngajalankeun jeung ngaréngsékeun pasualan dina platform ",
+        "body_3_end": " ngaliwatan kasapukan babarengan.",
+        "body_4": "Lamun sakabéh {{countries}} nandatanganan Konvénsi ieu, abdi, {{name}}, bakal ngantunkeun pakarang abdi jeung pulisi bersenjata anu ngalalakon atas nami nagara {{countries}}.",
+        "body_5": "Abdi ogé bakal ngantunkeun pakarang tentara {{countries}} lamun sakabéh umat manusa nandatanganan Konvénsi ieu.",
+        "body_6": "Abdi percaya kana kahadéan bawaan umat manusa sarta ngarep-ngarep yén lamun sakabéh umat manusa nandatanganan Konvénsi ieu, kekerasan, konflik jeung paksaan moal deui jadi cara jalma silih gaul.",
+        "title_empty": "Pernyataan abdi:",
+        "default_name": "anu nandatanganan",
+        "step1_title": "Léngkah kahiji — ti poé ieu",
+        "step2_title": "Léngkah kadua — lamun sakabéh nagara abdi gabung",
+        "step3_title": "Léngkah katilu — lamun sakabéh umat manusa gabung",
+        "mutual_badge": "Ngan lumaku ku timbal balik anu pinuh jeung sakaligus",
+        "reassurance": "Catetan leutik tapi penting: léngkah kadua jeung katilu ngan lumaku ku timbal balik anu pinuh. Nepi ka harita, anjeun teu ngantunkeun nanaon. Anjeun ngan nandatanganan saha anjeun ayeuna."
+    },
+    "status": {
+        "loading": "antosan sakedap",
+        "success": "réngsé! urang baris ngahubungan",
+        "error": "kasalahan",
+        "try_again": "cobian deui"
+    },
+    "menu": {
+        "suggest_change": "usulkeun parobahan téks",
+        "translate": "tarjamahkeun",
+        "about": "ngeunaan kami",
+        "map": "Peta kasapukan",
+        "register": "Daptar di 1💗1"
+    },
+    "maze": {
+        "title": "Bingung? Hayu urang jelaskeun!",
+        "site_intro": "Situs ieu téh kaca utama",
+        "agreement_name": "Kasapukan Dunya pikeun Kabébasan",
+        "is_fabric": "nyaéta \"anyaman\" anu jalan dina layanan",
+        "prerequisite": "Situs ieu ogé sarat wajib pikeun ngadaptar di",
+        "after_agreement": "Sanggeus ngeusian kasapukan jeung mencét tombol, pendaptaran bakal dibuka di",
+        "details_title": "Leuwih jéntré:",
+        "about_1lev1_title": "Naon ari 1💗1?",
+        "about_1lev1_body": "1💗1 nyaéta layanan misah pikeun ngatur kasapukan. Éta bisa ngumpulkeun jeung mingpin grup anu disebut anyaman dina hiji impian atawa tujuan naon waé. Di jero anyaman, bisa badami ngeunaan kasapukan jeung nepi ka putusan babarengan. Kasapukan ngawengku sagala anu dilakukeun ku anyaman: babagi pagawéan, sumber daya jeung panghasilan.",
+        "about_fabric_title": "Kasapukan Dunya pikeun Kabébasan",
+        "about_fabric_body": "Salah sahiji anyaman di 1💗1 nyaéta Kasapukan Dunya pikeun Kabébasan. Tujuanana ngahijikeun kasapukan umat manusa ngeunaan hirup anu bébas. Kusabab anyaman di 1💗1 jalan sacara bébas, satuju kana ieu jadi sarat pendaptaran.",
+        "how_works": "Kumaha cara jalanna?",
+        "step1": "Eusian ngaran, tempat jeung surélék di luhur — téks bakal jadi pribadi",
+        "step2": "Pencét tombol globe pikeun ngirim kasapukan",
+        "step3": "Langsung, pendaptaran di 1💗1 bakal dibuka",
+        "visit_1lev1": "Datangan 1💗1",
+        "label": "Basa"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Urang sadaya geus satuju kana dunya tanpa kekerasan. Hayu urang buktikeun.",
+        "counter": "{{count}} jalma geus nyieun pernyataan",
+        "explain_1_title": "Masalahna",
+        "explain_1": "Dina unggal basa jeung budaya, jalma hayang hal anu sarua: hirup tanpa kekerasan jeung paksaan. Tapi perang masih aya.",
+        "explain_2_title": "Kabeneran anu basajan",
+        "explain_2": "Mayoritas anu jempé geus satuju. Ngan can aya anu kungsi ngitung maranéhna.",
+        "explain_3_title": "Solusina",
+        "explain_3": "Hiji kaca, hiji pernyataan pribadi — perjalanan 9 miliar léngkah. Léngkah ieu milik anjeun."
+    },
+    "lovemap": {
+        "live": "Langsung · diropéa unggal menit",
+        "people_agreed": "jalma geus satuju hirup tanpa nganyenyeri saha waé,",
+        "in_countries": "di {{count}} nagara",
+        "lead": "Unggal titik anu cahayaan nyaéta tempat aya jalma anu geus milih kasapukan tibatan kakuatan. Kieu rupana gerakan di awalna — sarta unggal tanda tangan ngahurungkeun hiji titik deui.",
+        "be_first": "Can aya saurang ogé ti dieu — naha anjeun bakal jadi anu kahiji?",
+        "legend_few": "Saeutik",
+        "legend_many": "Loba",
+        "legend_beacon": "Tanda tangan di dieu",
+        "rounds_value": "{{rounds}} puteran",
+        "rounds_label": "nepi ka sakabéh umat manusa — lamun unggal jalma mawa ngan dua jalma",
+        "countries_title": "Tempat gerakan geus hirup",
+        "more_countries": "jeung {{count}} nagara deui",
+        "milestone_label": "Target salajengna",
+        "milestone": "Kurang {{left}} deui pikeun nepi ka {{goal}} tanda tangan",
+        "two_text": "Parobahan teu datang ti luhur. Éta ngaliwat ti jalma ka jalma: unggal jalma anu nandatanganan nepikeun ka dua jalma, sarta unggal ti maranéhna ka dua deui.",
+        "share_btn": "Tepikeun ka dua jalma 💗",
+        "share_text": "{{count}} jalma geus nyatakeun moal pernah nganyenyeri saha waé. Abdi ogé. Badé gabung?",
+        "copied": "Tumbu disalin ✓",
+        "strip_title": "Gerakan keur tumuwuh",
+        "strip_cta": "Tingali peta langsung"
+    }
+}

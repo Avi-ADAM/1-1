@@ -71,7 +71,11 @@ export const LANGUAGES = [
   { code: 'or', name: 'Odia', label: 'ଓଡ଼ିଆ', flag: '🇮🇳', dir: 'ltr', htmlLang: 'or-IN', font: 'Noto Sans Oriya' },
   { code: 'ml', name: 'Malayalam', label: 'മലയാളം', flag: '🇮🇳', dir: 'ltr', htmlLang: 'ml-IN', font: 'Noto Sans Malayalam' },
   { code: 'ne', name: 'Nepali', label: 'नेपाली', flag: '🇳🇵', dir: 'ltr', htmlLang: 'ne-NP', font: 'Noto Sans Devanagari' },
-  { code: 'si', name: 'Sinhala', label: 'සිංහල', flag: '🇱🇰', dir: 'ltr', htmlLang: 'si-LK', font: 'Noto Sans Sinhala' }
+  { code: 'si', name: 'Sinhala', label: 'සිංහල', flag: '🇱🇰', dir: 'ltr', htmlLang: 'si-LK', font: 'Noto Sans Sinhala' },
+  { code: 'ps', name: 'Pashto', label: 'پښتو', flag: '🌍', dir: 'rtl', htmlLang: 'ps-AF', font: 'Noto Naskh Arabic' },
+  { code: 'ckb', name: 'Kurdish Sorani', label: 'کوردی', flag: '🌍', dir: 'rtl', htmlLang: 'ckb-IQ', font: 'Noto Naskh Arabic' },
+  { code: 'ku', name: 'Kurdish Kurmanji', label: 'Kurmancî', flag: '🌍', dir: 'ltr', htmlLang: 'ku-Latn' },
+  { code: 'su', name: 'Sundanese', label: 'Basa Sunda', flag: '🇮🇩', dir: 'ltr', htmlLang: 'su-ID' }
 ];
 
 export const DEFAULT_LOCALE = 'he';
@@ -112,18 +116,20 @@ export function localeDir(code) {
 
 /**
  * Older or alternative codes browsers send for a language we list under
- * another code: Tagalog for Filipino, the legacy `jw` for Javanese.
+ * another code: Tagalog for Filipino, the legacy `jw` for Javanese, `kmr`
+ * (Kurmanji) for our Latin-script Kurdish `ku`.
  * @type {Record<string, string>}
  */
-const LOCALE_ALIASES = { tl: 'fil', jw: 'jv' };
+const LOCALE_ALIASES = { tl: 'fil', jw: 'jv', kmr: 'ku' };
 
 /**
  * Full tags that pick a different locale than their primary subtag:
  * Punjabi from Pakistan, or written in Arabic script, is Shahmukhi (`pnb`);
- * any other Punjabi stays Gurmukhi (`pa`).
+ * any other Punjabi stays Gurmukhi (`pa`). Kurdish in Arabic script or from
+ * Iran is Sorani (`ckb`); any other Kurdish stays Kurmanji (`ku`).
  * @type {Record<string, string>}
  */
-const TAG_ALIASES = { 'pa-pk': 'pnb', 'pa-arab': 'pnb', 'pa-arab-pk': 'pnb' };
+const TAG_ALIASES = { 'pa-pk': 'pnb', 'pa-arab': 'pnb', 'pa-arab-pk': 'pnb', 'ku-arab': 'ckb', 'ku-arab-iq': 'ckb', 'ku-arab-ir': 'ckb', 'ku-ir': 'ckb' };
 
 /**
  * Pick the best supported locale out of an `Accept-Language` header

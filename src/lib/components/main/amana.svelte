@@ -627,7 +627,7 @@ const lines = document.getElementById("lines")
     if ($lang === 'am') {
       return list.join('፣ ');
     }
-    if ($lang === 'ur' || $lang === 'pnb') {
+    if (['ur', 'pnb', 'ps', 'ckb'].includes($lang)) {
       return list.join('، ');
     }
     return list.join(', ');
@@ -650,7 +650,7 @@ const lines = document.getElementById("lines")
     if ($lang === 'am') {
       return list.join('፣ ');
     }
-    if ($lang === 'ur' || $lang === 'pnb') {
+    if (['ur', 'pnb', 'ps', 'ckb'].includes($lang)) {
       return list.join('، ');
     }
     return list.join(', ');

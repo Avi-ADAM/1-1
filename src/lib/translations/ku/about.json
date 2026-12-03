@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Derbarê me de | Lihevkirin ji bo Aştî û Ewlehiyê",
+  "metaDescription": "Platformeke cîhanî ji bo daxuyaniyeke kesane ya dev jê berdana şîdet û zorê",
+  "dir": "ltr",
+  "heroTitle": "Rastiyeke hêsan:",
+  "heroSubtitle": "Em jixwe li ser cîhaneke aştiyane li hev in",
+  "heroLead": "Di her ziman, çand û gelî de mirov xwediyê heman daxwaza bingehîn in — bê şîdet û bê zor bi azadî bijîn. Lê dîsa jî şer, zilm û pevçûn berdewam in. Daxuyaniyeke hevbeş her tiştî diguherîne.",
+  "visionTitle": "Xewn",
+  "visionText": "Platformeke dîjîtal a cîhanî ku welatiyên her gelî tê de bi xwe sozê xwe yê dev jê berdana şîdet û zorê radigihînin — û bi hev re îspat dikin ku piraniya bêdeng heman cîhana aştiyane dixwaze.",
+  "missionTitle": "Peywir",
+  "missionText": "Bibe amûreke pratîk ji bo nûavakirina baweriyê di navbera civak û gelên dijmin de. Em diplomasiya saziyan derbas dikin da ku ji jêr ve lihevkirineke rastîn biafirînin — aştî ji gel ber bi jor ve.",
+  "principleTitle": "Prensîba rêber",
+  "principleText": "Danegeha razîbûnan dê îspat bike ku piraniya bêdeng a cîhanê, tevî cudahiyên kûr ên siyasî û çandî, daxwaza bingehîn a jiyana bê şîdet û bê zor parve dike.",
+  "audienceTabs": [
+    {
+      "id": "newroz",
+      "label": "Newroz",
+      "title": "Agirê ku ronahiyê tîne",
+      "text": "Newroz cejna biharê û nûbûnê ye — dema ku mirov li dora agirekî kom dibin û rojeke nû pêşwazî dikin. Ev lihevkirin tenê vê dixwaze, bi dengê te: ez ê bi zorê tu kesî mecbûr nekim. Ew naxwaze ku tu nêrîn an baweriya xwe biguherînî — tenê ku tu tiştê ku jixwe pê bawer dikî bi dengekî bilind bibêjî."
+    },
+    {
+      "id": "mevanperwerî",
+      "label": "Mêvanperwerî",
+      "title": "Mêvan mêvanê Xwedê ye",
+      "text": "Di malên kurdan de derî ji mêvanan re vekirî ye — çi nas, çi nenas. Kes bi zorê nayê kirin; mirov tên pêşwazîkirin ji ber ku jiyana baş wiha ye. Îmzeya li vir gaveke biçûk e bi heman ruhî: tu tevlî mirovên ku li şûna hêzê lihevkirinê hildibijêrin dibî."
+    }
+  ],
+  "infographic1Alt": "Rastiyeke hêsan - em jixwe li hev in",
+  "infographic2Alt": "Mirovahiyek, lihevkirinek - rêya aştiya cîhanê",
+  "infographic1Caption": "Prensîbên lihevkirina 1💗1",
+  "infographic2Caption": "Rêya aştî û azadiya cîhanê",
+  "peaceTitle": "Gotina pêşiyan a kurdî",
+  "peaceText": "Bi destekî çepik lê nade.\nYek dest deng nade, du dest deng didin —\naştî bi hev re tê avakirin.",
+  "journeyTitle": "Rêwîtiyeke 9 milyar gavan",
+  "journeyText": "Aştiya rastîn tenê dê were dema ku 9 milyar mirov ewqas ji hev bawer bikin ku çekên ji bo mecbûrkirin û bindestkirina yên din hatine çêkirin deynin.\nEv platform ne revîneke exlaqî ye — ew cih e ku em tê de kifş dikin ku mirovên li aliyê din ê sînor jî bi hemû dilê xwe li ser heman nirxên pîroz ên azadî û aramiyê razî ne.\nEv rêwîtiyeke 9 milyar gavan e. Her kes tenê dikare gava xwe ya yekane bavêje, û avêtina wê girîng e — ji ber ku kesekî din wê li şûna te navêje.",
+  "ctaTitle": "Tevlî lihevkirinê bibe",
+  "ctaText": "Sozê xwe ji bo cîhaneke aştiyane ragihîne",
+  "ctaButton": "Lihevkirinê îmze bike",
+  "contactText": "Pirs û têkilî:",
+  "communityLinkText": "Lihevkirina Cîhanî",
+  "teamLinkText": "Tevlî tîmê bibe an piştgiriya karê li 1💗1 bike"
+}

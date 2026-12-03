@@ -1,0 +1,141 @@
+{
+    "site_title": "Nexşeya Aştiyê",
+    "site_subtitle": "Lihevkirina Cîhanî ji bo Azadî û Ewlehiyê",
+    "title": "Hemû razîbûn",
+    "tooltip": {
+        "Name": "Nav",
+        "iso3": "ISO3",
+        "Agrees": "Razîbûn"
+    },
+    "legend": {
+        "title": "Rave",
+        "high": "Pir (100+)",
+        "medium": "Navîn (10-99)",
+        "low": "Kêm (1-9)",
+        "none": "Hîn tune"
+    },
+    "scroll": "Ber bi jêr ve bikişîne",
+    "cta": {
+        "header": "💗 Tu dixwazî li ser nexşeyê bî?",
+        "sub": "Tevlî bi hezaran kesên ku jiyaneke li ser lihevkirina hevbeş hildibijêrin bibe",
+        "btn1": "Lihevkirinê îmze bike",
+        "btn2": "Avakirina toran dest pê bike",
+        "footer": "Te berê îmze kiriye? Pir baş! Niha werin em vê xewnê bikin rastî"
+    },
+    "stats": {
+        "title": "Statîstîkên zindî",
+        "total": "Hemû razîbûn",
+        "top": "Welatê pêşîn",
+        "countries": "Welatên çalak"
+    },
+    "loading": "Hinekî bisekine",
+    "hero_title": "Lihevkirina Cîhanî ji bo Azadî û Ewlehiyê",
+    "hero_subtitle": "Deriyek ber bi xewna cîhaneke li ser evîn, azadî û ewlehiyê ji bo hemû mirovan. Gava xwe ya din hilbijêre.",
+    "card_agreement_title": "Lihevkirin 📜",
+    "card_agreement_desc": "Nivîsa tevahî ya lihevkirinê bixwîne û tevlî guhertineke dîrokî bibe.",
+    "card_love_title": "Nexşeya razîbûnê 🗺️",
+    "card_love_desc": "Bibîne çend kes berê tevlî xewna evîn û azadiyê bûne.",
+    "card_about_title": "Derbarê me de 🌍",
+    "card_about_desc": "Me, xewna me û sedema ku me ev rêwîtî dest pê kir nas bike.",
+    "btn_agreement": "Ber bi lihevkirinê!",
+    "btn_love": "Bibîne çend kes razî bûn",
+    "btn_about": "Were hundir û bixwîne",
+    "form": {
+        "name_label": "Daxuyanî:",
+        "name_placeholder": "navê min",
+        "country_label": "ji:",
+        "country_placeholder": "Cihê min",
+        "email_label": "E-name:",
+        "email_placeholder": "e-nameya min",
+        "submit_title": "ji bo azadiyê bitikîne",
+        "error_name": "Nav pêwîst e",
+        "error_email": "E-nameyeke rast pêwîst e",
+        "error_country": "Herî kêm cihekî hilbijêre",
+        "error_name_taken": "Ev nav berê hatiye girtin",
+        "submit_button": "Ez razî me 💗"
+    },
+    "declaration": {
+        "title": "Daxuyaniya Serxwebûnê — {{name}}:",
+        "body_1": "Ez, {{name}}, qet şîdetê bi kar naynim û zirarê nadim tu kesî.",
+        "body_2": "Ji ber ku ez, {{name}}, naxwazim bibim qurbaniya şîdetê, û ji ber ku tu desthilat, nirx, armanc, bawerî, pere an berjewendî tune ku zirardana jiyana mirovan bi şîdet an bi zorê rewa bike.",
+        "body_3_start": "Herwiha, ez soz didim ku nakokiyan li ser platforma ",
+        "body_3_end": " bi lihevkirina hevbeş biafirînim, bimeşînim û çareser bikim.",
+        "body_4": "Dema ku hemû {{countries}} vê Peymanê îmze bike, ez, {{name}}, dê dev ji çekên xwe û ji polîsên çekdar ên ku bi navê dewleta {{countries}} kar dikin berdim.",
+        "body_5": "Dema ku hemû mirovahî vê Peymanê îmze bike, ez dê dev ji çekên artêşa {{countries}} jî berdim.",
+        "body_6": "Ez bi qencîya xwezayî ya mirovahiyê bawer dikim û hêvî dikim ku dema hemû mirovahî vê Peymanê îmze bike, şîdet, pevçûn û zor êdî nebin rêyên têkiliya di navbera mirovan de.",
+        "title_empty": "Daxuyaniya min:",
+        "default_name": "kesê îmzeker",
+        "step1_title": "Gava yekem — ji îro ve",
+        "step2_title": "Gava duyem — dema hemû welatê min tevlî bibe",
+        "step3_title": "Gava sêyem — dema hemû mirovahî tevlî bibe",
+        "mutual_badge": "Tenê bi hevberiyeke tevahî û hevdem dikeve meriyetê",
+        "reassurance": "Nîşeyeke biçûk lê girîng: gava duyem û sêyem tenê bi hevberiya tevahî dikevin meriyetê. Heta wê demê tu dev ji tiştekî bernadî. Tu tenê tiştê ku îro jixwe yî îmze dikî."
+    },
+    "status": {
+        "loading": "hinekî bisekine",
+        "success": "temam! em ê bi te re têkilî daynin",
+        "error": "çewtî",
+        "try_again": "dîsa biceribîne"
+    },
+    "menu": {
+        "suggest_change": "guhertina nivîsê pêşniyar bike",
+        "translate": "wergerîne",
+        "about": "derbarê me de",
+        "map": "Nexşeya razîbûnê",
+        "register": "Li 1💗1 tomar bibe"
+    },
+    "maze": {
+        "title": "Tevlihev bûyî? Werin em zelal bikin!",
+        "site_intro": "Ev malper rûpela sereke ya",
+        "agreement_name": "Lihevkirina Cîhanî ji bo Azadiyê",
+        "is_fabric": "ku \"çinînek\" e û di karûbarê de dixebite",
+        "prerequisite": "Ev malper herwiha şerteke mecbûrî ye ji bo tomarbûnê li",
+        "after_agreement": "Piştî dagirtina lihevkirinê û tikandina bişkokê, tomarbûn vedibe li",
+        "details_title": "Bi hûrgilî:",
+        "about_1lev1_title": "1💗1 çi ye?",
+        "about_1lev1_body": "1💗1 karûbareke cuda ye ji bo rêvebirina lihevkirinan. Ew dikare koman ên ku jê re çinîn tê gotin li dora her xewn an armancekê kom bike û bi rê ve bibe. Di nav çinînekê de dikare li ser lihevkirinan bê axaftin û biryareke hevbeş bê dayîn. Lihevkirin her tiştê ku çinîn dike digirin nav xwe: parvekirina karan, çavkanî û dahat.",
+        "about_fabric_title": "Lihevkirina Cîhanî ji bo Azadiyê",
+        "about_fabric_body": "Yek ji çinînên di 1💗1 de Lihevkirina Cîhanî ji bo Azadiyê ye. Armanca wê ew e ku razîbûna mirovahiyê li ser jiyaneke azad bike yek. Ji ber ku çinînên 1💗1 bi azadî dixebitin, razîbûna bi vê re şertê tomarbûnê ye.",
+        "how_works": "Ew çawa dixebite?",
+        "step1": "Li jor nav, cih û e-nameyê binivîse — nivîs dê bibe ya te",
+        "step2": "Ji bo şandina lihevkirinê bişkoka gogê bitikîne",
+        "step3": "Yekser tomarbûna li 1💗1 vedibe",
+        "visit_1lev1": "Serdana 1💗1 bike",
+        "label": "Ziman"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Em hemû jixwe li ser cîhaneke bê şîdet li hev in. Werin em îspat bikin.",
+        "counter": "{{count}} kes berê daxuyanî dane",
+        "explain_1_title": "Pirsgirêk",
+        "explain_1": "Di her ziman û çandê de mirov heman tiştî dixwazin: jiyaneke bê şîdet û bê zor. Lê dîsa jî şer hene.",
+        "explain_2_title": "Rastiyeke hêsan",
+        "explain_2": "Piraniya bêdeng razî ye. Tenê kesî ew qet nejimartiye.",
+        "explain_3_title": "Çareserî",
+        "explain_3": "Rûpelek, daxuyaniyeke kesane — rêwîtiyeke 9 milyar gavan. Ev gav a te ye."
+    },
+    "lovemap": {
+        "live": "Zindî · her deqîqe tê nûkirin",
+        "people_agreed": "kes jixwe razî bûne ku bê zirardana tu kesî bijîn,",
+        "in_countries": "li {{count}} welatan",
+        "lead": "Her xala ronî cihek e ku kesekî li şûna hêzê lihevkirin hilbijartiye. Tevger di destpêkê de wiha xuya dike — û her îmze xaleke din pêdixe.",
+        "be_first": "Hîn kes ji vir tune — tu yê bibî yê yekem?",
+        "legend_few": "Kêm",
+        "legend_many": "Pir",
+        "legend_beacon": "Îmzeyên li vir",
+        "rounds_value": "{{rounds}} gerr",
+        "rounds_label": "heta hemû mirovahiyê — eger her kes tenê du kesan bîne",
+        "countries_title": "Cihên ku tevger jixwe zindî ye",
+        "more_countries": "û {{count}} welatên din",
+        "milestone_label": "Armanca din",
+        "milestone": "Ji bo {{goal}} îmzeyan {{left}} mane",
+        "two_text": "Guhertin ji jor ve nayê. Ew ji mirov bo mirov derbas dibe: her kesê ku îmze dike wê digihîne du kesan, û her yek ji wan jî digihîne du kesên din.",
+        "share_btn": "Bigihîne du kesan 💗",
+        "share_text": "{{count}} kesan jixwe ragihandiye ku ew ê qet zirarê nedin tu kesî. Ez jî. Tu tevlî dibî?",
+        "copied": "Girêdan hate kopîkirin ✓",
+        "strip_title": "Tevger mezin dibe",
+        "strip_cta": "Nexşeya zindî bibîne"
+    }
+}
