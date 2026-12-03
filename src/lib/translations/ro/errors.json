@@ -1,0 +1,11 @@
+{
+  "not_found": "Pagina nu a fost găsită",
+  "not_found_text": "Linkul poate fi greșit sau pagina a fost mutată. Nu-ți face griji — drumul înapoi e scurt.",
+  "error": "Ceva nu a mers bine",
+  "error_text": "A apărut o problemă la încărcarea paginii. Încearcă din nou sau mergi la una dintre paginile principale.",
+  "home": "Pagina principală",
+  "agree": "Semnează acordul",
+  "map": "Harta acordului",
+  "retry": "Încearcă din nou",
+  "code": "Cod de eroare"
+}

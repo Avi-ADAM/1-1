@@ -1,0 +1,11 @@
+{
+  "not_found": "Seite nicht gefunden",
+  "not_found_text": "Der Link ist vielleicht defekt oder die Seite wurde verschoben. Keine Sorge — der Weg zurück ist kurz.",
+  "error": "Etwas ist schiefgelaufen",
+  "error_text": "Beim Laden der Seite ist ein Problem aufgetreten. Versuche es erneut oder gehe zu einer der Hauptseiten.",
+  "home": "Startseite",
+  "agree": "Die Vereinbarung unterzeichnen",
+  "map": "Karte der Zustimmungen",
+  "retry": "Erneut versuchen",
+  "code": "Fehlercode"
+}

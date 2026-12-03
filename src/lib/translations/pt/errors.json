@@ -1,0 +1,11 @@
+{
+  "not_found": "Página não encontrada",
+  "not_found_text": "O link pode estar quebrado ou a página foi movida. Não se preocupe — o caminho de volta é curto.",
+  "error": "Algo deu errado",
+  "error_text": "Houve um problema ao carregar a página. Tente novamente ou vá para uma das páginas principais.",
+  "home": "Página inicial",
+  "agree": "Assinar o acordo",
+  "map": "Mapa do acordo",
+  "retry": "Tentar novamente",
+  "code": "Código de erro"
+}

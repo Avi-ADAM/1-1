@@ -1,89 +1,18 @@
 <script>
   import { page } from '$app/state';
-  import { locale } from '$lib/translations';
+  import { t, locale } from '$lib/translations';
   import { localeDir, resolveLocale } from '$lib/config/locales.js';
 
-  // The error page must work even when the translations of the route never
-  // loaded (an unknown path is not one of the routes that loads love.json),
-  // so it keeps its few strings here. Languages without a row show English.
-  const COPY = {
-    he: {
-      notFound: 'הדף לא נמצא',
-      notFoundText: 'נראה שהקישור שבור או שהדף הועבר. אבל אל דאגה — הדרך חזרה קצרה.',
-      error: 'משהו השתבש',
-      errorText: 'אירעה תקלה בטעינת הדף. אפשר לנסות שוב או לחזור לאחד הדפים הראשיים.',
-      home: 'לדף הבית',
-      agree: 'לחתימה על ההסכמה',
-      map: 'למפת האהבה',
-      retry: 'נסו שוב',
-      code: 'קוד שגיאה'
-    },
-    en: {
-      notFound: 'Page not found',
-      notFoundText: "The link may be broken or the page has moved. Don't worry — the way back is short.",
-      error: 'Something went wrong',
-      errorText: 'There was a problem loading this page. You can try again or go to one of the main pages.',
-      home: 'Home page',
-      agree: 'Sign the agreement',
-      map: 'Love map',
-      retry: 'Try again',
-      code: 'Error code'
-    },
-    ar: {
-      notFound: 'الصفحة غير موجودة',
-      notFoundText: 'ربما الرابط معطّل أو تم نقل الصفحة. لا تقلق — طريق العودة قصير.',
-      error: 'حدث خطأ ما',
-      errorText: 'حدثت مشكلة أثناء تحميل الصفحة. يمكنك المحاولة مرة أخرى أو الانتقال إلى إحدى الصفحات الرئيسية.',
-      home: 'الصفحة الرئيسية',
-      agree: 'وقّع على الاتفاق',
-      map: 'خريطة الحب',
-      retry: 'حاول مرة أخرى',
-      code: 'رمز الخطأ'
-    },
-    fr: {
-      notFound: 'Page introuvable',
-      notFoundText: 'Le lien est peut-être cassé ou la page a été déplacée. Pas d’inquiétude — le chemin du retour est court.',
-      error: 'Une erreur est survenue',
-      errorText: 'Un problème est survenu lors du chargement de la page. Réessayez ou allez vers une page principale.',
-      home: 'Accueil',
-      agree: 'Signer l’accord',
-      map: 'Carte de l’amour',
-      retry: 'Réessayer',
-      code: 'Code d’erreur'
-    },
-    es: {
-      notFound: 'Página no encontrada',
-      notFoundText: 'Puede que el enlace esté roto o que la página se haya movido. No te preocupes — el camino de vuelta es corto.',
-      error: 'Algo salió mal',
-      errorText: 'Hubo un problema al cargar la página. Puedes intentarlo de nuevo o ir a una de las páginas principales.',
-      home: 'Inicio',
-      agree: 'Firmar el acuerdo',
-      map: 'Mapa del amor',
-      retry: 'Reintentar',
-      code: 'Código de error'
-    },
-    ru: {
-      notFound: 'Страница не найдена',
-      notFoundText: 'Возможно, ссылка неверна или страница перемещена. Не волнуйтесь — путь назад короткий.',
-      error: 'Что-то пошло не так',
-      errorText: 'При загрузке страницы возникла проблема. Попробуйте ещё раз или перейдите на одну из главных страниц.',
-      home: 'На главную',
-      agree: 'Подписать соглашение',
-      map: 'Карта любви',
-      retry: 'Попробовать снова',
-      code: 'Код ошибки'
-    }
-  };
-
+  // Strings live in translations/<code>/errors.json, which is loaded on every
+  // route (see $lib/translations), so they are there even for unknown paths.
   let code = $derived(resolveLocale($locale || page.data?.lang, 'he'));
-  let c = $derived(COPY[code] ?? COPY.en);
   let dir = $derived(localeDir(code));
   let status = $derived(page.status || 500);
   let is404 = $derived(status === 404);
 </script>
 
 <svelte:head>
-  <title>{status} · {is404 ? c.notFound : c.error} · 1💗1</title>
+  <title>{status} · {is404 ? $t('errors.not_found') : $t('errors.error')} · 1💗1</title>
   <meta name="robots" content="noindex" />
 </svelte:head>
 
@@ -91,18 +20,18 @@
   <div class="card">
     <a class="brand" href="/">1<span>💗</span>1</a>
 
-    <p class="status" aria-label="{c.code} {status}">{status}</p>
-    <h1>{is404 ? c.notFound : c.error}</h1>
-    <p class="text">{is404 ? c.notFoundText : c.errorText}</p>
+    <p class="status" aria-label="{$t('errors.code')} {status}">{status}</p>
+    <h1>{is404 ? $t('errors.not_found') : $t('errors.error')}</h1>
+    <p class="text">{is404 ? $t('errors.not_found_text') : $t('errors.error_text')}</p>
 
     <nav class="links">
-      <a class="btn primary" href="/">🏠 {c.home}</a>
-      <a class="btn primary" href="/hascama">✍️ {c.agree}</a>
-      <a class="btn primary" href="/love">🗺️ {c.map}</a>
+      <a class="btn primary" href="/">🏠 {$t('errors.home')}</a>
+      <a class="btn primary" href="/hascama">✍️ {$t('errors.agree')}</a>
+      <a class="btn primary" href="/love">🗺️ {$t('errors.map')}</a>
     </nav>
 
     {#if !is404}
-      <button class="btn ghost" onclick={() => location.reload()}>↻ {c.retry}</button>
+      <button class="btn ghost" onclick={() => location.reload()}>↻ {$t('errors.retry')}</button>
     {/if}
   </div>
 </main>

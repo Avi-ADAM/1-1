@@ -8,6 +8,7 @@
  *  - translations/<code>/love.json exists and has every key of en/love.json
  *    (and no keys English doesn't have)
  *  - translations/<code>/about.json exists and has every field of en/about.json
+ *  - translations/<code>/errors.json exists and has every string of en/errors.json
  *  - translations/<code>/quotes.json exists, has every ui string of
  *    en/quotes.json and a translation of every quote but the locale's own
  *
@@ -34,6 +35,7 @@ function flatKeys(obj, prefix = '') {
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const enLove = new Set(flatKeys(readJson(join(tdir, 'en/love.json'))));
 const enAbout = Object.keys(readJson(join(tdir, 'en/about.json')));
+const enErrors = Object.keys(readJson(join(tdir, 'en/errors.json')));
 const enQuoteUi = Object.keys(readJson(join(tdir, 'en/quotes.json')).ui);
 
 let failed = false;
@@ -60,6 +62,15 @@ for (const { code, name } of LANGUAGES) {
     const about = readJson(aboutPath);
     const missing = enAbout.filter((k) => !(k in about));
     if (missing.length) problems.push(`about.json missing ${missing.length}: ${missing.join(', ')}`);
+  }
+
+  const errorsPath = join(tdir, code, 'errors.json');
+  if (!existsSync(errorsPath)) {
+    problems.push('errors.json missing (error page shows English)');
+  } else {
+    const errs = readJson(errorsPath);
+    const missing = enErrors.filter((k) => !errs[k]);
+    if (missing.length) problems.push(`errors.json missing ${missing.length}: ${missing.join(', ')}`);
   }
 
   const quotesPath = join(tdir, code, 'quotes.json');

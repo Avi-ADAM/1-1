@@ -1,0 +1,11 @@
+{
+  "not_found": "Page not found",
+  "not_found_text": "The link may be broken or the page has moved. Don't worry — the way back is short.",
+  "error": "Something went wrong",
+  "error_text": "There was a problem loading this page. You can try again or go to one of the main pages.",
+  "home": "Home page",
+  "agree": "Sign the agreement",
+  "map": "Agreement map",
+  "retry": "Try again",
+  "code": "Error code"
+}

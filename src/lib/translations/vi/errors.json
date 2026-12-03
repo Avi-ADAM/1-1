@@ -1,0 +1,11 @@
+{
+  "not_found": "Không tìm thấy trang",
+  "not_found_text": "Có thể liên kết bị hỏng hoặc trang đã được chuyển đi. Đừng lo — đường quay lại rất ngắn.",
+  "error": "Đã xảy ra lỗi",
+  "error_text": "Có sự cố khi tải trang này. Bạn có thể thử lại hoặc đến một trong các trang chính.",
+  "home": "Trang chủ",
+  "agree": "Ký bản đồng thuận",
+  "map": "Bản đồ đồng thuận",
+  "retry": "Thử lại",
+  "code": "Mã lỗi"
+}

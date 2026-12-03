@@ -1,0 +1,11 @@
+{
+  "not_found": "Hindi nahanap ang pahina",
+  "not_found_text": "Maaaring sira ang link o nailipat na ang pahina. Huwag mag-alala — maikli lang ang daan pabalik.",
+  "error": "May nangyaring mali",
+  "error_text": "Nagkaproblema sa pag-load ng pahinang ito. Subukang muli o pumunta sa isa sa mga pangunahing pahina.",
+  "home": "Home page",
+  "agree": "Pirmahan ang kasunduan",
+  "map": "Mapa ng kasunduan",
+  "retry": "Subukang muli",
+  "code": "Error code"
+}

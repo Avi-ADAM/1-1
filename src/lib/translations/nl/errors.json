@@ -1,0 +1,11 @@
+{
+  "not_found": "Pagina niet gevonden",
+  "not_found_text": "De link is misschien kapot of de pagina is verplaatst. Geen zorgen — de weg terug is kort.",
+  "error": "Er ging iets mis",
+  "error_text": "Er was een probleem bij het laden van deze pagina. Probeer het opnieuw of ga naar een van de hoofdpagina’s.",
+  "home": "Startpagina",
+  "agree": "Onderteken de overeenkomst",
+  "map": "Kaart van instemming",
+  "retry": "Opnieuw proberen",
+  "code": "Foutcode"
+}

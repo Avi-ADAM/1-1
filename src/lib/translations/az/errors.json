@@ -1,0 +1,11 @@
+{
+  "not_found": "Səhifə tapılmadı",
+  "not_found_text": "Keçid xarab ola bilər və ya səhifə köçürülüb. Narahat olma — geri dönüş yolu qısadır.",
+  "error": "Nəsə səhv getdi",
+  "error_text": "Səhifəni yükləyərkən problem yarandı. Yenidən cəhd et və ya əsas səhifələrdən birinə keç.",
+  "home": "Ana səhifə",
+  "agree": "Razılaşmanı imzalayın",
+  "map": "Razılıq xəritəsi",
+  "retry": "Yenidən cəhd et",
+  "code": "Xəta kodu"
+}

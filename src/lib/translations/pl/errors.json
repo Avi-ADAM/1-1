@@ -1,0 +1,11 @@
+{
+  "not_found": "Nie znaleziono strony",
+  "not_found_text": "Link może być uszkodzony albo strona została przeniesiona. Bez obaw — droga powrotna jest krótka.",
+  "error": "Coś poszło nie tak",
+  "error_text": "Wystąpił problem podczas ładowania strony. Spróbuj ponownie lub przejdź do jednej ze stron głównych.",
+  "home": "Strona główna",
+  "agree": "Podpisz porozumienie",
+  "map": "Mapa porozumienia",
+  "retry": "Spróbuj ponownie",
+  "code": "Kod błędu"
+}

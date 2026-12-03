@@ -1,0 +1,11 @@
+{
+  "not_found": "Sahifa topilmadi",
+  "not_found_text": "Havola buzilgan yoki sahifa boshqa joyga ko‘chirilgan bo‘lishi mumkin. Xavotir olmang — qaytish yo‘li qisqa.",
+  "error": "Nimadir xato ketdi",
+  "error_text": "Sahifani yuklashda muammo yuz berdi. Qayta urinib ko‘ring yoki asosiy sahifalardan biriga o‘ting.",
+  "home": "Bosh sahifa",
+  "agree": "Kelishuvni imzolash",
+  "map": "Rozilik xaritasi",
+  "retry": "Qayta urinish",
+  "code": "Xato kodi"
+}

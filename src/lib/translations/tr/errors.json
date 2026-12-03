@@ -1,0 +1,11 @@
+{
+  "not_found": "Sayfa bulunamadı",
+  "not_found_text": "Bağlantı bozuk olabilir ya da sayfa taşınmış olabilir. Merak etme — dönüş yolu kısa.",
+  "error": "Bir şeyler ters gitti",
+  "error_text": "Sayfa yüklenirken bir sorun oluştu. Tekrar deneyebilir ya da ana sayfalardan birine gidebilirsin.",
+  "home": "Ana sayfa",
+  "agree": "Uzlaşıyı imzala",
+  "map": "Uzlaşı haritası",
+  "retry": "Tekrar dene",
+  "code": "Hata kodu"
+}

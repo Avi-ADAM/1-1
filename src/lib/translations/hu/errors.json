@@ -1,0 +1,11 @@
+{
+  "not_found": "Az oldal nem található",
+  "not_found_text": "Lehet, hogy a link hibás, vagy az oldal elköltözött. Ne aggódj — a visszaút rövid.",
+  "error": "Valami hiba történt",
+  "error_text": "Hiba történt az oldal betöltésekor. Próbáld újra, vagy lépj az egyik főoldalra.",
+  "home": "Kezdőlap",
+  "agree": "Írd alá a megállapodást",
+  "map": "Az egyetértés térképe",
+  "retry": "Újrapróbálás",
+  "code": "Hibakód"
+}

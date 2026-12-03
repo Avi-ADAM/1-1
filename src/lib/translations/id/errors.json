@@ -1,0 +1,11 @@
+{
+  "not_found": "Halaman tidak ditemukan",
+  "not_found_text": "Tautannya mungkin rusak atau halamannya sudah dipindahkan. Jangan khawatir — jalan kembali itu dekat.",
+  "error": "Terjadi kesalahan",
+  "error_text": "Ada masalah saat memuat halaman ini. Coba lagi atau buka salah satu halaman utama.",
+  "home": "Beranda",
+  "agree": "Tanda tangani kesepakatan",
+  "map": "Peta kesepakatan",
+  "retry": "Coba lagi",
+  "code": "Kode kesalahan"
+}

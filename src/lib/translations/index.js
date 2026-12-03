@@ -5,7 +5,8 @@ import { LANGUAGES } from '$lib/config/locales.js';
  * Translations are registered from `LANGUAGES` in `$lib/config/locales.js`.
  *
  * To add a language: add its row to `LANGUAGES` and drop its files in
- * `./<code>/love.json` (required) and `./<code>/countries.json` (optional —
+ * `./<code>/love.json` (required), `./<code>/errors.json` (the error page) and
+ * `./<code>/countries.json` (optional —
  * falls back to English). Nothing here needs editing.
  */
 
@@ -13,6 +14,9 @@ const loveFiles = import.meta.glob('./*/love.json', { import: 'default' });
 const countryFiles = import.meta.glob('./*/countries.json', {
   import: 'default'
 });
+// The error page's strings. Loaded on every route (no `routes`), because an
+// unknown path matches none of LOVE_ROUTES and would otherwise show raw keys.
+const errorFiles = import.meta.glob('./*/errors.json', { import: 'default' });
 
 const LOVE_ROUTES = ['/love', '/quotes', '/home', '/hascama', '/convention', '/'];
 
@@ -25,7 +29,8 @@ const lang = Object.fromEntries(LANGUAGES.map((l) => [l.code, l.label]));
  * @param {string} code
  */
 const fileFor = (files, code) => {
-  const name = files === loveFiles ? 'love' : 'countries';
+  const name =
+    files === loveFiles ? 'love' : files === errorFiles ? 'errors' : 'countries';
   return files[`./${code}/${name}.json`] ?? files[`./en/${name}.json`];
 };
 
@@ -42,6 +47,11 @@ export const config = {
       locale: code,
       key: 'countries',
       loader: fileFor(countryFiles, code)
+    },
+    {
+      locale: code,
+      key: 'errors',
+      loader: fileFor(errorFiles, code)
     }
   ])
 };

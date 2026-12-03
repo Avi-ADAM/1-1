@@ -1,0 +1,11 @@
+{
+  "not_found": "Page introuvable",
+  "not_found_text": "Le lien est peut-être cassé ou la page a été déplacée. Pas d’inquiétude — le chemin du retour est court.",
+  "error": "Une erreur est survenue",
+  "error_text": "Un problème est survenu lors du chargement de la page. Réessayez ou allez vers une des pages principales.",
+  "home": "Accueil",
+  "agree": "Signer l’accord",
+  "map": "Carte de l'accord",
+  "retry": "Réessayer",
+  "code": "Code d’erreur"
+}
