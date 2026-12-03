@@ -1,0 +1,141 @@
+{
+    "site_title": "Tinchlik xaritasi",
+    "site_subtitle": "Erkinlik va xavfsizlik uchun jahon kelishuvi",
+    "title": "Jami roziliklar",
+    "tooltip": {
+        "Name": "Nomi",
+        "iso3": "ISO3",
+        "Agrees": "Roziliklar"
+    },
+    "legend": {
+        "title": "Shartli belgilar",
+        "high": "Koʻp (100+)",
+        "medium": "Oʻrtacha (10-99)",
+        "low": "Kam (1-9)",
+        "none": "Hali yoʻq"
+    },
+    "scroll": "Pastga aylantiring",
+    "cta": {
+        "header": "💗 Xaritada boʻlishni xohlaysizmi?",
+        "sub": "Oʻzaro rozilikka asoslangan hayotni tanlayotgan minglab odamlarga qoʻshiling",
+        "btn1": "Kelishuvni imzolash",
+        "btn2": "Tarmoqlar qurishni boshlash",
+        "footer": "Allaqachon imzoladingizmi? Ajoyib! Endi bu orzuni haqiqatga aylantiraylik"
+    },
+    "stats": {
+        "title": "Jonli statistika",
+        "total": "Jami roziliklar",
+        "top": "Yetakchi mamlakat",
+        "countries": "Faol mamlakatlar"
+    },
+    "loading": "Bir daqiqa",
+    "hero_title": "Erkinlik va xavfsizlik uchun jahon kelishuvi",
+    "hero_subtitle": "Barcha insonlar uchun mehr, erkinlik va xavfsizlikka asoslangan dunyo orzusiga eshik. Keyingi qadamingizni tanlang.",
+    "card_agreement_title": "Kelishuv 📜",
+    "card_agreement_desc": "Kelishuvning toʻliq matnini oʻqing va tarixiy oʻzgarishga qoʻshiling.",
+    "card_love_title": "Rozilik xaritasi 🗺️",
+    "card_love_desc": "Mehr va erkinlik orzusiga qancha odam qoʻshilganini koʻring.",
+    "card_about_title": "Biz haqimizda 🌍",
+    "card_about_desc": "Biz bilan, orzuimiz bilan va bu yoʻlni nega boshlaganimiz bilan tanishing.",
+    "btn_agreement": "Kelishuvga!",
+    "btn_love": "Qancha odam rozi boʻlganini koʻrish",
+    "btn_about": "Kirib oʻqish",
+    "form": {
+        "name_label": "Bayonot:",
+        "name_placeholder": "ismim",
+        "country_label": "qayerdan:",
+        "country_placeholder": "Mening joyim",
+        "email_label": "E-pochta:",
+        "email_placeholder": "e-pochtam",
+        "submit_title": "erkinlik uchun bosing",
+        "error_name": "Ism kiritilishi shart",
+        "error_email": "Toʻgʻri e-pochta kiritilishi shart",
+        "error_country": "Kamida bitta joyni tanlang",
+        "error_name_taken": "Bu ism allaqachon band",
+        "submit_button": "Roziman 💗"
+    },
+    "declaration": {
+        "title": "Mustaqillik bayonoti — {{name}}:",
+        "body_1": "Men, {{name}}, hech qachon zoʻravonlik qilmayman va hech kimga zarar yetkazmayman.",
+        "body_2": "Chunki men, {{name}}, zoʻravonlik qurboni boʻlishni istamayman, va inson hayotiga zoʻravonlik yoki majburlash bilan zarar yetkazishni oqlaydigan hech qanday hokimiyat, qadriyat, maqsad, eʼtiqod, pul yoki manfaat yoʻq.",
+        "body_3_start": "Bundan tashqari, men nizolarni ",
+        "body_3_end": " platformasida oʻzaro rozilik orqali yaratish, olib borish va hal qilish majburiyatini olaman.",
+        "body_4": "Butun {{countries}} ushbu Konvensiyani imzolaganda, men, {{name}}, oʻz qurolimdan va {{countries}} davlati nomidan ish yurituvchi qurolli politsiyadan voz kechaman.",
+        "body_5": "Butun insoniyat ushbu Konvensiyani imzolaganda, men {{countries}} armiyasining qurolidan ham voz kechaman.",
+        "body_6": "Men insoniyatning tugʻma ezguligiga ishonaman va butun insoniyat ushbu Konvensiyani imzolaganda zoʻravonlik, nizo va majburlash odamlar oʻrtasidagi muloqot usuli boʻlmay qolishiga umid qilaman.",
+        "title_empty": "Mening bayonotim:",
+        "default_name": "imzolovchi",
+        "step1_title": "Birinchi qadam — bugundan",
+        "step2_title": "Ikkinchi qadam — butun mamlakatim qoʻshilganda",
+        "step3_title": "Uchinchi qadam — butun insoniyat qoʻshilganda",
+        "mutual_badge": "Faqat toʻliq va bir vaqtdagi oʻzaro munosabatda kuchga kiradi",
+        "reassurance": "Kichik, lekin muhim eslatma: ikkinchi va uchinchi qadamlar faqat toʻliq oʻzaro munosabatda kuchga kiradi. Ungacha siz hech narsadan voz kechmaysiz. Siz faqat bugun kim ekanligingizni imzolaysiz."
+    },
+    "status": {
+        "loading": "bir daqiqa",
+        "success": "tayyor! siz bilan bogʻlanamiz",
+        "error": "xato",
+        "try_again": "qayta urinib koʻring"
+    },
+    "menu": {
+        "suggest_change": "matnga oʻzgartirish taklif qilish",
+        "translate": "tarjima qilish",
+        "about": "biz haqimizda",
+        "map": "Rozilik xaritasi",
+        "register": "1💗1 da roʻyxatdan oʻtish"
+    },
+    "maze": {
+        "title": "Adashdingizmi? Keling, tushuntiramiz!",
+        "site_intro": "Bu sayt quyidagining bosh sahifasi:",
+        "agreement_name": "Erkinlik uchun jahon konsensusi",
+        "is_fabric": "bu xizmatda ishlaydigan \"toʻqima\":",
+        "prerequisite": "Bu sayt shuningdek roʻyxatdan oʻtish uchun majburiy shart:",
+        "after_agreement": "Kelishuvni toʻldirib, tugmani bosgandan soʻng roʻyxatdan oʻtish ochiladi:",
+        "details_title": "Batafsil:",
+        "about_1lev1_title": "1💗1 nima?",
+        "about_1lev1_body": "1💗1 — kelishuvlarni boshqarish uchun alohida xizmat. U har qanday orzu yoki maqsad atrofida toʻqima deb ataladigan guruhlarni toʻplashi va boshqarishi mumkin. Toʻqima ichida kelishuvlar boʻyicha muzokara olib borish va umumiy qarorga kelish mumkin. Kelishuvlar toʻqima qiladigan hamma narsani qamrab oladi: vazifalar taqsimoti, resurslar va daromad.",
+        "about_fabric_title": "Erkinlik uchun jahon konsensusi",
+        "about_fabric_body": "1💗1 dagi toʻqimalardan biri — Erkinlik uchun jahon konsensusi. Uning maqsadi insoniyatning erkin hayot haqidagi roziligini birlashtirishdir. 1💗1 dagi toʻqimalar erkin ishlagani uchun bunga rozilik roʻyxatdan oʻtish shartidir.",
+        "how_works": "Bu qanday ishlaydi?",
+        "step1": "Yuqorida ism, joy va e-pochtani kiriting — matn shaxsiy boʻladi",
+        "step2": "Kelishuvni yuborish uchun globus tugmasini bosing",
+        "step3": "Darhol 1💗1 da roʻyxatdan oʻtish ochiladi",
+        "visit_1lev1": "1💗1 ga kirish",
+        "label": "Til"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Biz allaqachon zoʻravonliksiz dunyoga rozimiz. Keling, buni isbotlaylik.",
+        "counter": "{{count}} kishi allaqachon bayonot berdi",
+        "explain_1_title": "Muammo",
+        "explain_1": "Har bir til va madaniyatda odamlar bir narsani xohlaydi: zoʻravonlik va majburlashsiz hayot. Shunga qaramay urushlar davom etmoqda.",
+        "explain_2_title": "Oddiy haqiqat",
+        "explain_2": "Jim koʻpchilik rozi. Shunchaki uni hech kim hech qachon sanamagan.",
+        "explain_3_title": "Yechim",
+        "explain_3": "Bitta sahifa, bitta shaxsiy bayonot — 9 milliard qadamlik yoʻl. Bu qadam sizniki."
+    },
+    "lovemap": {
+        "live": "Jonli · har daqiqada yangilanadi",
+        "people_agreed": "kishi allaqachon hech kimga zarar yetkazmasdan yashashga rozi boʻldi,",
+        "in_countries": "{{count}} mamlakatda",
+        "lead": "Har bir yorqin nuqta — kimdir allaqachon kuch oʻrniga rozilikni tanlagan joy. Harakat boshida shunday koʻrinadi — va har bir imzo yana bir nuqtani yoqadi.",
+        "be_first": "Bu yerdan hali hech kim yoʻq — birinchi boʻlasizmi?",
+        "legend_few": "Kam",
+        "legend_many": "Koʻp",
+        "legend_beacon": "Bu yerdagi imzolar",
+        "rounds_value": "{{rounds}} davra",
+        "rounds_label": "butun insoniyatgacha — agar har kim faqat ikki kishini olib kelsa",
+        "countries_title": "Harakat allaqachon yashayotgan joylar",
+        "more_countries": "va yana {{count}} mamlakat",
+        "milestone_label": "Keyingi marra",
+        "milestone": "{{goal}} imzogacha yana {{left}}",
+        "two_text": "Oʻzgarish yuqoridan kelmaydi. U odamdan odamga oʻtadi: imzolagan har bir kishi uni ikki kishiga uzatadi, ularning har biri yana ikki kishiga.",
+        "share_btn": "Ikki kishiga uzatish 💗",
+        "share_text": "{{count}} kishi allaqachon hech qachon hech kimga zarar yetkazmasligini bildirdi. Men ham. Qoʻshilasizmi?",
+        "copied": "Havola nusxalandi ✓",
+        "strip_title": "Harakat oʻsmoqda",
+        "strip_cta": "Jonli xaritani koʻrish"
+    }
+}

@@ -61,7 +61,12 @@ export const LANGUAGES = [
   { code: 'uk', name: 'Ukrainian', label: 'Українська', flag: '🇺🇦', dir: 'ltr', htmlLang: 'uk-UA' },
   { code: 'nl', name: 'Dutch', label: 'Nederlands', flag: '🇳🇱', dir: 'ltr', htmlLang: 'nl-NL' },
   { code: 'ro', name: 'Romanian', label: 'Română', flag: '🇷🇴', dir: 'ltr', htmlLang: 'ro-RO' },
-  { code: 'ms', name: 'Malay', label: 'Bahasa Melayu', flag: '🇲🇾', dir: 'ltr', htmlLang: 'ms-MY' }
+  { code: 'ms', name: 'Malay', label: 'Bahasa Melayu', flag: '🇲🇾', dir: 'ltr', htmlLang: 'ms-MY' },
+  { code: 'yo', name: 'Yoruba', label: 'Yorùbá', flag: '🇳🇬', dir: 'ltr', htmlLang: 'yo-NG' },
+  { code: 'ig', name: 'Igbo', label: 'Asụsụ Igbo', flag: '🇳🇬', dir: 'ltr', htmlLang: 'ig-NG' },
+  { code: 'om', name: 'Oromo', label: 'Afaan Oromoo', flag: '🇪🇹', dir: 'ltr', htmlLang: 'om-ET' },
+  { code: 'uz', name: 'Uzbek', label: 'Oʻzbek', flag: '🇺🇿', dir: 'ltr', htmlLang: 'uz-Latn-UZ' },
+  { code: 'az', name: 'Azerbaijani', label: 'Azərbaycanca', flag: '🇦🇿', dir: 'ltr', htmlLang: 'az-AZ' }
 ];
 
 export const DEFAULT_LOCALE = 'he';

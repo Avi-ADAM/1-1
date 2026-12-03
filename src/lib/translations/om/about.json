@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Waa'ee keenya | Waliigaltee Nagaa fi Nageenyaaf",
+  "metaDescription": "Waltajjii addunyaa labsii dhuunfaa humnaa fi dirqisiisuu dhiisuuf",
+  "dir": "ltr",
+  "heroTitle": "Dhugaa salphaa:",
+  "heroSubtitle": "Duraan addunyaa nagaatti walii galleerra",
+  "heroLead": "Afaan, aadaa fi saba hunda keessatti namoonni fedhii bu'uuraa tokko qabu — humnaa fi dirqisiisuu irraa bilisa ta'anii jiraachuu. Haa ta'u malee waraanni, cunqursaa fi walitti bu'iinsi itti fufaniiru. Labsiin waloo tokko waan hunda jijjiira.",
+  "visionTitle": "Mul'ata",
+  "visionText": "Waltajjii dijitaalaa addunyaa lammiileen saba hundaa of-kenninsa isaanii humnaa fi dirqisiisuu dhiisuuf dhuunfaan itti labsan — waliin ta'aniis caalmaan callisaa addunyaa nagaa tokkicha akka barbaadu mirkaneessan.",
+  "missionTitle": "Ergama",
+  "missionText": "Hawaasaa fi saboota walitti diina ta'an gidduutti amanamummaa deebisuuf meeshaa hojii irra oolu ta'uu. Walii galtee dhugaa jalaa uumuuf diplomaasii dhaabbilee darbina — nagaa uummata irraa gara olitti.",
+  "principleTitle": "Qajeelfama bu'uuraa",
+  "principleText": "Kuusaan walii galtee caalmaan callisaa addunyaa, garaagarummaa siyaasaa fi aadaa gadi fagoo jiru utuu jiruu, fedhii bu'uuraa humnaa fi dirqisiisuu malee jiraachuu akka qooddatu ni mirkaneessa.",
+  "audienceTabs": [
+    {
+      "id": "gadaa",
+      "label": "Gadaa",
+      "title": "Murtee walii galteedhaan",
+      "text": "Sirni Gadaa jaarraa hedduuf murtee mari'achuu fi walii galteedhaan kennaa ture — Odaa jalatti, namni hundi akka dubbatu. Waliigalteen kun kana qofa gaafata, sagalee keetiin: nama tokkollee humnaan hin dirqisiisu. Ilaalcha ykn amantaa kee akka jijjiirtu hin gaafatu — waan duraan amantu sagaleen dubbachuu qofa."
+    },
+    {
+      "id": "siinqee",
+      "label": "Siinqee",
+      "title": "Nagaa kan eegdu",
+      "text": "Haadholiin Oromoo yeroo walitti bu'iinsi uumamu siinqee qabatanii gidduu dhaabbatu — namoonnis lola dhiisanii mari'atu. Mallattoon asii tarkaanfii xiqqaa hafuura tokkicha keessatti: namoota humna irra walii galtee filatan waliin makamta."
+    }
+  ],
+  "infographic1Alt": "Dhugaa salphaa - duraan walii galleerra",
+  "infographic2Alt": "Dhala namaa tokko, waliigaltee tokko - karaa nagaa addunyaa",
+  "infographic1Caption": "Qajeelfamoota waliigaltee 1💗1",
+  "infographic2Caption": "Karaa nagaa fi bilisummaa addunyaa",
+  "peaceTitle": "Mammaaksa Oromoo",
+  "peaceText": "Tokkummaan humna.\nQuba tokkoon fuula hin dhiqatan —\nNagaan bu'uura hundaati.",
+  "journeyTitle": "Imala tarkaanfii biiliyoona 9",
+  "journeyText": "Nagaan dhugaa kan dhufu yeroo namoonni biiliyoonni 9 meeshaa waraanaa kan namoota biroo dirqisiisuu fi bitamsiisuuf hojjetame lafa kaa'uuf gahaa ta'ee wal amanan qofa.\nWaltajjiin kun baqannaa naamusaa miti — bakka namoonni gama dallaa kaanii jiran duudhaalee qulqulluu bilisummaa fi tasgabbii tokkicharratti garaa guutuun akka walii galan itti argannuudha.\nImala tarkaanfii biiliyoona 9 ti. Namni hundi tarkaanfii tokko kan ofii qofa fudhachuu danda'a, fudhachuunis barbaachisaadha — sababni isaas namni biraa siif hin fudhatu.",
+  "ctaTitle": "Waliigaltee waliin makami",
+  "ctaText": "Of-kenninsa kee addunyaa nagaatiif labsi",
+  "ctaButton": "Waliigaltee mallatteessi",
+  "contactText": "Gaaffii fi quunnamtii:",
+  "communityLinkText": "Waliigaltee Addunyaa",
+  "teamLinkText": "Garee waliin makami ykn hojii 1💗1 deeggari"
+}

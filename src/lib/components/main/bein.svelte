@@ -48,7 +48,12 @@
       uk: "Вітаємо",
       nl: "Hallo",
       ro: "Bună",
-      ms: "Hai"
+      ms: "Hai",
+      yo: "Ẹ kú àbọ̀",
+      ig: "Nnọọ",
+      om: "Akkam",
+      uz: "Salom",
+      az: "Salam"
     },
     received: {
       he: 'הסכמתך התקבלה 💗',
@@ -88,7 +93,12 @@
       uk: "Ми отримали вашу згоду 💗",
       nl: "We hebben je instemming ontvangen 💗",
       ro: "Am primit acordul tău 💗",
-      ms: "Kami telah menerima persetujuan anda 💗"
+      ms: "Kami telah menerima persetujuan anda 💗",
+      yo: "A ti gba ìfọwọ́sí rẹ 💗",
+      ig: "Anyị natara nkwenye gị 💗",
+      om: "Walii galtee kee fudhanneerra 💗",
+      uz: "Roziligingizni oldik 💗",
+      az: "Razılığınızı aldıq 💗"
     },
     number: {
       he: 'מספר החתימה שלך: {n}',
@@ -128,7 +138,12 @@
       uk: "Ваш підпис має номер {n}",
       nl: "Je handtekening heeft nummer {n}",
       ro: "Semnătura ta are numărul {n}",
-      ms: "Tandatangan anda bernombor {n}"
+      ms: "Tandatangan anda bernombor {n}",
+      yo: "Nọ́ńbà ìfọwọ́sí rẹ ni {n}",
+      ig: "Mbinye aka gị bụ nọmba {n}",
+      om: "Mallattoon kee lakkoofsa {n}",
+      uz: "Imzoingiz raqami {n}",
+      az: "İmzanızın nömrəsi {n}"
     },
     headline: {
       he: 'הצעד הבא: להסביר לשני אנשים',
@@ -168,7 +183,12 @@
       uk: "Наступний крок: поясніть це двом людям",
       nl: "Volgende stap: leg het uit aan twee mensen",
       ro: "Pasul următor: explică asta la două persoane",
-      ms: "Langkah seterusnya: terangkan kepada dua orang"
+      ms: "Langkah seterusnya: terangkan kepada dua orang",
+      yo: "Ìgbésẹ̀ tó kàn: ṣàlàyé rẹ̀ fún ènìyàn méjì",
+      ig: "Nzọụkwụ ọzọ: kọwaara mmadụ abụọ ya",
+      om: "Tarkaanfii itti aanu: kana nama lamaaf ibsi",
+      uz: "Keyingi qadam: buni ikki kishiga tushuntiring",
+      az: "Növbəti addım: bunu iki nəfərə izah edin"
     },
     sub: {
       he: 'ההסכמה עוברת הכי טוב מאדם לאדם. כדאי לשלוח את הקישור האישי לשני אנשים קרובים — ולדבר איתם על זה. כך, שניים־שניים, מגיעים לכל 8 מיליארד בני האדם.',
@@ -208,7 +228,12 @@
       uk: "Згода найкраще мандрує від людини до людини. Надішліть своє особисте посилання двом близьким людям — і поговоріть із ними про це. Двійками ми дійдемо до всіх 8 мільярдів.",
       nl: "Instemming reist het best van mens tot mens. Stuur je persoonlijke link naar twee mensen die je na staan — en praat er met hen over. Twee aan twee bereiken we alle 8 miljard.",
       ro: "Acordul călătorește cel mai bine de la om la om. Trimite linkul tău personal la două persoane apropiate — și vorbește cu ele despre asta. Doi câte doi, ajungem la toți cei 8 miliarde.",
-      ms: "Persetujuan paling baik bergerak dari orang ke orang. Hantar pautan peribadi anda kepada dua orang yang rapat — dan berbual dengan mereka tentangnya. Dua demi dua, kita akan sampai kepada kesemua 8 bilion."
+      ms: "Persetujuan paling baik bergerak dari orang ke orang. Hantar pautan peribadi anda kepada dua orang yang rapat — dan berbual dengan mereka tentangnya. Dua demi dua, kita akan sampai kepada kesemua 8 bilion.",
+      yo: "Ìfọwọ́sí ń rìn dáadáa jùlọ láti ọ̀dọ̀ ènìyàn sí ènìyàn. Fi ìjápọ̀ tìrẹ ránṣẹ́ sí ènìyàn méjì tó sún mọ́ ọ — kí o sì bá wọn sọ̀rọ̀ nípa rẹ̀. Méjì-méjì, a máa dé ọ̀dọ̀ gbogbo ènìyàn bílíọ̀nù 8.",
+      ig: "Nkwenye na-aga nke ọma site n'aka mmadụ gaa n'aka mmadụ. Ziga njikọ gị nye mmadụ abụọ dị gị nso — ma soro ha kparịta ya. Abụọ abụọ, anyị ga-eru mmadụ ijeri 8 niile.",
+      om: "Walii galteen nama irraa gara namaatti haala gaariin deema. Liinkii dhuunfaa kee nama lama siif dhiyoo ta'aniif ergi — waa'ee isaas isaan waliin haasa'i. Lama lamaan, namoota biiliyoona 8 hunda ni geenya.",
+      uz: "Rozilik odamdan odamga eng yaxshi tarqaladi. Shaxsiy havolangizni ikki yaqin kishiga yuboring — va ular bilan bu haqda gaplashing. Ikkitadan-ikkitadan, biz barcha 8 milliardga yetamiz.",
+      az: "Razılıq insandan insana ən yaxşı yayılır. Şəxsi keçidinizi iki yaxın insana göndərin — və onlarla bu barədə danışın. İki-iki, bütün 8 milyarda çatacağıq."
     },
     math: {
       he: '33 סבבים של „כל אחד מביא שניים” = כל האנושות',
@@ -248,7 +273,12 @@
       uk: "33 кола «кожна людина приводить двох» = все людство",
       nl: "33 rondes van „ieder brengt er twee mee” = de hele mensheid",
       ro: "33 de runde de „fiecare persoană aduce două” = întreaga omenire",
-      ms: "33 pusingan \"setiap orang membawa dua\" = seluruh umat manusia"
+      ms: "33 pusingan \"setiap orang membawa dua\" = seluruh umat manusia",
+      yo: "Ìyípo 33 ti «ẹnì kọ̀ọ̀kan mú méjì wá» = gbogbo ọmọ aráyé",
+      ig: "Agba 33 nke «onye ọ bụla akpọta abụọ» = mmadụ niile nọ n'ụwa",
+      om: "Marsaa 33 «namni hundi nama lama fida» = dhala namaa hunda",
+      uz: "33 davra «har kim ikki kishini olib keladi» = butun insoniyat",
+      az: "33 dövrə «hər kəs iki nəfər gətirir» = bütün bəşəriyyət"
     },
     message: {
       he: 'חתמתי על ההסכמה העולמית לחירות ולשלום. חשוב לי לשמוע מה דעתך — קריאה של דקה:',
@@ -288,7 +318,12 @@
       uk: "Я долучаюся до світової згоди за свободу і мир. Дуже хочу знати, що ви про це думаєте — читається за хвилину:",
       nl: "Ik doe mee aan een wereldwijde overeenkomst voor vrijheid en vrede. Ik ben erg benieuwd wat jij ervan vindt — het leest in een minuut:",
       ro: "Mă alătur unui acord mondial pentru libertate și pace. Chiar vreau să știu ce crezi — se citește într-un minut:",
-      ms: "Saya menyertai persetujuan sedunia untuk kebebasan dan keamanan. Saya ingin tahu pendapat anda — boleh dibaca dalam seminit:"
+      ms: "Saya menyertai persetujuan sedunia untuk kebebasan dan keamanan. Saya ingin tahu pendapat anda — boleh dibaca dalam seminit:",
+      yo: "Mo ń darapọ̀ mọ́ àdéhùn àgbáyé fún òmìnira àti àlàáfíà. Mo fẹ́ mọ ohun tí o rò nípa rẹ̀ — ìṣẹ́jú kan ni láti kà á:",
+      ig: "Ana m esonye na nkwekọrịta ụwa maka nnwere onwe na udo. Achọrọ m ịma ihe ị chere banyere ya — ọ na-ewe otu nkeji ịgụ:",
+      om: "Waliigaltee addunyaa bilisummaa fi nagaaf waliin makamaa jira. Waan ati itti yaaddu beekuu baay'een barbaada — daqiiqaa tokkotti dubbifama:",
+      uz: "Men erkinlik va tinchlik uchun jahon kelishuviga qoʻshilyapman. Siz bu haqda nima deb oʻylashingizni juda bilgim keladi — bir daqiqada oʻqiladi:",
+      az: "Mən azadlıq və sülh üçün dünya razılaşmasına qoşuluram. Bu barədə nə düşündüyünüzü çox bilmək istəyirəm — bir dəqiqəyə oxunur:"
     },
     linkLabel: {
       he: 'הקישור האישי שלך', en: 'Your personal link', ar: 'رابطك الشخصي', fa: 'پیوند شخصی شما',
@@ -320,7 +355,12 @@
       uk: "Ваше особисте посилання",
       nl: "Je persoonlijke link",
       ro: "Linkul tău personal",
-      ms: "Pautan peribadi anda"
+      ms: "Pautan peribadi anda",
+      yo: "Ìjápọ̀ tìrẹ",
+      ig: "Njikọ gị",
+      om: "Liinkii dhuunfaa kee",
+      uz: "Shaxsiy havolangiz",
+      az: "Şəxsi keçidiniz"
     },
     whatsapp: {
       he: 'שליחה בוואטסאפ', en: 'Send on WhatsApp', ar: 'إرسال عبر واتساب', fa: 'ارسال در واتس‌اپ',
@@ -352,7 +392,12 @@
       uk: "Надіслати у WhatsApp",
       nl: "Verstuur via WhatsApp",
       ro: "Trimite pe WhatsApp",
-      ms: "Hantar melalui WhatsApp"
+      ms: "Hantar melalui WhatsApp",
+      yo: "Fi ránṣẹ́ lórí WhatsApp",
+      ig: "Ziga na WhatsApp",
+      om: "WhatsApp irratti ergi",
+      uz: "WhatsApp orqali yuborish",
+      az: "WhatsApp ilə göndərin"
     },
     telegram: { he: 'טלגרם', ar: 'تيليجرام', fa: 'تلگرام', en: 'Telegram' },
     email: {
@@ -384,7 +429,12 @@
       uk: "Ел. пошта",
       nl: "E-mail",
       ro: "E-mail",
-      ms: "E-mel"
+      ms: "E-mel",
+      yo: "Ímeèlì",
+      ig: "Email",
+      om: "Imeelii",
+      uz: "E-pochta",
+      az: "E-poçt"
     },
     copy: {
       he: 'העתקת הקישור', en: 'Copy link', ar: 'نسخ الرابط', fa: 'کپی پیوند', es: 'Copiar enlace',
@@ -416,7 +466,12 @@
       uk: "Копіювати посилання",
       nl: "Kopieer link",
       ro: "Copiază linkul",
-      ms: "Salin pautan"
+      ms: "Salin pautan",
+      yo: "Ṣe àdàkọ ìjápọ̀",
+      ig: "Depụtaghachi njikọ",
+      om: "Liinkii garagalchi",
+      uz: "Havolani nusxalash",
+      az: "Keçidi kopyalayın"
     },
     copied: {
       he: 'הועתק ✓', en: 'Copied ✓', ar: 'تم النسخ ✓', fa: 'کپی شد ✓', es: 'Copiado ✓', fr: 'Copié ✓',
@@ -447,7 +502,12 @@
       uk: "Скопійовано ✓",
       nl: "Gekopieerd ✓",
       ro: "Copiat ✓",
-      ms: "Disalin ✓"
+      ms: "Disalin ✓",
+      yo: "A ti ṣe àdàkọ ✓",
+      ig: "E depụtaghachila ✓",
+      om: "Garagalfameera ✓",
+      uz: "Nusxalandi ✓",
+      az: "Kopyalandı ✓"
     },
     more: {
       he: 'שיתוף בדרך אחרת', en: 'Share another way', ar: 'مشاركة بطريقة أخرى', fa: 'اشتراک به روشی دیگر',
@@ -479,7 +539,12 @@
       uk: "Поділитися інакше",
       nl: "Op een andere manier delen",
       ro: "Distribuie altfel",
-      ms: "Kongsi cara lain"
+      ms: "Kongsi cara lain",
+      yo: "Pín ní ọ̀nà mìíràn",
+      ig: "Kesaa n'ụzọ ọzọ",
+      om: "Karaa biraan qoodi",
+      uz: "Boshqacha ulashish",
+      az: "Başqa yolla paylaşın"
     },
     progress: {
       he: 'שיתופים: {n} מתוך 2', en: 'Shared: {n} of 2', ar: 'شاركت: {n} من 2', fa: 'اشتراک‌ها: {n} از ۲',
@@ -511,7 +576,12 @@
       uk: "Поширено: {n} з 2",
       nl: "Gedeeld: {n} van 2",
       ro: "Distribuit: {n} din 2",
-      ms: "Dikongsi: {n} daripada 2"
+      ms: "Dikongsi: {n} daripada 2",
+      yo: "A ti pín: {n} nínú 2",
+      ig: "E kesaala: {n} n'ime 2",
+      om: "Qoodame: {n} 2 keessaa",
+      uz: "Ulashildi: 2 tadan {n} ta",
+      az: "Paylaşıldı: 2-dən {n}"
     },
     progressDone: {
       he: 'מעולה — כל שיתוף נוסף מכפיל את המעגל.',
@@ -551,7 +621,12 @@
       uk: "Чудово — кожне нове поширення подвоює коло.",
       nl: "Prachtig — elke extra keer delen verdubbelt de kring.",
       ro: "Minunat — fiecare nouă distribuire dublează cercul.",
-      ms: "Hebat — setiap perkongsian baharu menggandakan bulatan."
+      ms: "Hebat — setiap perkongsian baharu menggandakan bulatan.",
+      yo: "Ó dára gan-an — gbogbo ìpín tuntun ń sọ àyíká di ìlọ́po méjì.",
+      ig: "Ọ dị mma — nkesa ọhụrụ ọ bụla na-eme ka gburugburu ahụ dị okpukpu abụọ.",
+      om: "Baay'ee gaarii — qoodinsi haaraan hundi geengoo dachaa godha.",
+      uz: "Ajoyib — har bir yangi ulashish doirani ikki barobar oshiradi.",
+      az: "Əla — hər yeni paylaşım dairəni ikiqat artırır."
     },
     row1lev1: {
       he: 'רוצים להתנהל בהסכמה כבר עכשיו — ביום־יום, בעסקים ובעבודה?',
@@ -591,7 +666,12 @@
       uk: "Хочете діяти за згодою вже сьогодні — у щоденному житті, бізнесі й роботі?",
       nl: "Wil je vandaag al werken op basis van instemming — in je dagelijks leven, je bedrijf en je werk?",
       ro: "Vrei să lucrezi prin acord încă de azi — în viața de zi cu zi, în afaceri și la muncă?",
-      ms: "Mahu bertindak melalui persetujuan mulai hari ini — dalam kehidupan harian, perniagaan dan kerja?"
+      ms: "Mahu bertindak melalui persetujuan mulai hari ini — dalam kehidupan harian, perniagaan dan kerja?",
+      yo: "Ṣé o fẹ́ ṣiṣẹ́ nípasẹ̀ ìfọwọ́sowọ́pọ̀ láti òní — nínú ìgbésí ayé ojoojúmọ́, òwò àti iṣẹ́?",
+      ig: "Ị chọrọ ime ihe site na nkwekọrịta site taa — na ndụ kwa ụbọchị, azụmahịa na ọrụ?",
+      om: "Har'aa jalqabee walii galteedhaan hojjechuu barbaaddaa — jireenya guyyaa guyyaa, daldalaa fi hojii keessatti?",
+      uz: "Bugundan rozilik asosida harakat qilishni xohlaysizmi — kundalik hayotda, biznesda va ishda?",
+      az: "Bu gündən razılıq əsasında hərəkət etmək istəyirsiniz — gündəlik həyatda, biznesdə və işdə?"
     },
     rowConsensus: {
       he: 'רוצים לפתור חילוקי דעות בהסכמה, לדון ולהגיע לקונצנזוס בנושאים גלובליים ומקומיים?',
@@ -631,7 +711,12 @@
       uk: "Хочете розв'язувати суперечки через згоду, обговорювати й доходити консенсусу у світових і місцевих питаннях?",
       nl: "Wil je geschillen oplossen door instemming, discussiëren en tot consensus komen over wereldwijde en lokale vraagstukken?",
       ro: "Vrei să rezolvi disputele prin acord, să discuți și să ajungi la consens în problemele globale și locale?",
-      ms: "Mahu menyelesaikan pertikaian melalui persetujuan, berbincang dan mencapai konsensus tentang isu global dan tempatan?"
+      ms: "Mahu menyelesaikan pertikaian melalui persetujuan, berbincang dan mencapai konsensus tentang isu global dan tempatan?",
+      yo: "Ṣé o fẹ́ yanjú aáwọ̀ nípasẹ̀ ìfọwọ́sowọ́pọ̀, jíròrò kí o sì dé ìfohùnṣọ̀kan lórí ọ̀rọ̀ àgbáyé àti ti àdúgbò?",
+      ig: "Ị chọrọ idozi esemokwu site na nkwekọrịta, ịkparịta ụka na iru nkwekọrịta n'okwu ụwa na nke obodo?",
+      om: "Waldhabdee walii galteedhaan furuu, mari'achuu fi dhimmoota addunyaa fi naannoo irratti walii galtee irra ga'uu barbaaddaa?",
+      uz: "Nizolarni rozilik orqali hal qilish, muhokama qilish va jahon hamda mahalliy masalalarda konsensusga kelishni xohlaysizmi?",
+      az: "Mübahisələri razılıqla həll etmək, müzakirə etmək və qlobal və yerli məsələlərdə konsensusa gəlmək istəyirsiniz?"
     },
     consensus: { he: 'קונצנזוס', ar: 'Consensus', en: 'Consensus' },
     volunteer: {
@@ -659,7 +744,12 @@
       uk: "Долучайтеся до волонтерства й підтримайте ініціативу",
       nl: "Doe mee als vrijwilliger en steun het initiatief",
       ro: "Implică-te în voluntariat și sprijină inițiativa",
-      ms: "Jadi sukarelawan dan sokong inisiatif ini"
+      ms: "Jadi sukarelawan dan sokong inisiatif ini",
+      yo: "Di olùyọ̀ǹda kí o sì ṣe àtìlẹ́yìn fún ìgbésẹ̀ yìí",
+      ig: "Bụrụ onye ọrụ afọ ofufo ma kwado atụmatụ a",
+      om: "Tola ooltummaan hirmaadhu, jalqabbii kana deeggari",
+      uz: "Koʻngilli boʻling va tashabbusni qoʻllab-quvvatlang",
+      az: "Könüllü olun və təşəbbüsü dəstəkləyin"
     }
   };
   const pick = (/** @type {Record<string,string>} */ map) => map[$lang] ?? map.en;

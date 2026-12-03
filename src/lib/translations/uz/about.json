@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Biz haqimizda | Tinchlik va xavfsizlik uchun kelishuv",
+  "metaDescription": "Zoʻravonlik va majburlashdan voz kechish haqidagi shaxsiy bayonot uchun jahon platformasi",
+  "dir": "ltr",
+  "heroTitle": "Oddiy haqiqat:",
+  "heroSubtitle": "Biz allaqachon tinch dunyoga rozimiz",
+  "heroLead": "Har bir til, madaniyat va xalqda odamlar bir xil asosiy istakka ega — zoʻravonlik va majburlashdan xoli yashash. Shunga qaramay urushlar, zulm va nizolar davom etmoqda. Bitta umumiy bayonot hamma narsani oʻzgartiradi.",
+  "visionTitle": "Orzu",
+  "visionText": "Har bir xalq fuqarolari zoʻravonlik va majburlashdan voz kechishga oʻz sodiqligini shaxsan bildiradigan jahon raqamli platformasi — va ular birgalikda jim koʻpchilik bir xil tinch dunyoni xohlashini isbotlaydi.",
+  "missionTitle": "Vazifa",
+  "missionText": "Dushman jamoalar va xalqlar oʻrtasida ishonchni tiklash uchun amaliy vosita boʻlish. Biz pastdan haqiqiy konsensus yaratish uchun institutsional diplomatiyani chetlab oʻtamiz — xalqdan yuqoriga tinchlik.",
+  "principleTitle": "Yetakchi tamoyil",
+  "principleText": "Roziliklar bazasi chuqur siyosiy va madaniy farqlarga qaramay, dunyoning jim koʻpchiligi zoʻravonlik va majburlashsiz yashash istagini baham koʻrishini isbotlaydi.",
+  "audienceTabs": [
+    {
+      "id": "mahalla",
+      "label": "Mahalla",
+      "title": "Qoʻshni haqqi — Tangri haqqi",
+      "text": "Mahallada odamlar bir-birining toʻyida ham, aziyatida ham birga boʻladi. Kelishmovchiliklar oqsoqollar huzurida, gaplashib hal qilinadi — kuch bilan emas. Bu kelishuv faqat shuni soʻraydi, birinchi shaxsdan: men hech kimni kuch bilan majburlamayman. U sizdan qarash yoki eʼtiqodingizni oʻzgartirishni soʻramaydi — faqat allaqachon ishongan narsangizni ovoz chiqarib aytishni."
+    },
+    {
+      "id": "hashar",
+      "label": "Hashar",
+      "title": "Birlashgan oʻzar, birlashmagan toʻzar",
+      "text": "Hasharda butun mahalla bir oilaga uy qurish yoki ariq qazishda yordam beradi. Hech kim majburlanmaydi — odamlar keladi, chunki shunday yashash yaxshi. Bu yerdagi imzo butun insoniyat uchun kichik bir hashar: siz kuch oʻrniga rozilikni tanlaydigan odamlarga qoʻshilasiz."
+    }
+  ],
+  "infographic1Alt": "Oddiy haqiqat - biz allaqachon rozimiz",
+  "infographic2Alt": "Bitta insoniyat, bitta kelishuv - jahon tinchligiga yoʻl",
+  "infographic1Caption": "1💗1 kelishuvi tamoyillari",
+  "infographic2Caption": "Jahon tinchligi va erkinligiga yoʻl",
+  "peaceTitle": "Alisher Navoiy",
+  "peaceText": "Odamiy ersang, demagil odami\nOniki, yoʻq xalq gʻamidin gʻami.\n(Agar inson boʻlsang, xalq gʻamini oʻylamaganni inson dema.)",
+  "journeyTitle": "9 milliard qadamlik yoʻl",
+  "journeyText": "Haqiqiy tinchlik faqat 9 milliard odam boshqalarni majburlash va boʻysundirish uchun yaratilgan qurollarni qoʻyish uchun bir-biriga yetarlicha ishonganda keladi.\nBu platforma axloqiy qochish emas — bu devorning narigi tomonidagi odamlar ham erkinlik va osoyishtalikning bir xil muqaddas qadriyatlariga chin dildan rozi ekanini kashf etadigan joy.\nBu 9 milliard qadamlik yoʻl. Har bir inson faqat oʻzining bitta qadamini qoʻya oladi, va uni qoʻyish muhim — chunki uni siz uchun hech kim qoʻymaydi.",
+  "ctaTitle": "Kelishuvga qoʻshiling",
+  "ctaText": "Tinch dunyoga sodiqligingizni bildiring",
+  "ctaButton": "Kelishuvni imzolash",
+  "contactText": "Savollar va aloqa:",
+  "communityLinkText": "Jahon kelishuvi",
+  "teamLinkText": "Jamoaga qoʻshiling yoki 1💗1 dagi ishni qoʻllab-quvvatlang"
+}

@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Haqqımızda | Sülh və təhlükəsizlik üçün razılaşma",
+  "metaDescription": "Zorakılıqdan və məcburiyyətdən imtina barədə şəxsi bəyanat üçün dünya platforması",
+  "dir": "ltr",
+  "heroTitle": "Sadə həqiqət:",
+  "heroSubtitle": "Biz artıq sülh içində dünyaya razıyıq",
+  "heroLead": "Hər dildə, mədəniyyətdə və xalqda insanların eyni əsas arzusu var — zorakılıq və məcburiyyətdən azad yaşamaq. Buna baxmayaraq müharibələr, zülm və münaqişələr davam edir. Bir ortaq bəyanat hər şeyi dəyişir.",
+  "visionTitle": "Arzu",
+  "visionText": "Hər xalqın vətəndaşlarının zorakılıqdan və məcburiyyətdən imtinaya sadiqliyini şəxsən bəyan etdiyi dünya rəqəmsal platforması — və onlar birlikdə səssiz çoxluğun eyni sülh dünyasını istədiyini sübut edirlər.",
+  "missionTitle": "Missiya",
+  "missionText": "Düşmən icmalar və xalqlar arasında etimadı bərpa etmək üçün praktik vasitə olmaq. Aşağıdan həqiqi konsensus yaratmaq üçün institusional diplomatiyadan yan keçirik — xalqdan yuxarıya sülh.",
+  "principleTitle": "Rəhbər prinsip",
+  "principleText": "Razılıqlar bazası sübut edəcək ki, dərin siyasi və mədəni fərqlərə baxmayaraq, dünyanın səssiz çoxluğu zorakılıq və məcburiyyətsiz yaşamaq arzusunu bölüşür.",
+  "audienceTabs": [
+    {
+      "id": "nizami",
+      "label": "Nizami",
+      "title": "Ədalətli şəhərin arzusu",
+      "text": "Nizami Gəncəvi «İsgəndərnamə»də heç kimin zorla idarə olunmadığı, insanların bir-birinə etibar etdiyi ədalətli bir diyar təsvir edir. Bu razılaşma yalnız bunu xahiş edir, birinci şəxsdən: mən heç kimi güclə məcbur etməyəcəyəm. O, sizdən baxışlarınızı və ya inancınızı dəyişməyi xahiş etmir — yalnız artıq inandığınız şeyi ucadan söyləməyi."
+    },
+    {
+      "id": "imece",
+      "label": "İməcilik",
+      "title": "Birlik olan yerdə dirilik olar",
+      "text": "İməcilikdə bütün kənd bir ailəyə ev tikməkdə və ya məhsul yığmaqda kömək edir. Heç kim məcbur edilmir — insanlar gəlir, çünki belə yaşamaq yaxşıdır. Buradakı imza bütün bəşəriyyət üçün kiçik bir iməcilikdir: siz güc əvəzinə razılığı seçən insanlara qoşulursunuz."
+    }
+  ],
+  "infographic1Alt": "Sadə həqiqət - biz artıq razıyıq",
+  "infographic2Alt": "Bir bəşəriyyət, bir razılaşma - dünya sülhünə yol",
+  "infographic1Caption": "1💗1 razılaşmasının prinsipləri",
+  "infographic2Caption": "Dünya sülhü və azadlığına yol",
+  "peaceTitle": "Azərbaycan atalar sözü",
+  "peaceText": "Birlik olan yerdə dirilik olar.\nYaxşılıq et, at dəryaya —\nbalıq bilməsə, Xaliq bilər.",
+  "journeyTitle": "9 milyard addımlıq yol",
+  "journeyText": "Həqiqi sülh yalnız 9 milyard insan başqalarını məcbur etmək və tabe etmək üçün yaradılmış silahları yerə qoyacaq qədər bir-birinə etibar etdikdə gələcək.\nBu platforma mənəvi qaçış deyil — bu, hasarın o biri tərəfindəki insanların da azadlıq və rahatlığın eyni müqəddəs dəyərlərinə ürəkdən razı olduğunu kəşf etdiyimiz yerdir.\nBu, 9 milyard addımlıq yoldur. Hər insan yalnız öz bir addımını ata bilər, və onu atmaq vacibdir — çünki sizin yerinizə onu heç kim atmayacaq.",
+  "ctaTitle": "Razılaşmaya qoşulun",
+  "ctaText": "Sülh içində dünyaya sadiqliyinizi bəyan edin",
+  "ctaButton": "Razılaşmanı imzalayın",
+  "contactText": "Suallar və əlaqə:",
+  "communityLinkText": "Dünya razılaşması",
+  "teamLinkText": "Komandaya qoşulun və ya 1💗1-dəki işi dəstəkləyin"
+}

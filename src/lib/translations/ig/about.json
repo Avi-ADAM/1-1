@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Banyere anyị | Nkwekọrịta Maka Udo na Nchekwa",
+  "metaDescription": "Ikpo okwu ụwa maka nkwupụta onwe nke ịjụ ike ọjọọ na mmanye",
+  "dir": "ltr",
+  "heroTitle": "Eziokwu dị mfe:",
+  "heroSubtitle": "Anyị ekwetalarị n'ụwa udo",
+  "heroLead": "N'asụsụ, omenala na mba ọ bụla, mmadụ nwere otu ọchịchọ bụ isi — ibi ndụ na-enweghị ike ọjọọ na mmanye. Ma agha, mmegbu na esemokwu ka na-aga n'ihu. Otu nkwupụta ọnụ na-agbanwe ihe niile.",
+  "visionTitle": "Ọhụụ",
+  "visionText": "Ikpo okwu dijitalụ ụwa ebe ụmụ amaala nke mba ọ bụla na-ekwupụta n'onwe ha nkwa ha ịjụ ike ọjọọ na mmanye — ma ha ọnụ na-egosi na ọtụtụ ndị gbachiri nkịtị chọrọ otu ụwa udo ahụ.",
+  "missionTitle": "Ọrụ",
+  "missionText": "Ịbụ ngwaọrụ bara uru maka iweghachi ntụkwasị obi n'etiti obodo na mba ndị na-ebu iro. Anyị na-agafe mmekọrịta ọchịchị iji mepụta nkwekọrịta n'ezie site n'ala — udo site n'aka ndị mmadụ ruo n'elu.",
+  "principleTitle": "Ụkpụrụ nduzi",
+  "principleText": "Nchekwa data nkwenye ga-egosi na ọtụtụ ndị gbachiri nkịtị n'ụwa nwere ọchịchọ bụ isi ibi ndụ na-enweghị ike ọjọọ na mmanye, n'agbanyeghị ọdịiche ndọrọ ndọrọ ọchịchị na omenala miri emi.",
+  "audienceTabs": [
+    {
+      "id": "egbe-bere",
+      "label": "Egbe bere ugo bere",
+      "title": "Ka onye ọ bụla nwee ebe obibi",
+      "text": "Ndị Igbo na-ekwu: egbe bere ugo bere, nke sị ibe ya ebela, nku kwaa ya. Onye ọ bụla nwere ikike ibi n'udo. Nkwekọrịta a na-arịọ naanị nke a, n'olu gị: agaghị m eji ike manye onye ọ bụla. Ọ naghị arịọ gị ịgbanwe echiche ma ọ bụ okwukwe gị — naanị ikwupụta ihe i kweworo na ya."
+    },
+    {
+      "id": "igwebuike",
+      "label": "Igwebuike",
+      "title": "Ìgwè bụ ike",
+      "text": "Mgbe umunna zukọrọ ọnụ ma kparịta ụka, ha na-achọta ụzọ ọ bụla ga-adị mma maka mmadụ niile — ọ bụghị site n'ike. Mbinye aka ebe a bụ obere nzọụkwụ n'otu mmụọ ahụ: ị na-esonye na ndị mmadụ na-ahọrọ nkwekọrịta kama ike."
+    }
+  ],
+  "infographic1Alt": "Eziokwu dị mfe - anyị ekwetalarị",
+  "infographic2Alt": "Otu ụmụ mmadụ, otu nkwekọrịta - ụzọ gaa n'udo ụwa",
+  "infographic1Caption": "Ụkpụrụ nkwekọrịta 1💗1",
+  "infographic2Caption": "Ụzọ gaa n'udo na nnwere onwe ụwa",
+  "peaceTitle": "Ilu Igbo",
+  "peaceText": "Egbe bere, ugo bere;\nnke sị ibe ya ebela, nku kwaa ya.\nIgwe bụ ike.",
+  "journeyTitle": "Njem nzọụkwụ ijeri 9",
+  "journeyText": "Udo n'ezie ga-abịa naanị mgbe mmadụ ijeri 9 tụkwasịrị ibe ha obi nke ukwuu iji tọgbọ ngwa agha e mere iji manye na mmeri ndị ọzọ.\nIkpo okwu a abụghị ọsọ mgbapụ — ọ bụ ebe anyị na-achọpụta na ndị nọ n'akụkụ nke ọzọ nke ngere ahụ ji obi ha niile kweta n'otu ụkpụrụ dị nsọ nke nnwere onwe na obi iru ala.\nỌ bụ njem nzọụkwụ ijeri 9. Onye ọ bụla nwere ike ịga naanị otu nzọụkwụ nke ya, ọ dịkwa mkpa ịga ya — n'ihi na ọ dịghị onye ọzọ ga-aga ya maka gị.",
+  "ctaTitle": "Sonye na nkwekọrịta ahụ",
+  "ctaText": "Kwupụta nkwa gị maka ụwa udo",
+  "ctaButton": "Binye aka na nkwekọrịta",
+  "contactText": "Ajụjụ na kọntaktị:",
+  "communityLinkText": "Nkwekọrịta Ụwa",
+  "teamLinkText": "Sonye na otu ahụ ma ọ bụ kwado ọrụ na 1💗1"
+}
