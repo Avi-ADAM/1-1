@@ -33,6 +33,13 @@ export const QUOTES = [
     iso3: ['ISR']
   },
   {
+    id: 'isaiah',
+    langs: ['he'],
+    text: 'וכתתו חרבותם לאתים וחניתותיהם למזמרות,\nלא ישא גוי אל גוי חרב ולא ילמדו עוד מלחמה.',
+    source: 'ישעיהו ב, ד',
+    iso3: ['ISR']
+  },
+  {
     id: 'muste',
     langs: ['en'],
     text: 'There is no way to peace;\npeace is the way.',
