@@ -12,7 +12,6 @@
  * the very first byte of the response — before any JavaScript runs.
  */
 
-import { ABOUT_CONTENT } from '$lib/content/about.js';
 import { LANGUAGES, localeMeta } from './locales.js';
 
 /** This site. Not 1lev1.com, which is the sister platform it registers into. */
@@ -45,8 +44,21 @@ const COPY = Object.fromEntries(
 /** @param {string} code */
 const copy = (code) => COPY[code] ?? COPY[BARE_URL_LOCALE];
 
+/**
+ * `about.json` for every locale. This file runs on the server only (hooks and
+ * the sitemap), so loading them all here costs the browser nothing.
+ */
+const ABOUT = Object.fromEntries(
+  Object.entries(
+    import.meta.glob('../translations/*/about.json', {
+      eager: true,
+      import: 'default'
+    })
+  ).map(([path, json]) => [path.split('/').at(-2), json])
+);
+
 /** @param {string} code */
-const about = (code) => ABOUT_CONTENT[code] ?? ABOUT_CONTENT[BARE_URL_LOCALE];
+const about = (code) => ABOUT[code] ?? ABOUT[BARE_URL_LOCALE];
 
 /** og:locale wants underscores and an uppercase region: he_IL, not he-IL. */
 const ogLocale = (/** @type {string} */ code) =>

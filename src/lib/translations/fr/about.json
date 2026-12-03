@@ -1,0 +1,42 @@
+{
+  "pageTitle": "À propos | Accord pour la Paix et la Sécurité",
+  "metaDescription": "Une plateforme mondiale pour la déclaration personnelle de non-violence et non-coercition",
+  "dir": "ltr",
+  "heroTitle": "La vérité simple :",
+  "heroSubtitle": "Nous sommes déjà d'accord sur un monde pacifique",
+  "heroLead": "Dans chaque langue, culture et nation, les gens partagent la même aspiration fondamentale — vivre librement, sans violence ni coercition. Pourtant, les guerres et les conflits persistent. Une déclaration unifiée peut tout changer.",
+  "visionTitle": "Vision",
+  "visionText": "Une plateforme numérique mondiale où des citoyens de tous les pays déclarent personnellement leur engagement envers les principes de non-violence et de non-coercition — et prouvent ensemble que la majorité silencieuse aspire au même monde pacifique.",
+  "missionTitle": "Mission",
+  "missionText": "Servir d'outil pratique pour reconstruire la confiance entre des communautés et des nations adversaires. Nous contournons la diplomatie institutionnelle pour créer un véritable consensus populaire — la paix de bas en haut.",
+  "principleTitle": "Principe directeur",
+  "principleText": "Une base de données d'accords prouvera que la majorité silencieuse du monde partage une aspiration fondamentale à une vie sans violence ni coercition, malgré de profondes différences politiques et culturelles.",
+  "audienceTabs": [
+    {
+      "id": "republique",
+      "label": "Liberté et droit",
+      "title": "La liberté s'arrête où commence celle d'autrui",
+      "text": "La Déclaration des droits de l'homme et du citoyen de 1789 le dit en une phrase : « La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui. » C'est exactement le principe de cet accord : ni une personne, ni une institution n'a le droit d'ouvrir la violence contre un autre. Signer, ce n'est pas renoncer à se défendre ; c'est refuser d'être le premier à contraindre."
+    },
+    {
+      "id": "reconciliation",
+      "label": "Réconciliation",
+      "title": "Des ennemis peuvent devenir des voisins",
+      "text": "En une seule génération, l'Europe s'est déchirée deux fois, puis a choisi autre chose : des accords plutôt que des conquêtes. Ce que des États ont fini par réussir, des personnes peuvent le faire directement, sans attendre les chancelleries. Chaque signature est une main tendue par-dessus une frontière que personne n'a choisie."
+    }
+  ],
+  "infographic1Alt": "La vérité simple - nous sommes déjà d'accord",
+  "infographic2Alt": "Une humanité, un accord - La voie vers la paix mondiale",
+  "infographic1Caption": "Principes de l'accord 1💗1",
+  "infographic2Caption": "La voie vers la paix et la liberté mondiales",
+  "peaceTitle": "Un jour viendra — Victor Hugo, Congrès de la Paix, Paris 1849",
+  "peaceText": "« Un jour viendra où les armes vous tomberont des mains, à vous aussi !\nUn jour viendra où la guerre paraîtra aussi absurde et sera aussi impossible\nentre Paris et Londres, entre Pétersbourg et Berlin, entre Vienne et Turin,\nqu'elle serait impossible aujourd'hui entre Rouen et Amiens. »\n\nCe jour-là commence par une signature à la fois.",
+  "journeyTitle": "Un voyage de 9 milliards de pas",
+  "journeyText": "La véritable paix ne viendra que lorsque 9 milliards de personnes se feront suffisamment confiance pour déposer les armes destinées à contraindre les autres.\nCette plateforme n'est pas une fuite en avant — c'est le lieu où nous découvrons que les gens de l'autre côté de la barrière partagent avec enthousiasme les mêmes valeurs sacrées de liberté et de paix.\nC'est un voyage de 9 milliards de pas. Vous ne pouvez faire que votre propre pas, et il est crucial que vous le fassiez — car personne d'autre ne peut le faire à votre place.",
+  "ctaTitle": "Rejoignez l'accord",
+  "ctaText": "Déclarez votre engagement pour un monde pacifique",
+  "ctaButton": "Signer l'accord",
+  "contactText": "Questions et contact :",
+  "communityLinkText": "L’accord mondial",
+  "teamLinkText": "Rejoindre l’équipe ou soutenir le travail sur 1💗1"
+}

@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Acerca de | Acuerdo para la Paz y la Seguridad",
+  "metaDescription": "Una plataforma global para la declaración personal de no violencia y no coerción",
+  "dir": "ltr",
+  "heroTitle": "La verdad simple:",
+  "heroSubtitle": "Ya estamos de acuerdo en un mundo pacífico",
+  "heroLead": "En cada idioma, cultura y nación, las personas comparten la misma aspiración fundamental — vivir libremente, sin violencia ni coerción. Sin embargo, las guerras y los conflictos persisten. Una declaración unificada puede cambiarlo todo.",
+  "visionTitle": "Visión",
+  "visionText": "Una plataforma digital global donde ciudadanos de todos los países declaran personalmente su compromiso con los principios de no violencia y no coerción — y prueban juntos que la mayoría silenciosa aspira al mismo mundo pacífico.",
+  "missionTitle": "Misión",
+  "missionText": "Servir como una herramienta práctica para reconstruir la confianza entre comunidades y naciones adversarias. Evitamos la diplomacia institucional para crear un consenso popular genuino — paz de abajo hacia arriba.",
+  "principleTitle": "Principio rector",
+  "principleText": "Una base de datos de acuerdos demostrará que la mayoría silenciosa del mundo comparte una aspiración fundamental a una vida sin violencia ni coerción, a pesar de las profundas diferencias políticas y culturales.",
+  "audienceTabs": [
+    {
+      "id": "convivencia",
+      "label": "Convivencia",
+      "title": "Convivir sin imponer",
+      "text": "La palabra convivencia dice en español lo que muchos pueblos aprendieron a un precio muy alto: después de una guerra civil o de una dictadura, la paz no llega por vencer al otro, sino por acordar con él. Este acuerdo lleva esa idea a la primera persona: ni una persona ni una institución tiene derecho a iniciar la fuerza contra otro."
+    },
+    {
+      "id": "dignidad",
+      "label": "Dignidad y derechos",
+      "title": "La dignidad no se somete a votación",
+      "text": "La tradición latinoamericana de derechos humanos nació de saber lo que ocurre cuando el poder decide quién merece protección. Por eso aquí no se firma una consigna, sino un límite: mi vida y la tuya no están a disposición de ninguna autoridad, mayoría ni interés. La no violencia no es pasividad; es la forma más firme de decir que no."
+    }
+  ],
+  "infographic1Alt": "La verdad simple - ya estamos de acuerdo",
+  "infographic2Alt": "Una humanidad, un acuerdo - El camino hacia la paz mundial",
+  "infographic1Caption": "Principios del acuerdo 1💗1",
+  "infographic2Caption": "El camino hacia la paz y la libertad mundiales",
+  "peaceTitle": "La paz, el mayor bien — Cervantes, Don Quijote (1605)",
+  "peaceText": "«El fin y paradero de las armas es la paz,\nque es el mayor bien que los hombres pueden desear en esta vida.»\n\nY la paz no se conquista con armas: se acuerda, una persona tras otra.",
+  "journeyTitle": "Un viaje de 9 mil millones de pasos",
+  "journeyText": "La verdadera paz solo llegará cuando 9 mil millones de personas confíen lo suficiente unas en otras como para deponer las armas destinadas a coaccionar a los demás.\nEsta plataforma no es escapismo moral: es el lugar donde descubrimos que las personas al otro lado de la valla están de acuerdo con los mismos valores sagrados de libertad y paz.\nEs un viaje de 9 mil millones de pasos. Solo puedes dar tu propio paso, y es crucial que lo hagas, porque nadie más puede darlo por ti.",
+  "ctaTitle": "Únase al acuerdo",
+  "ctaText": "Declare su compromiso con un mundo pacífico",
+  "ctaButton": "Firmar el acuerdo",
+  "contactText": "Preguntas y contacto:",
+  "communityLinkText": "El acuerdo mundial",
+  "teamLinkText": "Únete al equipo o apoya el trabajo en 1💗1"
+}

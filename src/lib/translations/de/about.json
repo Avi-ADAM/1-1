@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Über uns | Vereinbarung für Frieden und Sicherheit",
+  "metaDescription": "Eine weltweite Plattform für die persönliche Erklärung von Gewaltfreiheit und Zwangsfreiheit",
+  "dir": "ltr",
+  "heroTitle": "Die einfache Wahrheit:",
+  "heroSubtitle": "Über eine friedliche Welt sind wir uns längst einig",
+  "heroLead": "In jeder Sprache, Kultur und Nation teilen Menschen dieselbe grundlegende Sehnsucht — frei von Gewalt und Zwang zu leben. Und dennoch gehen Kriege, Unterdrückung und Konflikte weiter. Eine gemeinsame Erklärung verändert alles.",
+  "visionTitle": "Vision",
+  "visionText": "Eine weltweite digitale Plattform, auf der Menschen aus allen Ländern persönlich ihre Verpflichtung zu Gewaltfreiheit und Zwangsfreiheit erklären — und gemeinsam beweisen, dass die schweigende Mehrheit sich dieselbe friedliche Welt wünscht.",
+  "missionTitle": "Auftrag",
+  "missionText": "Ein praktisches Werkzeug zu sein, um Vertrauen zwischen verfeindeten Gemeinschaften und Nationen wieder aufzubauen. Wir umgehen die institutionelle Diplomatie und schaffen einen echten Konsens von unten — Frieden von der Basis aus.",
+  "principleTitle": "Leitprinzip",
+  "principleText": "Eine Datenbank von Zustimmungen wird belegen, dass die schweigende Mehrheit der Welt trotz tiefer politischer und kultureller Unterschiede dieselbe grundlegende Sehnsucht nach einem Leben ohne Gewalt und Zwang teilt.",
+  "audienceTabs": [
+    {
+      "id": "wuerde",
+      "label": "Menschenwürde",
+      "title": "Die Würde des Menschen ist unantastbar",
+      "text": "Der erste Satz des Grundgesetzes ist keine Verzierung, sondern eine Grenze: kein Staat, keine Mehrheit und kein einzelner Mensch darf über einen anderen verfügen. Diese Vereinbarung sagt dasselbe in der ersten Person — ich beginne keine Gewalt, und ich lasse mir keine antun. Wer unterschreibt, verzichtet nicht auf Schutz, sondern darauf, als Erster zu zwingen."
+    },
+    {
+      "id": "niewieder",
+      "label": "Nie wieder",
+      "title": "Aus der eigenen Geschichte gelernt",
+      "text": "Kaum ein Land weiß so genau, wohin Zwang führen kann, und kaum eines hat so deutlich gesagt: nie wieder. Nur bleibt „nie wieder\" eine Formel, solange niemand persönlich dafür unterschreibt. Genau das ist hier möglich — eine einzelne, namentliche Erklärung, die zusammen mit Millionen anderen zählbar wird."
+    }
+  ],
+  "infographic1Alt": "Die einfache Wahrheit – wir sind uns längst einig",
+  "infographic2Alt": "Eine Menschheit, eine Vereinbarung – der Weg zum Weltfrieden",
+  "infographic1Caption": "Die Prinzipien der 1💗1-Vereinbarung",
+  "infographic2Caption": "Der Weg zu weltweitem Frieden und Freiheit",
+  "peaceTitle": "„Es soll kein Krieg sein\" — Immanuel Kant, 1797",
+  "peaceText": "„Es soll kein Krieg sein; weder der, welcher zwischen mir und dir im Naturzustande,\nnoch zwischen uns als Staaten sein sollte —\ndenn das ist nicht die Art, wie jedermann sein Recht suchen soll.\"\n\nFrieden ist kein Zustand, der von selbst eintritt. Er muss gestiftet werden — von jedem Einzelnen.",
+  "journeyTitle": "Eine Reise von 9 Milliarden Schritten",
+  "journeyText": "Wahrer Frieden kommt erst, wenn 9 Milliarden Menschen einander genug vertrauen, um die Waffen niederzulegen, die dazu da sind, andere zu zwingen und gleichzumachen.\nDiese Plattform ist keine moralische Flucht — hier entdecken wir, dass die Menschen jenseits des Zauns genau dieselben heiligen Werte von Freiheit und Frieden teilen.\nEs ist eine Reise von 9 Milliarden Schritten. Du kannst nur deinen einen eigenen Schritt gehen, und es ist entscheidend, dass du ihn gehst — denn niemand sonst kann ihn für dich tun.",
+  "ctaTitle": "Schließe dich der Vereinbarung an",
+  "ctaText": "Erkläre deine Verpflichtung zu einer friedlichen Welt",
+  "ctaButton": "Die Vereinbarung unterzeichnen",
+  "contactText": "Fragen und Kontakt:",
+  "communityLinkText": "Die weltweite Vereinbarung",
+  "teamLinkText": "Ins Team kommen oder die Arbeit auf 1💗1 unterstützen"
+}

@@ -108,7 +108,7 @@ Slovenčina `sk` · Беларуская `be` · Հայերեն `hy` · ქა�
    בורר השפות, `<html lang>`, זיהוי `Accept-Language` ו־hreflang מתעדכנים אוטומטית.
 2. **`src/lib/translations/<code>/love.json`** — 115 מפתחות (לפי `en/love.json`). נרשם אוטומטית — אין צורך לגעת ב־`index.js`.
 3. ~~רישום ב־translations/index.js~~ — אוטומטי מאז שלב 1. `countries.json` אופציונלי.
-4. **[about.js](../src/lib/content/about.js)** — בלוק `CONTENT[code]` (~55 שורות) לדף הבית ולדף about.
+4. **`src/lib/translations/<code>/about.json`** — 27 שדות (לפי `en/about.json`) לדף הבית ולדף about. נטען אוטומטית; חסר ⇐ עברית.
 5. **בלוק `CONSENSUS`** ב־[+page.svelte](../src/routes/+page.svelte) ו־about — אופציונלי, נופל לאנגלית.
 5א. **`bein.svelte` ו־`hello.svelte`** (הדף שאחרי החתימה) — מילונים פנימיים לפי שפה; חסר ⇐ אנגלית.
 6. **פונט** — Rubik מכסה לטינית/עברית/קירילית/ערבית בלבד. לכתבים הודיים, תאילנדי, אמהרי, בורמזי וכו'
@@ -118,19 +118,19 @@ Slovenčina `sk` · Беларуская `be` · Հայերեն `hy` · ქა�
 
 ## שיפורים טכניים לפני גל 1
 
-**שלב 1 — ✅ בוצע (3 מתוך 4):**
+**שלב 1 — ✅ בוצע:**
 
 - ✅ **`translations/index.js` נוצר אוטומטית** מתוך `LANGUAGES` + `import.meta.glob`. אין יותר שורות ידניות לכל שפה,
   ו־`lang.json` נמחק (שמות השפות נלקחים מ־`label`). `countries.json` לא חובה — חסר ⇐ אנגלית.
   בסביבת פיתוח מודפסת אזהרה אם שפה ב־`LANGUAGES` בלי `love.json`.
-- ✅ **`npm run i18n:check`** ([scripts/i18n-check.js](../scripts/i18n-check.js)) — משווה כל `love.json` ובלוק `about.js` ל־`en`,
+- ✅ **`npm run i18n:check`** ([scripts/i18n-check.js](../scripts/i18n-check.js)) — משווה כל `love.json` ו־`about.json` ל־`en`,
   מדפיס מה חסר, ויוצא עם קוד 1 אם חסר משהו (אפשר לחבר ל־CI). מצב נוכחי: כל 11 השפות ✓.
 - ✅ **בלי דגלים בבורר** — במקום אימוג'י דגל מוצג קוד השפה (`ES`, `AR`...). שדה `flag` עדיין קיים ב־`LANGUAGES` אבל כבר לא מוצג.
-- ⏳ **להעביר את `CONTENT` של about.js לקבצי JSON לפי שפה** (`<code>/about.json`) — כדי שלא כל הטקסטים בכל השפות ייטענו בכל עמוד.
-  נדחה: דורש טעינה אסינכרונית ב־`/`, `/about` וב־`seo.js`. כדאי לעשות לפני שמגיעים ל־~20 שפות.
+- ✅ **הטקסטים של about.js פוצלו לקובץ לכל שפה** (`translations/<code>/about.json`). [about.js](../src/lib/content/about.js) הוא עכשיו
+  רק טוען: `+page.js` של `/` ושל `/about` טוען את שפת המבקר לפני הרינדור (גם בשרת), והחלפת שפה בבורר טוענת רק את הקובץ
+  של השפה החדשה (כ־4KB). `seo.js` רץ רק בשרת ולכן טוען את כולם מראש. לפני כן כל 16 השפות (כ־900 שורות) נטענו בכל עמוד.
 
 **הצעד הבא: גל 2** (גל 1 בוצע). שפה חדשה = שורה ב־`locales.js` (עם `font` אם הכתב לא לטיני/קירילי/ערבי/עברי) +
-`<code>/love.json` + בלוק ב־`about.js` + השורות שלה ב־`bein.svelte` ו־`hello.svelte`, ו־`npm run i18n:check` מראה מה חסר.
-לפני גל 2 כדאי לבצע את פיצול `about.js` שלמעלה — עם 16 שפות הוא כבר כ־900 שורות שנטענות בכל עמוד.
+`<code>/love.json` + `<code>/about.json` + השורות שלה ב־`bein.svelte` ו־`hello.svelte`, ו־`npm run i18n:check` מראה מה חסר.
 - **תרגום:** טיוטה ע״י מודל → בדיקה ע״י דובר/ת שפת אם לפני פרסום. טקסט ההסכמה עצמו הוא הצהרה שאנשים חותמים עליה,
   ולכן הוא חייב בדיקה אנושית בכל שפה.

@@ -3,12 +3,14 @@
   import LanguageSelect from '$lib/components/LanguageSelect.svelte';
   import MovementStrip from '$lib/components/love/MovementStrip.svelte';
   import { derived } from 'svelte/store';
+  import { untrack } from 'svelte';
   import {
     RTL_LOCALES,
     DEFAULT_LOCALE
   } from '$lib/config/locales.js';
-  // All content keyed by locale — shared with the other route that renders it.
-  import { ABOUT_CONTENT as CONTENT } from '$lib/content/about.js';
+  // The about copy, one file per locale — shared with the other route that
+  // renders it. `+page.js` loads the visitor's language before the first render.
+  import { hasAbout, loadAbout, aboutFor } from '$lib/content/about.js';
 
   // ── Infographic images (place in /static/infographics/) ──────────────────
   //const INFOGRAPHIC_1 = '/he/infographic-consensus.png'; // unnamed.png  → rename
@@ -19,7 +21,7 @@
   // from the cookie / ?lang= / Accept-Language on the server. Deriving it
   // (rather than starting at 'he' and correcting after hydration) means the
   // server already renders this page in the visitor's own language.
-  let currentLang = $derived(CONTENT[$locale] ? $locale : DEFAULT_LOCALE);
+  let currentLang = $derived(hasAbout($locale) ? $locale : DEFAULT_LOCALE);
   let activeTab = $state(0);
 
   // ── Background image rotation ─────────────────────────────────────────────
@@ -39,7 +41,15 @@
     activeTab = 0;
   });
 
-  let content = $derived(CONTENT[currentLang] || CONTENT[DEFAULT_LOCALE]);
+  // Switching language in the picker loads that language's file; the current
+  // copy stays on screen until it arrives.
+  let content = $state(untrack(() => aboutFor(currentLang)));
+  $effect(() => {
+    const code = currentLang;
+    loadAbout(code).then((c) => {
+      if (code === currentLang) content = c;
+    });
+  });
 
   // What the signature opens: consensus.1lev1.com, where a signatory settles
   // disagreements by agreement. Languages without their own copy get English.

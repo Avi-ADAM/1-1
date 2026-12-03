@@ -1,0 +1,42 @@
+{
+  "pageTitle": "About | Agreement for Peace & Security",
+  "metaDescription": "A global platform for personal declaration of non-violence and non-coercion",
+  "dir": "ltr",
+  "heroTitle": "The Simple Truth:",
+  "heroSubtitle": "We Already Agree on a Peaceful World",
+  "heroLead": "Across every language, culture and nation, people share the same fundamental aspiration — to live free from violence and coercion. Yet wars, oppression and conflict persist. One unified declaration changes everything.",
+  "visionTitle": "Vision",
+  "visionText": "A global digital platform where citizens from every nation personally declare their commitment to non-violence and non-coercion — and collectively prove that the silent majority yearns for the same peaceful world.",
+  "missionTitle": "Mission",
+  "missionText": "To serve as a practical tool for rebuilding trust between adversarial communities and nations. We bypass institutional diplomacy to create genuine grassroots consensus — peace from the bottom up.",
+  "principleTitle": "Guiding Principle",
+  "principleText": "A database of agreements will prove that the world's silent majority shares a fundamental aspiration for a life free from violence and coercion, despite deep political and cultural differences.",
+  "audienceTabs": [
+    {
+      "id": "conservative",
+      "label": "Freedom and Liberty",
+      "title": "Freedom, Order & Personal Liberty",
+      "text": "True peace is built on rule of law, personal sovereignty, and protection of individual rights from mob coercion or tyrannical interference. The principle of non-aggression — that no person or institution has the right to initiate force against another — forms the bedrock of civilized society. This agreement protects your way of life, your property, and your community from violence and coercion of any kind."
+    },
+    {
+      "id": "progressive",
+      "label": "Human Rights, Autonomy & Solidarity",
+      "title": "Human Rights, Autonomy & Solidarity",
+      "text": "Non-coercion is the foundation of human dignity — protection from systemic oppression, institutional violence, and the denial of personal autonomy. Non-violence is not passivity; it is radical moral resistance and an act of solidarity rooted in deep empathy. This agreement is a declaration that every human being has the right to self-determination, free from domination."
+    }
+  ],
+  "infographic1Alt": "The Simple Truth - We Already Agree",
+  "infographic2Alt": "One Humanity, One Agreement - The Path to World Peace",
+  "infographic1Caption": "The 1💗1 Agreement Principles",
+  "infographic2Caption": "The Path to Global Peace and Freedom",
+  "peaceTitle": "Prayer for Peace — Rabbi Nachman of Breslov",
+  "peaceText": "Master of peace, King whose peace is His, Maker of peace and Creator of all.\nMay it be Your will to abolish war and bloodshed from the world,\nand bring great and wondrous peace to the world —\nnation shall not lift sword against nation, neither shall they learn war anymore.",
+  "journeyTitle": "A Journey of 9 Billion Steps",
+  "journeyText": "True peace will only come when 9 billion people trust each other enough to lay down the weapons meant to coerce and align others.\nThis platform is not moral escapism — it is where we discover that people across the fence enthusiastically agree on the exact same sacred values of freedom and peace.\nIt is a journey of 9 billion steps. You can only take your own single step, and it is crucial that you do — because no one else can take it for you.",
+  "ctaTitle": "Join the Agreement",
+  "ctaText": "Declare your commitment to a peaceful world",
+  "ctaButton": "Sign the Agreement",
+  "contactText": "Questions & contact:",
+  "communityLinkText": "The Worldwide Agreement",
+  "teamLinkText": "Join the team or support the work on 1💗1"
+}

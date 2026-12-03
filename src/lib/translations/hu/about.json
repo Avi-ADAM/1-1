@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Rólunk | Megállapodás a békéért és a biztonságért",
+  "metaDescription": "Világméretű felület, ahol bárki személyesen nyilatkozhat az erőszakmentességről és a kényszermentességről",
+  "dir": "ltr",
+  "heroTitle": "Az egyszerű igazság:",
+  "heroSubtitle": "Egy békés világról már régen egyetértünk",
+  "heroLead": "Minden nyelven, minden kultúrában és minden országban ugyanazt szeretnék az emberek: erőszak és kényszer nélkül élni. Háború, elnyomás és viszály mégis van. Egyetlen közös nyilatkozat mindent megváltoztat.",
+  "visionTitle": "A látomás",
+  "visionText": "Világméretű digitális felület, ahol bármely ország polgára személyesen nyilatkozik arról, hogy elkötelezi magát az erőszakmentesség és a kényszermentesség mellett — és együtt bizonyítjuk be, hogy a csendes többség ugyanarra a békés világra vágyik.",
+  "missionTitle": "A cél",
+  "missionText": "Gyakorlati eszközt adni a bizalom újjáépítéséhez egymással szemben álló közösségek és nemzetek között. Megkerüljük az intézményes diplomáciát, hogy valódi, alulról jövő egyetértés szülessen — béke a hétköznapok felől.",
+  "principleTitle": "A vezérelv",
+  "principleText": "Az egyetértések adatbázisa bizonyítja majd, hogy a világ csendes többsége a mély politikai és kulturális különbségek ellenére ugyanazt az alapvető vágyat osztja: erőszak és kényszer nélküli életet.",
+  "audienceTabs": [
+    {
+      "id": "szabadsag",
+      "label": "Szabadság kényszer nélkül",
+      "title": "Egy ország, amely tudja, mit jelent a kényszer",
+      "text": "1848 és 1956 után Magyarországon nem kell magyarázni, milyen az, amikor kívülről mondják meg valakinek, hogyan éljen. Ez a megállapodás pontosan ezt zárja ki, első személyben: sem embernek, sem intézménynek nincs joga elsőként erőszakhoz nyúlni. Aki aláírja, nem a védekezésről mond le, hanem arról, hogy ő kényszerítsen másokat."
+    },
+    {
+      "id": "szomszedsag",
+      "label": "Jó szomszédság",
+      "title": "Kevert vidékek, közös élet",
+      "text": "A Kárpát-medencében évszázadok óta élnek egymás mellett más-más nyelvű és hitű közösségek. A béke itt sosem attól lett, hogy valamelyik fél nyert, hanem attól, hogy megegyeztek. Ez az oldal ugyanezt kínálja, csak nem országok, hanem emberek között: egy aláírás, amely a szomszédnak szól, nem ellene."
+    }
+  ],
+  "infographic1Alt": "Az egyszerű igazság – már egyetértünk",
+  "infographic2Alt": "Egy emberiség, egy megállapodás – út a világbékéhez",
+  "infographic1Caption": "Az 1💗1 megállapodás alapelvei",
+  "infographic2Caption": "Út a világ békéjéhez és szabadságához",
+  "peaceTitle": "Az ember tragédiája — Madách Imre, 1861",
+  "peaceText": "„Mondottam, ember: küzdj és bízva bízzál!\"\n\nA bizalom nem naivság. Ez az egyetlen dolog, amit senki nem tud helyetted megtenni.",
+  "journeyTitle": "Kilencmilliárd lépésnyi út",
+  "journeyText": "Igazi béke csak akkor lesz, amikor kilencmilliárd ember annyira megbízik egymásban, hogy leteszi azokat a fegyvereket, amelyek a másik kényszerítésére és egyformává tételére valók.\nEz a felület nem erkölcsi menekülés a valóság elől — itt derül ki, hogy a kerítés túloldalán élők pontosan ugyanazokat a szent értékeket vallják: a szabadságot és a békét.\nKilencmilliárd lépésnyi út. Neked csak a saját egy lépésed jut, és fontos, hogy megtedd — mert helyetted senki más nem teheti meg.",
+  "ctaTitle": "Csatlakozz a megállapodáshoz",
+  "ctaText": "Nyilatkozz arról, hogy elköteleződsz egy békés világ mellett",
+  "ctaButton": "Aláírom a megállapodást",
+  "contactText": "Kérdés, kapcsolat:",
+  "communityLinkText": "A világméretű megállapodás",
+  "teamLinkText": "Csatlakozz a csapathoz, vagy támogasd a munkát az 1💗1-en"
+}
