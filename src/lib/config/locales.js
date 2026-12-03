@@ -54,7 +54,9 @@ export const LANGUAGES = [
   { code: 'te', name: 'Telugu', label: 'తెలుగు', flag: '🇮🇳', dir: 'ltr', htmlLang: 'te-IN', font: 'Noto Sans Telugu' },
   { code: 'ta', name: 'Tamil', label: 'தமிழ்', flag: '🇮🇳', dir: 'ltr', htmlLang: 'ta-IN', font: 'Noto Sans Tamil' },
   { code: 'gu', name: 'Gujarati', label: 'ગુજરાતી', flag: '🇮🇳', dir: 'ltr', htmlLang: 'gu-IN', font: 'Noto Sans Gujarati' },
-  { code: 'kn', name: 'Kannada', label: 'ಕನ್ನಡ', flag: '🇮🇳', dir: 'ltr', htmlLang: 'kn-IN', font: 'Noto Sans Kannada' }
+  { code: 'kn', name: 'Kannada', label: 'ಕನ್ನಡ', flag: '🇮🇳', dir: 'ltr', htmlLang: 'kn-IN', font: 'Noto Sans Kannada' },
+  { code: 'pa', name: 'Punjabi Gurmukhi', label: 'ਪੰਜਾਬੀ', flag: '🇮🇳', dir: 'ltr', htmlLang: 'pa-IN', font: 'Noto Sans Gurmukhi' },
+  { code: 'pnb', name: 'Punjabi Shahmukhi', label: 'پنجابی', flag: '🇵🇰', dir: 'rtl', htmlLang: 'pnb-PK', font: 'Noto Nastaliq Urdu', lineHeight: 1.9 }
 ];
 
 export const DEFAULT_LOCALE = 'he';
@@ -101,6 +103,14 @@ export function localeDir(code) {
 const LOCALE_ALIASES = { tl: 'fil', jw: 'jv' };
 
 /**
+ * Full tags that pick a different locale than their primary subtag:
+ * Punjabi from Pakistan, or written in Arabic script, is Shahmukhi (`pnb`);
+ * any other Punjabi stays Gurmukhi (`pa`).
+ * @type {Record<string, string>}
+ */
+const TAG_ALIASES = { 'pa-pk': 'pnb', 'pa-arab': 'pnb', 'pa-arab-pk': 'pnb' };
+
+/**
  * Pick the best supported locale out of an `Accept-Language` header
  * (or any comma separated list of language tags), honouring q-weights.
  *
@@ -128,7 +138,8 @@ export function detectLocale(header, fallback = 'en') {
     .sort((a, b) => b.quality - a.quality || a.index - b.index);
 
   for (const { tag } of ranked) {
-    const primary = LOCALE_ALIASES[tag.split('-')[0]] ?? tag.split('-')[0];
+    const primary =
+      TAG_ALIASES[tag] ?? LOCALE_ALIASES[tag.split('-')[0]] ?? tag.split('-')[0];
     if (isSupportedLocale(primary)) return primary;
   }
 
