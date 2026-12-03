@@ -6,6 +6,7 @@
   import { localeDir } from '$lib/config/locales.js';
   import LanguageSelect from '$lib/components/LanguageSelect.svelte';
   import WorldMap from '$lib/components/love/WorldMap.svelte';
+  import WorldGlobe from '$lib/components/love/WorldGlobe.svelte';
   import CountUp from '$lib/components/love/CountUp.svelte';
   import VoicesOfPeace from '$lib/components/love/VoicesOfPeace.svelte';
   import {
@@ -132,18 +133,36 @@
 
   <!-- ── Map ─────────────────────────────────────────────────────────── -->
   <section class="map-card">
-    <WorldMap
-      {counts}
-      interactive
-      label={country}
-      {fmt}
-      {dir}
-      countLabel={$t('love.tooltip.Agrees')}
-      emptyLabel={$t('love.lovemap.be_first')}
-      {quoteFor}
-      highlight={activeQuote?.iso3 ?? []}
-      onpick={pickCountry}
-    />
+    <!-- A flat map on a phone is a thin strip: there the world is a globe to turn. -->
+    <div class="flat">
+      <WorldMap
+        {counts}
+        interactive
+        label={country}
+        {fmt}
+        {dir}
+        countLabel={$t('love.tooltip.Agrees')}
+        emptyLabel={$t('love.lovemap.be_first')}
+        {quoteFor}
+        highlight={activeQuote?.iso3 ?? []}
+        onpick={pickCountry}
+      />
+    </div>
+    <div class="round">
+      <WorldGlobe
+        {counts}
+        interactive
+        label={country}
+        {fmt}
+        {dir}
+        countLabel={$t('love.tooltip.Agrees')}
+        emptyLabel={$t('love.lovemap.be_first')}
+        {quoteFor}
+        highlight={activeQuote?.iso3 ?? []}
+        onpick={pickCountry}
+      />
+      <p class="turn-hint" aria-hidden="true">⟵ 🌍 ⟶</p>
+    </div>
     <div class="legend">
       <span>{$t('love.lovemap.legend_few')}</span>
       <span class="ramp"></span>
@@ -414,6 +433,16 @@
     max-width: 1200px;
     margin: 26px auto 0;
     padding: 18px 18px 14px;
+  }
+  .map-card .round {
+    display: none;
+  }
+  .turn-hint {
+    margin: 2px 0 0;
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 0.3em;
+    color: rgba(255, 255, 255, 0.4);
   }
   .legend {
     display: flex;
@@ -709,6 +738,12 @@
     }
     .map-card {
       padding: 8px 4px;
+    }
+    .map-card .flat {
+      display: none;
+    }
+    .map-card .round {
+      display: block;
     }
   }
 
