@@ -44,6 +44,10 @@
   let trigger = $state();
   /** @type {HTMLUListElement | undefined} */
   let listEl = $state();
+  /** @type {HTMLDivElement | undefined} */
+  let panelEl = $state();
+  /** Which edge of the trigger the panel hangs from; flipped when it would overflow the viewport. */
+  let flip = $state(false);
 
   let selectedCode = $derived(current ?? $locale);
   let selected = $derived(localeMeta(selectedCode));
@@ -61,15 +65,25 @@
 
   async function openMenu() {
     open = true;
+    flip = false;
     query = '';
     activeIndex = Math.max(
       0,
       LANGUAGES.findIndex((l) => l.code === selectedCode)
     );
     await tick();
+    fitPanel();
     if (searchInput) searchInput.focus();
     else listEl?.focus();
     scrollActiveIntoView();
+  }
+
+  /** Keep the panel on screen: if it spills past either side, hang it from the other edge. */
+  function fitPanel() {
+    if (!panelEl) return;
+    const margin = 8;
+    const r = panelEl.getBoundingClientRect();
+    if (r.left < margin || r.right > window.innerWidth - margin) flip = true;
   }
 
   function closeMenu(focusTrigger = true) {
@@ -189,7 +203,7 @@
   </button>
 
   {#if open}
-    <div class="ls-panel">
+    <div class="ls-panel" class:ls-panel-flip={flip} bind:this={panelEl}>
       {#if LANGUAGES.length > SEARCH_THRESHOLD}
         <input
           class="ls-search"
@@ -335,6 +349,11 @@
     border-radius: 0.9rem;
     box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
     animation: ls-in 0.15s ease-out;
+  }
+
+  .ls-panel-flip {
+    inset-inline-end: auto;
+    inset-inline-start: 0;
   }
 
   @keyframes ls-in {
