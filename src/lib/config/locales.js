@@ -49,7 +49,12 @@ export const LANGUAGES = [
   { code: 'ha', name: 'Hausa', label: 'Hausa', flag: '🌍', dir: 'ltr', htmlLang: 'ha-NG' },
   { code: 'jv', name: 'Javanese', label: 'Basa Jawa', flag: '🇮🇩', dir: 'ltr', htmlLang: 'jv-ID' },
   { code: 'th', name: 'Thai', label: 'ไทย', flag: '🇹🇭', dir: 'ltr', htmlLang: 'th-TH', font: 'Noto Sans Thai' },
-  { code: 'am', name: 'Amharic', label: 'አማርኛ', flag: '🇪🇹', dir: 'ltr', htmlLang: 'am-ET', font: 'Noto Sans Ethiopic' }
+  { code: 'am', name: 'Amharic', label: 'አማርኛ', flag: '🇪🇹', dir: 'ltr', htmlLang: 'am-ET', font: 'Noto Sans Ethiopic' },
+  { code: 'mr', name: 'Marathi', label: 'मराठी', flag: '🇮🇳', dir: 'ltr', htmlLang: 'mr-IN', font: 'Noto Sans Devanagari' },
+  { code: 'te', name: 'Telugu', label: 'తెలుగు', flag: '🇮🇳', dir: 'ltr', htmlLang: 'te-IN', font: 'Noto Sans Telugu' },
+  { code: 'ta', name: 'Tamil', label: 'தமிழ்', flag: '🇮🇳', dir: 'ltr', htmlLang: 'ta-IN', font: 'Noto Sans Tamil' },
+  { code: 'gu', name: 'Gujarati', label: 'ગુજરાતી', flag: '🇮🇳', dir: 'ltr', htmlLang: 'gu-IN', font: 'Noto Sans Gujarati' },
+  { code: 'kn', name: 'Kannada', label: 'ಕನ್ನಡ', flag: '🇮🇳', dir: 'ltr', htmlLang: 'kn-IN', font: 'Noto Sans Kannada' }
 ];
 
 export const DEFAULT_LOCALE = 'he';
