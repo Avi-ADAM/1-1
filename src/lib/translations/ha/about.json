@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Game da Mu | Yarjejeniya don Zaman Lafiya da Tsaro",
+  "metaDescription": "Dandalin duniya don sanarwar kai ta rashin tashin hankali da rashin tilastawa",
+  "dir": "ltr",
+  "heroTitle": "Gaskiya mai sauƙi:",
+  "heroSubtitle": "Mun riga mun amince da duniya mai zaman lafiya",
+  "heroLead": "A kowane harshe, al'ada da ƙasa, mutane suna da buri ɗaya na asali — su yi rayuwa babu tashin hankali da tilastawa. Duk da haka yaƙe-yaƙe, zalunci da rikice-rikice suna ci gaba. Sanarwa ɗaya ta bai ɗaya tana canza komai.",
+  "visionTitle": "Buri",
+  "visionText": "Dandalin dijital na duniya inda 'yan ƙasa daga kowace ƙasa suke sanar da kansu alƙawarinsu na rashin tashin hankali da rashin tilastawa — kuma tare suke tabbatar da cewa yawancin mutane masu shiru suna son duniya ɗaya mai zaman lafiya.",
+  "missionTitle": "Manufa",
+  "missionText": "Zama kayan aiki na zahiri don sake gina amana tsakanin al'ummomi da ƙasashe masu gaba da juna. Muna wuce diflomasiyyar hukuma don ƙirƙirar haƙiƙanin amincewa daga talakawa — zaman lafiya daga ƙasa zuwa sama.",
+  "principleTitle": "Ƙa'idar Jagora",
+  "principleText": "Ma'ajiyar bayanan yarjejeniyoyi za ta tabbatar da cewa yawancin mutane masu shiru a duniya suna da buri ɗaya na asali na rayuwa babu tashin hankali da tilastawa, duk da manyan bambance-bambance na siyasa da al'adu.",
+  "audienceTabs": [
+    {
+      "id": "hakuri",
+      "label": "Haƙuri",
+      "title": "Haƙuri maganin duniya",
+      "text": "Kakanni sun ce: \"haƙuri maganin duniya\". Mai haƙuri ba ya tilasta wa kowa, ba ya ɗaga makami don ya sami abin da yake so. Wannan yarjejeniya tana roƙon wannan kaɗai, da sunanka: ba zan tilasta wa kowa da ƙarfi ba. Ba ta roƙonka ka canza addininka ko ra'ayinka — tana roƙonka ka faɗi abin da ka riga ka yarda da shi."
+    },
+    {
+      "id": "zumunci",
+      "label": "Zumunci",
+      "title": "Zumunci ya fi ƙarfi",
+      "text": "A ƙasar Hausa, zumunci ne ke haɗa iyalai, maƙwabta da baƙi — a kasuwa, a biki, a lokacin wahala. Musulmi da Kirista, makiyayi da manomi, duk suna rayuwa tare ta hanyar mutunta juna, ba ta tilastawa ba. Sa hannu a nan shi ne ƙara muryarka ga wannan zumunci — na mutanen da suka amince ba tare da an tilasta musu ba."
+    }
+  ],
+  "infographic1Alt": "Gaskiya mai sauƙi - mun riga mun amince",
+  "infographic2Alt": "'Yan Adam ɗaya, yarjejeniya ɗaya - hanyar zaman lafiya a duniya",
+  "infographic1Caption": "Ƙa'idodin yarjejeniyar 1💗1",
+  "infographic2Caption": "Hanyar zaman lafiya da 'yanci a duniya",
+  "peaceTitle": "Karin magana na Hausa",
+  "peaceText": "\"Zaman lafiya ya fi zama ɗan sarki.\"\nRayuwa cikin lafiya ta fi kowace daraja da kowane iko —\nkuma babu wanda zai iya kawo ta ta hanyar tilastawa.",
+  "journeyTitle": "Tafiyar matakai biliyan 9",
+  "journeyText": "Zaman lafiya na gaskiya zai zo ne kawai idan mutane biliyan 9 sun amince da juna har su ajiye makaman da aka ƙera don tilastawa da murƙushe wasu.\nWannan dandali ba gudu daga ɗabi'a ba ne — wuri ne inda muke gano cewa mutanen da ke ɗaya gefen shinge su ma sun amince da zuciya ɗaya da irin waɗannan darajoji masu tsarki na 'yanci da natsuwa.\nWannan tafiya ce ta matakai biliyan 9. Kowa yana iya ɗaukar matakinsa ɗaya kawai, kuma yana da muhimmanci ka ɗauka — domin babu wani da zai iya ɗaukar shi a madadinka.",
+  "ctaTitle": "Shiga Yarjejeniyar",
+  "ctaText": "Sanar da alƙawarinka ga duniya mai zaman lafiya",
+  "ctaButton": "Sa Hannu kan Yarjejeniyar",
+  "contactText": "Tambayoyi da tuntuɓa:",
+  "communityLinkText": "Yarjejeniyar Duniya",
+  "teamLinkText": "Shiga ƙungiyar ko tallafa wa aikin 1💗1"
+}

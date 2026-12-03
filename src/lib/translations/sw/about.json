@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Kuhusu | Makubaliano kwa Amani na Usalama",
+  "metaDescription": "Jukwaa la dunia kwa tamko la binafsi la kutotumia vurugu na kutolazimisha",
+  "dir": "ltr",
+  "heroTitle": "Ukweli rahisi:",
+  "heroSubtitle": "Tayari tunakubaliana juu ya dunia yenye amani",
+  "heroLead": "Katika kila lugha, utamaduni na taifa, watu wana tamaa ileile ya msingi — kuishi bila vurugu wala kulazimishwa. Hata hivyo vita, ukandamizaji na migogoro vinaendelea. Tamko moja la pamoja linabadilisha kila kitu.",
+  "visionTitle": "Maono",
+  "visionText": "Jukwaa la kidijitali la dunia ambapo raia wa kila taifa wanatamka binafsi ahadi yao ya kutotumia vurugu na kutolazimisha — na kwa pamoja kuthibitisha kwamba walio wengi walio kimya wanatamani dunia ileile yenye amani.",
+  "missionTitle": "Dhamira",
+  "missionText": "Kuwa chombo cha vitendo cha kujenga upya imani kati ya jamii na mataifa yanayohasimiana. Tunapita kando ya diplomasia rasmi ili kujenga maridhiano halisi kutoka kwa wananchi — amani kutoka chini kwenda juu.",
+  "principleTitle": "Kanuni Inayoongoza",
+  "principleText": "Hifadhidata ya makubaliano itathibitisha kwamba walio wengi walio kimya duniani wanashiriki tamaa ya msingi ya maisha bila vurugu wala kulazimishwa, licha ya tofauti kubwa za kisiasa na kitamaduni.",
+  "audienceTabs": [
+    {
+      "id": "utu",
+      "label": "Utu",
+      "title": "Mtu ni watu",
+      "text": "Wahenga walisema: \"mtu ni watu\" — ubinadamu wetu unapatikana ndani ya wengine. Huu ndio utu, ambao wengi barani Afrika wanauita Ubuntu. Huwezi kumlazimisha mtu ambaye utu wako umefungamana naye. Makubaliano haya yanaomba hilo tu, kwa jina lako mwenyewe: sitamlazimisha mtu yeyote kwa nguvu. Hayakuombi ubadilishe imani yako — yanakuomba useme kile unachokiamini tayari."
+    },
+    {
+      "id": "umoja",
+      "label": "Uhuru na Umoja",
+      "title": "Umoja ni nguvu",
+      "text": "Mwalimu Julius Nyerere aliongoza Tanganyika kwenye uhuru bila vita, na Kiswahili kikawa lugha iliyounganisha makabila zaidi ya mia moja bila kumlazimisha yeyote kuacha lake. \"Umoja ni nguvu, utengano ni udhaifu.\" Kusaini hapa ni kuongeza sauti yako kwenye umoja huo — wa watu wanaokubaliana bila kulazimishwa."
+    }
+  ],
+  "infographic1Alt": "Ukweli rahisi - tayari tunakubaliana",
+  "infographic2Alt": "Ubinadamu mmoja, makubaliano mamoja - njia ya amani ya dunia",
+  "infographic1Caption": "Kanuni za makubaliano ya 1💗1",
+  "infographic2Caption": "Njia ya amani na uhuru wa dunia",
+  "peaceTitle": "Wimbo wa Taifa wa Kenya — Ee Mungu Nguvu Yetu",
+  "peaceText": "Ee Mungu nguvu yetu, ilete baraka kwetu.\nHaki iwe ngao na mlinzi,\nnatukae na undugu,\namani na uhuru, raha tupate na ustawi.",
+  "journeyTitle": "Safari ya hatua bilioni 9",
+  "journeyText": "Amani ya kweli itakuja tu wakati watu bilioni 9 watakapoaminiana kiasi cha kuweka chini silaha zilizotengenezwa kuwalazimisha na kuwatiisha wengine.\nJukwaa hili si kukimbia maadili — ni mahali tunapogundua kwamba watu wa upande wa pili wa uzio nao wanakubaliana kwa moyo wote juu ya maadili yaleyale matakatifu ya uhuru na utulivu.\nHii ni safari ya hatua bilioni 9. Kila mtu anaweza kupiga hatua yake moja tu, na ni muhimu uipige — kwa sababu hakuna mwingine anayeweza kuipiga kwa niaba yako.",
+  "ctaTitle": "Jiunge na Makubaliano",
+  "ctaText": "Tamka ahadi yako kwa dunia yenye amani",
+  "ctaButton": "Saini Makubaliano",
+  "contactText": "Maswali na mawasiliano:",
+  "communityLinkText": "Makubaliano ya Dunia",
+  "teamLinkText": "Jiunge na timu au saidia kazi ya 1💗1"
+}

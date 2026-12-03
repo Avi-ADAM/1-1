@@ -1,0 +1,141 @@
+{
+    "site_title": "Peta Katentreman",
+    "site_subtitle": "Kasepakatan Donya kanggo Kamardikan lan Katentreman",
+    "title": "Gunggung kasepakatan",
+    "tooltip": {
+        "Name": "Jeneng",
+        "iso3": "ISO3",
+        "Agrees": "Kasepakatan"
+    },
+    "legend": {
+        "title": "Katrangan",
+        "high": "Akeh (100+)",
+        "medium": "Sedheng (10-99)",
+        "low": "Sithik (1-9)",
+        "none": "Durung ana"
+    },
+    "scroll": "Gulung mudhun",
+    "cta": {
+        "header": "💗 Kepéngin mlebu ing peta?",
+        "sub": "Gabung karo ewonan wong sing milih urip kanthi sarujuk siji lan sijiné",
+        "btn1": "Tandha tangani kasepakatan",
+        "btn2": "Wiwiti nggawé jaringan",
+        "footer": "Wis tandha tangan? Apik tenan! Saiki ayo wujudaké impèn iki"
+    },
+    "stats": {
+        "title": "Statistik Langsung",
+        "total": "Gunggung Kasepakatan",
+        "top": "Negara Paling Akèh",
+        "countries": "Negara sing Mèlu"
+    },
+    "loading": "Sekedhap nggih",
+    "hero_title": "Kasepakatan Donya kanggo Kamardikan lan Katentreman",
+    "hero_subtitle": "Lawang menyang impèn donya sing diadegaké saka katresnan, kamardikan lan katentreman kanggo kabèh manungsa. Pilihen langkahmu sabanjuré.",
+    "card_agreement_title": "Kasepakatan 📜",
+    "card_agreement_desc": "Wacanen isi kasepakatan sakabèhé lan mèlu owah-owahan sajarah.",
+    "card_love_title": "Peta Kasepakatan 🗺️",
+    "card_love_desc": "Delengen pira wong sing wis gabung lan sarujuk karo impèn katresnan lan kamardikan.",
+    "card_about_title": "Bab Kita 🌍",
+    "card_about_desc": "Kenalan karo kita, impèn kita, lan kenapa kita miwiti lelampahan iki.",
+    "btn_agreement": "Menyang Kasepakatan!",
+    "btn_love": "Delengen pira sing wis sarujuk",
+    "btn_about": "Mlebu lan maca",
+    "form": {
+        "name_label": "Pratelan saka:",
+        "name_placeholder": "jenengku",
+        "country_label": "saka:",
+        "country_placeholder": "Panggonanku",
+        "email_label": "Email:",
+        "email_placeholder": "emailku",
+        "submit_title": "klik kanggo kamardikan",
+        "error_name": "Jeneng kudu diisi",
+        "error_email": "Email kudu bener",
+        "error_country": "Pilih paling ora siji panggonan",
+        "error_name_taken": "Jeneng iki wis dienggo",
+        "submit_button": "Aku sarujuk 💗"
+    },
+    "declaration": {
+        "title": "Pratelan Kamardikan {{name}}:",
+        "body_1": "Aku, {{name}}, ora bakal migunakaké kekerasan utawa nglarani sapa waé.",
+        "body_2": "Amarga aku, {{name}}, ora kepéngin dadi korban kekerasan, lan amarga ora ana panguwasa, ajining urip, ancas, kapitayan, dhuwit utawa kapentingan sing bisa mbenerake nglarani uripé manungsa kanthi kekerasan utawa peksan.",
+        "body_3_start": "Saliyané iku, aku janji bakal nggawé, ngatur lan ngrampungaké prabédan panemu ing platform ",
+        "body_3_end": " kanthi sarujuk bebarengan.",
+        "body_4": "Yèn kabèh {{countries}} wis tandha tangan Konvènsi iki, aku, {{name}}, bakal nyèlèhaké gegamanku lan polisi bersenjata sing makarya atas jenengé Negara {{countries}}.",
+        "body_5": "Aku uga bakal nyèlèhaké gegaman tentara {{countries}} yèn kabèh manungsa wis tandha tangan Konvènsi iki.",
+        "body_6": "Aku pitados marang kabecikan sing ana ing jiwané manungsa, lan aku ngarep-arep yèn kabèh manungsa wis tandha tangan Konvènsi iki, kekerasan, pasulayan lan peksan ora dadi cara sesrawungan antarané manungsa manèh.",
+        "title_empty": "Pratelanku:",
+        "default_name": "sing tandha tangan ing ngisor iki",
+        "step1_title": "Langkah Kapisan — Wiwit Dina Iki",
+        "step2_title": "Langkah Kapindho — Yèn Sanegaraku Mèlu",
+        "step3_title": "Langkah Katelu — Yèn Kabèh Manungsa Mèlu",
+        "mutual_badge": "Mung lumaku yèn ana timbal balik sing jangkep lan bebarengan",
+        "reassurance": "Cathetan cilik nanging wigati: langkah kapindho lan katelu mung lumaku yèn ana timbal balik sing jangkep. Nganti wektu iku, kowé durung nyèlèhaké apa-apa. Kowé mung tandha tangan kanggo sapa kowé wis saiki."
+    },
+    "status": {
+        "loading": "sekedhap nggih",
+        "success": "kasil! mengko dihubungi",
+        "error": "kaluputan",
+        "try_again": "jajal manèh"
+    },
+    "menu": {
+        "suggest_change": "usul owah-owahan tulisan",
+        "translate": "terjemahaké",
+        "about": "bab kita",
+        "map": "Peta kasepakatan",
+        "register": "Ndaftar ing 1💗1"
+    },
+    "maze": {
+        "title": "Bingung? Ayo dirampungaké!",
+        "site_intro": "Kaca iki kaca ngarep saka",
+        "agreement_name": "Kasepakatan Donya kanggo Kamardikan",
+        "is_fabric": "yaiku \"tenunan\" sing diatur ing situs",
+        "prerequisite": "Kaca iki uga syarat wajib sadurungé ndaftar ing",
+        "after_agreement": "Sawisé ngrampungaké kasepakatan lan ngeklik tombol, pendaftaran dibukak ing",
+        "details_title": "Luwih rinci:",
+        "about_1lev1_title": "Apa iku 1💗1?",
+        "about_1lev1_body": "1💗1 iku situs dhéwé kanggo ngatur kasepakatan. Situs iki bisa nglumpukaké lan ngatur kelompok sing diarani \"tenunan\" ing sakubengé impèn utawa ancas apa waé. Ing sajroning tenunan, kowé bisa rembugan kasepakatan lan nggayuh putusan bebarengan. Kasepakatan nyakup kabèh sing ditindakaké tenunan — pambagian gawéyan, sarana lan asil.",
+        "about_fabric_title": "Kasepakatan Donya kanggo Kamardikan",
+        "about_fabric_body": "Salah siji tenunan ing 1💗1 yaiku Kasepakatan Donya kanggo Kamardikan. Ancasé nyawijèkaké sarujuké manungsa bab urip sing mardika. Amarga tenunan ing 1💗1 mlaku kanthi mardika, sarujuk karo iki dadi syarat pendaftaran.",
+        "how_works": "Kepiyé carané?",
+        "step1": "Isi jeneng, panggonan lan emailmu ing dhuwur — tulisané bakal cocog karo kowé",
+        "step2": "Klik tombol bumi kanggo ngirim kasepakatan",
+        "step3": "Sanalika pendaftaran 1💗1 bakal kabukak",
+        "visit_1lev1": "Mampir ing 1💗1",
+        "label": "Basa"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Kita kabèh wis sarujuk marang donya tanpa kekerasan. Ayo dibuktèkaké.",
+        "counter": "{{count}} wong wis mratélakaké",
+        "explain_1_title": "Masalahé",
+        "explain_1": "Ing saben basa lan budaya, manungsa kepéngin bab sing padha: urip tanpa kekerasan lan peksan. Nanging isih ana perang.",
+        "explain_2_title": "Kasunyatan sing prasaja",
+        "explain_2": "Akèh-akèhé wong sing meneng wis sarujuk. Mung durung tau diétung.",
+        "explain_3_title": "Pemecahané",
+        "explain_3": "Siji kaca, siji pratelan pribadi — lelampahan 9 milyar langkah. Langkah iki duwèkmu."
+    },
+    "lovemap": {
+        "live": "Langsung · dianyari saben menit",
+        "people_agreed": "wong wis sarujuk urip tanpa nglarani sapa waé,",
+        "in_countries": "ing {{count}} negara",
+        "lead": "Saben titik sing sumunar iku panggonan ana wong sing wis milih kasepakatan tinimbang peksan. Kaya mangkéné rupané gerakan ing wiwitané — lan saben tandha tangan ngurubaké siji titik manèh.",
+        "be_first": "Durung ana wong saka kéné — apa kowé gelem dadi sing kapisan?",
+        "legend_few": "Sithik",
+        "legend_many": "Akèh",
+        "legend_beacon": "Sing tandha tangan ing kéné",
+        "rounds_value": "{{rounds}} puteran",
+        "rounds_label": "nganti kabèh manungsa — yèn saben wong mung ngajak wong loro",
+        "countries_title": "Panggonan gerakan iki wis urip",
+        "more_countries": "lan {{count}} negara liyané",
+        "milestone_label": "Ancas sabanjuré",
+        "milestone": "Kurang {{left}} manèh supaya tekan {{goal}} tandha tangan",
+        "two_text": "Owah-owahan ora bakal teka saka dhuwur. Owah-owahan mlaku saka wong menyang wong: saben sing tandha tangan nularaké marang wong loro, lan saben wong mau marang wong loro manèh.",
+        "share_btn": "Tularaké marang wong loro 💗",
+        "share_text": "{{count}} wong wis mratélakaké ora bakal nglarani sapa waé. Aku uga. Kowé gelem mèlu?",
+        "copied": "Pranala wis disalin ✓",
+        "strip_title": "Gerakan iki saya gedhé",
+        "strip_cta": "Deleng peta langsung"
+    }
+}

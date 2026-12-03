@@ -1,0 +1,141 @@
+{
+    "site_title": "Ramani ya Amani",
+    "site_subtitle": "Makubaliano ya Dunia kwa Uhuru na Usalama",
+    "title": "Jumla ya makubaliano",
+    "tooltip": {
+        "Name": "Jina",
+        "iso3": "ISO3",
+        "Agrees": "Makubaliano"
+    },
+    "legend": {
+        "title": "Ufunguo",
+        "high": "Juu (100+)",
+        "medium": "Wastani (10-99)",
+        "low": "Chini (1-9)",
+        "none": "Bado hakuna"
+    },
+    "scroll": "Sogeza chini",
+    "cta": {
+        "header": "💗 Ungependa kuwa kwenye ramani?",
+        "sub": "Jiunge na maelfu wanaochagua kuishi kwa ridhaa ya pande zote",
+        "btn1": "Saini makubaliano",
+        "btn2": "Anza kujenga mitandao",
+        "footer": "Umeshasaini? Vizuri sana! Sasa tufanye maono haya kuwa kweli"
+    },
+    "stats": {
+        "title": "Takwimu za Moja kwa Moja",
+        "total": "Jumla ya Makubaliano",
+        "top": "Nchi Inayoongoza",
+        "countries": "Nchi Zinazoshiriki"
+    },
+    "loading": "Subiri kidogo tafadhali",
+    "hero_title": "Makubaliano ya Dunia kwa Uhuru na Usalama",
+    "hero_subtitle": "Mlango wa maono ya dunia iliyojengwa juu ya upendo, uhuru na usalama kwa binadamu wote. Chagua hatua yako inayofuata.",
+    "card_agreement_title": "Makubaliano 📜",
+    "card_agreement_desc": "Soma maandishi kamili ya makubaliano na ujiunge na mabadiliko ya kihistoria.",
+    "card_love_title": "Ramani ya Makubaliano 🗺️",
+    "card_love_desc": "Ona ni watu wangapi tayari wamejiunga na kukubali maono ya upendo na uhuru.",
+    "card_about_title": "Kuhusu Sisi 🌍",
+    "card_about_desc": "Tufahamu, ujue maono yetu na kwa nini tulianza safari hii.",
+    "btn_agreement": "Kwenye Makubaliano!",
+    "btn_love": "Ona wangapi wamekubali",
+    "btn_about": "Ingia usome",
+    "form": {
+        "name_label": "Tamko la:",
+        "name_placeholder": "jina langu",
+        "country_label": "kutoka:",
+        "country_placeholder": "Mahali pangu",
+        "email_label": "Barua pepe:",
+        "email_placeholder": "barua pepe yangu",
+        "submit_title": "bofya kwa ajili ya uhuru",
+        "error_name": "Jina linahitajika",
+        "error_email": "Barua pepe sahihi inahitajika",
+        "error_country": "Chagua angalau mahali pamoja",
+        "error_name_taken": "Jina hili limeshachukuliwa",
+        "submit_button": "Nakubali 💗"
+    },
+    "declaration": {
+        "title": "Tamko la Uhuru la {{name}}:",
+        "body_1": "Mimi, {{name}}, sitatumia kamwe vurugu wala kumdhuru mtu yeyote.",
+        "body_2": "Kwa sababu mimi, {{name}}, sitaki kuwa mhanga wa vurugu, na kwa sababu hakuna mamlaka, thamani, lengo, imani, fedha wala maslahi yanayohalalisha kudhuru maisha ya mtu kwa vurugu au kulazimisha.",
+        "body_3_start": "Zaidi ya hayo, ninaahidi kuanzisha, kusimamia na kutatua tofauti kwenye jukwaa la ",
+        "body_3_end": " kwa makubaliano ya pande zote.",
+        "body_4": "Wakati {{countries}} yote itakapotia saini Mkataba huu, mimi, {{name}}, nitaacha silaha zangu na polisi wenye silaha wanaofanya kazi kwa niaba ya Dola ya {{countries}}.",
+        "body_5": "Pia nitaacha silaha za jeshi la {{countries}} wakati binadamu wote watakapotia saini Mkataba huu.",
+        "body_6": "Ninaamini wema ulio ndani ya ubinadamu, na ninatumaini kwamba binadamu wote watakapotia saini Mkataba huu, vurugu, migogoro na kulazimishana havitakuwa tena njia za mawasiliano kati ya watu.",
+        "title_empty": "Tamko Langu:",
+        "default_name": "aliyetia saini hapa chini",
+        "step1_title": "Hatua ya Kwanza — Kuanzia Leo",
+        "step2_title": "Hatua ya Pili — Nchi Yangu Yote Itakapojiunga",
+        "step3_title": "Hatua ya Tatu — Binadamu Wote Watakapojiunga",
+        "mutual_badge": "Inafanya kazi tu kwa usawa kamili na wa wakati mmoja",
+        "reassurance": "Taarifa ndogo lakini muhimu: hatua ya pili na ya tatu zinaanza kufanya kazi tu kwa usawa kamili wa pande zote. Hadi wakati huo, hujaacha chochote. Umesaini tu kwa ajili ya mtu ulivyo tayari leo."
+    },
+    "status": {
+        "loading": "subiri kidogo tafadhali",
+        "success": "imefanikiwa! tutawasiliana nawe",
+        "error": "hitilafu",
+        "try_again": "jaribu tena"
+    },
+    "menu": {
+        "suggest_change": "pendekeza mabadiliko ya maandishi",
+        "translate": "tafsiri",
+        "about": "kuhusu",
+        "map": "Ramani ya makubaliano",
+        "register": "Jisajili 1💗1"
+    },
+    "maze": {
+        "title": "Umechanganyikiwa? Tuweke mambo sawa!",
+        "site_intro": "Ukurasa huu ni ukurasa wa mwanzo wa",
+        "agreement_name": "Maridhiano ya Dunia kwa Uhuru",
+        "is_fabric": "ambayo ni \"kitambaa\" kinachoendeshwa kwenye tovuti ya",
+        "prerequisite": "Ukurasa huu pia ni sharti la lazima kabla ya kujisajili kwenye",
+        "after_agreement": "Baada ya kukamilisha makubaliano na kubofya kitufe, usajili hufunguka kwenye",
+        "details_title": "Kwa undani zaidi:",
+        "about_1lev1_title": "1💗1 ni nini?",
+        "about_1lev1_body": "1💗1 ni tovuti tofauti ya kusimamia makubaliano. Inaweza kukusanya na kuendesha vikundi vinavyoitwa \"vitambaa\" kuzunguka ndoto au lengo lolote. Ndani ya kitambaa mnaweza kujadiliana makubaliano na kufikia uamuzi wa pamoja. Makubaliano yanahusu kila kitu kitambaa kinachofanya — mgawanyo wa kazi, rasilimali na mapato.",
+        "about_fabric_title": "Maridhiano ya Dunia kwa Uhuru",
+        "about_fabric_body": "Moja ya vitambaa kwenye 1💗1 ni Maridhiano ya Dunia kwa Uhuru. Lengo lake ni kuunganisha makubaliano ya binadamu juu ya maisha huru. Kwa kuwa vitambaa kwenye 1💗1 vinaendeshwa kwa uhuru, kukubali hili ni sharti la usajili.",
+        "how_works": "Inafanyaje kazi?",
+        "step1": "Jaza jina lako, mahali na barua pepe hapo juu — maandishi yatakuwa yako binafsi",
+        "step2": "Bofya kitufe cha dunia kutuma makubaliano",
+        "step3": "Usajili wa 1💗1 utafunguka mara moja baadaye",
+        "visit_1lev1": "Tembelea 1💗1",
+        "label": "Lugha"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Sote tayari tunakubaliana juu ya dunia isiyo na vurugu. Tuthibitishe.",
+        "counter": "Watu {{count}} wameshatoa tamko",
+        "explain_1_title": "Tatizo",
+        "explain_1": "Katika kila lugha na utamaduni watu wanataka kitu kimoja: maisha bila vurugu wala kulazimishwa. Hata hivyo kuna vita.",
+        "explain_2_title": "Ukweli rahisi",
+        "explain_2": "Walio wengi walio kimya wanakubali. Hawajawahi tu kuhesabiwa.",
+        "explain_3_title": "Suluhisho",
+        "explain_3": "Ukurasa mmoja, tamko moja la binafsi — safari ya hatua bilioni 9. Hatua hii ni yako."
+    },
+    "lovemap": {
+        "live": "Moja kwa moja · inasasishwa kila dakika",
+        "people_agreed": "watu wameshakubali kuishi bila kumdhuru mtu yeyote,",
+        "in_countries": "katika nchi {{count}}",
+        "lead": "Kila nukta inayong'aa ni mahali ambapo mtu tayari amechagua makubaliano badala ya nguvu. Hivi ndivyo vuguvugu linavyoonekana mwanzoni — na kila saini inawasha nukta moja zaidi.",
+        "be_first": "Bado hakuna mtu kutoka hapa — utakuwa wa kwanza?",
+        "legend_few": "Wachache",
+        "legend_many": "Wengi",
+        "legend_beacon": "Waliosaini hapa",
+        "rounds_value": "Mizunguko {{rounds}}",
+        "rounds_label": "hadi binadamu wote — kama kila mtu ataleta wawili tu",
+        "countries_title": "Mahali vuguvugu tayari lipo",
+        "more_countries": "na nchi nyingine {{count}}",
+        "milestone_label": "Lengo linalofuata",
+        "milestone": "Wamebaki {{left}} kufikia saini {{goal}}",
+        "two_text": "Mabadiliko hayatatoka juu. Yanapita kutoka mtu hadi mtu: kila anayesaini anampa wawili, na kila mmoja wao anawapa wawili wengine.",
+        "share_btn": "Wapitishie wawili 💗",
+        "share_text": "Watu {{count}} wameshatamka kwamba hawatamdhuru mtu yeyote kamwe. Mimi pia. Utajiunga?",
+        "copied": "Kiungo kimenakiliwa ✓",
+        "strip_title": "Vuguvugu linakua",
+        "strip_cta": "Ona ramani ya moja kwa moja"
+    }
+}

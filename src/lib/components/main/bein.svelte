@@ -31,7 +31,12 @@
       vi: "Xin chào",
       it: "Ciao",
       ko: "안녕하세요",
-      fil: "Kumusta"
+      fil: "Kumusta",
+      sw: "Habari",
+      ha: "Sannu",
+      jv: "Sugeng rawuh",
+      th: "สวัสดี",
+      am: "ሰላም"
     },
     received: {
       he: 'הסכמתך התקבלה 💗',
@@ -54,7 +59,12 @@
       vi: "Đã nhận được sự đồng thuận của bạn 💗",
       it: "Abbiamo ricevuto la tua adesione 💗",
       ko: "당신의 합의가 접수되었습니다 💗",
-      fil: "Natanggap na ang iyong pagsang-ayon 💗"
+      fil: "Natanggap na ang iyong pagsang-ayon 💗",
+      sw: "Makubaliano yako yamepokelewa 💗",
+      ha: "An karɓi amincewarka 💗",
+      jv: "Kasepakatanmu wis ditampa 💗",
+      th: "ได้รับข้อตกลงของคุณแล้ว 💗",
+      am: "ስምምነትዎ ደርሷል 💗"
     },
     number: {
       he: 'מספר החתימה שלך: {n}',
@@ -77,7 +87,12 @@
       vi: "Bạn là người ký thứ {n}",
       it: "Sei la firma n. {n}",
       ko: "당신은 {n}번째 서명자입니다",
-      fil: "Ikaw ang ika-{n} na lumagda"
+      fil: "Ikaw ang ika-{n} na lumagda",
+      sw: "Wewe ni msaini wa {n}",
+      ha: "Kai ne mai sa hannu na {n}",
+      jv: "Kowé sing tandha tangan nomer {n}",
+      th: "คุณคือผู้ลงนามคนที่ {n}",
+      am: "እርስዎ {n}ኛው ፈራሚ ነዎት"
     },
     headline: {
       he: 'הצעד הבא: להסביר לשני אנשים',
@@ -100,7 +115,12 @@
       vi: "Bước tiếp theo: giải thích cho hai người",
       it: "Prossimo passo: spiegalo a due persone",
       ko: "다음 걸음: 두 사람에게 설명해 주세요",
-      fil: "Susunod na hakbang: ipaliwanag ito sa dalawang tao"
+      fil: "Susunod na hakbang: ipaliwanag ito sa dalawang tao",
+      sw: "Hatua inayofuata: waeleze watu wawili",
+      ha: "Mataki na gaba: ka bayyana wa mutum biyu",
+      jv: "Langkah sabanjuré: terangna marang wong loro",
+      th: "ก้าวต่อไป: อธิบายให้คนสองคนฟัง",
+      am: "ቀጣዩ እርምጃ፦ ለሁለት ሰዎች ያስረዱ"
     },
     sub: {
       he: 'ההסכמה עוברת הכי טוב מאדם לאדם. כדאי לשלוח את הקישור האישי לשני אנשים קרובים — ולדבר איתם על זה. כך, שניים־שניים, מגיעים לכל 8 מיליארד בני האדם.',
@@ -123,7 +143,12 @@
       vi: "Bản đồng thuận lan tỏa tốt nhất từ người sang người. Hãy gửi liên kết cá nhân của bạn cho hai người thân thiết — và trò chuyện với họ về điều này. Cứ hai người một, đó là cách chúng ta đến được với cả 8 tỷ người.",
       it: "L'accordo viaggia meglio da persona a persona. Manda il tuo link personale a due persone a te vicine — e parlane con loro. Due alla volta, è così che arriviamo a tutti gli 8 miliardi.",
       ko: "이 합의는 사람에서 사람으로 가장 잘 전해집니다. 개인 링크를 가까운 두 사람에게 보내고, 이에 대해 이야기를 나눠 보세요. 두 명씩, 그렇게 우리는 80억 모두에게 닿습니다.",
-      fil: "Pinakamabisang kumakalat ang kasunduan mula tao patungo sa tao. Ipadala ang iyong personal na link sa dalawang taong malapit sa iyo — at kausapin sila tungkol dito. Dalawa-dalawa, ganyan natin maaabot ang lahat ng 8 bilyon."
+      fil: "Pinakamabisang kumakalat ang kasunduan mula tao patungo sa tao. Ipadala ang iyong personal na link sa dalawang taong malapit sa iyo — at kausapin sila tungkol dito. Dalawa-dalawa, ganyan natin maaabot ang lahat ng 8 bilyon.",
+      sw: "Makubaliano haya husafiri vizuri zaidi kutoka mtu hadi mtu. Tuma kiungo chako binafsi kwa watu wawili wa karibu yako — na mzungumze kuhusu jambo hili. Wawili wawili, hivyo ndivyo tutawafikia wote bilioni 8.",
+      ha: "Wannan yarjejeniya tana yaɗuwa mafi kyau daga mutum zuwa mutum. Aika hanyar haɗinka ta musamman ga mutum biyu na kusa da kai — kuma ku tattauna game da ita. Biyu-biyu, haka za mu kai ga dukkan mutane biliyan 8.",
+      jv: "Kasepakatan iki paling apik nyebar saka wong menyang wong. Kirimen pranala pribadimu marang wong loro sing cedhak karo kowé — lan rembugan bab iki karo wong-wong mau. Loro-loro, mangkono carané kita tekan kabèh 8 milyar manungsa.",
+      th: "ข้อตกลงนี้เดินทางได้ดีที่สุดจากคนสู่คน ส่งลิงก์ส่วนตัวของคุณให้คนใกล้ตัวสองคน — แล้วคุยกับพวกเขาเรื่องนี้ ทีละสองคน นี่แหละคือวิธีที่เราจะไปถึงทั้ง 8 พันล้านคน",
+      am: "ይህ ስምምነት በተሻለ የሚጓዘው ከሰው ወደ ሰው ነው። የግል ሊንክዎን ለሁለት የቅርብ ሰዎች ይላኩ — ስለዚህም ያነጋግሯቸው። ሁለት ሁለት እያልን፣ በዚህ መንገድ ሁሉንም 8 ቢሊዮን ሰዎች እንደርሳለን።"
     },
     math: {
       he: '33 סבבים של „כל אחד מביא שניים” = כל האנושות',
@@ -146,7 +171,12 @@
       vi: "33 vòng “mỗi người mời hai người” = toàn nhân loại",
       it: "33 giri di “ognuno ne porta due” = tutta l'umanità",
       ko: "“모두가 두 명씩” 33단계 = 온 인류",
-      fil: "33 ikot ng “bawat isa ay magdala ng dalawa” = buong sangkatauhan"
+      fil: "33 ikot ng “bawat isa ay magdala ng dalawa” = buong sangkatauhan",
+      sw: "Mizunguko 33 ya “kila mtu alete wawili” = binadamu wote",
+      ha: "Zagaye 33 na “kowa ya kawo biyu” = dukkan 'yan Adam",
+      jv: "33 puteran “saben wong ngajak loro” = kabèh manungsa",
+      th: "33 รอบของ “ทุกคนชวนสองคน” = มนุษยชาติทั้งหมด",
+      am: "33 ዙሮች የ“እያንዳንዱ ሁለት ያምጣ” = መላው የሰው ልጅ"
     },
     message: {
       he: 'חתמתי על ההסכמה העולמית לחירות ולשלום. חשוב לי לשמוע מה דעתך — קריאה של דקה:',
@@ -169,7 +199,12 @@
       vi: "Mình vừa ký bản đồng thuận toàn cầu vì tự do và hòa bình. Mình rất muốn biết bạn nghĩ gì — đọc chỉ mất một phút:",
       it: "Ho firmato l'accordo mondiale per la libertà e la pace. Mi piacerebbe davvero sapere cosa ne pensi — si legge in un minuto:",
       ko: "자유와 평화를 위한 세계 합의에 서명했어요. 네 생각이 정말 궁금해 — 1분이면 읽을 수 있어:",
-      fil: "Pumirma ako sa pandaigdigang kasunduan para sa kalayaan at kapayapaan. Gusto ko talagang malaman ang iniisip mo — isang minuto lang basahin:"
+      fil: "Pumirma ako sa pandaigdigang kasunduan para sa kalayaan at kapayapaan. Gusto ko talagang malaman ang iniisip mo — isang minuto lang basahin:",
+      sw: "Nimesaini makubaliano ya dunia kwa uhuru na amani. Ningependa sana kujua unaonaje — inasomwa kwa dakika moja:",
+      ha: "Na sa hannu kan yarjejeniyar duniya don 'yanci da zaman lafiya. Ina so in ji ra'ayinka — karatun minti ɗaya ne kawai:",
+      jv: "Aku wis tandha tangan kasepakatan donya kanggo kamardikan lan katentreman. Aku kepéngin ngerti panemumu — macané mung sak menit:",
+      th: "ฉันลงนามในข้อตกลงโลกเพื่อเสรีภาพและสันติภาพแล้ว อยากรู้จริง ๆ ว่าคุณคิดอย่างไร — อ่านแค่นาทีเดียว:",
+      am: "ለነጻነትና ለሰላም የዓለም ስምምነትን ፈርሜያለሁ። ምን እንደምታስብ በእውነት ማወቅ እፈልጋለሁ — ለማንበብ አንድ ደቂቃ ብቻ ነው፦"
     },
     linkLabel: {
       he: 'הקישור האישי שלך', en: 'Your personal link', ar: 'رابطك الشخصي', fa: 'پیوند شخصی شما',
@@ -184,7 +219,12 @@
       vi: "Liên kết cá nhân của bạn",
       it: "Il tuo link personale",
       ko: "개인 링크",
-      fil: "Ang iyong personal na link"
+      fil: "Ang iyong personal na link",
+      sw: "Kiungo chako binafsi",
+      ha: "Hanyar haɗinka ta musamman",
+      jv: "Pranala pribadimu",
+      th: "ลิงก์ส่วนตัวของคุณ",
+      am: "የግል ሊንክዎ"
     },
     whatsapp: {
       he: 'שליחה בוואטסאפ', en: 'Send on WhatsApp', ar: 'إرسال عبر واتساب', fa: 'ارسال در واتس‌اپ',
@@ -199,7 +239,12 @@
       vi: "Gửi qua WhatsApp",
       it: "Invia su WhatsApp",
       ko: "WhatsApp으로 보내기",
-      fil: "Ipadala sa WhatsApp"
+      fil: "Ipadala sa WhatsApp",
+      sw: "Tuma kwa WhatsApp",
+      ha: "Aika ta WhatsApp",
+      jv: "Kirim liwat WhatsApp",
+      th: "ส่งทาง WhatsApp",
+      am: "በWhatsApp ይላኩ"
     },
     telegram: { he: 'טלגרם', ar: 'تيليجرام', fa: 'تلگرام', en: 'Telegram' },
     email: {
@@ -214,7 +259,12 @@
       vi: "Email",
       it: "Email",
       ko: "이메일",
-      fil: "Email"
+      fil: "Email",
+      sw: "Barua pepe",
+      ha: "Imel",
+      jv: "Email",
+      th: "อีเมล",
+      am: "ኢሜይል"
     },
     copy: {
       he: 'העתקת הקישור', en: 'Copy link', ar: 'نسخ الرابط', fa: 'کپی پیوند', es: 'Copiar enlace',
@@ -229,7 +279,12 @@
       vi: "Sao chép liên kết",
       it: "Copia il link",
       ko: "링크 복사",
-      fil: "Kopyahin ang link"
+      fil: "Kopyahin ang link",
+      sw: "Nakili kiungo",
+      ha: "Kwafi hanyar haɗi",
+      jv: "Salin pranala",
+      th: "คัดลอกลิงก์",
+      am: "ሊንኩን ይቅዱ"
     },
     copied: {
       he: 'הועתק ✓', en: 'Copied ✓', ar: 'تم النسخ ✓', fa: 'کپی شد ✓', es: 'Copiado ✓', fr: 'Copié ✓',
@@ -243,7 +298,12 @@
       vi: "Đã sao chép ✓",
       it: "Copiato ✓",
       ko: "복사됨 ✓",
-      fil: "Nakopya ✓"
+      fil: "Nakopya ✓",
+      sw: "Kimenakiliwa ✓",
+      ha: "An kwafa ✓",
+      jv: "Wis disalin ✓",
+      th: "คัดลอกแล้ว ✓",
+      am: "ተቀድቷል ✓"
     },
     more: {
       he: 'שיתוף בדרך אחרת', en: 'Share another way', ar: 'مشاركة بطريقة أخرى', fa: 'اشتراک به روشی دیگر',
@@ -258,7 +318,12 @@
       vi: "Chia sẻ cách khác",
       it: "Condividi in un altro modo",
       ko: "다른 방법으로 공유",
-      fil: "Ibahagi sa ibang paraan"
+      fil: "Ibahagi sa ibang paraan",
+      sw: "Shiriki kwa njia nyingine",
+      ha: "Raba ta wata hanya",
+      jv: "Bagekaké nganggo cara liya",
+      th: "แชร์ด้วยวิธีอื่น",
+      am: "በሌላ መንገድ ያጋሩ"
     },
     progress: {
       he: 'שיתופים: {n} מתוך 2', en: 'Shared: {n} of 2', ar: 'شاركت: {n} من 2', fa: 'اشتراک‌ها: {n} از ۲',
@@ -273,7 +338,12 @@
       vi: "Đã chia sẻ: {n} / 2",
       it: "Condiviso: {n} su 2",
       ko: "공유함: 2명 중 {n}명",
-      fil: "Naibahagi: {n} sa 2"
+      fil: "Naibahagi: {n} sa 2",
+      sw: "Umeshiriki: {n} kati ya 2",
+      ha: "An raba: {n} cikin 2",
+      jv: "Wis dibagi: {n} saka 2",
+      th: "แชร์แล้ว: {n} จาก 2",
+      am: "የተጋራ፦ ከ2 {n}"
     },
     progressDone: {
       he: 'מעולה — כל שיתוף נוסף מכפיל את המעגל.',
@@ -296,7 +366,12 @@
       vi: "Tuyệt vời — mỗi lần chia sẻ thêm lại nhân đôi vòng tròn.",
       it: "Splendido — ogni condivisione in più raddoppia il cerchio.",
       ko: "멋져요 — 공유할 때마다 원이 두 배로 커집니다.",
-      fil: "Ang galing — bawat dagdag na pagbabahagi ay nagdodoble sa bilog."
+      fil: "Ang galing — bawat dagdag na pagbabahagi ay nagdodoble sa bilog.",
+      sw: "Safi sana — kila kushiriki kwa ziada kunaongeza mduara mara mbili.",
+      ha: "Madalla — kowane ƙarin rabawa yana ninka da'irar.",
+      jv: "Apik tenan — saben bagi tambahan nikelaké bunderané.",
+      th: "ยอดเยี่ยม — ทุกการแชร์เพิ่มทำให้วงกว้างขึ้นเป็นสองเท่า",
+      am: "ድንቅ ነው — እያንዳንዱ ተጨማሪ ማጋራት ክበቡን እጥፍ ያደርጋል።"
     },
     row1lev1: {
       he: 'רוצים להתנהל בהסכמה כבר עכשיו — ביום־יום, בעסקים ובעבודה?',
@@ -319,7 +394,12 @@
       vi: "Bạn muốn làm việc bằng sự đồng thuận ngay từ hôm nay — trong cuộc sống hằng ngày, kinh doanh và công việc?",
       it: "Vuoi agire nel consenso già da oggi — nella vita quotidiana, negli affari e nel lavoro?",
       ko: "오늘부터 일상과 사업과 일에서 합의로 일하고 싶으신가요?",
-      fil: "Gusto mo bang kumilos sa pamamagitan ng pagkakasundo simula ngayon — sa araw-araw, sa negosyo at sa trabaho?"
+      fil: "Gusto mo bang kumilos sa pamamagitan ng pagkakasundo simula ngayon — sa araw-araw, sa negosyo at sa trabaho?",
+      sw: "Ungependa kufanya kazi kwa makubaliano kuanzia leo — katika maisha ya kila siku, biashara na kazi?",
+      ha: "Kana so ka yi aiki ta hanyar yarjejeniya tun daga yau — a rayuwar yau da kullum, kasuwanci da aiki?",
+      jv: "Kepéngin makarya kanthi kasepakatan wiwit dina iki — ing urip saben dina, dagang lan gawéyan?",
+      th: "อยากทำงานด้วยข้อตกลงตั้งแต่วันนี้ไหม — ในชีวิตประจำวัน ธุรกิจ และการงาน?",
+      am: "ከዛሬ ጀምሮ በስምምነት መሥራት ይፈልጋሉ — በዕለት ተዕለት ሕይወት፣ በንግድና በሥራ?"
     },
     rowConsensus: {
       he: 'רוצים לפתור חילוקי דעות בהסכמה, לדון ולהגיע לקונצנזוס בנושאים גלובליים ומקומיים?',
@@ -342,7 +422,12 @@
       vi: "Bạn muốn giải quyết bất đồng bằng đồng thuận, thảo luận và đi đến nhất trí về các vấn đề toàn cầu và địa phương?",
       it: "Vuoi risolvere i disaccordi con il consenso, discutere e arrivare a un'intesa su temi globali e locali?",
       ko: "의견 차이를 합의로 해결하고, 토론하고, 세계와 지역의 문제에 대해 공감대에 이르고 싶으신가요?",
-      fil: "Gusto mo bang lutasin ang mga hindi pagkakasundo sa pagkakasundo, makipagtalakayan at magkaisa sa mga isyung pandaigdig at lokal?"
+      fil: "Gusto mo bang lutasin ang mga hindi pagkakasundo sa pagkakasundo, makipagtalakayan at magkaisa sa mga isyung pandaigdig at lokal?",
+      sw: "Ungependa kutatua tofauti kwa makubaliano, kujadiliana na kufikia maridhiano juu ya masuala ya dunia na ya ndani?",
+      ha: "Kana so ka warware saɓani ta hanyar yarjejeniya, ka tattauna, ka cimma matsaya kan al'amuran duniya da na gida?",
+      jv: "Kepéngin ngrampungaké prabédan kanthi kasepakatan, rembugan lan nggayuh mupakat bab perkara donya lan lokal?",
+      th: "อยากคลี่คลายความเห็นต่างด้วยข้อตกลง พูดคุย และหาฉันทามติในเรื่องระดับโลกและท้องถิ่นไหม?",
+      am: "አለመግባባቶችን በስምምነት መፍታት፣ መወያየትና በዓለም አቀፍና በአካባቢ ጉዳዮች ላይ የጋራ መግባባት ላይ መድረስ ይፈልጋሉ?"
     },
     consensus: { he: 'קונצנזוס', ar: 'Consensus', en: 'Consensus' },
     volunteer: {
@@ -353,7 +438,12 @@
       vi: "Tình nguyện và ủng hộ sáng kiến",
       it: "Fai volontariato e sostieni l'iniziativa",
       ko: "자원봉사하고 이 활동을 지원하기",
-      fil: "Magboluntaryo at suportahan ang inisyatiba"
+      fil: "Magboluntaryo at suportahan ang inisyatiba",
+      sw: "Jitolee na uunge mkono mpango huu",
+      ha: "Ka ba da kai ka tallafa wa wannan shiri",
+      jv: "Dadi sukarelawan lan nyengkuyung gerakan iki",
+      th: "อาสาและสนับสนุนโครงการ",
+      am: "በበጎ ፈቃድ ያገልግሉና ተነሳሽነቱን ይደግፉ"
     }
   };
   const pick = (/** @type {Record<string,string>} */ map) => map[$lang] ?? map.en;

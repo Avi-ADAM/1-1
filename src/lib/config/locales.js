@@ -44,7 +44,12 @@ export const LANGUAGES = [
   { code: 'vi', name: 'Vietnamese', label: 'Tiếng Việt', flag: '🇻🇳', dir: 'ltr', htmlLang: 'vi-VN' },
   { code: 'it', name: 'Italian', label: 'Italiano', flag: '🇮🇹', dir: 'ltr', htmlLang: 'it-IT' },
   { code: 'ko', name: 'Korean', label: '한국어', flag: '🇰🇷', dir: 'ltr', htmlLang: 'ko-KR', font: 'Noto Sans KR' },
-  { code: 'fil', name: 'Filipino Tagalog', label: 'Filipino', flag: '🇵🇭', dir: 'ltr', htmlLang: 'fil-PH' }
+  { code: 'fil', name: 'Filipino Tagalog', label: 'Filipino', flag: '🇵🇭', dir: 'ltr', htmlLang: 'fil-PH' },
+  { code: 'sw', name: 'Swahili', label: 'Kiswahili', flag: '🌍', dir: 'ltr', htmlLang: 'sw-KE' },
+  { code: 'ha', name: 'Hausa', label: 'Hausa', flag: '🌍', dir: 'ltr', htmlLang: 'ha-NG' },
+  { code: 'jv', name: 'Javanese', label: 'Basa Jawa', flag: '🇮🇩', dir: 'ltr', htmlLang: 'jv-ID' },
+  { code: 'th', name: 'Thai', label: 'ไทย', flag: '🇹🇭', dir: 'ltr', htmlLang: 'th-TH', font: 'Noto Sans Thai' },
+  { code: 'am', name: 'Amharic', label: 'አማርኛ', flag: '🇪🇹', dir: 'ltr', htmlLang: 'am-ET', font: 'Noto Sans Ethiopic' }
 ];
 
 export const DEFAULT_LOCALE = 'he';
