@@ -202,12 +202,13 @@ export const QUOTES = [
   },
   {
     id: 'dhammapada',
-    langs: ['th', 'ne', 'si'],
+    langs: ['th', 'ne', 'si', 'km'],
     text: '"เวรทั้งหลายในโลกนี้ ย่อมไม่ระงับด้วยการจองเวรเลย\nแต่ย่อมระงับด้วยการไม่จองเวร\nนี้เป็นธรรมเก่า"',
     source: 'ธรรมบท คาถาที่ 5',
     alts: {
       ne: ['वैरले वैर कहिल्यै शान्त हुँदैन,\nअवैरले मात्र वैर शान्त हुन्छ —\nयही सनातन नियम हो।', 'धम्मपद, गाथा ५'],
-      si: ['වෛරයෙන් වෛරය කිසිදා නොසංසිඳේ,\nඅවෛරයෙන්ම වෛරය සංසිඳේ —\nමෙය සනාතන ධර්මයයි.', 'ධම්මපදය, 5 වන ගාථාව']
+      si: ['වෛරයෙන් වෛරය කිසිදා නොසංසිඳේ,\nඅවෛරයෙන්ම වෛරය සංසිඳේ —\nමෙය සනාතන ධර්මයයි.', 'ධම්මපදය, 5 වන ගාථාව'],
+      km: ['ក្នុងលោកនេះ ពៀរទាំងឡាយ មិនដែលរម្ងាប់ដោយពៀរឡើយ\nពៀរទាំងឡាយ រម្ងាប់ដោយការមិនចងពៀរ\nនេះជាធម៌ដ៏ចាស់។', 'ធម្មបទ គាថាទី 5']
     },
     iso3: ['THA', 'LAO', 'KHM', 'NPL', 'LKA']
   },
@@ -412,6 +413,34 @@ export const QUOTES = [
     text: 'Umuntu ngumuntu ngabantu.',
     source: 'Isaga sesiZulu — ubuntu',
     iso3: ['ZAF']
+  },
+  {
+    id: 'izandla',
+    langs: ['xh'],
+    text: 'Izandla ziyahlambana.',
+    source: 'Isaci sesiXhosa',
+    iso3: ['ZAF']
+  },
+  {
+    id: 'nabad',
+    langs: ['so'],
+    text: 'Nabad iyo caano.',
+    source: 'Salaanta Soomaaliyeed',
+    iso3: ['SOM', 'SOL', 'DJI']
+  },
+  {
+    id: 'abishyize',
+    langs: ['rw'],
+    text: 'Abishyize hamwe nta kibananira.',
+    source: "Umugani w'Ikinyarwanda",
+    iso3: ['RWA']
+  },
+  {
+    id: 'chara',
+    langs: ['sn'],
+    text: 'Chara chimwe hachitswanyi inda.',
+    source: 'Tsumo yechiShona',
+    iso3: ['ZWE']
   },
   // Sayings from the about page tabs
   {
