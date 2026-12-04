@@ -72,7 +72,13 @@
       so: "Salaan",
       rw: "Muraho",
       sn: "Mhoro",
-      km: "សួស្តី"
+      km: "សួស្តី",
+      bg: "Здравейте",
+      sr: "Здраво",
+      hr: "Bok",
+      da: "Hej",
+      fi: "Hei",
+      no: "Hei"
     },
     received: {
       he: 'הסכמתך התקבלה 💗',
@@ -136,7 +142,13 @@
       so: "Heshiiskaaga waa la helay 💗",
       rw: "Amasezerano yawe yakiriwe 💗",
       sn: "Chibvumirano chako chagamuchirwa 💗",
-      km: "កិច្ចព្រមព្រៀងរបស់អ្នកត្រូវបានទទួល 💗"
+      km: "កិច្ចព្រមព្រៀងរបស់អ្នកត្រូវបានទទួល 💗",
+      bg: "Споразумението ви е получено 💗",
+      sr: "Ваш споразум је примљен 💗",
+      hr: "Vaš je sporazum primljen 💗",
+      da: "Din aftale er modtaget 💗",
+      fi: "Sopimuksesi on vastaanotettu 💗",
+      no: "Avtalen din er mottatt 💗"
     },
     number: {
       he: 'מספר החתימה שלך: {n}',
@@ -200,7 +212,13 @@
       so: "Saxiixaagu waa lambarka {n}",
       rw: "Umukono wawe ni nimero {n}",
       sn: "Siginecha yako inhamba {n}",
-      km: "ហត្ថលេខារបស់អ្នកជាលេខ {n}"
+      km: "ហត្ថលេខារបស់អ្នកជាលេខ {n}",
+      bg: "Вашият подпис е номер {n}",
+      sr: "Ваш потпис је број {n}",
+      hr: "Vaš potpis je broj {n}",
+      da: "Din underskrift er nummer {n}",
+      fi: "Allekirjoituksesi on numero {n}",
+      no: "Signaturen din er nummer {n}"
     },
     headline: {
       he: 'הצעד הבא: להסביר לשני אנשים',
@@ -264,7 +282,13 @@
       so: "Tallaabada xigta: u sharax laba qof",
       rw: "Intambwe ikurikira: bisobanurire abantu babiri",
       sn: "Nhanho inotevera: tsanangurira vanhu vaviri",
-      km: "ជំហានបន្ទាប់៖ ពន្យល់វាដល់មនុស្សពីរនាក់"
+      km: "ជំហានបន្ទាប់៖ ពន្យល់វាដល់មនុស្សពីរនាក់",
+      bg: "Следващата стъпка: обяснете го на двама души",
+      sr: "Следећи корак: објасните то двема особама",
+      hr: "Sljedeći korak: objasnite to dvjema osobama",
+      da: "Næste skridt: forklar det for to mennesker",
+      fi: "Seuraava askel: kerro tästä kahdelle ihmiselle",
+      no: "Neste steg: forklar det for to mennesker"
     },
     sub: {
       he: 'ההסכמה עוברת הכי טוב מאדם לאדם. כדאי לשלוח את הקישור האישי לשני אנשים קרובים — ולדבר איתם על זה. כך, שניים־שניים, מגיעים לכל 8 מיליארד בני האדם.',
@@ -328,7 +352,13 @@
       so: "Heshiisku sida ugu wanaagsan wuxuu ka gudbaa qof ilaa qof. U dir xiriirkaaga gaarka ah laba qof oo kuu dhow — oo kala hadal arrintan. Laba laba, sidaas ayaan ku gaari doonnaa dhammaan 8 bilyan.",
       rw: "Amasezerano agenda neza iyo ava ku muntu agana ku wundi. Ohereza umurongo wawe bwite ku bantu babiri ba hafi yawe — kandi muganire kuri ibi. Babiri babiri, ni ko tuzagera kuri twese miliyari 8.",
       sn: "Chibvumirano chinofamba zvakanaka kubva kumunhu kuenda kumunhu. Tumira link yako kuvanhu vaviri vari pedyo newe — uye utaure navo nezvazvo. Vaviri nevaviri, ndizvo zvatichasvika kune vose mabhiriyoni masere.",
-      km: "កិច្ចព្រមព្រៀងធ្វើដំណើរបានល្អបំផុតពីមនុស្សម្នាក់ទៅម្នាក់។ ផ្ញើតំណផ្ទាល់ខ្លួនរបស់អ្នកទៅមនុស្សពីរនាក់ដែលនៅជិតអ្នក — ហើយនិយាយជាមួយពួកគេអំពីរឿងនេះ។ ពីរៗ នេះជារបៀបដែលយើងនឹងទៅដល់មនុស្សទាំង 8 ពាន់លាន។"
+      km: "កិច្ចព្រមព្រៀងធ្វើដំណើរបានល្អបំផុតពីមនុស្សម្នាក់ទៅម្នាក់។ ផ្ញើតំណផ្ទាល់ខ្លួនរបស់អ្នកទៅមនុស្សពីរនាក់ដែលនៅជិតអ្នក — ហើយនិយាយជាមួយពួកគេអំពីរឿងនេះ។ ពីរៗ នេះជារបៀបដែលយើងនឹងទៅដល់មនុស្សទាំង 8 ពាន់លាន។",
+      bg: "Споразумението се предава най-добре от човек на човек. Изпратете личната си връзка на двама близки хора — и поговорете с тях за това. Двама по двама — така ще стигнем до всички 8 милиарда.",
+      sr: "Споразум најбоље путује од човека до човека. Пошаљите свој лични линк двема блиским особама — и разговарајте с њима о томе. Двоје по двоје, тако ћемо стићи до свих 8 милијарди.",
+      hr: "Sporazum najbolje putuje od čovjeka do čovjeka. Pošaljite svoju osobnu poveznicu dvjema bliskim osobama — i razgovarajte s njima o tome. Dvoje po dvoje, tako ćemo doći do svih 8 milijardi.",
+      da: "Aftalen rejser bedst fra menneske til menneske. Send dit personlige link til to mennesker, du er tæt på — og tal med dem om det. To og to, sådan når vi alle 8 milliarder.",
+      fi: "Sopimus kulkee parhaiten ihmiseltä ihmiselle. Lähetä henkilökohtainen linkkisi kahdelle läheiselle ihmiselle — ja puhu heidän kanssaan siitä. Kaksi kerrallaan, niin tavoitamme kaikki 8 miljardia.",
+      no: "Avtalen reiser best fra menneske til menneske. Send den personlige lenken din til to mennesker du står nær — og snakk med dem om det. To og to, slik når vi alle 8 milliarder."
     },
     math: {
       he: '33 סבבים של „כל אחד מביא שניים” = כל האנושות',
@@ -392,7 +422,13 @@
       so: "33 wareeg oo ah “qof walba wuxuu keenaa laba” = aadanaha oo dhan",
       rw: "Inshuro 33 za “buri wese azana babiri” = abantu bose",
       sn: "Kutenderera 33 kwe“munhu wese anounza vaviri” = vanhu vose",
-      km: "33 ជុំនៃ «ម្នាក់ៗនាំមកពីរនាក់» = មនុស្សជាតិទាំងមូល"
+      km: "33 ជុំនៃ «ម្នាក់ៗនាំមកពីរនាក់» = មនុស្សជាតិទាំងមូល",
+      bg: "33 кръга „всеки довежда двама“ = цялото човечество",
+      sr: "33 круга „свако доведе двоје“ = цело човечанство",
+      hr: "33 kruga „svatko dovede dvoje” = cijelo čovječanstvo",
+      da: "33 runder af »alle tager to med« = hele menneskeheden",
+      fi: "33 kierrosta ”jokainen tuo kaksi” = koko ihmiskunta",
+      no: "33 runder med «alle tar med to» = hele menneskeheten"
     },
     message: {
       he: 'חתמתי על ההסכמה העולמית לחירות ולשלום. חשוב לי לשמוע מה דעתך — קריאה של דקה:',
@@ -456,7 +492,13 @@
       so: "Waxaan ku biiray heshiiska caalamiga ah ee xorriyadda iyo nabadda. Aad baan u jeclaan lahaa inaan maqlo waxaad ka qabto — hal daqiiqo ayaa lagu akhriyaa:",
       rw: "Nifatanyije n'amasezerano y'isi yose ku bwisanzure n'amahoro. Nifuza cyane kumva icyo ubitekerezaho — bisomwa mu munota umwe:",
       sn: "Ndabatana nechibvumirano chenyika yose cherusununguko nerunyararo. Ndingada kunzwa zvaunofunga — chinoverengwa muminiti imwe:",
-      km: "ខ្ញុំបានចូលរួមកិច្ចព្រមព្រៀងសកលដើម្បីសេរីភាព និងសន្តិភាព។ ខ្ញុំចង់ដឹងណាស់ថាអ្នកគិតយ៉ាងណា — អានបានក្នុងមួយនាទី៖"
+      km: "ខ្ញុំបានចូលរួមកិច្ចព្រមព្រៀងសកលដើម្បីសេរីភាព និងសន្តិភាព។ ខ្ញុំចង់ដឹងណាស់ថាអ្នកគិតយ៉ាងណា — អានបានក្នុងមួយនាទី៖",
+      bg: "Присъединявам се към световното споразумение за свобода и мир. Много ми е интересно какво мислите — чете се за минута:",
+      sr: "Придружујем се светском споразуму за слободу и мир. Баш ме занима шта мислите — чита се за минут:",
+      hr: "Pridružujem se svjetskom sporazumu za slobodu i mir. Baš me zanima što mislite — čita se za minutu:",
+      da: "Jeg er med i den globale aftale for frihed og fred. Jeg vil gerne høre, hvad du synes — den tager et minut at læse:",
+      fi: "Liityn maailmanlaajuiseen sopimukseen vapauden ja rauhan puolesta. Haluaisin kuulla, mitä mieltä olet — sen lukee minuutissa:",
+      no: "Jeg er med i den globale avtalen for frihet og fred. Jeg vil gjerne høre hva du synes — den tar et minutt å lese:"
     },
     linkLabel: {
       he: 'הקישור האישי שלך', en: 'Your personal link', ar: 'رابطك الشخصي', fa: 'پیوند شخصی شما',
@@ -512,7 +554,13 @@
       so: "Xiriirkaaga gaarka ah",
       rw: "Umurongo wawe bwite",
       sn: "Link yako",
-      km: "តំណផ្ទាល់ខ្លួនរបស់អ្នក"
+      km: "តំណផ្ទាល់ខ្លួនរបស់អ្នក",
+      bg: "Вашата лична връзка",
+      sr: "Ваш лични линк",
+      hr: "Vaša osobna poveznica",
+      da: "Dit personlige link",
+      fi: "Henkilökohtainen linkkisi",
+      no: "Den personlige lenken din"
     },
     whatsapp: {
       he: 'שליחה בוואטסאפ', en: 'Send on WhatsApp', ar: 'إرسال عبر واتساب', fa: 'ارسال در واتس‌اپ',
@@ -568,7 +616,13 @@
       so: "Ku dir WhatsApp",
       rw: "Ohereza kuri WhatsApp",
       sn: "Tumira neWhatsApp",
-      km: "ផ្ញើតាម WhatsApp"
+      km: "ផ្ញើតាម WhatsApp",
+      bg: "Изпратете в WhatsApp",
+      sr: "Пошаљите на WhatsApp",
+      hr: "Pošaljite na WhatsApp",
+      da: "Send på WhatsApp",
+      fi: "Lähetä WhatsAppissa",
+      no: "Send på WhatsApp"
     },
     telegram: { he: 'טלגרם', ar: 'تيليجرام', fa: 'تلگرام', en: 'Telegram' },
     email: {
@@ -624,7 +678,13 @@
       so: "Iimayl",
       rw: "Imeyili",
       sn: "Email",
-      km: "អ៊ីមែល"
+      km: "អ៊ីមែល",
+      bg: "Имейл",
+      sr: "Имејл",
+      hr: "E-pošta",
+      da: "E-mail",
+      fi: "Sähköposti",
+      no: "E-post"
     },
     copy: {
       he: 'העתקת הקישור', en: 'Copy link', ar: 'نسخ الرابط', fa: 'کپی پیوند', es: 'Copiar enlace',
@@ -680,7 +740,13 @@
       so: "Koobiyee xiriirka",
       rw: "Kopera umurongo",
       sn: "Kopa link",
-      km: "ចម្លងតំណ"
+      km: "ចម្លងតំណ",
+      bg: "Копирайте връзката",
+      sr: "Копирајте линк",
+      hr: "Kopirajte poveznicu",
+      da: "Kopiér link",
+      fi: "Kopioi linkki",
+      no: "Kopier lenke"
     },
     copied: {
       he: 'הועתק ✓', en: 'Copied ✓', ar: 'تم النسخ ✓', fa: 'کپی شد ✓', es: 'Copiado ✓', fr: 'Copié ✓',
@@ -735,7 +801,13 @@
       so: "Waa la koobiyeeyay ✓",
       rw: "Byakoporwe ✓",
       sn: "Yakopwa ✓",
-      km: "បានចម្លង ✓"
+      km: "បានចម្លង ✓",
+      bg: "Копирано ✓",
+      sr: "Копирано ✓",
+      hr: "Kopirano ✓",
+      da: "Kopieret ✓",
+      fi: "Kopioitu ✓",
+      no: "Kopiert ✓"
     },
     more: {
       he: 'שיתוף בדרך אחרת', en: 'Share another way', ar: 'مشاركة بطريقة أخرى', fa: 'اشتراک به روشی دیگر',
@@ -791,7 +863,13 @@
       so: "Ku wadaag si kale",
       rw: "Sangiza mu bundi buryo",
       sn: "Goverana neimwe nzira",
-      km: "ចែករំលែកតាមវិធីផ្សេង"
+      km: "ចែករំលែកតាមវិធីផ្សេង",
+      bg: "Споделете по друг начин",
+      sr: "Поделите на други начин",
+      hr: "Podijelite na drugi način",
+      da: "Del på en anden måde",
+      fi: "Jaa muulla tavalla",
+      no: "Del på en annen måte"
     },
     progress: {
       he: 'שיתופים: {n} מתוך 2', en: 'Shared: {n} of 2', ar: 'شاركت: {n} من 2', fa: 'اشتراک‌ها: {n} از ۲',
@@ -847,7 +925,13 @@
       so: "La wadaagay: {n} ka mid ah 2",
       rw: "Byasangijwe: {n} kuri 2",
       sn: "Zvagoverwa: {n} pa2",
-      km: "បានចែករំលែក៖ {n} ក្នុងចំណោម 2"
+      km: "បានចែករំលែក៖ {n} ក្នុងចំណោម 2",
+      bg: "Споделено: {n} от 2",
+      sr: "Подељено: {n} од 2",
+      hr: "Podijeljeno: {n} od 2",
+      da: "Delt: {n} af 2",
+      fi: "Jaettu: {n}/2",
+      no: "Delt: {n} av 2"
     },
     progressDone: {
       he: 'מעולה — כל שיתוף נוסף מכפיל את המעגל.',
@@ -911,7 +995,13 @@
       so: "Aad u fiican — wadaag kasta oo dheeraad ah wuxuu labanlaabaa goobada.",
       rw: "Ni byiza cyane — buri gusangiza kwiyongereye gukuba uruziga kabiri.",
       sn: "Zvakanaka chaizvo — kugoverana kwega kwega kwakawedzerwa kunopeta denderedzwa kaviri.",
-      km: "អស្ចារ្យណាស់ — ការចែករំលែកបន្ថែមនីមួយៗ ធ្វើឱ្យរង្វង់កើនទ្វេដង។"
+      km: "អស្ចារ្យណាស់ — ការចែករំលែកបន្ថែមនីមួយៗ ធ្វើឱ្យរង្វង់កើនទ្វេដង។",
+      bg: "Чудесно — всяко допълнително споделяне удвоява кръга.",
+      sr: "Одлично — свако додатно дељење удвостручује круг.",
+      hr: "Odlično — svako dodatno dijeljenje udvostručuje krug.",
+      da: "Fantastisk — hver ekstra deling fordobler cirklen.",
+      fi: "Hienoa — jokainen lisäjako kaksinkertaistaa piirin.",
+      no: "Flott — hver ekstra deling dobler sirkelen."
     },
     row1lev1: {
       he: 'רוצים להתנהל בהסכמה כבר עכשיו — ביום־יום, בעסקים ובעבודה?',
@@ -975,7 +1065,13 @@
       so: "Ma rabtaa inaad ku shaqeyso is-oggolaansho laga bilaabo maanta — nolol maalmeedka, ganacsiga iyo shaqada?",
       rw: "Urashaka gukora mu bwumvikane guhera uyu munsi — mu buzima bwa buri munsi, mu bucuruzi no mu kazi?",
       sn: "Unoda kushanda nekubvumirana kubva nhasi — muupenyu hwezuva nezuva, mubhizinesi nebasa?",
-      km: "ចង់ធ្វើការដោយការព្រមព្រៀងចាប់ពីថ្ងៃនេះ — ក្នុងជីវិតប្រចាំថ្ងៃ អាជីវកម្ម និងការងារទេ?"
+      km: "ចង់ធ្វើការដោយការព្រមព្រៀងចាប់ពីថ្ងៃនេះ — ក្នុងជីវិតប្រចាំថ្ងៃ អាជីវកម្ម និងការងារទេ?",
+      bg: "Искате ли да работите чрез съгласие още от днес — в ежедневието, бизнеса и работата?",
+      sr: "Желите ли да радите уз договор већ од данас — у свакодневном животу, послу и раду?",
+      hr: "Želite li raditi uz dogovor već od danas — u svakodnevnom životu, poslu i radu?",
+      da: "Vil du arbejde gennem enighed allerede fra i dag — i hverdagen, i forretning og på arbejdet?",
+      fi: "Haluatko toimia sopimalla jo tänään — arjessa, liiketoiminnassa ja työssä?",
+      no: "Vil du jobbe gjennom enighet allerede fra i dag — i hverdagen, i forretninger og på jobben?"
     },
     rowConsensus: {
       he: 'רוצים לפתור חילוקי דעות בהסכמה, לדון ולהגיע לקונצנזוס בנושאים גלובליים ומקומיים?',
@@ -1039,7 +1135,13 @@
       so: "Ma rabtaa inaad khilaafaadka ku xalliso heshiis, aad ka doodo oo aad gaarto is-oggolaansho arrimaha caalamiga iyo kuwa maxalliga ah?",
       rw: "Urashaka gukemura amakimbirane mu bwumvikane, kuganira no kugera ku bwumvikane ku bibazo by'isi n'ibyo mu karere?",
       sn: "Unoda kugadzirisa kusawirirana nekubvumirana, kukurukura uye kusvika pakubvumirana panyaya dzenyika nedzemunharaunda?",
-      km: "ចង់ដោះស្រាយការខ្វែងគំនិតដោយការព្រមព្រៀង ពិភាក្សា និងឈានដល់ការឯកភាពលើបញ្ហាសកល និងក្នុងស្រុកទេ?"
+      km: "ចង់ដោះស្រាយការខ្វែងគំនិតដោយការព្រមព្រៀង ពិភាក្សា និងឈានដល់ការឯកភាពលើបញ្ហាសកល និងក្នុងស្រុកទេ?",
+      bg: "Искате ли да разрешавате разногласия чрез съгласие, да обсъждате и да постигате консенсус по световни и местни въпроси?",
+      sr: "Желите ли да решавате несугласице договором, да расправљате и постижете консензус о светским и локалним питањима?",
+      hr: "Želite li rješavati nesuglasice dogovorom, raspravljati i postizati konsenzus o svjetskim i lokalnim pitanjima?",
+      da: "Vil du løse uenigheder gennem enighed, diskutere og nå til konsensus om globale og lokale spørgsmål?",
+      fi: "Haluatko ratkaista erimielisyyksiä sopimalla, keskustella ja päästä yksimielisyyteen maailmanlaajuisista ja paikallisista asioista?",
+      no: "Vil du løse uenigheter gjennom enighet, diskutere og komme frem til konsensus om globale og lokale spørsmål?"
     },
     consensus: { he: 'קונצנזוס', ar: 'Consensus', en: 'Consensus' },
     volunteer: {
@@ -1091,7 +1193,13 @@
       so: "Iska wax u qabso oo taageer hindisahan",
       rw: "Ba umukorerabushake kandi ushyigikire iki gikorwa",
       sn: "Zvipire kuzvidira uye utsigire chirongwa ichi",
-      km: "ស្ម័គ្រចិត្ត និងគាំទ្រគំនិតផ្តួចផ្តើមនេះ"
+      km: "ស្ម័គ្រចិត្ត និងគាំទ្រគំនិតផ្តួចផ្តើមនេះ",
+      bg: "Включете се като доброволци и подкрепете инициативата",
+      sr: "Укључите се као волонтери и подржите иницијативу",
+      hr: "Uključite se kao volonteri i podržite inicijativu",
+      da: "Bliv frivillig, og støt initiativet",
+      fi: "Tule vapaaehtoiseksi ja tue hanketta",
+      no: "Bli frivillig og støtt initiativet"
     }
   };
   const pick = (/** @type {Record<string,string>} */ map) => map[$lang] ?? map.en;

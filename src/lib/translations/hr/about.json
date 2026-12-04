@@ -1,0 +1,42 @@
+{
+  "pageTitle": "O nama | Sporazum za mir i sigurnost",
+  "metaDescription": "Svjetska platforma za osobnu izjavu o nenasilju i neprisili",
+  "dir": "ltr",
+  "heroTitle": "Jednostavna istina:",
+  "heroSubtitle": "Već se slažemo oko mirnog svijeta",
+  "heroLead": "U svakom jeziku, kulturi i narodu ljudi dijele istu temeljnu težnju — živjeti bez nasilja i prisile. Pa ipak, ratovi, ugnjetavanje i sukobi traju. Jedna zajednička izjava mijenja sve.",
+  "visionTitle": "Vizija",
+  "visionText": "Svjetska digitalna platforma na kojoj ljudi iz svih naroda osobno izjavljuju svoju predanost nenasilju i neprisili — i zajedno dokazuju da tiha većina žudi za istim mirnim svijetom.",
+  "missionTitle": "Misija",
+  "missionText": "Biti praktičan alat za obnovu povjerenja između zavađenih zajednica i naroda. Zaobilazimo institucionalnu diplomaciju kako bismo stvorili pravi konsenzus odozdo — mir odozdo prema gore.",
+  "principleTitle": "Vodeće načelo",
+  "principleText": "Baza sporazuma dokazat će da tiha većina svijeta dijeli temeljnu težnju za životom bez nasilja i prisile, unatoč dubokim političkim i kulturnim razlikama.",
+  "audienceTabs": [
+    {
+      "id": "libertas",
+      "label": "Libertas",
+      "title": "Dubrovnik: sloboda bez vojske",
+      "text": "Dubrovačka Republika stoljećima je čuvala svoju slobodu ne vojskom, nego pregovorima, trgovinom i diplomacijom. Nad vratima tvrđave Lovrijenac i danas piše: Non bene pro toto libertas venditur auro — sloboda se ne prodaje ni za sve zlato svijeta. Ovaj sporazum traži isto, u prvom licu: nikada nikoga neću prisiljavati silom. Ne traži od vas da promijenite svoje stavove ili vjeru — samo da naglas kažete ono u što već vjerujete."
+    },
+    {
+      "id": "moba",
+      "label": "Moba",
+      "title": "„Sloga kuću gradi”",
+      "text": "Kad je trebalo pokriti kuću, obrati grožđe ili pobrati kukuruz, selo se skupljalo na mobu: svatko je došao dobrovoljno, radio koliko može, a onda su svi zajedno sjeli za isti stol. Nitko nije bio prisiljen — zajednički posao rađao se iz dogovora. Potpis ovdje mali je korak u tom duhu — pridružujete se ljudima koji biraju dogovor umjesto sile."
+    }
+  ],
+  "infographic1Alt": "Jednostavna istina - već se slažemo",
+  "infographic2Alt": "Jedno čovječanstvo, jedan sporazum - put prema svjetskom miru",
+  "infographic1Caption": "Načela sporazuma 1💗1",
+  "infographic2Caption": "Put prema svjetskom miru i slobodi",
+  "peaceTitle": "Ivan Gundulić — Dubravka (1628.)",
+  "peaceText": "O lijepa, o draga, o slatka slobodo,\ndar u kom sva blaga višnji nam Bog je dô.",
+  "journeyTitle": "Put od 9 milijardi koraka",
+  "journeyText": "Pravi mir doći će tek kada 9 milijardi ljudi bude imalo dovoljno povjerenja jedni u druge da odlože oružje namijenjeno prisiljavanju i podčinjavanju drugih.\nOva platforma nije moralni bijeg — ona je mjesto gdje otkrivamo da se ljudi s druge strane ograde s oduševljenjem slažu oko potpuno istih svetih vrijednosti slobode i mira.\nTo je put od 9 milijardi koraka. Možete napraviti samo svoj jedan korak, i važno je da ga napravite — jer nitko drugi ne može ga napraviti umjesto vas.",
+  "ctaTitle": "Pridružite se sporazumu",
+  "ctaText": "Izjavite svoju predanost mirnom svijetu",
+  "ctaButton": "Potpišite sporazum",
+  "contactText": "Pitanja i kontakt:",
+  "communityLinkText": "Svjetski sporazum",
+  "teamLinkText": "Pridružite se timu ili podržite rad na 1💗1"
+}

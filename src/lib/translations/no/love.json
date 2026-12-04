@@ -1,0 +1,141 @@
+{
+    "site_title": "Fredskartet",
+    "site_subtitle": "Global avtale om frihet og sikkerhet",
+    "title": "Avtaler totalt",
+    "tooltip": {
+        "Name": "Navn",
+        "iso3": "ISO3",
+        "Agrees": "Avtaler"
+    },
+    "legend": {
+        "title": "Tegnforklaring",
+        "high": "Høy (100+)",
+        "medium": "Middels (10-99)",
+        "low": "Lav (1-9)",
+        "none": "Ingen ennå"
+    },
+    "scroll": "Rull ned",
+    "cta": {
+        "header": "💗 Vil du bli med på kartet?",
+        "sub": "Bli med blant tusenvis som velger å leve etter gjensidig enighet",
+        "btn1": "Signer avtalen",
+        "btn2": "Begynn å bygge nettverk",
+        "footer": "Har du allerede signert? Flott! Gjør nå visjonen til virkelighet"
+    },
+    "stats": {
+        "title": "Direkte statistikk",
+        "total": "Avtaler totalt",
+        "top": "Ledende land",
+        "countries": "Aktive land"
+    },
+    "loading": "Et øyeblikk",
+    "hero_title": "Global avtale om frihet og sikkerhet",
+    "hero_subtitle": "Inngangen til en visjon om en verden bygget på kjærlighet, frihet og sikkerhet for alle mennesker. Velg ditt neste steg.",
+    "card_agreement_title": "Avtalen 📜",
+    "card_agreement_desc": "Les hele avtaleteksten og bli med på den historiske endringen.",
+    "card_love_title": "Avtalekartet 🗺️",
+    "card_love_desc": "Se hvor mange som allerede har sluttet seg til visjonen om kjærlighet og frihet.",
+    "card_about_title": "Om oss 🌍",
+    "card_about_desc": "Bli kjent med oss, visjonen vår og hvorfor vi begynte denne reisen.",
+    "btn_agreement": "Til avtalen!",
+    "btn_love": "Se hvor mange som er enige",
+    "btn_about": "Les mer",
+    "form": {
+        "name_label": "Erklæringen fra:",
+        "name_placeholder": "navnet mitt",
+        "country_label": "fra:",
+        "country_placeholder": "Stedet mitt",
+        "email_label": "E-post:",
+        "email_placeholder": "e-posten min",
+        "submit_title": "klikk for frihet",
+        "error_name": "Navn må fylles ut",
+        "error_email": "Gyldig e-post kreves",
+        "error_country": "Velg minst ett sted",
+        "error_name_taken": "Navnet er allerede tatt",
+        "submit_button": "Jeg er enig 💗"
+    },
+    "declaration": {
+        "title": "Uavhengighetserklæring — {{name}}:",
+        "body_1": "Jeg, {{name}}, vil aldri bruke vold eller skade noen.",
+        "body_2": "For jeg, {{name}}, ønsker ikke å bli offer for vold, og det finnes ingen myndighet, verdi, hensikt, tro, penger eller interesse som rettferdiggjør å skade et menneskes liv med vold eller tvang.",
+        "body_3_start": "Dessuten forplikter jeg meg til å skape, håndtere og løse uenigheter på plattformen ",
+        "body_3_end": " gjennom gjensidig enighet.",
+        "body_4": "Når hele {{countries}} har sluttet seg til denne konvensjonen, vil jeg, {{name}}, gi avkall på våpnene mine og på de væpnede politibetjentene som handler på vegne av staten {{countries}}.",
+        "body_5": "Jeg vil også gi avkall på våpnene til hæren i {{countries}} når hele menneskeheten har sluttet seg til denne konvensjonen.",
+        "body_6": "Jeg tror på menneskehetens iboende godhet, og jeg håper at når hele menneskeheten har signert denne konvensjonen, vil vold, konflikt og tvang slutte å være måter mennesker kommuniserer på.",
+        "title_empty": "Min erklæring:",
+        "default_name": "undertegnede",
+        "step1_title": "Første steg — fra i dag",
+        "step2_title": "Andre steg — når hele landet mitt er med",
+        "step3_title": "Tredje steg — når hele menneskeheten er med",
+        "mutual_badge": "Trer bare i kraft ved full og samtidig gjensidighet",
+        "reassurance": "En liten, men viktig merknad: andre og tredje steg trer bare i kraft ved full gjensidighet. Inntil da har du ikke gitt fra deg noe. Du har bare signert for den du allerede er i dag."
+    },
+    "status": {
+        "loading": "et øyeblikk",
+        "success": "vellykket! vi tar kontakt",
+        "error": "feil",
+        "try_again": "prøv igjen"
+    },
+    "menu": {
+        "suggest_change": "foreslå en tekstendring",
+        "translate": "oversett",
+        "about": "om oss",
+        "map": "Avtalekartet",
+        "register": "Registrer deg på 1💗1"
+    },
+    "maze": {
+        "title": "Forvirret? La oss rydde opp!",
+        "site_intro": "Denne siden er forsiden for",
+        "agreement_name": "Verdensomspennende konsensus for frihet",
+        "is_fabric": "som er en «vev» som styres på nettstedet",
+        "prerequisite": "Denne siden er også et obligatorisk vilkår for å registrere seg på",
+        "after_agreement": "Når du har fylt ut avtalen og klikket på knappen, åpnes registreringen på",
+        "details_title": "Mer detaljert:",
+        "about_1lev1_title": "Hva er 1💗1?",
+        "about_1lev1_body": "1💗1 er et eget nettsted for å styre avtaler. Det kan samle og styre grupper, kalt vever, rundt enhver drøm eller ethvert mål. Innenfor en vev kan man forhandle frem avtaler og komme til en felles beslutning. Avtalene dekker alt veven gjør — fordeling av oppgaver, ressurser og inntekter.",
+        "about_fabric_title": "Verdensomspennende konsensus for frihet",
+        "about_fabric_body": "En av vevene på 1💗1 er Verdensomspennende konsensus for frihet. Målet er å samle menneskehetens enighet om fri atferd. Siden vevene på 1💗1 fungerer fritt, er enighet om den et vilkår for registrering.",
+        "how_works": "Hvordan fungerer det?",
+        "step1": "Fyll inn navn, sted og e-post ovenfor — teksten blir personlig",
+        "step2": "Klikk på globusknappen for å sende avtalen",
+        "step3": "Registreringen på 1💗1 åpnes rett etterpå",
+        "visit_1lev1": "Besøk 1💗1",
+        "label": "Språk"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Vi er allerede enige om en verden uten vold. La oss bevise det.",
+        "counter": "{{count}} mennesker har allerede erklært det",
+        "explain_1_title": "Problemet",
+        "explain_1": "På alle språk og i alle kulturer ønsker mennesker det samme: et liv uten vold og tvang. Og likevel er det krig.",
+        "explain_2_title": "Den enkle sannheten",
+        "explain_2": "Det tause flertallet er enig. Det har bare aldri blitt telt.",
+        "explain_3_title": "Løsningen",
+        "explain_3": "Én side, én personlig erklæring — en reise på 9 milliarder steg. Dette steget er ditt."
+    },
+    "lovemap": {
+        "live": "Direkte · oppdateres hvert minutt",
+        "people_agreed": "mennesker har allerede sagt ja til å leve uten å skade noen,",
+        "in_countries": "i {{count}} land",
+        "lead": "Hvert lysende punkt er et sted der noen allerede har valgt enighet fremfor makt. Slik ser en bevegelse ut i starten — og hver signatur tenner ett punkt til.",
+        "be_first": "Ingen herfra ennå — blir du den første?",
+        "legend_few": "Få",
+        "legend_many": "Mange",
+        "legend_beacon": "Signerte her",
+        "rounds_value": "{{rounds}} runder",
+        "rounds_label": "til hele menneskeheten — hvis alle bare tar med seg to",
+        "countries_title": "Der bevegelsen allerede lever",
+        "more_countries": "og {{count}} land til",
+        "milestone_label": "Neste milepæl",
+        "milestone": "{{left}} til før vi er {{goal}} som har signert",
+        "two_text": "Endringen kommer ikke ovenfra. Den går fra menneske til menneske: alle som signerer gir den videre til to, og hver av dem til to til.",
+        "share_btn": "Gi det videre til to 💗",
+        "share_text": "{{count}} mennesker har allerede erklært at de aldri vil skade noen. Det har jeg også. Blir du med?",
+        "copied": "Lenke kopiert ✓",
+        "strip_title": "Bevegelsen vokser",
+        "strip_cta": "Se kartet direkte"
+    }
+}

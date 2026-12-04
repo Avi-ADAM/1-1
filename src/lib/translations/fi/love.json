@@ -1,0 +1,141 @@
+{
+    "site_title": "Rauhan kartta",
+    "site_subtitle": "Maailmanlaajuinen sopimus vapaudesta ja turvallisuudesta",
+    "title": "Sopimuksia yhteensä",
+    "tooltip": {
+        "Name": "Nimi",
+        "iso3": "ISO3",
+        "Agrees": "Sopimukset"
+    },
+    "legend": {
+        "title": "Selite",
+        "high": "Paljon (100+)",
+        "medium": "Kohtalaisesti (10-99)",
+        "low": "Vähän (1-9)",
+        "none": "Ei vielä"
+    },
+    "scroll": "Vieritä alas",
+    "cta": {
+        "header": "💗 Haluatko mukaan kartalle?",
+        "sub": "Liity tuhansien joukkoon, jotka valitsevat elää yhteisellä suostumuksella",
+        "btn1": "Allekirjoita sopimus",
+        "btn2": "Ala luoda verkostoja",
+        "footer": "Jo allekirjoitettu? Hienoa! Tee nyt visiosta totta"
+    },
+    "stats": {
+        "title": "Tilastot reaaliajassa",
+        "total": "Sopimuksia yhteensä",
+        "top": "Kärkimaa",
+        "countries": "Aktiiviset maat"
+    },
+    "loading": "Hetkinen",
+    "hero_title": "Maailmanlaajuinen sopimus vapaudesta ja turvallisuudesta",
+    "hero_subtitle": "Portti visioon maailmasta, joka perustuu rakkauteen, vapauteen ja turvallisuuteen kaikille ihmisille. Valitse seuraava askeleesi.",
+    "card_agreement_title": "Sopimus 📜",
+    "card_agreement_desc": "Lue koko sopimusteksti ja liity historialliseen muutokseen.",
+    "card_love_title": "Sopimuskartta 🗺️",
+    "card_love_desc": "Katso, kuinka moni on jo liittynyt rakkauden ja vapauden visioon.",
+    "card_about_title": "Meistä 🌍",
+    "card_about_desc": "Tutustu meihin, visioomme ja siihen, miksi lähdimme tälle matkalle.",
+    "btn_agreement": "Sopimukseen!",
+    "btn_love": "Katso, kuinka moni on samaa mieltä",
+    "btn_about": "Lue lisää",
+    "form": {
+        "name_label": "Julistuksen antaja:",
+        "name_placeholder": "nimeni",
+        "country_label": "paikasta:",
+        "country_placeholder": "Paikkani",
+        "email_label": "Sähköposti:",
+        "email_placeholder": "sähköpostini",
+        "submit_title": "klikkaa vapauden puolesta",
+        "error_name": "Nimi on pakollinen",
+        "error_email": "Kelvollinen sähköposti vaaditaan",
+        "error_country": "Valitse vähintään yksi paikka",
+        "error_name_taken": "Nimi on jo varattu",
+        "submit_button": "Olen samaa mieltä 💗"
+    },
+    "declaration": {
+        "title": "Itsenäisyysjulistus — {{name}}:",
+        "body_1": "Minä, {{name}}, en koskaan käytä väkivaltaa enkä vahingoita ketään.",
+        "body_2": "Sillä minä, {{name}}, en halua joutua väkivallan uhriksi, eikä ole olemassa valtaa, arvoa, päämäärää, uskoa, rahaa tai etua, joka oikeuttaisi vahingoittamaan ihmisen elämää väkivallalla tai pakottamalla.",
+        "body_3_start": "Lisäksi sitoudun luomaan, hoitamaan ja ratkaisemaan erimielisyydet ",
+        "body_3_end": " -alustalla yhteisellä sopimuksella.",
+        "body_4": "Kun koko {{countries}} on liittynyt tähän yleissopimukseen, minä, {{name}}, luovun aseistani ja {{countries}} -valtion puolesta toimivista aseistetuista poliiseista.",
+        "body_5": "Luovun myös {{countries}} -valtion armeijan aseista, kun koko ihmiskunta on liittynyt tähän yleissopimukseen.",
+        "body_6": "Uskon ihmiskunnan synnynnäiseen hyvyyteen ja toivon, että kun koko ihmiskunta allekirjoittaa tämän yleissopimuksen, väkivalta, konfliktit ja pakottaminen lakkaavat olemasta ihmisten tapoja olla yhteydessä toisiinsa.",
+        "title_empty": "Julistukseni:",
+        "default_name": "allekirjoittanut",
+        "step1_title": "Ensimmäinen askel — tästä päivästä alkaen",
+        "step2_title": "Toinen askel — kun koko maani on mukana",
+        "step3_title": "Kolmas askel — kun koko ihmiskunta on mukana",
+        "mutual_badge": "Astuu voimaan vain täydellä ja samanaikaisella vastavuoroisuudella",
+        "reassurance": "Pieni mutta tärkeä huomautus: toinen ja kolmas askel astuvat voimaan vain täydellä vastavuoroisuudella. Siihen asti et ole luopunut mistään. Olet vain allekirjoittanut sen, mitä jo tänään olet."
+    },
+    "status": {
+        "loading": "hetkinen",
+        "success": "onnistui! olemme yhteydessä",
+        "error": "virhe",
+        "try_again": "yritä uudelleen"
+    },
+    "menu": {
+        "suggest_change": "ehdota tekstimuutosta",
+        "translate": "käännä",
+        "about": "meistä",
+        "map": "Sopimuskartta",
+        "register": "Rekisteröidy 1💗1:een"
+    },
+    "maze": {
+        "title": "Hämmentää? Selvitetään asiat!",
+        "site_intro": "Tämä sivu on etusivu hankkeelle",
+        "agreement_name": "Maailmanlaajuinen konsensus vapaudesta",
+        "is_fabric": "joka on sivustolla hallinnoitava ”kudos”",
+        "prerequisite": "Tämä sivu on myös pakollinen edellytys rekisteröitymiselle palveluun",
+        "after_agreement": "Kun olet täyttänyt sopimuksen ja painanut painiketta, rekisteröityminen avautuu palveluun",
+        "details_title": "Tarkemmin:",
+        "about_1lev1_title": "Mikä on 1💗1?",
+        "about_1lev1_body": "1💗1 on erillinen sivusto sopimusten hallintaan. Se voi koota ja hallita ryhmiä, joita kutsutaan kudoksiksi, minkä tahansa unelman tai tavoitteen ympärille. Kudoksen sisällä voi neuvotella sopimuksia ja päätyä yhteiseen päätökseen. Sopimukset kattavat kaiken, mitä kudos tekee — tehtävien jaon, resurssit ja tulot.",
+        "about_fabric_title": "Maailmanlaajuinen konsensus vapaudesta",
+        "about_fabric_body": "Yksi 1💗1:n kudoksista on Maailmanlaajuinen konsensus vapaudesta. Sen tavoite on yhdistää ihmiskunnan suostumus vapaaseen toimintaan. Koska 1💗1:n kudokset toimivat vapaasti, siihen sitoutuminen on rekisteröitymisen edellytys.",
+        "how_works": "Miten se toimii?",
+        "step1": "Täytä nimesi, paikkasi ja sähköpostisi yllä — teksti muokkautuu sinulle",
+        "step2": "Lähetä sopimus painamalla maapallopainiketta",
+        "step3": "Rekisteröityminen 1💗1:een avautuu heti sen jälkeen",
+        "visit_1lev1": "Siirry 1💗1:een",
+        "label": "Kieli"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Olemme jo kaikki samaa mieltä maailmasta ilman väkivaltaa. Todistetaan se.",
+        "counter": "{{count}} ihmistä on jo antanut julistuksensa",
+        "explain_1_title": "Ongelma",
+        "explain_1": "Jokaisessa kielessä ja kulttuurissa ihmiset haluavat samaa: elämää ilman väkivaltaa ja pakkoa. Ja silti sotia käydään.",
+        "explain_2_title": "Yksinkertainen totuus",
+        "explain_2": "Hiljainen enemmistö on samaa mieltä. Sitä ei vain ole koskaan laskettu.",
+        "explain_3_title": "Ratkaisu",
+        "explain_3": "Yksi sivu, yksi henkilökohtainen julistus — 9 miljardin askeleen matka. Tämä askel on sinun."
+    },
+    "lovemap": {
+        "live": "Reaaliajassa · päivittyy minuutin välein",
+        "people_agreed": "ihmistä on jo suostunut elämään vahingoittamatta ketään,",
+        "in_countries": "{{count}} maassa",
+        "lead": "Jokainen hehkuva piste on paikka, jossa joku on jo valinnut sopimuksen voiman sijaan. Tältä liike näyttää alussaan — ja jokainen allekirjoitus sytyttää yhden pisteen lisää.",
+        "be_first": "Täältä ei ole vielä ketään — oletko sinä ensimmäinen?",
+        "legend_few": "Vähän",
+        "legend_many": "Paljon",
+        "legend_beacon": "Allekirjoittaneita täällä",
+        "rounds_value": "{{rounds}} kierrosta",
+        "rounds_label": "koko ihmiskuntaan — jos jokainen tuo mukanaan vain kaksi",
+        "countries_title": "Missä liike jo elää",
+        "more_countries": "ja {{count}} muuta maata",
+        "milestone_label": "Seuraava virstanpylväs",
+        "milestone": "vielä {{left}}, niin allekirjoittaneita on {{goal}}",
+        "two_text": "Muutos ei tule ylhäältä. Se kulkee ihmiseltä ihmiselle: jokainen allekirjoittanut välittää sen kahdelle, ja kumpikin heistä vielä kahdelle.",
+        "share_btn": "Välitä kahdelle 💗",
+        "share_text": "{{count}} ihmistä on jo julistanut, ettei koskaan vahingoita ketään. Niin minäkin. Liitytkö mukaan?",
+        "copied": "Linkki kopioitu ✓",
+        "strip_title": "Liike kasvaa",
+        "strip_cta": "Katso kartta reaaliajassa"
+    }
+}

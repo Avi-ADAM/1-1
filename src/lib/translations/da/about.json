@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Om os | Aftale for fred og sikkerhed",
+  "metaDescription": "En global platform for personlige erklæringer om ikkevold og ikketvang",
+  "dir": "ltr",
+  "heroTitle": "Den enkle sandhed:",
+  "heroSubtitle": "Vi er allerede enige om en fredelig verden",
+  "heroLead": "På tværs af sprog, kulturer og nationer deler mennesker den samme grundlæggende længsel — at leve uden vold og tvang. Alligevel fortsætter krig, undertrykkelse og konflikt. Én fælles erklæring ændrer alt.",
+  "visionTitle": "Vision",
+  "visionText": "En global digital platform, hvor mennesker fra alle nationer personligt erklærer deres forpligtelse til ikkevold og ikketvang — og sammen beviser, at det tavse flertal længes efter den samme fredelige verden.",
+  "missionTitle": "Mission",
+  "missionText": "At være et praktisk redskab til at genopbygge tilliden mellem fjendtlige fællesskaber og nationer. Vi går uden om den institutionelle diplomati og skaber ægte konsensus fra græsrødderne — fred nedefra og op.",
+  "principleTitle": "Bærende princip",
+  "principleText": "En database med aftaler vil bevise, at verdens tavse flertal deler en grundlæggende længsel efter et liv uden vold og tvang — trods dybe politiske og kulturelle forskelle.",
+  "audienceTabs": [
+    {
+      "id": "oktober1943",
+      "label": "Oktober 1943",
+      "title": "Da et helt folk sejlede for livet",
+      "text": "I oktober 1943 blev langt de fleste af Danmarks jøder advaret, gemt og sejlet over Øresund til Sverige — af fiskere, naboer, læger, studerende og helt almindelige mennesker. Ikke med våben, men med fiskerbåde, nøgler og tavs samarbejde. Denne aftale beder om det samme, i første person: jeg vil aldrig tvinge nogen med magt. Den beder dig ikke ændre dine holdninger eller din tro — kun sige højt det, du allerede tror på."
+    },
+    {
+      "id": "andel",
+      "label": "Andelsbevægelsen",
+      "title": "Ét medlem, én stemme",
+      "text": "Fra 1882 byggede danske bønder andelsmejerier, hvor hver andelshaver havde én stemme — uanset om de ejede to køer eller hundrede. Fællesskabet traf beslutninger sammen og frivilligt. En underskrift her er et lille skridt i samme ånd — du slutter dig til mennesker, der vælger enighed frem for magt."
+    }
+  ],
+  "infographic1Alt": "Den enkle sandhed - vi er allerede enige",
+  "infographic2Alt": "Én menneskehed, én aftale - vejen til verdensfred",
+  "infographic1Caption": "1💗1-aftalens principper",
+  "infographic2Caption": "Vejen til global fred og frihed",
+  "peaceTitle": "Dansk ordsprog",
+  "peaceText": "Hvor der er hjerterum,\ner der husrum.",
+  "journeyTitle": "En rejse på 9 milliarder skridt",
+  "journeyText": "Ægte fred kommer først, når 9 milliarder mennesker stoler nok på hinanden til at lægge de våben, der er beregnet til at tvinge og ensrette andre.\nDenne platform er ikke moralsk flugt — det er stedet, hvor vi opdager, at mennesker på den anden side af hegnet begejstret er enige om nøjagtig de samme hellige værdier: frihed og fred.\nDet er en rejse på 9 milliarder skridt. Du kan kun tage dit eget ene skridt, og det er afgørende, at du gør det — for ingen andre kan tage det for dig.",
+  "ctaTitle": "Vær med i aftalen",
+  "ctaText": "Erklær din forpligtelse til en fredelig verden",
+  "ctaButton": "Underskriv aftalen",
+  "contactText": "Spørgsmål og kontakt:",
+  "communityLinkText": "Den verdensomspændende aftale",
+  "teamLinkText": "Bliv en del af holdet, eller støt arbejdet på 1💗1"
+}

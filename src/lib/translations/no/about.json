@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Om oss | Avtale for fred og sikkerhet",
+  "metaDescription": "En global plattform for personlige erklæringer om ikkevold og ikketvang",
+  "dir": "ltr",
+  "heroTitle": "Den enkle sannheten:",
+  "heroSubtitle": "Vi er allerede enige om en fredelig verden",
+  "heroLead": "På tvers av språk, kulturer og nasjoner deler mennesker den samme grunnleggende lengselen — å leve uten vold og tvang. Likevel fortsetter krig, undertrykkelse og konflikt. Én felles erklæring endrer alt.",
+  "visionTitle": "Visjon",
+  "visionText": "En global digital plattform der mennesker fra alle nasjoner personlig erklærer sin forpliktelse til ikkevold og ikketvang — og sammen beviser at det tause flertallet lengter etter den samme fredelige verden.",
+  "missionTitle": "Oppdrag",
+  "missionText": "Å være et praktisk verktøy for å gjenoppbygge tillit mellom fiendtlige samfunn og nasjoner. Vi går utenom det institusjonelle diplomatiet og skaper ekte konsensus fra grasrota — fred nedenfra og opp.",
+  "principleTitle": "Bærende prinsipp",
+  "principleText": "En database med avtaler vil bevise at verdens tause flertall deler en grunnleggende lengsel etter et liv uten vold og tvang — til tross for dype politiske og kulturelle forskjeller.",
+  "audienceTabs": [
+    {
+      "id": "dugnad",
+      "label": "Dugnad",
+      "title": "Sammen, frivillig",
+      "text": "Når fellesarealet skal males, hagen ryddes eller båthuset repareres, kaller nabolaget til dugnad: alle kommer frivillig, gjør det de kan, og til slutt spiser man sammen. Ingen blir tvunget — fellesarbeidet vokser ut av enighet. Denne avtalen ber om det samme, i første person: jeg vil aldri tvinge noen med makt. Den ber deg ikke endre dine holdninger eller din tro — bare si høyt det du allerede tror på."
+    },
+    {
+      "id": "nansen",
+      "label": "Fridtjof Nansen",
+      "title": "Polfarer og fredsbygger",
+      "text": "Etter første verdenskrig hjalp Fridtjof Nansen hundretusener av krigsfanger hjem og ga statsløse flyktninger et pass — «Nansenpasset». For dette fikk han Nobels fredspris i 1922, den prisen som deles ut i Oslo. En signatur her er et lite steg i samme ånd — du slutter deg til mennesker som velger enighet fremfor makt."
+    }
+  ],
+  "infographic1Alt": "Den enkle sannheten - vi er allerede enige",
+  "infographic2Alt": "Én menneskehet, én avtale - veien til verdensfred",
+  "infographic1Caption": "Prinsippene i 1💗1-avtalen",
+  "infographic2Caption": "Veien til global fred og frihet",
+  "peaceTitle": "Norsk ordtak",
+  "peaceText": "Mange bekker små\ngjør en stor å.",
+  "journeyTitle": "En reise på 9 milliarder steg",
+  "journeyText": "Ekte fred kommer først når 9 milliarder mennesker stoler nok på hverandre til å legge ned våpnene som er ment å tvinge og ensrette andre.\nDenne plattformen er ikke moralsk flukt — det er stedet der vi oppdager at mennesker på den andre siden av gjerdet begeistret er enige om nøyaktig de samme hellige verdiene: frihet og fred.\nDet er en reise på 9 milliarder steg. Du kan bare ta ditt eget ene steg, og det er avgjørende at du gjør det — for ingen andre kan ta det for deg.",
+  "ctaTitle": "Bli med i avtalen",
+  "ctaText": "Erklær din forpliktelse til en fredelig verden",
+  "ctaButton": "Signer avtalen",
+  "contactText": "Spørsmål og kontakt:",
+  "communityLinkText": "Den verdensomspennende avtalen",
+  "teamLinkText": "Bli med i teamet eller støtt arbeidet på 1💗1"
+}

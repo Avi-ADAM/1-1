@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Meistä | Sopimus rauhan ja turvallisuuden puolesta",
+  "metaDescription": "Maailmanlaajuinen alusta henkilökohtaiselle julistukselle väkivallattomuudesta ja pakottamattomuudesta",
+  "dir": "ltr",
+  "heroTitle": "Yksinkertainen totuus:",
+  "heroSubtitle": "Olemme jo samaa mieltä rauhanomaisesta maailmasta",
+  "heroLead": "Kaikissa kielissä, kulttuureissa ja kansoissa ihmisillä on sama perustava toive — elää ilman väkivaltaa ja pakkoa. Silti sodat, sorto ja konfliktit jatkuvat. Yksi yhteinen julistus muuttaa kaiken.",
+  "visionTitle": "Visio",
+  "visionText": "Maailmanlaajuinen digitaalinen alusta, jolla ihmiset kaikista kansoista julistavat henkilökohtaisesti sitoutumisensa väkivallattomuuteen ja pakottamattomuuteen — ja todistavat yhdessä, että hiljainen enemmistö kaipaa samaa rauhanomaista maailmaa.",
+  "missionTitle": "Tehtävä",
+  "missionText": "Olla käytännön työkalu luottamuksen palauttamiseen vastakkain asettuneiden yhteisöjen ja kansojen välille. Ohitamme institutionaalisen diplomatian ja luomme aitoa ruohonjuuritason konsensusta — rauhaa alhaalta ylöspäin.",
+  "principleTitle": "Johtava periaate",
+  "principleText": "Sopimusten tietokanta todistaa, että maailman hiljaisella enemmistöllä on yhteinen perustava toive elämästä ilman väkivaltaa ja pakkoa — syvistä poliittisista ja kulttuurisista eroista huolimatta.",
+  "audienceTabs": [
+    {
+      "id": "talkoot",
+      "label": "Talkoot",
+      "title": "Yhdessä, vapaaehtoisesti",
+      "text": "Kun piti nostaa hirret, korjata sato tai siivota pihapiiri, kylä kokoontui talkoisiin: jokainen tuli omasta tahdostaan, teki minkä jaksoi, ja lopuksi syötiin yhdessä. Ketään ei pakotettu — yhteinen työ syntyi sopimalla. Tämä sopimus pyytää samaa, ensimmäisessä persoonassa: en koskaan pakota ketään voimalla. Se ei pyydä sinua muuttamaan näkemyksiäsi tai uskoasi — vain sanomaan ääneen sen, mihin jo uskot."
+    },
+    {
+      "id": "ahtisaari",
+      "label": "Martti Ahtisaari",
+      "title": "Rauha neuvottelemalla",
+      "text": "Martti Ahtisaari vietti elämänsä neuvottelupöytien ääressä — Namibiasta Acehiin — ja sai Nobelin rauhanpalkinnon vuonna 2008. Hänen vakaumuksensa oli, että mikään konflikti ei ole ratkaisematon, jos osapuolet suostuvat puhumaan. Allekirjoitus täällä on pieni askel samassa hengessä — liityt ihmisiin, jotka valitsevat sopimuksen voiman sijaan."
+    }
+  ],
+  "infographic1Alt": "Yksinkertainen totuus - olemme jo samaa mieltä",
+  "infographic2Alt": "Yksi ihmiskunta, yksi sopimus - tie maailmanrauhaan",
+  "infographic1Caption": "1💗1-sopimuksen periaatteet",
+  "infographic2Caption": "Tie maailmanlaajuiseen rauhaan ja vapauteen",
+  "peaceTitle": "Suomalainen sananlasku",
+  "peaceText": "Sopu sijaa antaa.",
+  "journeyTitle": "9 miljardin askeleen matka",
+  "journeyText": "Todellinen rauha tulee vasta, kun 9 miljardia ihmistä luottaa toisiinsa niin paljon, että he laskevat aseet, joiden tarkoitus on pakottaa ja alistaa muita.\nTämä alusta ei ole moraalista pakoa — se on paikka, jossa huomaamme, että aidan toisella puolella olevat ihmiset ovat innokkaasti samaa mieltä täsmälleen samoista pyhistä arvoista: vapaudesta ja rauhasta.\nSe on 9 miljardin askeleen matka. Voit ottaa vain oman yhden askeleesi, ja on tärkeää, että otat sen — sillä kukaan muu ei voi ottaa sitä puolestasi.",
+  "ctaTitle": "Liity sopimukseen",
+  "ctaText": "Julista sitoutumisesi rauhanomaiseen maailmaan",
+  "ctaButton": "Allekirjoita sopimus",
+  "contactText": "Kysymykset ja yhteydenotot:",
+  "communityLinkText": "Maailmanlaajuinen sopimus",
+  "teamLinkText": "Liity tiimiin tai tue työtä 1💗1:ssä"
+}

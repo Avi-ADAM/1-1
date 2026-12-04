@@ -1,0 +1,141 @@
+{
+    "site_title": "Fredskortet",
+    "site_subtitle": "Global aftale om frihed og sikkerhed",
+    "title": "Aftaler i alt",
+    "tooltip": {
+        "Name": "Navn",
+        "iso3": "ISO3",
+        "Agrees": "Aftaler"
+    },
+    "legend": {
+        "title": "Forklaring",
+        "high": "Høj (100+)",
+        "medium": "Mellem (10-99)",
+        "low": "Lav (1-9)",
+        "none": "Ingen endnu"
+    },
+    "scroll": "Rul ned",
+    "cta": {
+        "header": "💗 Vil du med på kortet?",
+        "sub": "Slut dig til de tusinder, der vælger at leve efter gensidig enighed",
+        "btn1": "Underskriv aftalen",
+        "btn2": "Begynd at skabe netværk",
+        "footer": "Har du allerede skrevet under? Godt! Gør nu visionen til virkelighed"
+    },
+    "stats": {
+        "title": "Live-statistik",
+        "total": "Aftaler i alt",
+        "top": "Førende land",
+        "countries": "Aktive lande"
+    },
+    "loading": "Et øjeblik",
+    "hero_title": "Global aftale om frihed og sikkerhed",
+    "hero_subtitle": "Indgangen til en vision om en verden bygget på kærlighed, frihed og sikkerhed for alle mennesker. Vælg dit næste skridt.",
+    "card_agreement_title": "Aftalen 📜",
+    "card_agreement_desc": "Læs hele aftaleteksten, og vær med i den historiske forandring.",
+    "card_love_title": "Aftalekortet 🗺️",
+    "card_love_desc": "Se, hvor mange der allerede har tilsluttet sig visionen om kærlighed og frihed.",
+    "card_about_title": "Om os 🌍",
+    "card_about_desc": "Lær os, vores vision og baggrunden for rejsen at kende.",
+    "btn_agreement": "Til aftalen!",
+    "btn_love": "Se, hvor mange der er enige",
+    "btn_about": "Læs mere",
+    "form": {
+        "name_label": "Erklæringen fra:",
+        "name_placeholder": "mit navn",
+        "country_label": "fra:",
+        "country_placeholder": "Mit sted",
+        "email_label": "E-mail:",
+        "email_placeholder": "min e-mail",
+        "submit_title": "klik for frihed",
+        "error_name": "Navn skal udfyldes",
+        "error_email": "Der kræves en gyldig e-mail",
+        "error_country": "Vælg mindst ét sted",
+        "error_name_taken": "Navnet er allerede taget",
+        "submit_button": "Jeg er enig 💗"
+    },
+    "declaration": {
+        "title": "Uafhængighedserklæring — {{name}}:",
+        "body_1": "Jeg, {{name}}, vil aldrig bruge vold eller skade nogen.",
+        "body_2": "For jeg, {{name}}, ønsker ikke at blive offer for vold, og der findes ingen myndighed, værdi, formål, tro, penge eller interesse, der retfærdiggør at skade et menneskes liv med vold eller tvang.",
+        "body_3_start": "Desuden forpligter jeg mig til at skabe, håndtere og løse uenigheder på platformen ",
+        "body_3_end": " gennem gensidig enighed.",
+        "body_4": "Når hele {{countries}} har tilsluttet sig denne konvention, vil jeg, {{name}}, give afkald på mine våben og på de bevæbnede politibetjente, der handler på vegne af staten {{countries}}.",
+        "body_5": "Jeg vil også give afkald på våbnene i {{countries}}s hær, når hele menneskeheden har tilsluttet sig denne konvention.",
+        "body_6": "Jeg tror på menneskehedens iboende godhed, og jeg håber, at når hele menneskeheden har underskrevet denne konvention, vil vold, konflikt og tvang ophøre med at være måder, mennesker kommunikerer på.",
+        "title_empty": "Min erklæring:",
+        "default_name": "undertegnede",
+        "step1_title": "Første skridt — fra i dag",
+        "step2_title": "Andet skridt — når hele mit land er med",
+        "step3_title": "Tredje skridt — når hele menneskeheden er med",
+        "mutual_badge": "Træder kun i kraft ved fuld og samtidig gensidighed",
+        "reassurance": "En lille, men vigtig bemærkning: andet og tredje skridt træder kun i kraft ved fuld gensidighed. Indtil da har du ikke opgivet noget. Du har kun skrevet under på den, du allerede er i dag."
+    },
+    "status": {
+        "loading": "et øjeblik",
+        "success": "det lykkedes! vi kontakter dig",
+        "error": "fejl",
+        "try_again": "prøv igen"
+    },
+    "menu": {
+        "suggest_change": "foreslå en tekstændring",
+        "translate": "oversæt",
+        "about": "om os",
+        "map": "Aftalekortet",
+        "register": "Tilmeld dig 1💗1"
+    },
+    "maze": {
+        "title": "Forvirret? Lad os få styr på det!",
+        "site_intro": "Denne side er forsiden for",
+        "agreement_name": "Verdensomspændende konsensus for frihed",
+        "is_fabric": "som er et „væv“, der styres på sitet",
+        "prerequisite": "Denne side er også en obligatorisk forudsætning for at tilmelde sig",
+        "after_agreement": "Når du har udfyldt aftalen og klikket på knappen, åbner tilmeldingen til",
+        "details_title": "Mere detaljeret:",
+        "about_1lev1_title": "Hvad er 1💗1?",
+        "about_1lev1_body": "1💗1 er et separat site til at styre aftaler. Det kan samle og styre grupper, kaldet væv, omkring enhver drøm eller ethvert mål. Inden for et væv kan man forhandle aftaler og nå frem til en fælles beslutning. Aftalerne dækker alt, hvad vævet gør — fordeling af opgaver, ressourcer og indtjening.",
+        "about_fabric_title": "Verdensomspændende konsensus for frihed",
+        "about_fabric_body": "Et af vævene på 1💗1 er Verdensomspændende konsensus for frihed. Målet er at samle menneskehedens enighed om fri adfærd. Da vævene på 1💗1 fungerer frit, er enighed om den en forudsætning for at tilmelde sig.",
+        "how_works": "Hvordan virker det?",
+        "step1": "Udfyld dit navn, sted og din e-mail ovenfor — teksten bliver personlig",
+        "step2": "Klik på globusknappen for at sende aftalen",
+        "step3": "Tilmeldingen til 1💗1 åbner straks derefter",
+        "visit_1lev1": "Besøg 1💗1",
+        "label": "Sprog"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Vi er allerede enige om en verden uden vold. Lad os bevise det.",
+        "counter": "{{count}} mennesker har allerede erklæret det",
+        "explain_1_title": "Problemet",
+        "explain_1": "På alle sprog og i alle kulturer ønsker mennesker det samme: et liv uden vold og tvang. Og alligevel er der krig.",
+        "explain_2_title": "Den enkle sandhed",
+        "explain_2": "Det tavse flertal er enigt. Det er bare aldrig blevet talt op.",
+        "explain_3_title": "Løsningen",
+        "explain_3": "Én side, én personlig erklæring — en rejse på 9 milliarder skridt. Dette skridt er dit."
+    },
+    "lovemap": {
+        "live": "Live · opdateres hvert minut",
+        "people_agreed": "mennesker har allerede sagt ja til at leve uden at skade nogen,",
+        "in_countries": "i {{count}} lande",
+        "lead": "Hvert lysende punkt er et sted, hvor nogen allerede har valgt enighed frem for magt. Sådan ser en bevægelse ud i starten — og hver underskrift tænder ét punkt mere.",
+        "be_first": "Ingen herfra endnu — bliver du den første?",
+        "legend_few": "Få",
+        "legend_many": "Mange",
+        "legend_beacon": "Underskrivere her",
+        "rounds_value": "{{rounds}} runder",
+        "rounds_label": "til hele menneskeheden — hvis alle bare tager to med",
+        "countries_title": "Hvor bevægelsen allerede lever",
+        "more_countries": "og {{count}} lande mere",
+        "milestone_label": "Næste milepæl",
+        "milestone": "{{left}} mere til {{goal}} underskrivere",
+        "two_text": "Forandringen kommer ikke ovenfra. Den går fra menneske til menneske: alle, der skriver under, giver den videre til to, og hver af dem til to mere.",
+        "share_btn": "Giv det videre til to 💗",
+        "share_text": "{{count}} mennesker har allerede erklæret, at de aldrig vil skade nogen. Det har jeg også. Vil du være med?",
+        "copied": "Link kopieret ✓",
+        "strip_title": "Bevægelsen vokser",
+        "strip_cta": "Se live-kortet"
+    }
+}

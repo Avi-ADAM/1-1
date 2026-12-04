@@ -1,0 +1,11 @@
+{
+  "not_found": "Siden blev ikke fundet",
+  "not_found_text": "Linket kan være forkert, eller siden er flyttet. Bare rolig — vejen tilbage er kort.",
+  "error": "Noget gik galt",
+  "error_text": "Der opstod et problem med at indlæse siden. Du kan prøve igen eller gå til en af hovedsiderne.",
+  "home": "Forside",
+  "agree": "Underskriv aftalen",
+  "map": "Aftalekortet",
+  "retry": "Prøv igen",
+  "code": "Fejlkode"
+}

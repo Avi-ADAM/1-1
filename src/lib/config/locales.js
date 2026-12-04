@@ -85,7 +85,13 @@ export const LANGUAGES = [
   { code: 'so', name: 'Somali', label: 'Soomaali', flag: '🇸🇴', dir: 'ltr', htmlLang: 'so-SO' },
   { code: 'rw', name: 'Kinyarwanda', label: 'Ikinyarwanda', flag: '🇷🇼', dir: 'ltr', htmlLang: 'rw-RW' },
   { code: 'sn', name: 'Shona', label: 'chiShona', flag: '🇿🇼', dir: 'ltr', htmlLang: 'sn-ZW' },
-  { code: 'km', name: 'Khmer', label: 'ខ្មែរ', flag: '🇰🇭', dir: 'ltr', htmlLang: 'km-KH', font: 'Noto Sans Khmer', lineHeight: 1.9 }
+  { code: 'km', name: 'Khmer', label: 'ខ្មែរ', flag: '🇰🇭', dir: 'ltr', htmlLang: 'km-KH', font: 'Noto Sans Khmer', lineHeight: 1.9 },
+  { code: 'bg', name: 'Bulgarian', label: 'Български', flag: '🇧🇬', dir: 'ltr', htmlLang: 'bg-BG' },
+  { code: 'sr', name: 'Serbian', label: 'Српски', flag: '🇷🇸', dir: 'ltr', htmlLang: 'sr-RS' },
+  { code: 'hr', name: 'Croatian', label: 'Hrvatski', flag: '🇭🇷', dir: 'ltr', htmlLang: 'hr-HR' },
+  { code: 'da', name: 'Danish', label: 'Dansk', flag: '🇩🇰', dir: 'ltr', htmlLang: 'da-DK' },
+  { code: 'fi', name: 'Finnish', label: 'Suomi', flag: '🇫🇮', dir: 'ltr', htmlLang: 'fi-FI' },
+  { code: 'no', name: 'Norwegian', label: 'Norsk', flag: '🇳🇴', dir: 'ltr', htmlLang: 'nb-NO' }
 ];
 
 export const DEFAULT_LOCALE = 'he';
@@ -127,10 +133,11 @@ export function localeDir(code) {
 /**
  * Older or alternative codes browsers send for a language we list under
  * another code: Tagalog for Filipino, the legacy `jw` for Javanese, `kmr`
- * (Kurmanji) for our Latin-script Kurdish `ku`.
+ * (Kurmanji) for our Latin-script Kurdish `ku`, and Bokmål `nb` and Nynorsk
+ * `nn` for Norwegian `no`.
  * @type {Record<string, string>}
  */
-const LOCALE_ALIASES = { tl: 'fil', jw: 'jv', kmr: 'ku' };
+const LOCALE_ALIASES = { tl: 'fil', jw: 'jv', kmr: 'ku', nb: 'no', nn: 'no' };
 
 /**
  * Full tags that pick a different locale than their primary subtag:

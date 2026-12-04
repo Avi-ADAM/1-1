@@ -1,0 +1,11 @@
+{
+  "not_found": "Sivua ei löytynyt",
+  "not_found_text": "Linkki voi olla rikki tai sivu on siirretty. Ei hätää — tie takaisin on lyhyt.",
+  "error": "Jokin meni vikaan",
+  "error_text": "Sivun lataamisessa oli ongelma. Voit yrittää uudelleen tai siirtyä jollekin pääsivuista.",
+  "home": "Etusivu",
+  "agree": "Allekirjoita sopimus",
+  "map": "Sopimuskartta",
+  "retry": "Yritä uudelleen",
+  "code": "Virhekoodi"
+}

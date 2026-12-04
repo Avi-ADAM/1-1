@@ -1,0 +1,11 @@
+{
+  "not_found": "Stranica nije pronađena",
+  "not_found_text": "Poveznica je možda neispravna ili je stranica premještena. Ne brinite — put natrag je kratak.",
+  "error": "Nešto je pošlo po zlu",
+  "error_text": "Došlo je do problema pri učitavanju ove stranice. Možete pokušati ponovno ili otići na neku od glavnih stranica.",
+  "home": "Početna stranica",
+  "agree": "Potpišite sporazum",
+  "map": "Karta sporazuma",
+  "retry": "Pokušajte ponovno",
+  "code": "Kôd pogreške"
+}
