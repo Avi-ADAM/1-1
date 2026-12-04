@@ -378,6 +378,41 @@ export const QUOTES = [
     source: 'Paribasa Sunda',
     iso3: ['IDN']
   },
+  {
+    id: 'euripides',
+    langs: ['el'],
+    text: 'Εἰρήνα βαθύπλουτε καὶ\nκαλλίστα μακάρων θεῶν,\nζῆλός μοι σέθεν, ὡς χρονίζεις.',
+    source: 'Ευριπίδης, Κρεσφόντης (απόσπασμα)',
+    iso3: ['GRC', 'CYP']
+  },
+  {
+    id: 'havel',
+    langs: ['cs'],
+    text: 'Pravda a láska musí zvítězit\nnad lží a nenávistí.',
+    source: 'Václav Havel, listopad 1989',
+    iso3: ['CZE']
+  },
+  {
+    id: 'lindgren',
+    langs: ['sv'],
+    text: 'Aldrig våld!',
+    source: 'Astrid Lindgren, tal vid mottagandet av Tyska bokhandelns fredspris (1978)',
+    iso3: ['SWE']
+  },
+  {
+    id: 'abai',
+    langs: ['kk'],
+    text: 'Адамзаттың бәрін сүй бауырым деп,\nЖәне хақ жолы осы деп әділетті.',
+    source: 'Абай Құнанбайұлы, «Алла деген сөз жеңіл»',
+    iso3: ['KAZ']
+  },
+  {
+    id: 'ubuntu',
+    langs: ['zu'],
+    text: 'Umuntu ngumuntu ngabantu.',
+    source: 'Isaga sesiZulu — ubuntu',
+    iso3: ['ZAF']
+  },
   // Sayings from the about page tabs
   {
     id: 'manush',
