@@ -6,6 +6,7 @@
   import { fly, fade, scale } from 'svelte/transition';
   import { page } from '$app/stores';
   import MovementStrip from '$lib/components/love/MovementStrip.svelte';
+  import PeaceQuotes from '$lib/components/love/PeaceQuotes.svelte';
 
   let visible = $state(false);
   onMount(() => {
@@ -156,6 +157,13 @@
       </div>
     {/if}
 
+    <!-- Voices of peace -->
+    {#if visible}
+      <div class="quotes" in:fade={{ duration: 800, delay: 800 }}>
+        <PeaceQuotes code={$lang} dir={$t('love.lang.dir')} />
+      </div>
+    {/if}
+
     <!-- Bottom CTA -->
     {#if visible}
       <section class="bottom-cta" in:fade={{ duration: 800, delay: 1000 }}>
@@ -170,6 +178,11 @@
 </main>
 
 <style>
+  .quotes {
+    width: 100%;
+    margin: 0 auto 3rem;
+  }
+
   .movement {
     width: 100%;
     max-width: 1000px;

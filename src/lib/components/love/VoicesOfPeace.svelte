@@ -13,10 +13,11 @@
    * @property {string} code reader's locale
    * @property {any} copy the reader's quotes.json
    * @property {string} dir
+   * @property {string} [lead] the line under the title (default: the map's "touch a country")
    */
 
   /** @type {Props} */
-  let { list, index = $bindable(0), code, copy, dir } = $props();
+  let { list, index = $bindable(0), code, copy, dir, lead = undefined } = $props();
 
   const EVERY = 9000;
   let paused = $state(false);
@@ -61,7 +62,7 @@
 >
   <header>
     <h2>{copy.ui.title}</h2>
-    <p>{copy.ui.lead}</p>
+    <p>{lead ?? copy.ui.lead}</p>
   </header>
 
   <div class="stage" aria-live="polite">

@@ -2,6 +2,7 @@
   import { t, locale } from '$lib/translations';
   import LanguageSelect from '$lib/components/LanguageSelect.svelte';
   import MovementStrip from '$lib/components/love/MovementStrip.svelte';
+  import PeaceQuotes from '$lib/components/love/PeaceQuotes.svelte';
   import { derived } from 'svelte/store';
   import { untrack } from 'svelte';
   import {
@@ -292,6 +293,11 @@
         {content.peaceText}
       </p>
     </div>
+  </div>
+
+  <!-- ── Voices of peace from the other cultures ────────────────────────── -->
+  <div class="pb-12">
+    <PeaceQuotes code={currentLang} dir={isRTL ? 'rtl' : 'ltr'} />
   </div>
 
   <!-- ── 9 Billion Steps Journey (NEW SECTION) ──────────────────────────── -->
