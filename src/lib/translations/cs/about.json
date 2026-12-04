@@ -1,0 +1,42 @@
+{
+  "pageTitle": "O nás | Dohoda pro mír a bezpečí",
+  "metaDescription": "Celosvětová platforma pro osobní prohlášení nenásilí a nedonucování",
+  "dir": "ltr",
+  "heroTitle": "Prostá pravda:",
+  "heroSubtitle": "Na mírovém světě se už shodneme",
+  "heroLead": "V každém jazyce, kultuře a národě sdílejí lidé stejnou základní touhu — žít bez násilí a donucení. Přesto války, útlak a konflikty pokračují. Jedno společné prohlášení může změnit všechno.",
+  "visionTitle": "Vize",
+  "visionText": "Celosvětová digitální platforma, na které lidé ze všech národů osobně prohlašují svůj závazek k nenásilí a nedonucování — a společně dokazují, že mlčící většina touží po stejném mírovém světě.",
+  "missionTitle": "Poslání",
+  "missionText": "Být praktickým nástrojem pro obnovu důvěry mezi znepřátelenými společenstvími a národy. Obcházíme institucionální diplomacii a vytváříme skutečnou shodu zdola — mír odspodu nahoru.",
+  "principleTitle": "Hlavní zásada",
+  "principleText": "Databáze dohod dokáže, že mlčící většina světa sdílí základní touhu po životě bez násilí a donucení, navzdory hlubokým politickým a kulturním rozdílům.",
+  "audienceTabs": [
+    {
+      "id": "sametova",
+      "label": "Sametová revoluce",
+      "title": "Změna bez jediného výstřelu",
+      "text": "V listopadu 1989 vyšly do ulic statisíce lidí — s klíči, svíčkami a květinami místo zbraní. Generální stávka a rozhovor u jednoho stolu změnily zemi bez krveprolití. Tato dohoda žádá jen totéž, v první osobě: nikoho nebudu k ničemu nutit silou. Nežádá vás, abyste změnili názory nebo víru — jen abyste nahlas řekli to, čemu už věříte."
+    },
+    {
+      "id": "komensky",
+      "label": "Komenský",
+      "title": "„Ať vše plyne samo, bez násilí“",
+      "text": "Jan Amos Komenský, „učitel národů“, měl za heslo: Omnia sponte fluant, absit violentia rebus — ať vše plyne samo, bez násilí. Věřil, že lidé se mají učit, dohadovat a smiřovat, ne si podrobovat jeden druhého, a celý život psal o všeobecném míru mezi národy. Podpis tady je malý krok v jeho duchu — připojujete se k lidem, kteří dávají přednost dohodě před silou."
+    }
+  ],
+  "infographic1Alt": "Prostá pravda - už se shodneme",
+  "infographic2Alt": "Jedno lidstvo, jedna dohoda - cesta ke světovému míru",
+  "infographic1Caption": "Zásady dohody 1💗1",
+  "infographic2Caption": "Cesta ke světovému míru a svobodě",
+  "peaceTitle": "Václav Havel — listopad 1989",
+  "peaceText": "Pravda a láska musí zvítězit\nnad lží a nenávistí.",
+  "journeyTitle": "Cesta o 9 miliardách kroků",
+  "journeyText": "Skutečný mír přijde, až si 9 miliard lidí bude důvěřovat natolik, aby složili zbraně určené k donucování a podrobování druhých.\nTato platforma není morální únik — je to místo, kde zjišťujeme, že lidé na druhé straně plotu s nadšením souhlasí s přesně stejnými posvátnými hodnotami svobody a míru.\nJe to cesta o 9 miliardách kroků. Můžete udělat jen ten svůj jeden krok, a je důležité, abyste ho udělali — protože nikdo jiný ho za vás udělat nemůže.",
+  "ctaTitle": "Připojte se k dohodě",
+  "ctaText": "Prohlaste svůj závazek k mírovému světu",
+  "ctaButton": "Podepsat dohodu",
+  "contactText": "Dotazy a kontakt:",
+  "communityLinkText": "Celosvětová dohoda",
+  "teamLinkText": "Přidejte se k týmu nebo podpořte práci na 1💗1"
+}

@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Mayelana Nathi | Isivumelwano Sokuthula Nokuphepha",
+  "metaDescription": "Inkundla yomhlaba wonke yesimemezelo somuntu siqu sokungasebenzisi udlame nokuphoqa",
+  "dir": "ltr",
+  "heroTitle": "Iqiniso elilula:",
+  "heroSubtitle": "Sesivele sivumelana ngomhlaba onokuthula",
+  "heroLead": "Kuzo zonke izilimi, amasiko nezizwe abantu banesifiso esisodwa esiyisisekelo — ukuphila bekhululekile odlameni nasekuphoqweni. Kodwa izimpi, ingcindezelo nezingxabano ziyaqhubeka. Isimemezelo esisodwa esihlanganyelwe sishintsha konke.",
+  "visionTitle": "Umbono",
+  "visionText": "Inkundla yedijithali yomhlaba wonke lapho abantu bazo zonke izizwe bememezela khona ngamunye ukuzibophezela kwabo ekungasebenziseni udlame nokuphoqa — futhi ndawonye bafakazele ukuthi iningi elithulile lilangazelela umhlaba ofanayo onokuthula.",
+  "missionTitle": "Inhloso",
+  "missionText": "Ukuba yithuluzi elisebenzayo lokwakha kabusha ukwethembana phakathi kwemiphakathi nezizwe eziphikisanayo. Sidlula ezinhlelweni zezikhungo ukuze sakhe ukuvumelana kweqiniso okuvela ezimpandeni — ukuthula kusuka phansi kuya phezulu.",
+  "principleTitle": "Umgomo Oholayo",
+  "principleText": "Uhlu lwezivumelwano luzofakazela ukuthi iningi elithulile lomhlaba linesifiso esiyisisekelo sempilo engenadlame nokuphoqa, naphezu kokwehluka okujulile kwezepolitiki namasiko.",
+  "audienceTabs": [
+    {
+      "id": "indaba",
+      "label": "Indaba",
+      "title": "Ukukhuluma kuze kube nokuvumelana",
+      "text": "Endabeni, abantu bahlala ndawonye, wonke umuntu uyezwakala, futhi ingxoxo iqhubeka kuze kufinyelelwe esivumelwaneni — hhayi ngamandla, kodwa ngokulalelana. Lesi sivumelwano sicela lokho kuphela, ngomuntu wokuqala: angizophoqa muntu ngodlame. Asikuceli ukuthi ushintshe imibono noma ukholo lwakho — sicela kuphela ukuthi usho ngokuzwakalayo lokho osuvele ukukholelwa."
+    },
+    {
+      "id": "ukubuyisana",
+      "label": "Ukubuyisana",
+      "title": "Ukwakha ukuthula ndawonye",
+      "text": "Ngo-1994 iNingizimu Afrika yakhetha ukubuyisana esikhundleni sokuziphindiselela. Abantu ababelwa bahlala etafuleni elilodwa, bakhuluma ngeqiniso, bakhetha ukwakha izwe elilodwa ndawonye. Ukusayina lapha kuyisinyathelo esincane kulowo moya — ujoyina abantu abakhetha ukuvumelana kunamandla."
+    }
+  ],
+  "infographic1Alt": "Iqiniso elilula - sesivele sivumelana",
+  "infographic2Alt": "Isintu esisodwa, isivumelwano esisodwa - indlela eya ekuthuleni komhlaba",
+  "infographic1Caption": "Imigomo yesivumelwano se-1💗1",
+  "infographic2Caption": "Indlela eya ekuthuleni nasenkululekweni yomhlaba",
+  "peaceTitle": "Isaga sesiZulu — Ubuntu",
+  "peaceText": "Umuntu ngumuntu ngabantu.\n(Umuntu ungumuntu ngenxa yabanye abantu.)",
+  "journeyTitle": "Uhambo Lwezinyathelo Eziyizigidigidi ezi-9",
+  "journeyText": "Ukuthula kweqiniso kuzofika kuphela lapho abantu abayizigidigidi ezi-9 bethembana ngokwanele ukuze babeke phansi izikhali ezenzelwe ukuphoqa nokubusa abanye.\nLe nkundla akuyona indlela yokubalekela izinkinga — yindawo lapho sithola khona ukuthi abantu abangaphesheya kocingo bavumelana ngentshiseko nezindinganiso ezingcwele ezifanayo zenkululeko nokuthula.\nLolu wuhambo lwezinyathelo eziyizigidigidi ezi-9. Ungathatha kuphela isinyathelo sakho esisodwa, futhi kubalulekile ukuthi usithathe — ngoba akekho omunye ongakuthathela sona.",
+  "ctaTitle": "Joyina Isivumelwano",
+  "ctaText": "Memezela ukuzibophezela kwakho emhlabeni onokuthula",
+  "ctaButton": "Sayina Isivumelwano",
+  "contactText": "Imibuzo nokuxhumana:",
+  "communityLinkText": "Isivumelwano Somhlaba Wonke",
+  "teamLinkText": "Joyina ithimba noma usekele umsebenzi ku-1💗1"
+}

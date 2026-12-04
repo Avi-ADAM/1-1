@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Om oss | Avtal för fred och trygghet",
+  "metaDescription": "En global plattform för personliga förklaringar om att avstå från våld och tvång",
+  "dir": "ltr",
+  "heroTitle": "Den enkla sanningen:",
+  "heroSubtitle": "Vi är redan överens om en fredlig värld",
+  "heroLead": "I varje språk, kultur och nation delar människor samma grundläggande längtan — att leva fria från våld och tvång. Ändå fortsätter krig, förtryck och konflikter. En gemensam förklaring förändrar allt.",
+  "visionTitle": "Vision",
+  "visionText": "En global digital plattform där människor från alla nationer personligen förklarar att de avstår från våld och tvång — och tillsammans visar att den tysta majoriteten längtar efter samma fredliga värld.",
+  "missionTitle": "Uppdrag",
+  "missionText": "Att vara ett praktiskt verktyg för att återuppbygga förtroende mellan stridande grupper och nationer. Vi går förbi den institutionella diplomatin för att skapa verkligt samförstånd underifrån — fred från gräsrötterna och uppåt.",
+  "principleTitle": "Vägledande princip",
+  "principleText": "En databas med överenskommelser ska visa att världens tysta majoritet delar en grundläggande längtan efter ett liv utan våld och tvång, trots djupa politiska och kulturella skillnader.",
+  "audienceTabs": [
+    {
+      "id": "allemansratten",
+      "label": "Allemansrätten",
+      "title": "Frihet som bygger på förtroende",
+      "text": "Allemansrätten låter alla röra sig fritt i naturen — över skog och mark, på sjöar och stränder — så länge man tar hänsyn: inte störa, inte förstöra. Det är frihet som bygger på att vi litar på varandra, inte på staket och vakter. Det här avtalet ber bara om samma sak, i första person: jag tvingar ingen med våld. Det ber dig inte ändra åsikt eller tro — bara säga högt det du redan tror på."
+    },
+    {
+      "id": "hammarskjold",
+      "label": "Dag Hammarskjöld",
+      "title": "Att mötas i stället för att slåss",
+      "text": "Dag Hammarskjöld, FN:s generalsekreterare, ägnade sitt liv åt att få fiender att sätta sig vid samma bord, och han dog 1961 på ett fredsuppdrag. Han trodde på den tysta diplomatin — samtal, tålamod och respekt för motparten. En underskrift här är ett litet steg i samma anda: du ansluter dig till människor som föredrar överenskommelse framför makt."
+    }
+  ],
+  "infographic1Alt": "Den enkla sanningen - vi är redan överens",
+  "infographic2Alt": "En mänsklighet, ett avtal - vägen till världsfred",
+  "infographic1Caption": "Principerna i 1💗1-avtalet",
+  "infographic2Caption": "Vägen till global fred och frihet",
+  "peaceTitle": "Astrid Lindgren — ”Aldrig våld!”, 1978",
+  "peaceText": "Aldrig våld!\nFreden börjar i hemmet — i hur vi möter våra barn.\n(Talets kärna, fritt återgiven)",
+  "journeyTitle": "En resa på 9 miljarder steg",
+  "journeyText": "Verklig fred kommer först när 9 miljarder människor litar så mycket på varandra att de lägger ner de vapen som är till för att tvinga och styra andra.\nDen här plattformen är ingen moralisk flykt — det är platsen där vi upptäcker att människor på andra sidan staketet helhjärtat håller med om exakt samma heliga värden: frihet och fred.\nDet är en resa på 9 miljarder steg. Du kan bara ta ditt eget enda steg, och det är viktigt att du tar det — för ingen annan kan ta det åt dig.",
+  "ctaTitle": "Anslut dig till avtalet",
+  "ctaText": "Förklara ditt åtagande för en fredlig värld",
+  "ctaButton": "Skriv under avtalet",
+  "contactText": "Frågor och kontakt:",
+  "communityLinkText": "Det världsomfattande avtalet",
+  "teamLinkText": "Gå med i teamet eller stöd arbetet på 1💗1"
+}

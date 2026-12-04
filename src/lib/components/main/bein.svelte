@@ -62,7 +62,12 @@
       ps: "ښه راغلاست",
       ckb: "بەخێربێیت",
       ku: "Bi xêr hatî",
-      su: "Wilujeng sumping"
+      su: "Wilujeng sumping",
+      el: "Γεια σου",
+      cs: "Ahoj",
+      sv: "Hej",
+      kk: "Сәлем",
+      zu: "Sawubona"
     },
     received: {
       he: 'הסכמתך התקבלה 💗',
@@ -116,7 +121,12 @@
       ps: "ستاسو موافقه مو ترلاسه کړه 💗",
       ckb: "ڕەزامەندییەکەتمان وەرگرت 💗",
       ku: "Me razîbûna te wergirt 💗",
-      su: "Kasapukan anjeun geus katampi 💗"
+      su: "Kasapukan anjeun geus katampi 💗",
+      el: "Η συμφωνία σου ελήφθη 💗",
+      cs: "Vaši dohodu jsme přijali 💗",
+      sv: "Vi har tagit emot ditt avtal 💗",
+      kk: "Келісіміңіз қабылданды 💗",
+      zu: "Isivumelwano sakho samukelwe 💗"
     },
     number: {
       he: 'מספר החתימה שלך: {n}',
@@ -170,7 +180,12 @@
       ps: "ستاسو د لاسلیک شمېره {n} ده",
       ckb: "ژمارەی واژووەکەت {n}ە",
       ku: "Hejmara îmzeya te {n} e",
-      su: "Tanda tangan anjeun nomer {n}"
+      su: "Tanda tangan anjeun nomer {n}",
+      el: "Η υπογραφή σου έχει τον αριθμό {n}",
+      cs: "Váš podpis má číslo {n}",
+      sv: "Din underskrift har nummer {n}",
+      kk: "Қолтаңбаңыздың нөмірі — {n}",
+      zu: "Isiginesha yakho iyinombolo {n}"
     },
     headline: {
       he: 'הצעד הבא: להסביר לשני אנשים',
@@ -224,7 +239,12 @@
       ps: "راتلونکی ګام: دا دوو کسانو ته تشریح کړئ",
       ckb: "هەنگاوی داهاتوو: ئەمە بۆ دوو کەس ڕوون بکەرەوە",
       ku: "Gava din: vê ji du kesan re rave bike",
-      su: "Léngkah salajengna: jelaskeun ka dua jalma"
+      su: "Léngkah salajengna: jelaskeun ka dua jalma",
+      el: "Επόμενο βήμα: εξήγησέ το σε δύο ανθρώπους",
+      cs: "Další krok: vysvětlete to dvěma lidem",
+      sv: "Nästa steg: förklara det för två personer",
+      kk: "Келесі қадам: мұны екі адамға түсіндіріңіз",
+      zu: "Isinyathelo esilandelayo: kuchazele abantu ababili"
     },
     sub: {
       he: 'ההסכמה עוברת הכי טוב מאדם לאדם. כדאי לשלוח את הקישור האישי לשני אנשים קרובים — ולדבר איתם על זה. כך, שניים־שניים, מגיעים לכל 8 מיליארד בני האדם.',
@@ -278,7 +298,12 @@
       ps: "موافقه تر ټولو ښه له انسان نه انسان ته ځي. خپل شخصي لینک دوو نږدې کسانو ته ولېږئ — او له هغوی سره پرې خبرې وکړئ. دوه دوه، موږ به ټولو 8 میلیارده انسانانو ته ورسېږو.",
       ckb: "ڕەزامەندی باشترین شێوە لە مرۆڤەوە بۆ مرۆڤ دەگوازرێتەوە. بەستەری کەسیی خۆت بۆ دوو کەسی نزیک بنێرە — و لەگەڵیان قسەی لەسەر بکە. دوو دوو، دەگەینە هەموو 8 ملیار مرۆڤەکە.",
       ku: "Razîbûn herî baş ji mirov bo mirov digere. Girêdana xwe ya kesane ji du kesên nêzîkî xwe re bişîne — û bi wan re li ser vê biaxive. Du bi du, em ê bigihîjin hemû 8 milyar mirovan.",
-      su: "Kasapukan pangalusna ngaliwat ti jalma ka jalma. Kirim tumbu pribadi anjeun ka dua jalma anu deukeut — sarta ngobrol jeung maranéhna ngeunaan ieu. Dua-dua, urang bakal nepi ka sakabéh 8 miliar jalma."
+      su: "Kasapukan pangalusna ngaliwat ti jalma ka jalma. Kirim tumbu pribadi anjeun ka dua jalma anu deukeut — sarta ngobrol jeung maranéhna ngeunaan ieu. Dua-dua, urang bakal nepi ka sakabéh 8 miliar jalma.",
+      el: "Η συμφωνία ταξιδεύει καλύτερα από άνθρωπο σε άνθρωπο. Στείλε τον προσωπικό σου σύνδεσμο σε δύο κοντινούς σου ανθρώπους — και μίλησε μαζί τους γι' αυτό. Δύο-δύο, έτσι θα φτάσουμε και στα 8 δισεκατομμύρια.",
+      cs: "Dohoda se nejlépe šíří od člověka k člověku. Pošlete svůj osobní odkaz dvěma blízkým lidem — a promluvte si s nimi o tom. Po dvou, tak se dostaneme ke všem 8 miliardám.",
+      sv: "Avtalet sprids bäst från människa till människa. Skicka din personliga länk till två personer som står dig nära — och prata med dem om det. Två och två, så når vi alla 8 miljarder.",
+      kk: "Келісім адамнан адамға жақсы тарайды. Жеке сілтемеңізді жақын екі адамға жіберіп, олармен бұл туралы сөйлесіңіз. Екі-екіден — осылай барлық 8 миллиард адамға жетеміз.",
+      zu: "Isivumelwano sihamba kahle kakhulu kusuka komunye umuntu kuya komunye. Thumela isixhumanisi sakho siqu kubantu ababili abaseduze kwakho — bese ukhuluma nabo ngakho. Ababili ngababili, yile ndlela esizofinyelela ngayo kubo bonke abayizigidigidi ezi-8."
     },
     math: {
       he: '33 סבבים של „כל אחד מביא שניים” = כל האנושות',
@@ -332,7 +357,12 @@
       ps: "33 پړاوه «هر څوک دوه کسان راولي» = ټول بشریت",
       ckb: "33 خولی «هەر کەسێک دوو کەس دەهێنێت» = هەموو مرۆڤایەتی",
       ku: "33 gerrên \"her kes du kesan tîne\" = hemû mirovahî",
-      su: "33 puteran \"unggal jalma mawa dua\" = sakabéh umat manusa"
+      su: "33 puteran \"unggal jalma mawa dua\" = sakabéh umat manusa",
+      el: "33 γύροι «ο καθένας φέρνει δύο» = όλη η ανθρωπότητα",
+      cs: "33 kol „každý přivede dva“ = celé lidstvo",
+      sv: "33 varv av ”alla tar med två” = hela mänskligheten",
+      kk: "«Әркім екі адам әкеледі» деген 33 айналым = бүкіл адамзат",
+      zu: "Imijikelezo engu-33 ka-“wonke umuntu uletha ababili” = sonke isintu"
     },
     message: {
       he: 'חתמתי על ההסכמה העולמית לחירות ולשלום. חשוב לי לשמוע מה דעתך — קריאה של דקה:',
@@ -386,7 +416,12 @@
       ps: "زه د آزادۍ او سولې لپاره له یوه نړیوال تړون سره یوځای کېږم. ډېر غواړم پوه شم چې تاسو یې په اړه څه فکر کوئ — په یوه دقیقه کې لوستل کېږي:",
       ckb: "من بەشداری ڕێککەوتنێکی جیهانی بۆ ئازادی و ئاشتی دەکەم. زۆرم پێخۆشە بزانم تۆ چی بیر دەکەیتەوە — لە یەک خولەکدا دەخوێنرێتەوە:",
       ku: "Ez tevlî lihevkirineke cîhanî ji bo azadî û aştiyê dibim. Ez pir dixwazim bizanim tu çi difikirî — di deqîqeyekê de tê xwendin:",
-      su: "Abdi gabung kana kasapukan dunya pikeun kabébasan jeung katengtreman. Hayang pisan nyaho kumaha pamadegan anjeun — bisa dibaca dina samenit:"
+      su: "Abdi gabung kana kasapukan dunya pikeun kabébasan jeung katengtreman. Hayang pisan nyaho kumaha pamadegan anjeun — bisa dibaca dina samenit:",
+      el: "Μπήκα στην παγκόσμια συμφωνία για την ελευθερία και την ειρήνη. Θα ήθελα πολύ να ακούσω τη γνώμη σου — διαβάζεται σε ένα λεπτό:",
+      cs: "Připojuji se k celosvětové dohodě za svobodu a mír. Moc mě zajímá, co si o tom myslíš — přečteš to za minutu:",
+      sv: "Jag har anslutit mig till det globala avtalet för frihet och fred. Jag vill gärna höra vad du tycker — det tar en minut att läsa:",
+      kk: "Мен бостандық пен бейбітшілік үшін жаһандық келісімге қосылдым. Сенің пікіріңді білгім келеді — бір минутта оқылады:",
+      zu: "Ngijoyine isivumelwano somhlaba wonke senkululeko nokuthula. Ngingathanda ukuzwa ukuthi ucabangani — kufundeka ngomzuzu owodwa:"
     },
     linkLabel: {
       he: 'הקישור האישי שלך', en: 'Your personal link', ar: 'رابطك الشخصي', fa: 'پیوند شخصی شما',
@@ -432,7 +467,12 @@
       ps: "ستاسو شخصي لینک",
       ckb: "بەستەری کەسیی تۆ",
       ku: "Girêdana te ya kesane",
-      su: "Tumbu pribadi anjeun"
+      su: "Tumbu pribadi anjeun",
+      el: "Ο προσωπικός σου σύνδεσμος",
+      cs: "Váš osobní odkaz",
+      sv: "Din personliga länk",
+      kk: "Жеке сілтемеңіз",
+      zu: "Isixhumanisi sakho siqu"
     },
     whatsapp: {
       he: 'שליחה בוואטסאפ', en: 'Send on WhatsApp', ar: 'إرسال عبر واتساب', fa: 'ارسال در واتس‌اپ',
@@ -478,7 +518,12 @@
       ps: "په WhatsApp یې ولېږئ",
       ckb: "لە ڕێگەی WhatsApp بینێرە",
       ku: "Bi WhatsAppê bişîne",
-      su: "Kirim ngaliwatan WhatsApp"
+      su: "Kirim ngaliwatan WhatsApp",
+      el: "Αποστολή μέσω WhatsApp",
+      cs: "Poslat přes WhatsApp",
+      sv: "Skicka via WhatsApp",
+      kk: "WhatsApp арқылы жіберу",
+      zu: "Thumela nge-WhatsApp"
     },
     telegram: { he: 'טלגרם', ar: 'تيليجرام', fa: 'تلگرام', en: 'Telegram' },
     email: {
@@ -524,7 +569,12 @@
       ps: "برېښنالیک",
       ckb: "ئیمەیڵ",
       ku: "E-name",
-      su: "Surélék"
+      su: "Surélék",
+      el: "Email",
+      cs: "E-mail",
+      sv: "E-post",
+      kk: "Email",
+      zu: "I-imeyili"
     },
     copy: {
       he: 'העתקת הקישור', en: 'Copy link', ar: 'نسخ الرابط', fa: 'کپی پیوند', es: 'Copiar enlace',
@@ -570,7 +620,12 @@
       ps: "لینک کاپي کړئ",
       ckb: "بەستەر کۆپی بکە",
       ku: "Girêdanê kopî bike",
-      su: "Salin tumbu"
+      su: "Salin tumbu",
+      el: "Αντιγραφή συνδέσμου",
+      cs: "Kopírovat odkaz",
+      sv: "Kopiera länk",
+      kk: "Сілтемені көшіру",
+      zu: "Kopisha isixhumanisi"
     },
     copied: {
       he: 'הועתק ✓', en: 'Copied ✓', ar: 'تم النسخ ✓', fa: 'کپی شد ✓', es: 'Copiado ✓', fr: 'Copié ✓',
@@ -615,7 +670,12 @@
       ps: "کاپي شو ✓",
       ckb: "کۆپی کرا ✓",
       ku: "Hate kopîkirin ✓",
-      su: "Disalin ✓"
+      su: "Disalin ✓",
+      el: "Αντιγράφηκε ✓",
+      cs: "Zkopírováno ✓",
+      sv: "Kopierat ✓",
+      kk: "Көшірілді ✓",
+      zu: "Kukopishiwe ✓"
     },
     more: {
       he: 'שיתוף בדרך אחרת', en: 'Share another way', ar: 'مشاركة بطريقة أخرى', fa: 'اشتراک به روشی دیگر',
@@ -661,7 +721,12 @@
       ps: "په بله لاره یې شریک کړئ",
       ckb: "بە شێوەیەکی تر هاوبەشی بکە",
       ku: "Bi awayekî din parve bike",
-      su: "Bagikeun ku cara séjén"
+      su: "Bagikeun ku cara séjén",
+      el: "Κοινοποίηση με άλλο τρόπο",
+      cs: "Sdílet jinak",
+      sv: "Dela på annat sätt",
+      kk: "Басқаша бөлісу",
+      zu: "Yabelana ngenye indlela"
     },
     progress: {
       he: 'שיתופים: {n} מתוך 2', en: 'Shared: {n} of 2', ar: 'شاركت: {n} من 2', fa: 'اشتراک‌ها: {n} از ۲',
@@ -707,7 +772,12 @@
       ps: "شریک شوي: {n} له 2",
       ckb: "هاوبەشکراو: {n} لە 2",
       ku: "Parvekirî: {n} ji 2",
-      su: "Dibagikeun: {n} tina 2"
+      su: "Dibagikeun: {n} tina 2",
+      el: "Κοινοποιήθηκε: {n} από 2",
+      cs: "Sdíleno: {n} ze 2",
+      sv: "Delat: {n} av 2",
+      kk: "Бөлісілді: 2-ден {n}",
+      zu: "Kwabelwene: {n} kwezi-2"
     },
     progressDone: {
       he: 'מעולה — כל שיתוף נוסף מכפיל את המעגל.',
@@ -761,7 +831,12 @@
       ps: "ډېر ښه — هره نوې شریکونه کړۍ دوه چنده کوي.",
       ckb: "نایابە — هەر هاوبەشکردنێکی نوێ بازنەکە دوو هێندە دەکات.",
       ku: "Pir xweş — her parvekirineke nû xelekê du qat dike.",
-      su: "Saé pisan — unggal babagi anyar ngalipetkeun bunderan dua kali."
+      su: "Saé pisan — unggal babagi anyar ngalipetkeun bunderan dua kali.",
+      el: "Υπέροχα — κάθε επιπλέον κοινοποίηση διπλασιάζει τον κύκλο.",
+      cs: "Skvělé — každé další sdílení zdvojnásobí kruh.",
+      sv: "Underbart — varje ny delning fördubblar cirkeln.",
+      kk: "Тамаша — әр қосымша бөлісу шеңберді екі есе үлкейтеді.",
+      zu: "Kuhle kakhulu — ukwabelana ngakunye okwengeziwe kuphindaphinda isiyingi kabili."
     },
     row1lev1: {
       he: 'רוצים להתנהל בהסכמה כבר עכשיו — ביום־יום, בעסקים ובעבודה?',
@@ -815,7 +890,12 @@
       ps: "غواړئ له نن نه د موافقې له لارې کار وکړئ — په ورځني ژوند، سوداګرۍ او کار کې؟",
       ckb: "دەتەوێت لە ئەمڕۆوە بە ڕەزامەندی کار بکەیت — لە ژیانی ڕۆژانە، بازرگانی و کاردا؟",
       ku: "Tu dixwazî ji îro ve bi lihevkirinê tevbigerî — di jiyana rojane, karsazî û kar de?",
-      su: "Hayang ngalakukeun ku kasapukan ti poé ieu — dina kahirupan sapopoé, usaha jeung pagawéan?"
+      su: "Hayang ngalakukeun ku kasapukan ti poé ieu — dina kahirupan sapopoé, usaha jeung pagawéan?",
+      el: "Θέλεις να λειτουργείς με συμφωνία ήδη από σήμερα — στην καθημερινότητα, στις επιχειρήσεις και στη δουλειά;",
+      cs: "Chcete jednat v dohodě už dnes — v běžném životě, podnikání i v práci?",
+      sv: "Vill du arbeta genom överenskommelse redan i dag — i vardagen, i affärer och på jobbet?",
+      kk: "Бүгіннен бастап келісіммен жұмыс істегіңіз келе ме — күнделікті өмірде, бизнесте және жұмыста?",
+      zu: "Ufuna ukusebenza ngokuvumelana kusukela namuhla — empilweni yansuku zonke, ebhizinisini nasemsebenzini?"
     },
     rowConsensus: {
       he: 'רוצים לפתור חילוקי דעות בהסכמה, לדון ולהגיע לקונצנזוס בנושאים גלובליים ומקומיים?',
@@ -869,7 +949,12 @@
       ps: "غواړئ شخړې د موافقې له لارې حل کړئ، بحث وکړئ او په نړیوالو او سیمه ییزو مسایلو کې هوکړې ته ورسېږئ؟",
       ckb: "دەتەوێت ناکۆکییەکان بە ڕەزامەندی چارەسەر بکەیت، گفتوگۆ بکەیت و لەسەر پرسە جیهانی و ناوخۆییەکان بگەیتە ڕێککەوتن؟",
       ku: "Tu dixwazî nakokiyan bi lihevkirinê çareser bikî, nîqaş bikî û li ser mijarên cîhanî û herêmî bigihîjî lihevkirinê?",
-      su: "Hayang ngaréngsékeun pasualan ku kasapukan, badami jeung nepi ka mufakat dina masalah dunya jeung lokal?"
+      su: "Hayang ngaréngsékeun pasualan ku kasapukan, badami jeung nepi ka mufakat dina masalah dunya jeung lokal?",
+      el: "Θέλεις να λύνεις διαφωνίες με συμφωνία, να συζητάς και να φτάνεις σε συναίνεση για παγκόσμια και τοπικά ζητήματα;",
+      cs: "Chcete řešit neshody dohodou, diskutovat a dojít ke shodě v globálních i místních otázkách?",
+      sv: "Vill du lösa oenigheter genom överenskommelse, diskutera och nå samförstånd i globala och lokala frågor?",
+      kk: "Келіспеушіліктерді келісіммен шешіп, жаһандық және жергілікті мәселелерді талқылап, ортақ шешімге келгіңіз келе ме?",
+      zu: "Ufuna ukuxazulula ukungaboni ngaso linye ngokuvumelana, uxoxe futhi ufinyelele ekuvumelaneni ngezindaba zomhlaba nezasekhaya?"
     },
     consensus: { he: 'קונצנזוס', ar: 'Consensus', en: 'Consensus' },
     volunteer: {
@@ -911,7 +996,12 @@
       ps: "رضاکار شئ او د دې نوښت ملاتړ وکړئ",
       ckb: "ببە بە خۆبەخش و پشتگیریی ئەم دەستپێشخەرییە بکە",
       ku: "Bibe dilxwaz û piştgiriya vê însiyatîfê bike",
-      su: "Janten sukarelawan sarta dukung prakarsa ieu"
+      su: "Janten sukarelawan sarta dukung prakarsa ieu",
+      el: "Πρόσφερε εθελοντικά και στήριξε την πρωτοβουλία",
+      cs: "Zapojte se do dobrovolnictví a podpořte iniciativu",
+      sv: "Bli volontär och stöd initiativet",
+      kk: "Ерікті болып, бастаманы қолдаңыз",
+      zu: "Yiba yivolontiya bese usekela lo mkhankaso"
     }
   };
   const pick = (/** @type {Record<string,string>} */ map) => map[$lang] ?? map.en;

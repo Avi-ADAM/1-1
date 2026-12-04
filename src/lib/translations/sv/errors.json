@@ -1,0 +1,11 @@
+{
+  "not_found": "Sidan hittades inte",
+  "not_found_text": "Länken kan vara trasig eller så har sidan flyttats. Ingen fara — vägen tillbaka är kort.",
+  "error": "Något gick fel",
+  "error_text": "Det uppstod ett problem när sidan skulle laddas. Du kan försöka igen eller gå till någon av huvudsidorna.",
+  "home": "Startsida",
+  "agree": "Skriv under avtalet",
+  "map": "Avtalskartan",
+  "retry": "Försök igen",
+  "code": "Felkod"
+}

@@ -1,0 +1,141 @@
+{
+    "site_title": "Mapa míru",
+    "site_subtitle": "Celosvětová dohoda o svobodě a bezpečí",
+    "title": "Celkem dohod",
+    "tooltip": {
+        "Name": "Název",
+        "iso3": "ISO3",
+        "Agrees": "Dohody"
+    },
+    "legend": {
+        "title": "Legenda",
+        "high": "Vysoký (100+)",
+        "medium": "Střední (10–99)",
+        "low": "Nízký (1–9)",
+        "none": "Zatím žádné"
+    },
+    "scroll": "Posuňte dolů",
+    "cta": {
+        "header": "💗 Chcete být na mapě?",
+        "sub": "Přidejte se k tisícům lidí, kteří se rozhodli žít ve vzájemné shodě",
+        "btn1": "Podepsat dohodu",
+        "btn2": "Začít tvořit sítě",
+        "footer": "Už jste podepsali? Skvělé! Teď z vize udělejte skutečnost"
+    },
+    "stats": {
+        "title": "Živé statistiky",
+        "total": "Celkem dohod",
+        "top": "Nejvíce podpisů",
+        "countries": "Aktivní země"
+    },
+    "loading": "Moment, prosím",
+    "hero_title": "Celosvětová dohoda o svobodě a bezpečí",
+    "hero_subtitle": "Brána k vizi světa postaveného na lásce, svobodě a bezpečí pro všechny lidi. Vyberte si svůj další krok.",
+    "card_agreement_title": "Dohoda 📜",
+    "card_agreement_desc": "Přečtěte si celé znění dohody a připojte se k historické změně.",
+    "card_love_title": "Mapa dohody 🗺️",
+    "card_love_desc": "Podívejte se, kolik lidí se už připojilo a souhlasí s vizí lásky a svobody.",
+    "card_about_title": "O nás 🌍",
+    "card_about_desc": "Poznejte nás, naši vizi a důvod, proč jsme se na tuto cestu vydali.",
+    "btn_agreement": "K dohodě!",
+    "btn_love": "Kolik lidí souhlasí",
+    "btn_about": "Číst dál",
+    "form": {
+        "name_label": "Prohlášení osoby:",
+        "name_placeholder": "moje jméno",
+        "country_label": "z:",
+        "country_placeholder": "Moje místo",
+        "email_label": "E-mail:",
+        "email_placeholder": "můj e-mail",
+        "submit_title": "klikněte pro svobodu",
+        "error_name": "Jméno je povinné",
+        "error_email": "Je potřeba platný e-mail",
+        "error_country": "Vyberte aspoň jedno místo",
+        "error_name_taken": "Toto jméno je už obsazené",
+        "submit_button": "Souhlasím 💗"
+    },
+    "declaration": {
+        "title": "Prohlášení nezávislosti — {{name}}:",
+        "body_1": "Já, {{name}}, nikdy nepoužiji násilí a nikomu neublížím.",
+        "body_2": "Protože já, {{name}}, nechci být obětí násilí, a protože neexistuje žádná moc, hodnota, cíl, víra, peníze ani zájem, které by ospravedlňovaly ohrožení lidského života násilím nebo donucením.",
+        "body_3_start": "Dále se zavazuji vytvářet, spravovat a řešit neshody na platformě ",
+        "body_3_end": " vzájemnou dohodou.",
+        "body_4": "Až k této Úmluvě přistoupí celá země {{countries}}, já, {{name}}, se vzdám svých zbraní i ozbrojené policie, která jedná jménem státu {{countries}}.",
+        "body_5": "Vzdám se také zbraní armády země {{countries}}, až k této Úmluvě přistoupí celé lidstvo.",
+        "body_6": "Věřím ve vrozenou dobrotu lidstva a doufám, že až tuto Úmluvu podepíše celé lidstvo, násilí, konflikty a donucení přestanou být způsobem, jakým spolu lidé jednají.",
+        "title_empty": "Moje prohlášení:",
+        "default_name": "podepsaná osoba",
+        "step1_title": "První krok — ode dneška",
+        "step2_title": "Druhý krok — až se připojí celá moje země",
+        "step3_title": "Třetí krok — až se připojí celé lidstvo",
+        "mutual_badge": "Platí jen při úplné a současné vzájemnosti",
+        "reassurance": "Malá, ale důležitá poznámka: druhý a třetí krok platí jen při úplné vzájemnosti. Do té doby se ničeho nevzdáváte. Podepisujete jen to, kým už dnes jste."
+    },
+    "status": {
+        "loading": "moment, prosím",
+        "success": "hotovo! ozveme se",
+        "error": "chyba",
+        "try_again": "zkusit znovu"
+    },
+    "menu": {
+        "suggest_change": "navrhnout změnu textu",
+        "translate": "přeložit",
+        "about": "o nás",
+        "map": "Mapa dohody",
+        "register": "Registrace do 1💗1"
+    },
+    "maze": {
+        "title": "Nevyznáte se v tom? Pojďme si to ujasnit!",
+        "site_intro": "Tato stránka je domovskou stránkou",
+        "agreement_name": "Celosvětové shody pro svobodu",
+        "is_fabric": "což je „tkanina“ (společenství) spravovaná na webu",
+        "prerequisite": "Tato stránka je také povinným předpokladem pro registraci na",
+        "after_agreement": "Po vyplnění dohody a stisknutí tlačítka se otevře registrace na",
+        "details_title": "Podrobněji:",
+        "about_1lev1_title": "Co je 1💗1?",
+        "about_1lev1_body": "1💗1 je samostatný web pro správu dohod. Dokáže shromáždit a řídit skupiny, kterým říkáme tkaniny, kolem jakéhokoli snu nebo cíle. V tkanině můžete vyjednávat dohody a dojít ke společnému rozhodnutí. Dohody se týkají všeho, co tkanina dělá — rozdělení úkolů, zdrojů i výdělků.",
+        "about_fabric_title": "Celosvětová shoda pro svobodu",
+        "about_fabric_body": "Jednou z tkanin na 1💗1 je Celosvětová shoda pro svobodu. Jejím cílem je sjednotit souhlas lidstva se svobodným jednáním. Protože tkaniny na 1💗1 fungují svobodně, souhlas s ní je podmínkou registrace.",
+        "how_works": "Jak to funguje?",
+        "step1": "Nahoře vyplňte jméno, místo a e-mail — text se vám přizpůsobí",
+        "step2": "Klikněte na tlačítko se zeměkoulí a odešlete dohodu",
+        "step3": "Hned potom se otevře registrace do 1💗1",
+        "visit_1lev1": "Navštívit 1💗1",
+        "label": "Jazyk"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Na světě bez násilí se už všichni shodneme. Pojďme to dokázat.",
+        "counter": "Už to prohlásilo {{count}} lidí",
+        "explain_1_title": "Problém",
+        "explain_1": "V každém jazyce a každé kultuře chtějí lidé totéž: život bez násilí a donucení. A přesto jsou války.",
+        "explain_2_title": "Prostá pravda",
+        "explain_2": "Mlčící většina souhlasí. Jen ji ještě nikdy nikdo nespočítal.",
+        "explain_3_title": "Řešení",
+        "explain_3": "Jedna stránka, jedno osobní prohlášení — cesta o 9 miliardách kroků. Tento krok je váš."
+    },
+    "lovemap": {
+        "live": "Živě · aktualizace každou minutu",
+        "people_agreed": "lidí už souhlasí, že budou žít, aniž by komukoli ublížili,",
+        "in_countries": "v {{count}} zemích",
+        "lead": "Každý zářící bod je místo, kde už někdo zvolil dohodu místo síly. Tak vypadá hnutí na svém začátku — a každý podpis rozsvítí další bod.",
+        "be_first": "Odsud zatím nikdo — budete první?",
+        "legend_few": "Málo",
+        "legend_many": "Hodně",
+        "legend_beacon": "Podpisy zde",
+        "rounds_value": "{{rounds}} kol",
+        "rounds_label": "k celému lidstvu — když každý přivede jen dva lidi",
+        "countries_title": "Kde už hnutí žije",
+        "more_countries": "a dalších {{count}} zemí",
+        "milestone_label": "Další milník",
+        "milestone": "Ještě {{left}} do {{goal}} podpisů",
+        "two_text": "Změna nepřijde shora. Šíří se od člověka k člověku: každý, kdo podepíše, ji předá dvěma lidem, a každý z nich dalším dvěma.",
+        "share_btn": "Předej to dvěma 💗",
+        "share_text": "Už {{count}} lidí prohlásilo, že nikdy nikomu neublíží. Já taky. Přidáš se?",
+        "copied": "Odkaz zkopírován ✓",
+        "strip_title": "Hnutí roste",
+        "strip_cta": "Zobrazit živou mapu"
+    }
+}

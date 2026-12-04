@@ -75,7 +75,12 @@ export const LANGUAGES = [
   { code: 'ps', name: 'Pashto', label: 'پښتو', flag: '🌍', dir: 'rtl', htmlLang: 'ps-AF', font: 'Noto Naskh Arabic' },
   { code: 'ckb', name: 'Kurdish Sorani', label: 'کوردی', flag: '🌍', dir: 'rtl', htmlLang: 'ckb-IQ', font: 'Noto Naskh Arabic' },
   { code: 'ku', name: 'Kurdish Kurmanji', label: 'Kurmancî', flag: '🌍', dir: 'ltr', htmlLang: 'ku-Latn' },
-  { code: 'su', name: 'Sundanese', label: 'Basa Sunda', flag: '🇮🇩', dir: 'ltr', htmlLang: 'su-ID' }
+  { code: 'su', name: 'Sundanese', label: 'Basa Sunda', flag: '🇮🇩', dir: 'ltr', htmlLang: 'su-ID' },
+  { code: 'el', name: 'Greek', label: 'Ελληνικά', flag: '🇬🇷', dir: 'ltr', htmlLang: 'el-GR', font: 'Noto Sans' },
+  { code: 'cs', name: 'Czech', label: 'Čeština', flag: '🇨🇿', dir: 'ltr', htmlLang: 'cs-CZ' },
+  { code: 'sv', name: 'Swedish', label: 'Svenska', flag: '🇸🇪', dir: 'ltr', htmlLang: 'sv-SE' },
+  { code: 'kk', name: 'Kazakh', label: 'Қазақ тілі', flag: '🇰🇿', dir: 'ltr', htmlLang: 'kk-KZ' },
+  { code: 'zu', name: 'Zulu', label: 'isiZulu', flag: '🇿🇦', dir: 'ltr', htmlLang: 'zu-ZA' }
 ];
 
 export const DEFAULT_LOCALE = 'he';
