@@ -1,0 +1,141 @@
+{
+    "site_title": "Imephu Yoxolo",
+    "site_subtitle": "Isivumelwano Sehlabathi Ngenkululeko Nokhuseleko",
+    "title": "Izivumelwano zizonke",
+    "tooltip": {
+        "Name": "Igama",
+        "iso3": "ISO3",
+        "Agrees": "Izivumelwano"
+    },
+    "legend": {
+        "title": "Isitshixo",
+        "high": "Phezulu (100+)",
+        "medium": "Phakathi (10–99)",
+        "low": "Phantsi (1–9)",
+        "none": "Akukabikho"
+    },
+    "scroll": "Skrolela ezantsi",
+    "cta": {
+        "header": "💗 Ufuna ukuba semephini?",
+        "sub": "Joyina amawaka abantu abakhetha ukuphila ngemvumelwano",
+        "btn1": "Tyikitya isivumelwano",
+        "btn2": "Qalisa ukwakha uthungelwano",
+        "footer": "Sele utyikityile? Kuhle kakhulu! Ngoku yenza umbono ube yinyani"
+    },
+    "stats": {
+        "title": "Amanani Aphilayo",
+        "total": "Izivumelwano zizonke",
+        "top": "Ilizwe eliphambili",
+        "countries": "Amazwe asebenzayo"
+    },
+    "loading": "Nceda ulinde kancinci",
+    "hero_title": "Isivumelwano Sehlabathi Ngenkululeko Nokhuseleko",
+    "hero_subtitle": "Isango eliya kumbono wehlabathi elakhelwe phezu kothando, inkululeko nokhuseleko lwabo bonke abantu. Khetha inyathelo lakho elilandelayo.",
+    "card_agreement_title": "Isivumelwano 📜",
+    "card_agreement_desc": "Funda wonke umbhalo wesivumelwano uze ujoyine utshintsho olubalulekileyo kwimbali.",
+    "card_love_title": "Imephu Yesivumelwano 🗺️",
+    "card_love_desc": "Bona ukuba bangaphi abantu sele bejoyinile kwaye bavumelana nombono wothando nenkululeko.",
+    "card_about_title": "Malunga Nathi 🌍",
+    "card_about_desc": "Sazi, wazi umbono wethu nokuba kutheni saqala olu hambo.",
+    "btn_agreement": "Kwisivumelwano!",
+    "btn_love": "Bona ukuba bangaphi abavumileyo",
+    "btn_about": "Ngena ufunde",
+    "form": {
+        "name_label": "Isibhengezo sika:",
+        "name_placeholder": "igama lam",
+        "country_label": "ukusuka:",
+        "country_placeholder": "Indawo yam",
+        "email_label": "I-imeyile:",
+        "email_placeholder": "i-imeyile yam",
+        "submit_title": "cofa ngenxa yenkululeko",
+        "error_name": "Igama liyafuneka",
+        "error_email": "Kufuneka i-imeyile esebenzayo",
+        "error_country": "Khetha ubuncinane indawo enye",
+        "error_name_taken": "Eli gama sele lithathiwe",
+        "submit_button": "Ndiyavuma 💗"
+    },
+    "declaration": {
+        "title": "Isibhengezo Senkululeko — {{name}}:",
+        "body_1": "Mna, {{name}}, andisoze ndisebenzise ubundlobongela okanye ndenzakalise nabani na.",
+        "body_2": "Kuba mna, {{name}}, andifuni ukuba lixhoba lobundlobongela, kwaye kuba akukho gunya, xabiso, njongo, nkolo, mali okanye mdla unokuthethelela ukwenzakalisa ubomi bomntu ngobundlobongela okanye ngokunyanzela.",
+        "body_3_start": "Ngaphezu koko, ndizibophelela ekudaleni, ekulawuleni nasekusombululeni ukungavisisani kwiqonga ",
+        "body_3_end": " ngemvumelwano.",
+        "body_4": "Xa lonke ilizwe {{countries}} lisayine esi Sivumelwano, mna, {{name}}, ndiza kuyeka izixhobo zam namapolisa axhobileyo asebenzela urhulumente {{countries}}.",
+        "body_5": "Ndiza kuyeka nezixhobo zomkhosi welizwe {{countries}} xa lonke uluntu lusayine esi Sivumelwano.",
+        "body_6": "Ndiyakuthemba ukulunga kwendalo kwabantu, kwaye ndinethemba lokuba xa lonke uluntu lusayine esi Sivumelwano, ubundlobongela, iingxabano nokunyanzela kuya kuyeka ukuba yindlela abantu abanxibelelana ngayo.",
+        "title_empty": "Isibhengezo Sam:",
+        "default_name": "otyikityileyo",
+        "step1_title": "Inyathelo Lokuqala — Ukususela Namhlanje",
+        "step2_title": "Inyathelo Lesibini — Xa Lonke Ilizwe Lam Lijoyina",
+        "step3_title": "Inyathelo Lesithathu — Xa Lonke Uluntu Lujoyina",
+        "mutual_badge": "Kusebenza kuphela xa bonke bevumelana ngokupheleleyo ngaxeshanye",
+        "reassurance": "Inqaku elincinci kodwa elibalulekileyo: inyathelo lesibini nelesithathu asebenza kuphela xa bonke bevumelana ngokupheleleyo. De kube lelo xesha — akukho nto uyiyekileyo. Utyikitye kuphela oko sele ukuko namhlanje."
+    },
+    "status": {
+        "loading": "nceda ulinde kancinci",
+        "success": "kuphumelele! siza kunxibelelana nawe",
+        "error": "impazamo",
+        "try_again": "zama kwakhona"
+    },
+    "menu": {
+        "suggest_change": "cebisa utshintsho kumbhalo",
+        "translate": "guqulela",
+        "about": "malunga",
+        "map": "Imephu yesivumelwano",
+        "register": "Bhalisa ku-1💗1"
+    },
+    "maze": {
+        "title": "Udidekile? Masicacise!",
+        "site_intro": "Eli phepha liphepha lasekhaya le-",
+        "agreement_name": "Imvumelwano Yehlabathi Ngenkululeko",
+        "is_fabric": "eyi-\"fabric\" (uluntu) elawulwa kule sayithi",
+        "prerequisite": "Eli phepha likwayimfuneko enyanzelekileyo yokubhalisa ku-",
+        "after_agreement": "Emva kokugcwalisa isivumelwano nokucofa iqhosha, ukubhalisa kuyavuleka ku-",
+        "details_title": "Ngokweenkcukacha:",
+        "about_1lev1_title": "Yintoni i-1💗1?",
+        "about_1lev1_body": "I-1💗1 yisayithi eyahlukileyo yokulawula izivumelwano. Ingaqokelela kwaye ilawule amaqela abizwa ngokuba zii-fabric malunga naliphi na iphupha okanye injongo. Ngaphakathi kwe-fabric ninokuthethathethana ngezivumelwano kwaye nifikelele kwisigqibo esinye. Izivumelwano ziquka yonke into eyenziwa yi-fabric — ukwabiwa kwemisebenzi, izixhobo nengeniso.",
+        "about_fabric_title": "Imvumelwano Yehlabathi Ngenkululeko",
+        "about_fabric_body": "Enye yee-fabric ku-1💗1 yiMvumelwano Yehlabathi Ngenkululeko. Injongo yayo kukudibanisa imvumelwano yoluntu ngobomi obukhululekileyo. Ekubeni ii-fabric ku-1💗1 zisebenza ngokukhululekileyo, ukuvumelana noku kuyimfuneko yokubhalisa.",
+        "how_works": "Isebenza njani?",
+        "step1": "Gcwalisa igama lakho, indawo ne-imeyile ngentla — umbhalo uza kulungiselelwa wena",
+        "step2": "Cofa iqhosha lehlabathi ukuze uthumele isivumelwano",
+        "step3": "Ukubhalisa ku-1💗1 kuya kuvuleka kwangoko emva koko",
+        "visit_1lev1": "Tyelela i-1💗1",
+        "label": "Ulwimi"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Sonke sele sivumelana ngehlabathi elingenabundlobongela. Masikungqine.",
+        "counter": "Abantu abayi-{{count}} sele bebhengezile",
+        "explain_1_title": "Ingxaki",
+        "explain_1": "Kuzo zonke iilwimi neenkcubeko abantu bafuna into enye: ubomi obungenabundlobongela nokunyanzelwa. Kodwa iimfazwe zisekho.",
+        "explain_2_title": "Inyaniso elula",
+        "explain_2": "Uninzi oluthe cwaka luyavuma. Kuphela nje alukaze lubalwe.",
+        "explain_3_title": "Isisombululo",
+        "explain_3": "Iphepha elinye, isibhengezo esinye somntu — uhambo lwamanyathelo aziibhiliyoni ezisi-9. Eli linyathelo lakho."
+    },
+    "lovemap": {
+        "live": "Ngqo · kuhlaziywa rhoqo ngomzuzu",
+        "people_agreed": "abantu sele bevumile ukuphila ngaphandle kokwenzakalisa nabani na,",
+        "in_countries": "kumazwe ayi-{{count}}",
+        "lead": "Inqaku ngalinye elikhanyayo yindawo apho umntu othile sele ekhethe imvumelwano endaweni yamandla. Le yindlela umbutho okhangeleka ngayo ekuqaleni kwawo — kwaye umtyikityo ngamnye ukhanyisa elinye inqaku.",
+        "be_first": "Akukabikho mntu waseapha — ingaba uza kuba ngowokuqala?",
+        "legend_few": "Bambalwa",
+        "legend_many": "Baninzi",
+        "legend_beacon": "Abatyikitye apha",
+        "rounds_value": "Imijikelo eyi-{{rounds}}",
+        "rounds_label": "ukuya kulo lonke uluntu — ukuba wonke umntu uzisa ababini kuphela",
+        "countries_title": "Apho umbutho sele uphila khona",
+        "more_countries": "namanye amazwe ayi-{{count}}",
+        "milestone_label": "Inqanaba elilandelayo",
+        "milestone": "Kusele abayi-{{left}} ukufikelela kubatyikityi abayi-{{goal}}",
+        "two_text": "Utshintsho alusayi kuvela phezulu. Ludlula ukusuka komnye umntu ukuya komnye: wonke otyikityayo uludlulisela kubantu ababini, kwaye ngamnye wabo kwabanye ababini.",
+        "share_btn": "Dlulisela kwababini 💗",
+        "share_text": "Abantu abayi-{{count}} sele bebhengezile ukuba abasoze benzakalise mntu. Nam ndenze njalo. Ingaba uza kujoyina?",
+        "copied": "Ikhonkco likhutshelwe ✓",
+        "strip_title": "Umbutho uyakhula",
+        "strip_cta": "Bona imephu ephilayo"
+    }
+}

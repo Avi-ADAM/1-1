@@ -67,7 +67,12 @@
       cs: "Ahoj",
       sv: "Hej",
       kk: "Сәлем",
-      zu: "Sawubona"
+      zu: "Sawubona",
+      xh: "Molo",
+      so: "Salaan",
+      rw: "Muraho",
+      sn: "Mhoro",
+      km: "សួស្តី"
     },
     received: {
       he: 'הסכמתך התקבלה 💗',
@@ -126,7 +131,12 @@
       cs: "Vaši dohodu jsme přijali 💗",
       sv: "Vi har tagit emot ditt avtal 💗",
       kk: "Келісіміңіз қабылданды 💗",
-      zu: "Isivumelwano sakho samukelwe 💗"
+      zu: "Isivumelwano sakho samukelwe 💗",
+      xh: "Isivumelwano sakho sifunyenwe 💗",
+      so: "Heshiiskaaga waa la helay 💗",
+      rw: "Amasezerano yawe yakiriwe 💗",
+      sn: "Chibvumirano chako chagamuchirwa 💗",
+      km: "កិច្ចព្រមព្រៀងរបស់អ្នកត្រូវបានទទួល 💗"
     },
     number: {
       he: 'מספר החתימה שלך: {n}',
@@ -185,7 +195,12 @@
       cs: "Váš podpis má číslo {n}",
       sv: "Din underskrift har nummer {n}",
       kk: "Қолтаңбаңыздың нөмірі — {n}",
-      zu: "Isiginesha yakho iyinombolo {n}"
+      zu: "Isiginesha yakho iyinombolo {n}",
+      xh: "Umtyikityo wakho yinombolo {n}",
+      so: "Saxiixaagu waa lambarka {n}",
+      rw: "Umukono wawe ni nimero {n}",
+      sn: "Siginecha yako inhamba {n}",
+      km: "ហត្ថលេខារបស់អ្នកជាលេខ {n}"
     },
     headline: {
       he: 'הצעד הבא: להסביר לשני אנשים',
@@ -244,7 +259,12 @@
       cs: "Další krok: vysvětlete to dvěma lidem",
       sv: "Nästa steg: förklara det för två personer",
       kk: "Келесі қадам: мұны екі адамға түсіндіріңіз",
-      zu: "Isinyathelo esilandelayo: kuchazele abantu ababili"
+      zu: "Isinyathelo esilandelayo: kuchazele abantu ababili",
+      xh: "Inyathelo elilandelayo: kucacisele abantu ababini",
+      so: "Tallaabada xigta: u sharax laba qof",
+      rw: "Intambwe ikurikira: bisobanurire abantu babiri",
+      sn: "Nhanho inotevera: tsanangurira vanhu vaviri",
+      km: "ជំហានបន្ទាប់៖ ពន្យល់វាដល់មនុស្សពីរនាក់"
     },
     sub: {
       he: 'ההסכמה עוברת הכי טוב מאדם לאדם. כדאי לשלוח את הקישור האישי לשני אנשים קרובים — ולדבר איתם על זה. כך, שניים־שניים, מגיעים לכל 8 מיליארד בני האדם.',
@@ -303,7 +323,12 @@
       cs: "Dohoda se nejlépe šíří od člověka k člověku. Pošlete svůj osobní odkaz dvěma blízkým lidem — a promluvte si s nimi o tom. Po dvou, tak se dostaneme ke všem 8 miliardám.",
       sv: "Avtalet sprids bäst från människa till människa. Skicka din personliga länk till två personer som står dig nära — och prata med dem om det. Två och två, så når vi alla 8 miljarder.",
       kk: "Келісім адамнан адамға жақсы тарайды. Жеке сілтемеңізді жақын екі адамға жіберіп, олармен бұл туралы сөйлесіңіз. Екі-екіден — осылай барлық 8 миллиард адамға жетеміз.",
-      zu: "Isivumelwano sihamba kahle kakhulu kusuka komunye umuntu kuya komunye. Thumela isixhumanisi sakho siqu kubantu ababili abaseduze kwakho — bese ukhuluma nabo ngakho. Ababili ngababili, yile ndlela esizofinyelela ngayo kubo bonke abayizigidigidi ezi-8."
+      zu: "Isivumelwano sihamba kahle kakhulu kusuka komunye umuntu kuya komunye. Thumela isixhumanisi sakho siqu kubantu ababili abaseduze kwakho — bese ukhuluma nabo ngakho. Ababili ngababili, yile ndlela esizofinyelela ngayo kubo bonke abayizigidigidi ezi-8.",
+      xh: "Isivumelwano sihamba kakuhle ukusuka komnye umntu ukuya komnye. Thumela ikhonkco lakho kubantu ababini abasondeleyo kuwe — uze uthethe nabo ngako. Ababini ngababini, yile ndlela esiza kufikelela ngayo kubo bonke abaziibhiliyoni ezisi-8.",
+      so: "Heshiisku sida ugu wanaagsan wuxuu ka gudbaa qof ilaa qof. U dir xiriirkaaga gaarka ah laba qof oo kuu dhow — oo kala hadal arrintan. Laba laba, sidaas ayaan ku gaari doonnaa dhammaan 8 bilyan.",
+      rw: "Amasezerano agenda neza iyo ava ku muntu agana ku wundi. Ohereza umurongo wawe bwite ku bantu babiri ba hafi yawe — kandi muganire kuri ibi. Babiri babiri, ni ko tuzagera kuri twese miliyari 8.",
+      sn: "Chibvumirano chinofamba zvakanaka kubva kumunhu kuenda kumunhu. Tumira link yako kuvanhu vaviri vari pedyo newe — uye utaure navo nezvazvo. Vaviri nevaviri, ndizvo zvatichasvika kune vose mabhiriyoni masere.",
+      km: "កិច្ចព្រមព្រៀងធ្វើដំណើរបានល្អបំផុតពីមនុស្សម្នាក់ទៅម្នាក់។ ផ្ញើតំណផ្ទាល់ខ្លួនរបស់អ្នកទៅមនុស្សពីរនាក់ដែលនៅជិតអ្នក — ហើយនិយាយជាមួយពួកគេអំពីរឿងនេះ។ ពីរៗ នេះជារបៀបដែលយើងនឹងទៅដល់មនុស្សទាំង 8 ពាន់លាន។"
     },
     math: {
       he: '33 סבבים של „כל אחד מביא שניים” = כל האנושות',
@@ -362,7 +387,12 @@
       cs: "33 kol „každý přivede dva“ = celé lidstvo",
       sv: "33 varv av ”alla tar med två” = hela mänskligheten",
       kk: "«Әркім екі адам әкеледі» деген 33 айналым = бүкіл адамзат",
-      zu: "Imijikelezo engu-33 ka-“wonke umuntu uletha ababili” = sonke isintu"
+      zu: "Imijikelezo engu-33 ka-“wonke umuntu uletha ababili” = sonke isintu",
+      xh: "Imijikelo engama-33 ka-“wonke umntu uzisa ababini” = lonke uluntu",
+      so: "33 wareeg oo ah “qof walba wuxuu keenaa laba” = aadanaha oo dhan",
+      rw: "Inshuro 33 za “buri wese azana babiri” = abantu bose",
+      sn: "Kutenderera 33 kwe“munhu wese anounza vaviri” = vanhu vose",
+      km: "33 ជុំនៃ «ម្នាក់ៗនាំមកពីរនាក់» = មនុស្សជាតិទាំងមូល"
     },
     message: {
       he: 'חתמתי על ההסכמה העולמית לחירות ולשלום. חשוב לי לשמוע מה דעתך — קריאה של דקה:',
@@ -421,7 +451,12 @@
       cs: "Připojuji se k celosvětové dohodě za svobodu a mír. Moc mě zajímá, co si o tom myslíš — přečteš to za minutu:",
       sv: "Jag har anslutit mig till det globala avtalet för frihet och fred. Jag vill gärna höra vad du tycker — det tar en minut att läsa:",
       kk: "Мен бостандық пен бейбітшілік үшін жаһандық келісімге қосылдым. Сенің пікіріңді білгім келеді — бір минутта оқылады:",
-      zu: "Ngijoyine isivumelwano somhlaba wonke senkululeko nokuthula. Ngingathanda ukuzwa ukuthi ucabangani — kufundeka ngomzuzu owodwa:"
+      zu: "Ngijoyine isivumelwano somhlaba wonke senkululeko nokuthula. Ngingathanda ukuzwa ukuthi ucabangani — kufundeka ngomzuzu owodwa:",
+      xh: "Ndijoyine isivumelwano sehlabathi senkululeko noxolo. Ndingathanda ukuva ukuba ucinga ntoni — kufundeka ngomzuzu omnye:",
+      so: "Waxaan ku biiray heshiiska caalamiga ah ee xorriyadda iyo nabadda. Aad baan u jeclaan lahaa inaan maqlo waxaad ka qabto — hal daqiiqo ayaa lagu akhriyaa:",
+      rw: "Nifatanyije n'amasezerano y'isi yose ku bwisanzure n'amahoro. Nifuza cyane kumva icyo ubitekerezaho — bisomwa mu munota umwe:",
+      sn: "Ndabatana nechibvumirano chenyika yose cherusununguko nerunyararo. Ndingada kunzwa zvaunofunga — chinoverengwa muminiti imwe:",
+      km: "ខ្ញុំបានចូលរួមកិច្ចព្រមព្រៀងសកលដើម្បីសេរីភាព និងសន្តិភាព។ ខ្ញុំចង់ដឹងណាស់ថាអ្នកគិតយ៉ាងណា — អានបានក្នុងមួយនាទី៖"
     },
     linkLabel: {
       he: 'הקישור האישי שלך', en: 'Your personal link', ar: 'رابطك الشخصي', fa: 'پیوند شخصی شما',
@@ -472,7 +507,12 @@
       cs: "Váš osobní odkaz",
       sv: "Din personliga länk",
       kk: "Жеке сілтемеңіз",
-      zu: "Isixhumanisi sakho siqu"
+      zu: "Isixhumanisi sakho siqu",
+      xh: "Ikhonkco lakho",
+      so: "Xiriirkaaga gaarka ah",
+      rw: "Umurongo wawe bwite",
+      sn: "Link yako",
+      km: "តំណផ្ទាល់ខ្លួនរបស់អ្នក"
     },
     whatsapp: {
       he: 'שליחה בוואטסאפ', en: 'Send on WhatsApp', ar: 'إرسال عبر واتساب', fa: 'ارسال در واتس‌اپ',
@@ -523,7 +563,12 @@
       cs: "Poslat přes WhatsApp",
       sv: "Skicka via WhatsApp",
       kk: "WhatsApp арқылы жіберу",
-      zu: "Thumela nge-WhatsApp"
+      zu: "Thumela nge-WhatsApp",
+      xh: "Thumela nge-WhatsApp",
+      so: "Ku dir WhatsApp",
+      rw: "Ohereza kuri WhatsApp",
+      sn: "Tumira neWhatsApp",
+      km: "ផ្ញើតាម WhatsApp"
     },
     telegram: { he: 'טלגרם', ar: 'تيليجرام', fa: 'تلگرام', en: 'Telegram' },
     email: {
@@ -574,7 +619,12 @@
       cs: "E-mail",
       sv: "E-post",
       kk: "Email",
-      zu: "I-imeyili"
+      zu: "I-imeyili",
+      xh: "I-imeyile",
+      so: "Iimayl",
+      rw: "Imeyili",
+      sn: "Email",
+      km: "អ៊ីមែល"
     },
     copy: {
       he: 'העתקת הקישור', en: 'Copy link', ar: 'نسخ الرابط', fa: 'کپی پیوند', es: 'Copiar enlace',
@@ -625,7 +675,12 @@
       cs: "Kopírovat odkaz",
       sv: "Kopiera länk",
       kk: "Сілтемені көшіру",
-      zu: "Kopisha isixhumanisi"
+      zu: "Kopisha isixhumanisi",
+      xh: "Khuphela ikhonkco",
+      so: "Koobiyee xiriirka",
+      rw: "Kopera umurongo",
+      sn: "Kopa link",
+      km: "ចម្លងតំណ"
     },
     copied: {
       he: 'הועתק ✓', en: 'Copied ✓', ar: 'تم النسخ ✓', fa: 'کپی شد ✓', es: 'Copiado ✓', fr: 'Copié ✓',
@@ -675,7 +730,12 @@
       cs: "Zkopírováno ✓",
       sv: "Kopierat ✓",
       kk: "Көшірілді ✓",
-      zu: "Kukopishiwe ✓"
+      zu: "Kukopishiwe ✓",
+      xh: "Ikhutshelwe ✓",
+      so: "Waa la koobiyeeyay ✓",
+      rw: "Byakoporwe ✓",
+      sn: "Yakopwa ✓",
+      km: "បានចម្លង ✓"
     },
     more: {
       he: 'שיתוף בדרך אחרת', en: 'Share another way', ar: 'مشاركة بطريقة أخرى', fa: 'اشتراک به روشی دیگر',
@@ -726,7 +786,12 @@
       cs: "Sdílet jinak",
       sv: "Dela på annat sätt",
       kk: "Басқаша бөлісу",
-      zu: "Yabelana ngenye indlela"
+      zu: "Yabelana ngenye indlela",
+      xh: "Yabelana ngenye indlela",
+      so: "Ku wadaag si kale",
+      rw: "Sangiza mu bundi buryo",
+      sn: "Goverana neimwe nzira",
+      km: "ចែករំលែកតាមវិធីផ្សេង"
     },
     progress: {
       he: 'שיתופים: {n} מתוך 2', en: 'Shared: {n} of 2', ar: 'شاركت: {n} من 2', fa: 'اشتراک‌ها: {n} از ۲',
@@ -777,7 +842,12 @@
       cs: "Sdíleno: {n} ze 2",
       sv: "Delat: {n} av 2",
       kk: "Бөлісілді: 2-ден {n}",
-      zu: "Kwabelwene: {n} kwezi-2"
+      zu: "Kwabelwene: {n} kwezi-2",
+      xh: "Kwabelwene: {n} kwababini",
+      so: "La wadaagay: {n} ka mid ah 2",
+      rw: "Byasangijwe: {n} kuri 2",
+      sn: "Zvagoverwa: {n} pa2",
+      km: "បានចែករំលែក៖ {n} ក្នុងចំណោម 2"
     },
     progressDone: {
       he: 'מעולה — כל שיתוף נוסף מכפיל את המעגל.',
@@ -836,7 +906,12 @@
       cs: "Skvělé — každé další sdílení zdvojnásobí kruh.",
       sv: "Underbart — varje ny delning fördubblar cirkeln.",
       kk: "Тамаша — әр қосымша бөлісу шеңберді екі есе үлкейтеді.",
-      zu: "Kuhle kakhulu — ukwabelana ngakunye okwengeziwe kuphindaphinda isiyingi kabili."
+      zu: "Kuhle kakhulu — ukwabelana ngakunye okwengeziwe kuphindaphinda isiyingi kabili.",
+      xh: "Kuhle kakhulu — ukwabelana ngakunye okongezelelweyo kuphinda-phinda isangqa kabini.",
+      so: "Aad u fiican — wadaag kasta oo dheeraad ah wuxuu labanlaabaa goobada.",
+      rw: "Ni byiza cyane — buri gusangiza kwiyongereye gukuba uruziga kabiri.",
+      sn: "Zvakanaka chaizvo — kugoverana kwega kwega kwakawedzerwa kunopeta denderedzwa kaviri.",
+      km: "អស្ចារ្យណាស់ — ការចែករំលែកបន្ថែមនីមួយៗ ធ្វើឱ្យរង្វង់កើនទ្វេដង។"
     },
     row1lev1: {
       he: 'רוצים להתנהל בהסכמה כבר עכשיו — ביום־יום, בעסקים ובעבודה?',
@@ -895,7 +970,12 @@
       cs: "Chcete jednat v dohodě už dnes — v běžném životě, podnikání i v práci?",
       sv: "Vill du arbeta genom överenskommelse redan i dag — i vardagen, i affärer och på jobbet?",
       kk: "Бүгіннен бастап келісіммен жұмыс істегіңіз келе ме — күнделікті өмірде, бизнесте және жұмыста?",
-      zu: "Ufuna ukusebenza ngokuvumelana kusukela namuhla — empilweni yansuku zonke, ebhizinisini nasemsebenzini?"
+      zu: "Ufuna ukusebenza ngokuvumelana kusukela namuhla — empilweni yansuku zonke, ebhizinisini nasemsebenzini?",
+      xh: "Ufuna ukusebenza ngemvumelwano ukususela namhlanje — ebomini bemihla ngemihla, kwishishini nasemsebenzini?",
+      so: "Ma rabtaa inaad ku shaqeyso is-oggolaansho laga bilaabo maanta — nolol maalmeedka, ganacsiga iyo shaqada?",
+      rw: "Urashaka gukora mu bwumvikane guhera uyu munsi — mu buzima bwa buri munsi, mu bucuruzi no mu kazi?",
+      sn: "Unoda kushanda nekubvumirana kubva nhasi — muupenyu hwezuva nezuva, mubhizinesi nebasa?",
+      km: "ចង់ធ្វើការដោយការព្រមព្រៀងចាប់ពីថ្ងៃនេះ — ក្នុងជីវិតប្រចាំថ្ងៃ អាជីវកម្ម និងការងារទេ?"
     },
     rowConsensus: {
       he: 'רוצים לפתור חילוקי דעות בהסכמה, לדון ולהגיע לקונצנזוס בנושאים גלובליים ומקומיים?',
@@ -954,7 +1034,12 @@
       cs: "Chcete řešit neshody dohodou, diskutovat a dojít ke shodě v globálních i místních otázkách?",
       sv: "Vill du lösa oenigheter genom överenskommelse, diskutera och nå samförstånd i globala och lokala frågor?",
       kk: "Келіспеушіліктерді келісіммен шешіп, жаһандық және жергілікті мәселелерді талқылап, ортақ шешімге келгіңіз келе ме?",
-      zu: "Ufuna ukuxazulula ukungaboni ngaso linye ngokuvumelana, uxoxe futhi ufinyelele ekuvumelaneni ngezindaba zomhlaba nezasekhaya?"
+      zu: "Ufuna ukuxazulula ukungaboni ngaso linye ngokuvumelana, uxoxe futhi ufinyelele ekuvumelaneni ngezindaba zomhlaba nezasekhaya?",
+      xh: "Ufuna ukusombulula ukungavisisani ngemvumelwano, uxoxe kwaye ufikelele kwimvumelwano ngemiba yehlabathi neyasekhaya?",
+      so: "Ma rabtaa inaad khilaafaadka ku xalliso heshiis, aad ka doodo oo aad gaarto is-oggolaansho arrimaha caalamiga iyo kuwa maxalliga ah?",
+      rw: "Urashaka gukemura amakimbirane mu bwumvikane, kuganira no kugera ku bwumvikane ku bibazo by'isi n'ibyo mu karere?",
+      sn: "Unoda kugadzirisa kusawirirana nekubvumirana, kukurukura uye kusvika pakubvumirana panyaya dzenyika nedzemunharaunda?",
+      km: "ចង់ដោះស្រាយការខ្វែងគំនិតដោយការព្រមព្រៀង ពិភាក្សា និងឈានដល់ការឯកភាពលើបញ្ហាសកល និងក្នុងស្រុកទេ?"
     },
     consensus: { he: 'קונצנזוס', ar: 'Consensus', en: 'Consensus' },
     volunteer: {
@@ -1001,7 +1086,12 @@
       cs: "Zapojte se do dobrovolnictví a podpořte iniciativu",
       sv: "Bli volontär och stöd initiativet",
       kk: "Ерікті болып, бастаманы қолдаңыз",
-      zu: "Yiba yivolontiya bese usekela lo mkhankaso"
+      zu: "Yiba yivolontiya bese usekela lo mkhankaso",
+      xh: "Zinikele ngokuzithandela uxhase eli phulo",
+      so: "Iska wax u qabso oo taageer hindisahan",
+      rw: "Ba umukorerabushake kandi ushyigikire iki gikorwa",
+      sn: "Zvipire kuzvidira uye utsigire chirongwa ichi",
+      km: "ស្ម័គ្រចិត្ត និងគាំទ្រគំនិតផ្តួចផ្តើមនេះ"
     }
   };
   const pick = (/** @type {Record<string,string>} */ map) => map[$lang] ?? map.en;

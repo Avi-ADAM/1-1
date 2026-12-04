@@ -80,7 +80,12 @@ export const LANGUAGES = [
   { code: 'cs', name: 'Czech', label: 'Čeština', flag: '🇨🇿', dir: 'ltr', htmlLang: 'cs-CZ' },
   { code: 'sv', name: 'Swedish', label: 'Svenska', flag: '🇸🇪', dir: 'ltr', htmlLang: 'sv-SE' },
   { code: 'kk', name: 'Kazakh', label: 'Қазақ тілі', flag: '🇰🇿', dir: 'ltr', htmlLang: 'kk-KZ' },
-  { code: 'zu', name: 'Zulu', label: 'isiZulu', flag: '🇿🇦', dir: 'ltr', htmlLang: 'zu-ZA' }
+  { code: 'zu', name: 'Zulu', label: 'isiZulu', flag: '🇿🇦', dir: 'ltr', htmlLang: 'zu-ZA' },
+  { code: 'xh', name: 'Xhosa', label: 'isiXhosa', flag: '🇿🇦', dir: 'ltr', htmlLang: 'xh-ZA' },
+  { code: 'so', name: 'Somali', label: 'Soomaali', flag: '🇸🇴', dir: 'ltr', htmlLang: 'so-SO' },
+  { code: 'rw', name: 'Kinyarwanda', label: 'Ikinyarwanda', flag: '🇷🇼', dir: 'ltr', htmlLang: 'rw-RW' },
+  { code: 'sn', name: 'Shona', label: 'chiShona', flag: '🇿🇼', dir: 'ltr', htmlLang: 'sn-ZW' },
+  { code: 'km', name: 'Khmer', label: 'ខ្មែរ', flag: '🇰🇭', dir: 'ltr', htmlLang: 'km-KH', font: 'Noto Sans Khmer', lineHeight: 1.9 }
 ];
 
 export const DEFAULT_LOCALE = 'he';

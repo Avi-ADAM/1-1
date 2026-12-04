@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Abo Turi Bo | Amasezerano y'Amahoro n'Umutekano",
+  "metaDescription": "Urubuga rw'isi yose rw'itangazo ry'umuntu ku giti cye ryo kudakoresha urugomo n'agahato",
+  "dir": "ltr",
+  "heroTitle": "Ukuri koroshye:",
+  "heroSubtitle": "Dusanzwe twemeranya ku isi irimo amahoro",
+  "heroLead": "Mu ndimi zose, imico yose n'ibihugu byose, abantu basangiye icyifuzo kimwe cy'ibanze — kubaho nta rugomo n'agahato. Nyamara intambara, akarengane n'amakimbirane birakomeza. Itangazo rimwe rihuriweho rihindura byose.",
+  "visionTitle": "Icyerekezo",
+  "visionText": "Urubuga rw'ikoranabuhanga rw'isi yose aho abaturage b'ibihugu byose batangaza ku giti cyabo ko biyemeje kudakoresha urugomo n'agahato — kandi bakagaragariza hamwe ko benshi baceceka bifuza isi imwe irimo amahoro.",
+  "missionTitle": "Inshingano",
+  "missionText": "Kuba igikoresho gifatika cyo kongera kubaka icyizere hagati y'imiryango n'ibihugu bihanganye. Tunyura hirya ya dipolomasi y'inzego kugira ngo twubake ubwumvikane nyabwo buturutse hasi — amahoro ava hasi agana hejuru.",
+  "principleTitle": "Ihame Riyobora",
+  "principleText": "Ububiko bw'amasezerano buzagaragaza ko benshi baceceka ku isi basangiye icyifuzo cy'ibanze cy'ubuzima butarimo urugomo n'agahato, nubwo hari itandukaniro rikomeye rya politiki n'umuco.",
+  "audienceTabs": [
+    {
+      "id": "ubumwe",
+      "label": "Ubumwe n'ubwiyunge",
+      "title": "Guhitamo kubana",
+      "text": "Ubwiyunge ni uguhitamo kongera kwicarana, kuvugisha ukuri no kubana nk'abaturanyi. Ntibivuze kwibagirwa — bivuze guhitamo ejo hazaza hasangiwe. Aya masezerano asaba ibi gusa, mu izina ry'uvuga: sinzahatira umuntu ku ngufu. Ntagusaba guhindura ibitekerezo cyangwa ukwemera kwawe — agusaba gusa kuvuga ku mugaragaro ibyo usanzwe wemera."
+    },
+    {
+      "id": "umuganda",
+      "label": "Umuganda",
+      "title": "Twese hamwe",
+      "text": "Ku munsi w'umuganda, abaturanyi bahurira hamwe bagakora imirimo ifitiye bose akamaro — gusana inzira, gutera ibiti, gufasha uwabuze. Nta n'umwe ukora wenyine. Gushyira umukono hano ni intambwe nto muri uwo mwuka — wifatanya n'abantu bahitamo ubwumvikane aho guhitamo imbaraga."
+    }
+  ],
+  "infographic1Alt": "Ukuri koroshye - dusanzwe twemeranya",
+  "infographic2Alt": "Abantu bamwe, amasezerano amwe - inzira igana ku mahoro y'isi",
+  "infographic1Caption": "Amahame y'amasezerano ya 1💗1",
+  "infographic2Caption": "Inzira igana ku mahoro n'ubwisanzure ku isi",
+  "peaceTitle": "Umugani w'Ikinyarwanda",
+  "peaceText": "Abishyize hamwe nta kibananira.\n(Abunze ubumwe nta kintu kibananira.)",
+  "journeyTitle": "Urugendo rw'Intambwe Miliyari 9",
+  "journeyText": "Amahoro nyayo azaza gusa igihe abantu miliyari 9 bazaba bizerana bihagije ku buryo bashyira hasi intwaro zakorewe guhatira no kuyobora abandi.\nUru rubuga si uguhunga inshingano — ni aho tuvumburira ko abantu bo hakurya y'uruzitiro bemeranya n'umutima wabo wose ku ndangagaciro zera zimwe: ubwisanzure n'amahoro.\nNi urugendo rw'intambwe miliyari 9. Ushobora gutera intambwe yawe imwe gusa, kandi ni ngombwa ko uyitera — kuko nta wundi ushobora kuyigutererera.",
+  "ctaTitle": "Ifatanye n'Amasezerano",
+  "ctaText": "Tangaza ko wiyemeje isi irimo amahoro",
+  "ctaButton": "Shyira Umukono ku Masezerano",
+  "contactText": "Ibibazo n'itumanaho:",
+  "communityLinkText": "Amasezerano y'Isi Yose",
+  "teamLinkText": "Ifatanye n'itsinda cyangwa ushyigikire umurimo kuri 1💗1"
+}

@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Annaga | Heshiiska Nabadda iyo Amniga",
+  "metaDescription": "Madal caalami ah oo loogu talagalay baaq shakhsi ah oo ka dhan ah rabshadda iyo qasabka",
+  "dir": "ltr",
+  "heroTitle": "Xaqiiqda fudud:",
+  "heroSubtitle": "Horay ayaan ugu heshiinnay adduun nabad ah",
+  "heroLead": "Luqad kasta, dhaqan kasta iyo umad kasta, dadku waxay wadaagaan hami aasaasi ah oo isku mid ah — inay ku noolaadaan xorriyad, rabshad iyo qasab la'aan. Haddana dagaallada, dulmiga iyo colaadaha way sii socdaan. Hal baaq oo midaysan ayaa wax walba beddela.",
+  "visionTitle": "Aragtida",
+  "visionText": "Madal dijitaal ah oo caalami ah oo ay muwaadiniinta umad kasta si shakhsi ah ugu baaqaan inay ka fogaadaan rabshadda iyo qasabka — oo ay si wadajir ah u caddeeyaan in inta badan ee aamusan ay hilaadinayaan isla adduunka nabadda ah.",
+  "missionTitle": "Hadafka",
+  "missionText": "Inaan noqonno qalab wax ku ool ah oo dib loogu dhiso kalsoonida u dhexeysa bulshooyinka iyo umadaha iska soo horjeeda. Waxaan ka gudubnaa diblomaasiyadda hay'adaha si aan u abuurno is-oggolaansho dhab ah oo salka ka yimid — nabad hoos ka bilaabata.",
+  "principleTitle": "Mabda'a Hagaya",
+  "principleText": "Kayd heshiisyo ah ayaa caddeyn doona in inta badan ee aamusan ee adduunka ay wadaagaan hami aasaasi ah oo ah nolol aan rabshad iyo qasab lahayn, inkastoo ay jiraan kala duwanaansho siyaasadeed iyo dhaqameed oo qoto dheer.",
+  "audienceTabs": [
+    {
+      "id": "xeer",
+      "label": "Xeer",
+      "title": "Sharci ku dhisan is-oggolaansho",
+      "text": "Xeerka Soomaaliga ma aha sharci kor laga keeno — waa heshiis ay beelaha iyo odayaashu ku gaaraan wada hadal. Khilaafka waxaa lagu xalliyaa mag iyo maslaxo, ee ma aha aargoosi. Heshiiskan wuxuu ku weydiinayaa oo keliya sidaas, qofka koowaad: qofna xoog kuma qasbi doono. Kuma weydiinayo inaad beddesho fikradahaaga ama diintaada — kaliya inaad si cad u sheegto waxa aad horay u rumaysnayd."
+    },
+    {
+      "id": "geed",
+      "label": "Geedka hoostiisa",
+      "title": "Fadhi ilaa la heshiiyo",
+      "text": "Dhaqanka Soomaalida, odayaashu waxay ku fadhiistaan geed hoostiis, qof kastaa wuu hadlaa, shirkuna ma kala dirto ilaa heshiis laga gaaro. \"Nabad iyo caano\" — nabaddu waa hodantinimo. Saxiixa halkan waa tallaabo yar oo isla ruuxaas ah: waxaad ku biiraysaa dad doorbida heshiiska halkii xoogga."
+    }
+  ],
+  "infographic1Alt": "Xaqiiqda fudud - horay ayaan u heshiinnay",
+  "infographic2Alt": "Hal aadanaha, hal heshiis - jidka nabadda adduunka",
+  "infographic1Caption": "Mabaadi'da heshiiska 1💗1",
+  "infographic2Caption": "Jidka nabadda iyo xorriyadda caalamiga ah",
+  "peaceTitle": "Salaanta Soomaaliyeed",
+  "peaceText": "Nabad iyo caano.\n(Nabad iyo barwaaqo — salaan iyo duco soo jireen ah.)",
+  "journeyTitle": "Safar 9 Bilyan oo Tallaabo ah",
+  "journeyText": "Nabad dhab ah waxay iman doontaa oo keliya marka 9 bilyan oo qof ay isku kalsoonaadaan ilaa ay dhigaan hubka loogu talagalay in lagu qasbo laguna hoos geeyo kuwa kale.\nMadashani ma aha baxsasho akhlaaqeed — waa meesha aan ku ogaanno in dadka dhinaca kale ee xayndaabka ay si xamaasad leh ugu raacsan yihiin isla qiyamka barakaysan ee xorriyadda iyo nabadda.\nWaa safar 9 bilyan oo tallaabo ah. Waxaad qaadi kartaa oo keliya tallaabadaada, waana muhiim inaad qaaddo — maxaa yeelay qof kale kuma qaadi karo adiga.",
+  "ctaTitle": "Ku Biir Heshiiska",
+  "ctaText": "Ku dhawaaq ballanqaadkaaga adduun nabad ah",
+  "ctaButton": "Saxiix Heshiiska",
+  "contactText": "Su'aalo iyo xiriir:",
+  "communityLinkText": "Heshiiska Caalamiga ah",
+  "teamLinkText": "Ku biir kooxda ama taageer shaqada 1💗1"
+}

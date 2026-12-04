@@ -1,0 +1,141 @@
+{
+    "site_title": "Khariidadda Nabadda",
+    "site_subtitle": "Heshiis Caalami ah oo ku saabsan Xorriyadda iyo Amniga",
+    "title": "Wadarta heshiisyada",
+    "tooltip": {
+        "Name": "Magaca",
+        "iso3": "ISO3",
+        "Agrees": "Heshiisyo"
+    },
+    "legend": {
+        "title": "Furaha khariidadda",
+        "high": "Sare (100+)",
+        "medium": "Dhexe (10–99)",
+        "low": "Hoose (1–9)",
+        "none": "Weli ma jiro"
+    },
+    "scroll": "Hoos u dhaadhac",
+    "cta": {
+        "header": "💗 Ma rabtaa inaad ku jirto khariidadda?",
+        "sub": "Ku biir kumanaan qof oo doortay inay ku noolaadaan is-oggolaansho",
+        "btn1": "Saxiix heshiiska",
+        "btn2": "Bilow dhisidda shabakado",
+        "footer": "Horay ma u saxiixday? Aad baad u mahadsan tahay! Hadda riyada ka dhig xaqiiq"
+    },
+    "stats": {
+        "title": "Tirakoob Toos ah",
+        "total": "Wadarta heshiisyada",
+        "top": "Dalka ugu horreeya",
+        "countries": "Dalalka firfircoon"
+    },
+    "loading": "Fadlan in yar sug",
+    "hero_title": "Heshiis Caalami ah oo ku saabsan Xorriyadda iyo Amniga",
+    "hero_subtitle": "Albaabka u furan riyada adduun ku dhisan jacayl, xorriyad iyo amni dadka oo dhan. Dooro tallaabadaada xigta.",
+    "card_agreement_title": "Heshiiska 📜",
+    "card_agreement_desc": "Akhri qoraalka heshiiska oo dhammaystiran oo ka qayb qaado isbeddelka taariikhiga ah.",
+    "card_love_title": "Khariidadda Heshiiska 🗺️",
+    "card_love_desc": "Arag inta qof ee horay ugu biirtay oo ku raacday riyada jacaylka iyo xorriyadda.",
+    "card_about_title": "Annaga 🌍",
+    "card_about_desc": "Na baro, riyadayada iyo sababta aan u bilownay safarkan.",
+    "btn_agreement": "Heshiiska!",
+    "btn_love": "Arag inta oggolaatay",
+    "btn_about": "Gal oo akhri",
+    "form": {
+        "name_label": "Baaqa:",
+        "name_placeholder": "magacayga",
+        "country_label": "ka yimid:",
+        "country_placeholder": "Meeshayda",
+        "email_label": "Iimayl:",
+        "email_placeholder": "iimaylkayga",
+        "submit_title": "riix xorriyadda dartiis",
+        "error_name": "Magaca waa loo baahan yahay",
+        "error_email": "Iimayl sax ah ayaa loo baahan yahay",
+        "error_country": "Dooro ugu yaraan hal meel",
+        "error_name_taken": "Magacan horay ayaa loo qaatay",
+        "submit_button": "Waan oggolahay 💗"
+    },
+    "declaration": {
+        "title": "Baaqa Madaxbannaanida — {{name}}:",
+        "body_1": "Aniga, {{name}}, weligay ma isticmaali doono rabshad, qofna waxyeello uma geysan doono.",
+        "body_2": "Sababtoo ah aniga, {{name}}, ma doonayo inaan noqdo dhibbane rabshad, iyo sababtoo ah ma jiro awood, qiime, ujeeddo, iimaan, lacag ama dan qiil u noqon karta in nolosha qof lagu waxyeelleeyo rabshad ama qasab.",
+        "body_3_start": "Intaas waxaa dheer, waxaan ballan qaadayaa inaan abuuro, maareeyo oo xalliyo khilaafaadka ku jira madasha ",
+        "body_3_end": " anigoo adeegsanaya is-oggolaansho.",
+        "body_4": "Marka dalka {{countries}} oo dhan uu ku biiro Heshiiskan, aniga, {{name}}, waan ka tanaasuli doonaa hubkayga iyo booliska hubeysan ee u shaqeeya dawladda {{countries}}.",
+        "body_5": "Waxaan sidoo kale ka tanaasuli doonaa hubka ciidamada {{countries}} marka aadanaha oo dhan ay ku biiraan Heshiiskan.",
+        "body_6": "Waxaan aaminsanahay wanaagga dabiiciga ah ee aadanaha, waxaanan rajaynayaa in marka aadanaha oo dhan ay saxiixaan Heshiiskan, rabshadda, colaadda iyo qasabku ay joojiyaan inay noqdaan qaab ay dadku isula xiriiraan.",
+        "title_empty": "Baaqayga:",
+        "default_name": "saxiixaha",
+        "step1_title": "Tallaabada Koowaad — Laga Bilaabo Maanta",
+        "step2_title": "Tallaabada Labaad — Marka Dalkayga oo Dhan Uu Ku Biiro",
+        "step3_title": "Tallaabada Saddexaad — Marka Aadanaha oo Dhan Ay Ku Biiraan",
+        "mutual_badge": "Waxay dhaqan galaysaa oo keliya marka la helo is-oggolaansho buuxa oo isku mar ah",
+        "reassurance": "Xusuus yar oo muhiim ah: tallaabooyinka labaad iyo saddexaad waxay dhaqan galaan oo keliya marka la helo is-oggolaansho buuxa. Ilaa waqtigaas — waxba kama tanaasulin. Waxaad saxiixday oo keliya qofka aad maanta tahay."
+    },
+    "status": {
+        "loading": "fadlan in yar sug",
+        "success": "waa guulaystay! waan kula soo xiriiri doonnaa",
+        "error": "khalad",
+        "try_again": "isku day mar kale"
+    },
+    "menu": {
+        "suggest_change": "soo jeedi beddel qoraalka ah",
+        "translate": "turjun",
+        "about": "annaga",
+        "map": "Khariidadda heshiiska",
+        "register": "Isku diiwaangeli 1💗1"
+    },
+    "maze": {
+        "title": "Ma wareersan tahay? Aan kuu caddeyno!",
+        "site_intro": "Boggan waa bogga hore ee",
+        "agreement_name": "Is-oggolaanshaha Caalamiga ah ee Xorriyadda",
+        "is_fabric": "kaas oo ah \"fabric\" (bulsho) laga maamulo goobta",
+        "prerequisite": "Boggan sidoo kale waa shardi qasab ah oo lagu isku diiwaangeliyo",
+        "after_agreement": "Kadib markaad buuxiso heshiiska oo aad riixdo badhanka, diiwaangelinta waxay ka furmaysaa",
+        "details_title": "Si faahfaahsan:",
+        "about_1lev1_title": "Waa maxay 1💗1?",
+        "about_1lev1_body": "1💗1 waa goob gaar ah oo lagu maareeyo heshiisyada. Waxay isu keeni kartaa oo maamuli kartaa kooxo loo yaqaan fabric oo ku saabsan riyo ama hadaf kasta. Gudaha fabric-ga waad ka wada xaajoon kartaan heshiisyo oo waxaad gaari kartaan go'aan wadajir ah. Heshiisyadu waxay daboolaan wax kasta oo fabric-gu sameeyo — qaybinta hawlaha, kheyraadka iyo dakhliga.",
+        "about_fabric_title": "Is-oggolaanshaha Caalamiga ah ee Xorriyadda",
+        "about_fabric_body": "Mid ka mid ah fabric-yada 1💗1 waa Is-oggolaanshaha Caalamiga ah ee Xorriyadda. Ujeeddadeedu waa in la mideeyo is-oggolaanshaha aadanaha ee nolol xor ah. Maadaama fabric-yada 1💗1 ay si xor ah u shaqeeyaan, ku raacidda tan waa shardi diiwaangelinta.",
+        "how_works": "Sidee u shaqeysaa?",
+        "step1": "Kor ku buuxi magacaaga, meeshaada iyo iimaylkaaga — qoraalka ayaa adiga laguu habeyn doonaa",
+        "step2": "Riix badhanka adduunka si aad u dirto heshiiska",
+        "step3": "Diiwaangelinta 1💗1 ayaa isla markiiba furmi doonta",
+        "visit_1lev1": "Booqo 1💗1",
+        "label": "Luqadda"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Dhammaanteen horay ayaan ugu heshiinnay adduun aan rabshad lahayn. Aan caddeyno.",
+        "counter": "{{count}} qof ayaa horay u baaqay",
+        "explain_1_title": "Dhibaatada",
+        "explain_1": "Luqad kasta iyo dhaqan kasta dadku waxay doonayaan isku shay: nolol aan rabshad iyo qasab lahayn. Haddana dagaallo ayaa jira.",
+        "explain_2_title": "Xaqiiqda fudud",
+        "explain_2": "Inta badan ee aamusan way oggol yihiin. Kaliya weligood lama tirin.",
+        "explain_3_title": "Xalka",
+        "explain_3": "Hal bog, hal baaq shakhsi ah — safar 9 bilyan oo tallaabo ah. Tani waa tallaabadaada."
+    },
+    "lovemap": {
+        "live": "Toos · waxaa la cusbooneysiiyaa daqiiqad kasta",
+        "people_agreed": "qof ayaa horay u oggolaaday inay noolaadaan iyagoon qofna waxyeellayn,",
+        "in_countries": "{{count}} dal gudahood",
+        "lead": "Dhibic kasta oo iftiimaysa waa meel uu qof horay ugu doortay heshiis halkii xoog. Sidan ayay u eg tahay dhaqdhaqaaq bilowgiisa — saxiix kastana wuxuu shidaa dhibic kale.",
+        "be_first": "Weli qofna halkan kama yimid — ma noqonaysaa qofka ugu horreeya?",
+        "legend_few": "Yar",
+        "legend_many": "Badan",
+        "legend_beacon": "Saxiixayaal halkan",
+        "rounds_value": "{{rounds}} wareeg",
+        "rounds_label": "ilaa aadanaha oo dhan — haddii qof walba keeno laba keliya",
+        "countries_title": "Meelaha dhaqdhaqaaqu horay uga nool yahay",
+        "more_countries": "iyo {{count}} dal oo kale",
+        "milestone_label": "Hadafka xiga",
+        "milestone": "{{left}} kale si loo gaaro {{goal}} saxiix",
+        "two_text": "Isbeddelku kor kama iman doono. Wuxuu ka gudbaa qof ilaa qof: qof kasta oo saxiixa wuxuu u gudbiyaa laba, mid kasta oo iyaga ka mid ahna laba kale.",
+        "share_btn": "U gudbi laba 💗",
+        "share_text": "{{count}} qof ayaa horay u baaqay inaanay weligood qofna waxyeellayn doonin. Aniguna sidaas oo kale. Ma ku biiraysaa?",
+        "copied": "Xiriirka waa la koobiyeeyay ✓",
+        "strip_title": "Dhaqdhaqaaqu wuu korayaa",
+        "strip_cta": "Arag khariidadda tooska ah"
+    }
+}

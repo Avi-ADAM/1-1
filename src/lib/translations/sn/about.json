@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Nezvedu | Chibvumirano cheRunyararo neKuchengeteka",
+  "metaDescription": "Chikuva chenyika yose chechiziviso chemunhu wega chekusashandisa mhirizhonga nekumanikidza",
+  "dir": "ltr",
+  "heroTitle": "Chokwadi chiri nyore:",
+  "heroSubtitle": "Tinotobvumirana panyika ine runyararo",
+  "heroLead": "Mumitauro yose, tsika dzose nenyika dzose, vanhu vane chishuwo chimwe chete chakakosha — kurarama vakasununguka kubva kumhirizhonga nekumanikidzwa. Asi hondo, udzvanyiriri nekurwisana zvinoramba zvichiitika. Chiziviso chimwe chakabatana chinoshandura zvese.",
+  "visionTitle": "Chiono",
+  "visionText": "Chikuva chedhijitari chenyika yose apo vagari vemarudzi ose vanozivisa mumwe nemumwe kuzvipira kwavo kusashandisa mhirizhonga nekumanikidza — uye pamwe chete vachiratidza kuti vazhinji vakanyarara vanoshuvira nyika imwe chete ine runyararo.",
+  "missionTitle": "Basa",
+  "missionText": "Kuva chishandiso chinoshanda chekuvakazve kuvimbana pakati penharaunda nenyika dzinopikisana. Tinopfuura hukama hwemasangano kuti tivake kubvumirana kwechokwadi kunobva kuvanhu vepasi — runyararo runobva pasi kuenda kumusoro.",
+  "principleTitle": "Musimboti Unotungamira",
+  "principleText": "Dura rezvibvumirano richaratidza kuti vazhinji vakanyarara venyika vane chishuwo chakakosha chehupenyu husina mhirizhonga nekumanikidza, kunyangwe paine misiyano yakadzama yezvematongerwo enyika netsika.",
+  "audienceTabs": [
+    {
+      "id": "unhu",
+      "label": "Unhu",
+      "title": "Munhu munhu nevanhu",
+      "text": "Unhu hunoti hatirarami tega: kunaka kwangu kwakasungirirwa pakunaka kwako. Kana ndikakukuvadza, ndinozvikuvadzawo. Chibvumirano ichi chinokumbira izvi chete, nemunhu wekutanga: handizomanikidzi munhu nesimba. Hachikukumbiri kuchinja maonero kana kutenda kwako — chinongokumbira kuti utaure pachena zvaunotodavira."
+    },
+    {
+      "id": "dare",
+      "label": "Dare",
+      "title": "Kukurukura kusvikira tabvumirana",
+      "text": "PaDare, vanhu vanogara pasi pamwe chete, wese anonzwika, uye nyaya inokurukurwa kusvikira yagadziriswa nekubvumirana — kwete nesimba. Kusaina pano inhanho diki mumweya iwoyo — unobatana nevanhu vanosarudza kubvumirana pane simba."
+    }
+  ],
+  "infographic1Alt": "Chokwadi chiri nyore - tinotobvumirana",
+  "infographic2Alt": "Vanhu vamwe, chibvumirano chimwe - nzira inoenda kurunyararo rwenyika",
+  "infographic1Caption": "Misimboti yechibvumirano che1💗1",
+  "infographic2Caption": "Nzira inoenda kurunyararo nerusununguko rwenyika",
+  "peaceTitle": "Tsumo yechiShona",
+  "peaceText": "Chara chimwe hachitswanyi inda.\n(Chigunwe chimwe hachigoni kupwanya inda — tinoda kubatana.)",
+  "journeyTitle": "Rwendo rweNhanho Mabhiriyoni Mapfumbamwe",
+  "journeyText": "Runyararo rwechokwadi ruchauya chete kana vanhu mabhiriyoni mapfumbamwe vachivimbana zvakakwana kuti vaise pasi zvombo zvakagadzirirwa kumanikidza nekutonga vamwe.\nChikuva ichi hachisi nzira yekutiza — inzvimbo yatinowana kuti vanhu vari mhiri kweruzhowa vanobvumirana nemoyo wese nezvinhu zvitsvene zvimwe chete zverusununguko nerunyararo.\nIrwendo rwenhanho mabhiriyoni mapfumbamwe. Unogona kutora nhanho yako imwe chete, uye zvakakosha kuti uitore — nokuti hapana mumwe angaitora panzvimbo yako.",
+  "ctaTitle": "Batana neChibvumirano",
+  "ctaText": "Zivisa kuzvipira kwako kunyika ine runyararo",
+  "ctaButton": "Saina Chibvumirano",
+  "contactText": "Mibvunzo nekutaurirana:",
+  "communityLinkText": "Chibvumirano cheNyika Yose",
+  "teamLinkText": "Batana nechikwata kana kutsigira basa pa1💗1"
+}

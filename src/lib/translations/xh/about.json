@@ -1,0 +1,42 @@
+{
+  "pageTitle": "Malunga Nathi | Isivumelwano Soxolo Nokhuseleko",
+  "metaDescription": "Iqonga lehlabathi lesibhengezo somntu ngamnye sokungasebenzisi ubundlobongela nokunyanzela",
+  "dir": "ltr",
+  "heroTitle": "Inyaniso elula:",
+  "heroSubtitle": "Sele sivumelana ngehlabathi elinoxolo",
+  "heroLead": "Kuzo zonke iilwimi, iinkcubeko nezizwe abantu banomnqweno omnye osisiseko — ukuphila bekhululekile kubundlobongela nasekunyanzelweni. Kodwa iimfazwe, ingcinezelo neengxabano ziyaqhubeka. Isibhengezo esinye esidibeneyo siyatshintsha yonke into.",
+  "visionTitle": "Umbono",
+  "visionText": "Iqonga ledijithali lehlabathi apho abantu bazo zonke izizwe bebhengeza ngamnye ukuzibophelela kwabo ekungasebenziseni ubundlobongela nokunyanzela — kwaye kunye bangqine ukuba uninzi oluthe cwaka lulangazelela ihlabathi elinye elinoxolo.",
+  "missionTitle": "Injongo",
+  "missionText": "Ukuba sisixhobo esisebenzayo sokwakha kwakhona ukuthembana phakathi kwemimandla nezizwe eziphikisanayo. Sidlula kwizakhiwo zozakuzo ukuze sakhe imvumelwano yokwenyani evela ezingcanjini — uxolo olusuka ezantsi luye phezulu.",
+  "principleTitle": "Umgaqo Okhokelayo",
+  "principleText": "Uluhlu lwezivumelwano luya kungqina ukuba uninzi oluthe cwaka lwehlabathi lunomnqweno osisiseko wobomi obungenabundlobongela nokunyanzela, nangona kukho umahluko onzulu kwezopolitiko nakwiinkcubeko.",
+  "audienceTabs": [
+    {
+      "id": "ubuntu",
+      "label": "Ubuntu",
+      "title": "Umntu ngumntu ngabantu",
+      "text": "Ubuntu buthi asiphili sodwa: ubuntu bam buxhomekeke kubuntu bakho. Xa ndikwenzakalisa, ndizenzakalisa nam. Esi sivumelwano sicela kuphela oku, ngomntu wokuqala: andiyi kunyanzela mntu ngobundlobongela. Asikucelanga ukuba utshintshe izimvo okanye inkolo yakho — sicela kuphela ukuba uthethe ngokuvakalayo oko sele ukukholelwa."
+    },
+    {
+      "id": "mandela",
+      "label": "Nelson Mandela",
+      "title": "Uxolelwaniso endaweni yempindezelo",
+      "text": "Emva kweminyaka engama-27 entolongweni, uNelson Mandela — unyana wabantu bakwaXhosa — wakhetha uxolelwaniso endaweni yempindezelo. Wahlala etafileni enye nabo babemcinezela, kwaye iMzantsi Afrika yaba lilizwe lawo onke amabala ngo-1994. Ukutyikitya apha linyathelo elincinci kuloo moya — ujoyina abantu abakhetha imvumelwano kunamandla."
+    }
+  ],
+  "infographic1Alt": "Inyaniso elula - sele sivumelana",
+  "infographic2Alt": "Uluntu olunye, isivumelwano esinye - indlela eya kuxolo lwehlabathi",
+  "infographic1Caption": "Imigaqo yesivumelwano se-1💗1",
+  "infographic2Caption": "Indlela eya kuxolo nenkululeko yehlabathi",
+  "peaceTitle": "Isaci sesiXhosa",
+  "peaceText": "Izandla ziyahlambana.\n(Isandla sihlamba esinye — sinceda omnye, naye uyasinceda.)",
+  "journeyTitle": "Uhambo Lwamanyathelo Aziibhiliyoni ezisi-9",
+  "journeyText": "Uxolo lokwenyani luya kufika kuphela xa abantu abaziibhiliyoni ezisi-9 bethembana ngokwaneleyo ukuze babeke phantsi izixhobo ezenzelwe ukunyanzela nokulawula abanye.\nEli qonga asiyondlela yokubaleka — yindawo apho sifumanisa ukuba abantu abangaphesheya kocingo bavumelana ngehlombe nezinto ezingcwele ezifanayo zenkululeko noxolo.\nLolu luhambo lwamanyathelo aziibhiliyoni ezisi-9. Unokuthatha kuphela elakho inyathelo elinye, kwaye kubalulekile ukuba ulithathe — kuba akukho mntu unokulithatha endaweni yakho.",
+  "ctaTitle": "Joyina Isivumelwano",
+  "ctaText": "Bhengeza ukuzibophelela kwakho kwihlabathi elinoxolo",
+  "ctaButton": "Tyikitya Isivumelwano",
+  "contactText": "Imibuzo noqhagamshelwano:",
+  "communityLinkText": "Isivumelwano Sehlabathi",
+  "teamLinkText": "Joyina iqela okanye uxhase umsebenzi ku-1💗1"
+}
