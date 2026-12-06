@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["tuyên ngôn hòa bình", "tuyên bố hòa bình"],
+    "nonviolence_pledge": ["bất bạo động", "cam kết không bạo lực"],
+    "world_peace_petition": ["kiến nghị vì hòa bình thế giới", "ký kiến nghị"],
+    "sign_for_peace": ["ký tên vì hòa bình", "ký tuyên ngôn hòa bình"],
+    "how_to_help_peace": ["làm gì để bảo vệ hòa bình thế giới", "hòa bình thế giới"],
+    "non_coercion": ["không ép buộc", "không xâm lược", "tự do và an ninh"],
+    "peace_movement": ["phong trào hòa bình", "phong trào hòa bình thế giới"],
+    "peace_map": ["bản đồ hòa bình"],
+    "peace_quotes": ["câu nói về hòa bình", "danh ngôn về hòa bình", "thông điệp hòa bình"]
+  },
+  "local": ["hòa bình thế giới"],
+  "pages": {
+    "/": {
+      "title": "Tuyên ngôn hòa bình: cam kết không bạo lực | 1💗1",
+      "description": "Một tuyên ngôn hòa bình ai cũng có thể tham gia: cam kết cá nhân về bất bạo động và không ép buộc, của mọi người trên khắp thế giới."
+    },
+    "/hascama": {
+      "title": "Ký tên vì hòa bình: cam kết bất bạo động | 1💗1",
+      "description": "Ký trong một phút cam kết không bạo lực và không ép buộc, và thêm tên bạn vào kiến nghị vì hòa bình thế giới, bằng ngôn ngữ của bạn."
+    },
+    "/love": {
+      "title": "Bản đồ hòa bình: ai đã tham gia, trực tiếp | 1💗1",
+      "description": "Bản đồ hòa bình trực tiếp: bao nhiêu người, từ những quốc gia nào, đã tham gia phong trào hòa bình từ cơ sở vì một thế giới không bạo lực."
+    },
+    "/quotes": {
+      "title": "Câu nói về hòa bình bằng mọi ngôn ngữ | 1💗1",
+      "description": "Danh ngôn về hòa bình từ mọi nền văn hóa và ngôn ngữ, bản gốc và bản dịch tiếng Việt, của lãnh tụ, nhà thơ và người bình thường."
+    },
+    "/home": {
+      "title": "Phong trào hòa bình của người bình thường | 1💗1",
+      "description": "Phong trào hòa bình thế giới của người bình thường: làm gì để bảo vệ hòa bình thế giới, và cách tham gia thỏa thuận bằng ngôn ngữ của bạn."
+    }
+  }
+}

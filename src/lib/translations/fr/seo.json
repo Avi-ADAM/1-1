@@ -1,0 +1,67 @@
+{
+  "concepts": {
+    "peace_declaration": [
+      "déclaration de paix",
+      "charte de la paix",
+      "déclaration pour la paix"
+    ],
+    "nonviolence_pledge": [
+      "non-violence",
+      "engagement de non-violence"
+    ],
+    "world_peace_petition": [
+      "pétition pour la paix",
+      "signer une pétition en ligne"
+    ],
+    "sign_for_peace": [
+      "signer pour la paix",
+      "signature pour la paix"
+    ],
+    "how_to_help_peace": [
+      "que faire pour la paix dans le monde",
+      "paix dans le monde"
+    ],
+    "non_coercion": [
+      "principe de non-agression",
+      "non-agression",
+      "liberté et sécurité"
+    ],
+    "peace_movement": [
+      "mouvement pour la paix",
+      "mouvement pacifiste"
+    ],
+    "peace_map": [
+      "carte de la paix"
+    ],
+    "peace_quotes": [
+      "citations sur la paix",
+      "citation paix",
+      "phrases sur la paix"
+    ]
+  },
+  "local": [
+    "paix mondiale"
+  ],
+  "pages": {
+    "/": {
+      "title": "Déclaration de paix : un engagement de non-violence | 1💗1",
+      "description": "Une déclaration de paix que chacun peut rejoindre : un engagement personnel de non-violence et de non-agression, signé dans le monde. Pour la paix mondiale."
+    },
+    "/hascama": {
+      "title": "Signer pour la paix : la pétition pour la paix | 1💗1",
+      "description": "Signez en une minute un engagement de non-violence et de non-agression, et ajoutez votre nom à une pétition pour la paix, dans votre langue."
+    },
+    "/love": {
+      "title": "Carte de la paix : qui a rejoint, en direct | 1💗1",
+      "description": "La carte de la paix en direct : combien de personnes, et dans quels pays, ont déjà rejoint un mouvement pour la paix citoyen, pour un monde sans violence."
+    },
+    "/quotes": {
+      "title": "Citations sur la paix dans toutes les langues | 1💗1",
+      "description": "Des citations sur la paix de toutes les cultures et langues, en version originale et traduites, de dirigeants, de poètes et de gens ordinaires."
+    },
+    "/home": {
+      "title": "Un mouvement pour la paix mondial et citoyen | 1💗1",
+      "description": "Un mouvement pour la paix de gens ordinaires : que faire pour la paix dans le monde, et comment rejoindre l'accord dans votre langue."
+    }
+  }
+}

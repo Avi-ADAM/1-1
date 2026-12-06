@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["deklarasi perdamaian", "piagam perdamaian", "deklarasi perdamaian dunia"],
+    "nonviolence_pledge": ["anti kekerasan", "tanpa kekerasan", "komitmen anti kekerasan"],
+    "world_peace_petition": ["petisi online", "petisi perdamaian"],
+    "sign_for_peace": ["tanda tangan perdamaian", "tanda tangan petisi"],
+    "how_to_help_peace": ["cara menjaga perdamaian dunia", "upaya menjaga perdamaian dunia"],
+    "non_coercion": ["non agresi", "tanpa paksaan", "kebebasan dan keamanan"],
+    "peace_movement": ["gerakan perdamaian dunia", "gerakan perdamaian"],
+    "peace_map": ["peta perdamaian"],
+    "peace_quotes": ["kata kata perdamaian", "quotes perdamaian", "kutipan tentang perdamaian"]
+  },
+  "local": ["perdamaian dunia"],
+  "pages": {
+    "/": {
+      "title": "Deklarasi perdamaian: komitmen anti kekerasan | 1💗1",
+      "description": "Deklarasi perdamaian yang bisa diikuti siapa saja: komitmen pribadi tanpa kekerasan dan tanpa paksaan, dari orang-orang di seluruh dunia."
+    },
+    "/hascama": {
+      "title": "Tanda tangan perdamaian: petisi online | 1💗1",
+      "description": "Tanda tangani dalam satu menit komitmen anti kekerasan dan tanpa paksaan, dan tambahkan namamu ke petisi perdamaian, dalam bahasamu sendiri."
+    },
+    "/love": {
+      "title": "Peta perdamaian: siapa yang sudah bergabung | 1💗1",
+      "description": "Peta perdamaian langsung: berapa banyak orang, dari negara mana saja, yang sudah bergabung dengan gerakan perdamaian dunia dari akar rumput."
+    },
+    "/quotes": {
+      "title": "Kata kata perdamaian dari semua bahasa | 1💗1",
+      "description": "Quotes perdamaian dari semua budaya dan bahasa, dalam bahasa asli dan terjemahannya, dari tokoh dunia, penyair dan orang biasa."
+    },
+    "/home": {
+      "title": "Gerakan perdamaian dunia dari akar rumput | 1💗1",
+      "description": "Gerakan perdamaian orang biasa: cara menjaga perdamaian dunia, dan cara bergabung dengan kesepakatan ini dalam bahasamu sendiri."
+    }
+  }
+}

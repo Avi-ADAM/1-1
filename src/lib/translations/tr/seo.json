@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["barış bildirgesi", "barış manifestosu", "barış deklarasyonu"],
+    "nonviolence_pledge": ["şiddetsizlik", "şiddet karşıtı", "şiddetsizlik taahhüdü"],
+    "world_peace_petition": ["imza kampanyası", "dünya barışı için imza kampanyası"],
+    "sign_for_peace": ["barış için imza", "barış için imza ver"],
+    "how_to_help_peace": ["dünya barışı için neler yapılabilir", "dünya barışı"],
+    "non_coercion": ["saldırmazlık ilkesi", "zorlamama", "özgürlük ve güvenlik"],
+    "peace_movement": ["barış hareketi"],
+    "peace_map": ["barış haritası"],
+    "peace_quotes": ["barış sözleri", "barış ile ilgili sözler", "barışla ilgili sözler"]
+  },
+  "local": ["yurtta sulh cihanda sulh", "dünya barışı"],
+  "pages": {
+    "/": {
+      "title": "Barış bildirgesi: kişisel şiddetsizlik taahhüdü | 1💗1",
+      "description": "Herkesin katılabileceği bir barış bildirgesi: dünyanın her yerinden insanların imzaladığı, şiddetsizlik ve zorlamama üzerine kişisel bir taahhüt."
+    },
+    "/hascama": {
+      "title": "Barış için imza ver: şiddetsizlik taahhüdü | 1💗1",
+      "description": "Bir dakikada şiddetsizlik ve zorlamama taahhüdünü imzala, adını dünya barışı için imza kampanyasına kendi dilinde ekle."
+    },
+    "/love": {
+      "title": "Barış haritası: kimler katıldı, canlı | 1💗1",
+      "description": "Canlı barış haritası: kaç kişinin, hangi ülkelerden, şiddetsiz bir dünya için tabandan gelen bir barış hareketine katıldığını gör."
+    },
+    "/quotes": {
+      "title": "Barış sözleri: her dilden barışla ilgili sözler | 1💗1",
+      "description": "Her kültür ve dilden barış ile ilgili sözler, aslı ve Türkçe çevirisiyle: liderlerden, şairlerden ve sıradan insanlardan."
+    },
+    "/home": {
+      "title": "Barış hareketi: sıradan insanların hareketi | 1💗1",
+      "description": "Sıradan insanların barış hareketi: dünya barışı için neler yapılabilir ve anlaşmaya kendi dilinde nasıl katılırsın."
+    }
+  }
+}

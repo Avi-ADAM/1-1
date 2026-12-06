@@ -1,0 +1,67 @@
+{
+  "concepts": {
+    "peace_declaration": [
+      "declaración de paz",
+      "manifiesto por la paz",
+      "pacto por la paz"
+    ],
+    "nonviolence_pledge": [
+      "compromiso de no violencia",
+      "no violencia"
+    ],
+    "world_peace_petition": [
+      "petición por la paz mundial",
+      "petición por la paz"
+    ],
+    "sign_for_peace": [
+      "firma por la paz",
+      "firma por la paz mundial"
+    ],
+    "how_to_help_peace": [
+      "qué puedo hacer yo por la paz",
+      "cómo contribuir a la paz mundial"
+    ],
+    "non_coercion": [
+      "principio de no agresión",
+      "no agresión",
+      "libertad y seguridad"
+    ],
+    "peace_movement": [
+      "movimiento por la paz",
+      "movimiento pacifista"
+    ],
+    "peace_map": [
+      "mapa de la paz"
+    ],
+    "peace_quotes": [
+      "frases de paz",
+      "frases sobre la paz"
+    ]
+  },
+  "local": [
+    "paz mundial",
+    "cultura de paz"
+  ],
+  "pages": {
+    "/": {
+      "title": "Declaración de paz: un compromiso de no violencia | 1💗1",
+      "description": "Una declaración de paz a la que cualquiera puede unirse: un compromiso personal de no violencia y no agresión, firmado en todo el mundo. Tu paso por la paz."
+    },
+    "/hascama": {
+      "title": "Firma por la paz: petición por la paz mundial | 1💗1",
+      "description": "Firma en un minuto un compromiso de no violencia y no agresión, y suma tu nombre a una petición por la paz mundial, en tu propio idioma."
+    },
+    "/love": {
+      "title": "Mapa de la paz: quién se ha unido, en vivo | 1💗1",
+      "description": "El mapa de la paz en vivo: cuántas personas, y en qué países, ya se han unido a un movimiento por la paz desde abajo, por un mundo sin violencia."
+    },
+    "/quotes": {
+      "title": "Frases de paz en todos los idiomas | 1💗1",
+      "description": "Frases sobre la paz de todas las culturas e idiomas, en el original y traducidas, de líderes, poetas y personas comunes."
+    },
+    "/home": {
+      "title": "Movimiento por la paz global y ciudadano | 1💗1",
+      "description": "Un movimiento por la paz de personas comunes: qué puedo hacer yo por la paz, y cómo unirme al acuerdo en mi propio idioma."
+    }
+  }
+}

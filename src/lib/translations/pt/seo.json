@@ -1,0 +1,68 @@
+{
+  "concepts": {
+    "peace_declaration": [
+      "declaração de paz",
+      "declaração pela paz mundial",
+      "carta da paz"
+    ],
+    "nonviolence_pledge": [
+      "não violência",
+      "compromisso com a não violência"
+    ],
+    "world_peace_petition": [
+      "petição pela paz",
+      "assinar petição"
+    ],
+    "sign_for_peace": [
+      "assinar pela paz",
+      "assine pela paz"
+    ],
+    "how_to_help_peace": [
+      "o que posso fazer para promover a paz",
+      "paz mundial"
+    ],
+    "non_coercion": [
+      "princípio da não agressão",
+      "não agressão",
+      "liberdade e segurança"
+    ],
+    "peace_movement": [
+      "movimento pela paz",
+      "movimento pacifista"
+    ],
+    "peace_map": [
+      "mapa da paz"
+    ],
+    "peace_quotes": [
+      "frases de paz",
+      "frases sobre a paz",
+      "mensagens de paz"
+    ]
+  },
+  "local": [
+    "paz mundial",
+    "cultura de paz"
+  ],
+  "pages": {
+    "/": {
+      "title": "Declaração de paz: um compromisso de não violência | 1💗1",
+      "description": "Uma declaração de paz que qualquer pessoa pode assinar: um compromisso pessoal de não violência e não agressão, de pessoas do mundo todo, pela paz mundial."
+    },
+    "/hascama": {
+      "title": "Assine pela paz: petição pela paz mundial | 1💗1",
+      "description": "Assine em um minuto um compromisso de não violência e não agressão e some seu nome a uma petição pela paz, no seu próprio idioma."
+    },
+    "/love": {
+      "title": "Mapa da paz: quem já aderiu, ao vivo | 1💗1",
+      "description": "O mapa da paz ao vivo: quantas pessoas, e em quais países, já aderiram a um movimento pela paz popular, por um mundo sem violência."
+    },
+    "/quotes": {
+      "title": "Frases de paz em todos os idiomas | 1💗1",
+      "description": "Frases sobre a paz de todas as culturas e idiomas, no original e traduzidas, de líderes, poetas e pessoas comuns."
+    },
+    "/home": {
+      "title": "Movimento pela paz global e popular | 1💗1",
+      "description": "Um movimento pela paz de pessoas comuns: o que posso fazer para promover a paz, e como aderir ao acordo no seu idioma."
+    }
+  }
+}

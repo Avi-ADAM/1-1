@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["dichiarazione di pace", "carta della pace"],
+    "nonviolence_pledge": ["nonviolenza", "impegno per la nonviolenza"],
+    "world_peace_petition": ["petizione per la pace", "firmare una petizione"],
+    "sign_for_peace": ["firma per la pace", "firma la dichiarazione di pace"],
+    "how_to_help_peace": ["cosa posso fare io per la pace", "pace nel mondo"],
+    "non_coercion": ["principio di non aggressione", "libertà e sicurezza", "senza costrizione"],
+    "peace_movement": ["movimento per la pace", "movimento pacifista"],
+    "peace_map": ["mappa della pace"],
+    "peace_quotes": ["frasi sulla pace", "citazioni sulla pace", "aforismi sulla pace"]
+  },
+  "local": ["pace nel mondo"],
+  "pages": {
+    "/": {
+      "title": "Dichiarazione di pace: un impegno di nonviolenza | 1💗1",
+      "description": "Una dichiarazione di pace a cui chiunque può aderire: un impegno personale per la nonviolenza e senza costrizione, firmato in tutto il mondo."
+    },
+    "/hascama": {
+      "title": "Firma per la pace: petizione per la pace | 1💗1",
+      "description": "Firma in un minuto un impegno per la nonviolenza e senza costrizione, e aggiungi il tuo nome a una petizione per la pace, nella tua lingua."
+    },
+    "/love": {
+      "title": "Mappa della pace: chi ha già aderito, dal vivo | 1💗1",
+      "description": "La mappa della pace dal vivo: quante persone, e da quali paesi, hanno già aderito a un movimento per la pace dal basso, per un mondo senza violenza."
+    },
+    "/quotes": {
+      "title": "Frasi sulla pace in tutte le lingue | 1💗1",
+      "description": "Citazioni sulla pace da tutte le culture e lingue, in originale e tradotte, di leader, poeti e persone comuni."
+    },
+    "/home": {
+      "title": "Un movimento per la pace globale, dal basso | 1💗1",
+      "description": "Un movimento per la pace di persone comuni: cosa posso fare io per la pace nel mondo, e come aderire all'accordo nella mia lingua."
+    }
+  }
+}
