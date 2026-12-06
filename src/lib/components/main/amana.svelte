@@ -1,4 +1,5 @@
 <script>
+  import { lhref } from '$lib/func/lhref.js';
   import { liUN } from '$lib/stores/liUN.js';
   import { agentReturnUrl } from '$lib/func/agentReturn.js';
   import { invitedBy } from '$lib/func/invitedBy.js';
@@ -798,7 +799,7 @@ const lines = document.getElementById("lines")
         class="text-barbi border-2 border-gold text-bold hover:text-lturk bg-lturk text-center hover:bg-barbi px-1 py-0.5"
         title={$t('love.menu.about')}
         data-sveltekit-prefetch
-        href="/"
+        href={lhref('/')}
       >
         {$t('love.menu.about')}</a
       >
@@ -817,7 +818,7 @@ const lines = document.getElementById("lines")
       <a
         class="text-barbi border-2 border-gold text-bold hover:text-lturk text-center bg-lturk hover:bg-barbi px-1 py-0.5"
         data-sveltekit-prefetch
-        href="/love">{$t('love.menu.map')}</a
+        href={lhref('/love')}>{$t('love.menu.map')}</a
       >
     {/if}
   </div>

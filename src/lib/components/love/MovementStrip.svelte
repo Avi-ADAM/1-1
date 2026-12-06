@@ -1,4 +1,5 @@
 <script>
+  import { lhref } from '$lib/func/lhref.js';
   // A compact "the movement is growing" card: the live map in miniature, the
   // number of people who have already agreed, and the next milestone. It
   // loads its own numbers, so any page can drop it in.
@@ -28,7 +29,7 @@
 </script>
 
 <section class="strip" dir={localeDir($lang)} aria-label={$t('love.lovemap.strip_title')}>
-  <a class="map" href="/love" aria-label={$t('love.lovemap.strip_cta')}>
+  <a class="map" href={lhref('/love')} aria-label={$t('love.lovemap.strip_cta')}>
     <WorldMap counts={data} />
   </a>
 
@@ -57,9 +58,9 @@
 
     <div class="actions">
       {#if showJoin}
-        <a class="btn primary" href="/hascama">{$t('love.cta.btn1')}</a>
+        <a class="btn primary" href={lhref('/hascama')}>{$t('love.cta.btn1')}</a>
       {/if}
-      <a class="btn ghost" href="/love">{$t('love.lovemap.strip_cta')} <span class="arrow">→</span></a>
+      <a class="btn ghost" href={lhref('/love')}>{$t('love.lovemap.strip_cta')} <span class="arrow">→</span></a>
     </div>
   </div>
 </section>

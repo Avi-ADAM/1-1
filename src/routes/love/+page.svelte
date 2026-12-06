@@ -1,4 +1,5 @@
 <script>
+  import { lhref } from '$lib/func/lhref.js';
   import { format } from 'd3-format';
   import { page } from '$app/state';
   import { t, loadTranslations } from '$lib/translations';
@@ -112,10 +113,9 @@
   </div>
 
   <nav class="topbar">
-    <a class="brand" href="/home">1<span>💗</span>1</a>
+    <a class="brand" href={lhref('/home')}>1<span>💗</span>1</a>
     <LanguageSelect
       current={$lang}
-      onselect={(code) => loadTranslations(code, page.url.pathname)}
     />
   </nav>
 
@@ -239,7 +239,7 @@
     <h2>{$t('love.cta.header')}</h2>
     <p>{$t('love.cta.sub')}</p>
     <div class="cta-buttons">
-      <a href="/hascama" class="btn primary big-btn">{$t('love.cta.btn1')}</a>
+      <a href={lhref('/hascama')} class="btn primary big-btn">{$t('love.cta.btn1')}</a>
       <a href="https://www.1lev1.com" class="btn ghost big-btn">{$t('love.cta.btn2')}</a>
     </div>
     <small>{$t('love.cta.footer')}</small>

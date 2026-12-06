@@ -1,4 +1,5 @@
 <script>
+  import { lhref } from '$lib/func/lhref.js';
   // After signing: the page is about one thing — passing the agreement on,
   // person to person. Sister sites get two small rows at the bottom.
   // Growth plan: docs/growth-plan.md
@@ -1481,9 +1482,9 @@
       <strong>{pick(T.consensus)} →</strong>
     </a>
     <nav class="tiny">
-      <a href="/">{$t('love.menu.about')}</a>
+      <a href={lhref('/')}>{$t('love.menu.about')}</a>
       <span aria-hidden="true">·</span>
-      <a href="/love">{$t('love.menu.map')}</a>
+      <a href={lhref('/love')}>{$t('love.menu.map')}</a>
       <span aria-hidden="true">·</span>
       <a href="https://www.1lev1.com/project/15" target="_blank" rel="noopener noreferrer"
         >{pick(T.volunteer)}</a

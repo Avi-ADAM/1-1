@@ -1,4 +1,5 @@
 <script>
+  import { lhref } from '$lib/func/lhref.js';
   import { onMount } from 'svelte';
   import QuoteCard from './QuoteCard.svelte';
 
@@ -78,7 +79,7 @@
     <button class="arrow" onclick={() => go(-1)} aria-label={copy.ui.prev}>{dir === 'rtl' ? '›' : '‹'}</button>
     <span class="pos" dir="ltr">{index + 1} / {list.length}</span>
     <button class="arrow" onclick={() => go(1)} aria-label={copy.ui.next}>{dir === 'rtl' ? '‹' : '›'}</button>
-    <a class="all" href="/quotes">{copy.ui.all} <span aria-hidden="true">{dir === 'rtl' ? '←' : '→'}</span></a>
+    <a class="all" href={lhref('/quotes')}>{copy.ui.all} <span aria-hidden="true">{dir === 'rtl' ? '←' : '→'}</span></a>
   </div>
 </section>
 

@@ -1,4 +1,5 @@
 <script>
+  import { lhref } from '$lib/func/lhref.js';
   import { t, locale } from '$lib/translations';
   import LanguageSelect from '$lib/components/LanguageSelect.svelte';
   import MovementStrip from '$lib/components/love/MovementStrip.svelte';
@@ -332,7 +333,7 @@
       <h2 class="text-white font-bold text-2xl mb-2">{content.ctaTitle}</h2>
       <p class="text-white/70 mb-6">{content.ctaText}</p>
       <a
-        href="https://agreement.1lev1.com/hascama"
+        href={lhref('/hascama')}
         class="inline-block bg-gradient-to-r from-pink-500 to-purple-500 hover:from-pink-400 hover:to-purple-400
                text-white font-bold py-3 px-8 rounded-full transition-all duration-200
                shadow-lg shadow-pink-500/30 hover:shadow-pink-500/50 hover:scale-105"

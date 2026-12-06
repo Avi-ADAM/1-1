@@ -1,12 +1,16 @@
 import { locale, loadTranslations } from '$lib/translations';
-
+import { splitLocalePath, BARE_LOCALE } from '$lib/config/localePath.js';
 
 export const load = async ({ url, data }) => {
-  const { pathname } = url;
-  const { lang } = data;
-  console.log(lang,pathname);
+  // The language is the URL's (`/es/...`, or English for a bare path). Read
+  // here rather than taken from the server load, which does not rerun on a
+  // client-side navigation — so the language picker's goto would keep the old one.
+  const { code, path } = splitLocalePath(url.pathname);
+  const lang = code ?? BARE_LOCALE;
   locale.set(lang);
-  await loadTranslations(lang, pathname);
+  // The translations are registered per route, so match the route path
+  // (`/hascama`), not the URL with its language prefix (`/es/hascama`).
+  await loadTranslations(lang, path);
 
-  return data;
+  return { ...data, lang };
 };

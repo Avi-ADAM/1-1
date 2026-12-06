@@ -1,4 +1,5 @@
 <script>
+  import { lhref } from '$lib/func/lhref.js';
   import { page } from '$app/state';
   import { loadTranslations } from '$lib/translations';
   import { lang } from '$lib/stores/lang.js';
@@ -32,10 +33,9 @@
   <div class="aurora" aria-hidden="true"><span class="a1"></span><span class="a2"></span></div>
 
   <nav class="topbar">
-    <a class="brand" href="/home">1<span>💗</span>1</a>
+    <a class="brand" href={lhref('/home')}>1<span>💗</span>1</a>
     <LanguageSelect
       current={$lang}
-      onselect={(code) => loadTranslations(code, page.url.pathname)}
     />
   </nav>
 
@@ -54,13 +54,13 @@
 
   <section class="grid">
     {#each others as quote (quote.id)}
-      <QuoteCard {quote} code={$lang} {copy} href="/love?q={quote.id}" />
+      <QuoteCard {quote} code={$lang} {copy} href={lhref(`/love?q=${quote.id}`)} />
     {/each}
   </section>
 
   <section class="cta">
-    <a class="btn primary" href="/hascama">{copy.ui.add_voice} 💗</a>
-    <a class="btn ghost" href="/love">{copy.ui.back_map}</a>
+    <a class="btn primary" href={lhref('/hascama')}>{copy.ui.add_voice} 💗</a>
+    <a class="btn ghost" href={lhref('/love')}>{copy.ui.back_map}</a>
   </section>
 </main>
 

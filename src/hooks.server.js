@@ -1,8 +1,9 @@
+import { detectLocale, isSupportedLocale } from '$lib/config/locales.js';
 import {
-  SUPPORTED_LOCALES,
-  detectLocale,
-  isSupportedLocale
-} from '$lib/config/locales.js';
+  BARE_LOCALE,
+  localizePath,
+  splitLocalePath
+} from '$lib/config/localePath.js';
 import {
   CONTACT_EMAIL,
   PARENT_SITE_URL,
@@ -15,9 +16,6 @@ const manifestLink = {
   en: "https://res.cloudinary.com/love1/raw/upload/v1749552534/eng-mani-updated_xpcxdf.json?v=2",
   ar: "https://res.cloudinary.com/love1/raw/upload/v1749552534/eng-mani-updated_xpcxdf.json?v=2"
 };
-
-// Language landing paths (/en, /he, /ja, …): set the cookie and bounce to "/"
-const LANG_PATHS = SUPPORTED_LOCALES.map((code) => `/${code}`);
 
 /** Fall back to English metadata for languages without dedicated copy. */
 function pick(map, code) {
@@ -101,25 +99,85 @@ ${ogAlternates
 }
 
 
-// Helper function to get language from URL or cookies
+/**
+ * The language of this page: the path prefix, or English for a bare path.
+ * One URL is one language — the cookie and Accept-Language only decide where
+ * a bare URL sends a visitor (see `preferredBareRedirect`), never what a URL
+ * with a language in it shows.
+ */
 function getLanguage(event) {
-  const qlang = event.url.searchParams.get('lang');
-  const coociLang = event.cookies.get('lang');
-  const userAgent = event.request.headers.get('accept-language');
-  const pathLang = event.url.pathname.slice(1);
+  return splitLocalePath(event.url.pathname).code ?? BARE_LOCALE;
+}
+
+/** A page a person (or crawler) navigates to — not data, an API or a file. */
+function isDocumentRequest(event) {
+  if (event.request.method !== 'GET' || event.isDataRequest) return false;
+  const path = event.url.pathname;
+  if (path.startsWith('/api') || /\.[a-z0-9]+$/i.test(path)) return false;
+  const accept = event.request.headers.get('accept') || '';
+  return accept === '' || accept.includes('text/html') || accept.includes('*/*');
+}
+
+/** The query string without `lang`, which the path now carries. */
+function searchWithoutLang(url) {
+  const params = new URLSearchParams(url.searchParams);
+  params.delete('lang');
+  const s = params.toString();
+  return s ? `?${s}` : '';
+}
+
+/**
+ * Where an old-style or non-canonical URL now lives, or null if it is fine:
+ * - `?lang=xx` (the old scheme, still in shared links) → `/xx/...`, 301
+ * - `/en/...` → `/...`, 301 (English has no prefix)
+ */
+function canonicalRedirect(event) {
+  const { url } = event;
+  const { code, path } = splitLocalePath(url.pathname);
+  const qlang = url.searchParams.get('lang');
 
   if (isSupportedLocale(qlang)) {
-    return qlang;
-  } else if (isSupportedLocale(pathLang)) {
-    return pathLang;
-  } else if (isSupportedLocale(coociLang)) {
-    return coociLang;
-  } else {
-    return detectLocale(userAgent, 'en');
+    return localizePath(path, qlang) + searchWithoutLang(url);
   }
+  if (code === BARE_LOCALE) {
+    return path + url.search;
+  }
+  return null;
 }
+
+/**
+ * A bare URL is the English page and the x-default. A visitor who picked
+ * another language (cookie) or whose browser asks for one is sent to that
+ * language's URL — Google's recommended pattern for an x-default page.
+ * Crawlers send neither, so they get the English page.
+ */
+function preferredBareRedirect(event) {
+  const { url } = event;
+  if (splitLocalePath(url.pathname).code) return null;
+  const cookie = event.cookies.get('lang');
+  const preferred = isSupportedLocale(cookie)
+    ? cookie
+    : detectLocale(event.request.headers.get('accept-language'), BARE_LOCALE);
+  if (preferred === BARE_LOCALE) return null;
+  return localizePath(url.pathname, preferred) + url.search;
+}
+
 /** @type {import('@sveltejs/kit').Handle} */
 export async function handle({ event, resolve }) {
+  if (isDocumentRequest(event)) {
+    const moved = canonicalRedirect(event);
+    if (moved) {
+      return new Response(null, { status: 301, headers: { Location: moved } });
+    }
+    const preferred = preferredBareRedirect(event);
+    if (preferred) {
+      return new Response(null, {
+        status: 302,
+        headers: { Location: preferred, Vary: 'Cookie, Accept-Language' }
+      });
+    }
+  }
+
   // Per request: a module-level variable here was shared by concurrent
   // requests, so a slow page could render with another visitor's language.
   const lang = getLanguage(event);
@@ -134,25 +192,13 @@ export async function handle({ event, resolve }) {
   event.locals.uid = event.cookies.get('id') || false;
   event.locals.un = event.cookies.get('un') || false;
   event.locals.email = event.cookies.get('email') || false;
-  console.log(lang,event.url.pathname)
-  // Set language cookie based on URL path
-  if (LANG_PATHS.includes(event.url.pathname)) {
-    event.cookies.set('lang', lang, { path: '/' });
-    //navigate to "/"
-    return new Response(null, {
-      status: 302,
-      headers: {
-        Location: '/'
-      }
-    });
-  }
 
   // Redirect logic based on authentication
  if (event.url.pathname.startsWith('/api')) {
     return await resolve(event);
   }
 
-  const seo = pageSeo(lang, event.url.pathname);
+  const seo = pageSeo(lang, splitLocalePath(event.url.pathname).path);
 
   return await resolve(event, {
     transformPageChunk: ({ html }) => {

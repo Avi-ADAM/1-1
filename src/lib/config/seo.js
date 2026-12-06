@@ -13,6 +13,7 @@
  */
 
 import { LANGUAGES, localeMeta } from './locales.js';
+import { BARE_LOCALE, localizePath } from './localePath.js';
 
 /** This site. Not 1lev1.com, which is the sister platform it registers into. */
 export const SITE_URL = 'https://agreement.1lev1.com';
@@ -26,10 +27,11 @@ export const OG_IMAGE =
   'https://res.cloudinary.com/love1/image/upload/v1640020897/cropped-PicsArt_01-28-07.49.25-1_wvt4qz.png';
 
 /**
- * A URL with no `?lang=` is served in this language (see `detectLocale`'s
- * fallback), so it is what x-default and the English alternate both point at.
+ * A URL with no language prefix is served in this language (see
+ * `localePath.js`), so it is what x-default and the English alternate both
+ * point at.
  */
-const BARE_URL_LOCALE = 'en';
+const BARE_URL_LOCALE = BARE_LOCALE;
 
 /** `love.json` for every locale, keyed by code — no per-language wiring here. */
 const COPY = Object.fromEntries(
@@ -124,8 +126,8 @@ export function canonicalPath(pathname) {
  * @param {string} code
  */
 export function localeUrl(path, code) {
-  const base = `${SITE_URL}${path === '/' ? '/' : path}`;
-  return code === BARE_URL_LOCALE ? base : `${base}?lang=${code}`;
+  const local = localizePath(path, code);
+  return `${SITE_URL}${local}`;
 }
 
 /**

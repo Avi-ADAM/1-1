@@ -11,6 +11,9 @@
   import { setLanguage } from '$lib/stores/lang.js';
   import { LANGUAGES, localeMeta } from '$lib/config/locales.js';
   import { tick } from 'svelte';
+  import { goto } from '$app/navigation';
+  import { page } from '$app/state';
+  import { localizePath, splitLocalePath } from '$lib/config/localePath.js';
 
   /**
    * @typedef {Object} Props
@@ -96,6 +99,13 @@
     if (code === selectedCode) return;
     setLanguage(code);
     locale.set(code);
+    // Every language has its own URL (`/es/hascama`), so switching is a
+    // navigation: the address bar, canonical and shared links all follow.
+    const { path } = splitLocalePath(page.url.pathname);
+    await goto(localizePath(path, code) + page.url.search + page.url.hash, {
+      noScroll: true,
+      keepFocus: true
+    });
     await onselect?.(code);
   }
 

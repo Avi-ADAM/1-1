@@ -1,4 +1,5 @@
 <script>
+  import { lhref } from '$lib/func/lhref.js';
   import { page } from '$app/state';
   import { t, locale } from '$lib/translations';
   import { localeDir, resolveLocale } from '$lib/config/locales.js';
@@ -18,16 +19,16 @@
 
 <main class="err" {dir}>
   <div class="card">
-    <a class="brand" href="/">1<span>💗</span>1</a>
+    <a class="brand" href={lhref('/')}>1<span>💗</span>1</a>
 
     <p class="status" aria-label="{$t('errors.code')} {status}">{status}</p>
     <h1>{is404 ? $t('errors.not_found') : $t('errors.error')}</h1>
     <p class="text">{is404 ? $t('errors.not_found_text') : $t('errors.error_text')}</p>
 
     <nav class="links">
-      <a class="btn primary" href="/">🏠 {$t('errors.home')}</a>
-      <a class="btn primary" href="/hascama">✍️ {$t('errors.agree')}</a>
-      <a class="btn primary" href="/love">🗺️ {$t('errors.map')}</a>
+      <a class="btn primary" href={lhref('/')}>🏠 {$t('errors.home')}</a>
+      <a class="btn primary" href={lhref('/hascama')}>✍️ {$t('errors.agree')}</a>
+      <a class="btn primary" href={lhref('/love')}>🗺️ {$t('errors.map')}</a>
     </nav>
 
     {#if !is404}

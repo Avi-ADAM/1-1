@@ -1,17 +1,16 @@
 <script>
 	import "../app.postcss";
 
-import { lang, doesLang, langUs } from '$lib/stores/lang.js'
-import { onMount } from 'svelte';
+import { lang, langUs } from '$lib/stores/lang.js'
 import { loadTranslations, locale } from '$lib/translations';
-import { detectLocale, resolveLocale, localeMeta } from '$lib/config/locales.js';
+import { localeMeta } from '$lib/config/locales.js';
 
 let { data, children } = $props();
 
 // Scripts the site fonts don't cover (Devanagari, Bengali, Nastaliq…) get a
 // Noto font, loaded only while that language is active. See `font` in
 // LANGUAGES ($lib/config/locales.js).
-let meta = $derived(localeMeta($lang || data.lang));
+let meta = $derived(localeMeta(data.lang));
 let fontHref = $derived(
     meta?.font
         ? `https://fonts.googleapis.com/css2?family=${meta.font.replaceAll(' ', '+')}:wght@400;500;700&display=swap`
@@ -30,22 +29,16 @@ $effect(() => {
     if (meta) document.documentElement.lang = meta.htmlLang;
 });
 
-async function getLang() {
-    // A language picked during this session wins; otherwise use what the
-    // server already resolved (?lang / language path / cookie) and only fall
-    // back to the browser's Accept-Language when none of those applied.
-    const fallback = resolveLocale(data.lang, detectLocale(data.userAgent, 'en'));
-    const la = $doesLang ? resolveLocale($langUs, fallback) : fallback;
-
-    lang.set(la);
-    locale.set(la);
-    await loadTranslations(la);
-    document.cookie =
-        `lang=${la}; path=/; expires=` + new Date(2029, 0, 1).toUTCString();
-}
-
-onMount(async () => {
-    await getLang();
+// The URL decides the language (`/es/...` is Spanish, a bare path English),
+// so the stores follow the server's `data.lang` — on the first render and on
+// every navigation, including the language picker's (see LanguageSelect).
+// Set once synchronously as well, so the server render (where effects do not
+// run) already reads this request's language from the stores.
+lang.set(data.lang);
+langUs.set(data.lang);
+$effect.pre(() => {
+    lang.set(data.lang);
+    langUs.set(data.lang);
 });
 
 // Sync locale whenever lang store changes
