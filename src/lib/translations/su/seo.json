@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["kasapukan katengtreman", "deklarasi katengtreman"],
+    "nonviolence_pledge": ["tanpa kekerasan", "jangji tanpa kekerasan"],
+    "world_peace_petition": ["petisi katengtreman dunya"],
+    "sign_for_peace": ["tanda tangan pikeun katengtreman"],
+    "how_to_help_peace": ["katengtreman dunya"],
+    "non_coercion": ["tanpa paksaan", "kabébasan jeung kaamanan"],
+    "peace_movement": ["gerakan katengtreman"],
+    "peace_map": ["peta katengtreman"],
+    "peace_quotes": ["kecap bijil katengtreman"]
+  },
+  "local": ["katengtreman"],
+  "pages": {
+    "/": {
+      "title": "Kasapukan katengtreman: jangji tanpa kekerasan | 1💗1",
+      "description": "Kasapukan katengtreman anu saha waé bisa ngiluan: jangji pribadi hirup tanpa kekerasan jeung tanpa paksaan, ti jalma-jalma di sakuliah dunya."
+    },
+    "/hascama": {
+      "title": "Tanda tangan pikeun katengtreman | 1💗1",
+      "description": "Tanda tangan dina samenit jangji tanpa kekerasan jeung tanpa paksaan, tur tambihkeun ngaran anjeun kana petisi katengtreman dunya."
+    },
+    "/love": {
+      "title": "Peta katengtreman: saha nu geus ngiluan | 1💗1",
+      "description": "Peta katengtreman langsung: sabaraha jalma, ti nagara mana waé, nu geus ngiluan gerakan katengtreman rahayat pikeun dunya tanpa kekerasan."
+    },
+    "/quotes": {
+      "title": "Kecap bijil katengtreman tina sagala basa | 1💗1",
+      "description": "Kecap bijil katengtreman tina sagala budaya jeung basa, dina basa aslina jeung tarjamahanana, ti pamingpin, pujangga jeung jalma biasa."
+    },
+    "/home": {
+      "title": "Gerakan katengtreman jalma biasa | 1💗1",
+      "description": "Gerakan katengtreman jalma biasa: kumaha ngajaga katengtreman dunya, jeung kumaha ngiluan kasapukan ieu dina basa anjeun."
+    }
+  }
+}

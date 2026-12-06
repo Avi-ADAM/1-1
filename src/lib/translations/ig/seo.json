@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["nkwekọrịta udo", "nkwupụta udo"],
+    "nonviolence_pledge": ["enweghị ike ọjọọ", "nkwa udo"],
+    "world_peace_petition": ["arịrịọ maka udo n'ụwa"],
+    "sign_for_peace": ["bịanye aka maka udo"],
+    "how_to_help_peace": ["udo n'ụwa", "otu esi eweta udo"],
+    "non_coercion": ["enweghị mmanye", "nnwere onwe na nchekwa"],
+    "peace_movement": ["otu udo"],
+    "peace_map": ["maapụ udo"],
+    "peace_quotes": ["okwu gbasara udo", "ilu gbasara udo"]
+  },
+  "local": ["udo"],
+  "pages": {
+    "/": {
+      "title": "Nkwekọrịta udo: nkwa onwe gị maka udo | 1💗1",
+      "description": "Nkwekọrịta udo onye ọ bụla nwere ike isonye: nkwa onwe gị na enweghị ike ọjọọ na enweghị mmanye, site n'aka ndị mmadụ n'ụwa niile."
+    },
+    "/hascama": {
+      "title": "Bịanye aka maka udo: nkwa udo | 1💗1",
+      "description": "Bịanye aka n'otu nkeji na nkwa udo, ma tinye aha gị n'arịrịọ maka udo n'ụwa, n'asụsụ gị."
+    },
+    "/love": {
+      "title": "Maapụ udo: ndị sonyere, ozugbo | 1💗1",
+      "description": "Maapụ udo ozugbo: mmadụ ole, site na mba ndị ole, sonyere otu udo nke ndị nkịtị maka ụwa na-enweghị ike ọjọọ."
+    },
+    "/quotes": {
+      "title": "Okwu gbasara udo n'asụsụ niile | 1💗1",
+      "description": "Okwu gbasara udo site n'omenala na asụsụ niile, n'asụsụ mbụ na ntụgharị, site n'aka ndị ndu, ndị ode uri na ndị nkịtị."
+    },
+    "/home": {
+      "title": "Otu udo nke ndị nkịtị n'ụwa niile | 1💗1",
+      "description": "Otu udo nke ndị nkịtị: otu esi eweta udo n'ụwa, na otu esi esonye na nkwekọrịta ahụ n'asụsụ gị."
+    }
+  }
+}

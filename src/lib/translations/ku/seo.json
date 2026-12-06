@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["peymana aştiyê", "danezana aştiyê"],
+    "nonviolence_pledge": ["bê şîdet", "soza bê şîdet"],
+    "world_peace_petition": ["daxwaznameya ji bo aştiyê"],
+    "sign_for_peace": ["ji bo aştiyê îmze bike"],
+    "how_to_help_peace": ["aştiya cîhanê"],
+    "non_coercion": ["bê zorê", "azadî û ewlehî"],
+    "peace_movement": ["tevgera aştiyê"],
+    "peace_map": ["nexşeya aştiyê"],
+    "peace_quotes": ["gotinên li ser aştiyê"]
+  },
+  "local": ["aştî"],
+  "pages": {
+    "/": {
+      "title": "Peymana aştiyê: soza kesane ya bê şîdet | 1💗1",
+      "description": "Peymana aştiyê ya ku her kes dikare tev lê bibe: sozeke kesane ya jiyana bê şîdet û bê zorê, ji mirovên li seranserê cîhanê."
+    },
+    "/hascama": {
+      "title": "Ji bo aştiyê îmze bike: soza bê şîdet | 1💗1",
+      "description": "Di deqîqeyekê de soza bê şîdet îmze bike û navê xwe bi zimanê xwe li daxwaznameya ji bo aştiyê zêde bike."
+    },
+    "/love": {
+      "title": "Nexşeya aştiyê: kî tev lê bûye, zindî | 1💗1",
+      "description": "Nexşeya aştiyê ya zindî: çend mirov, ji kîjan welatan, tev li tevgera aştiyê ya gel bûne ji bo cîhaneke bê şîdet."
+    },
+    "/quotes": {
+      "title": "Gotinên li ser aştiyê bi hemû zimanan | 1💗1",
+      "description": "Gotinên li ser aştiyê ji hemû çand û zimanan, bi eslê xwe û wergerandî, ji rêber, helbestvan û mirovên asayî."
+    },
+    "/home": {
+      "title": "Tevgera aştiyê ya mirovên asayî | 1💗1",
+      "description": "Tevgera aştiyê ya mirovên asayî: em çawa dikarin aştiya cîhanê bînin, û çawa bi zimanê xwe tev li vê peymanê bibin."
+    }
+  }
+}

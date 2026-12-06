@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["waliigaltee nagaa", "labsii nagaa"],
+    "nonviolence_pledge": ["humna malee", "waadaa nagaa"],
+    "world_peace_petition": ["iyyannoo nagaa addunyaa"],
+    "sign_for_peace": ["nagaaf mallatteessi"],
+    "how_to_help_peace": ["nagaa addunyaa", "akkamitti nagaa fiduu dandeenya"],
+    "non_coercion": ["dirqisiisuu malee", "bilisummaa fi nageenya"],
+    "peace_movement": ["sochii nagaa"],
+    "peace_map": ["kaartaa nagaa"],
+    "peace_quotes": ["jechoota waa'ee nagaa", "mammaaksa nagaa"]
+  },
+  "local": ["nagaa"],
+  "pages": {
+    "/": {
+      "title": "Waliigaltee nagaa: waadaa dhuunfaa humna malee | 1💗1",
+      "description": "Waliigaltee nagaa namni kamiyyuu itti makamuu danda'u: waadaa dhuunfaa humna malee fi dirqisiisuu malee, namoota addunyaa guutuu irraa."
+    },
+    "/hascama": {
+      "title": "Nagaaf mallatteessi: waadaa nagaa | 1💗1",
+      "description": "Daqiiqaa tokkotti waadaa nagaa mallatteessi, maqaa kees iyyannoo nagaa addunyaatti afaan keetiin dabali."
+    },
+    "/love": {
+      "title": "Kaartaa nagaa: eenyutu makame, kallattiin | 1💗1",
+      "description": "Kaartaa nagaa kallattiin: namoonni meeqa, biyyoota kamii irraa, sochii nagaa uummataa addunyaa humna malee jirtuuf makaman."
+    },
+    "/quotes": {
+      "title": "Jechoota waa'ee nagaa afaan hundaan | 1💗1",
+      "description": "Jechoota waa'ee nagaa aadaa fi afaan hunda irraa, afaan jalqabaatiin fi hiikkaan, hoggantoota, artistoota fi namoota idileef."
+    },
+    "/home": {
+      "title": "Sochii nagaa namoota idilee addunyaa | 1💗1",
+      "description": "Sochii nagaa namoota idilee: akkamitti nagaa addunyaa fiduu dandeenya, fi akkamitti waliigaltee kana afaan keetiin itti makamta."
+    }
+  }
+}

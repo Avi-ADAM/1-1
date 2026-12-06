@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["sülh bəyannaməsi", "sülh razılaşması"],
+    "nonviolence_pledge": ["zorakılıqsız", "zorakılıqsız həyat öhdəliyi"],
+    "world_peace_petition": ["sülh üçün petisiya"],
+    "sign_for_peace": ["sülh üçün imza"],
+    "how_to_help_peace": ["dünya sülhü", "sülh üçün nə edə bilərəm"],
+    "non_coercion": ["məcburiyyətsiz", "azadlıq və təhlükəsizlik"],
+    "peace_movement": ["sülh hərəkatı"],
+    "peace_map": ["sülh xəritəsi"],
+    "peace_quotes": ["sülh haqqında sözlər", "sülh haqqında atalar sözləri"]
+  },
+  "local": ["dünya sülhü"],
+  "pages": {
+    "/": {
+      "title": "Sülh bəyannaməsi: zorakılıqsız həyat öhdəliyi | 1💗1",
+      "description": "Hər kəsin qoşula biləcəyi sülh bəyannaməsi: zorakılıqsız və məcburiyyətsiz yaşamaq üçün şəxsi öhdəlik, bütün dünyadan insanların."
+    },
+    "/hascama": {
+      "title": "Sülh üçün imza: sülh üçün petisiya | 1💗1",
+      "description": "Bir dəqiqədə zorakılıqsız və məcburiyyətsiz yaşamaq öhdəliyini imzalayın və öz dilinizdə sülh üçün petisiyaya adınızı əlavə edin."
+    },
+    "/love": {
+      "title": "Sülh xəritəsi: kim qoşulub, canlı | 1💗1",
+      "description": "Canlı sülh xəritəsi: neçə nəfər, hansı ölkələrdən, zorakılıqsız dünya üçün xalq sülh hərəkatına qoşulub."
+    },
+    "/quotes": {
+      "title": "Sülh haqqında sözlər, bütün dillərdə | 1💗1",
+      "description": "Bütün mədəniyyət və dillərdən sülh haqqında sözlər, orijinalda və tərcümədə: liderlərdən, şairlərdən və sadə insanlardan."
+    },
+    "/home": {
+      "title": "Sülh hərəkatı: sadə insanların hərəkatı | 1💗1",
+      "description": "Sadə insanların sülh hərəkatı: dünya sülhü üçün nə edə bilərəm və razılaşmaya öz dilimdə necə qoşulum."
+    }
+  }
+}

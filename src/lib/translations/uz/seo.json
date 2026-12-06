@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["tinchlik deklaratsiyasi", "tinchlik kelishuvi"],
+    "nonviolence_pledge": ["zo'ravonliksiz", "zo'ravonliksiz hayot va'dasi"],
+    "world_peace_petition": ["tinchlik uchun petitsiya"],
+    "sign_for_peace": ["tinchlik uchun imzo"],
+    "how_to_help_peace": ["dunyo tinchligi", "tinchlik uchun nima qila olaman"],
+    "non_coercion": ["majburlashsiz", "erkinlik va xavfsizlik"],
+    "peace_movement": ["tinchlik harakati"],
+    "peace_map": ["tinchlik xaritasi"],
+    "peace_quotes": ["tinchlik haqida hikmatli so'zlar", "tinchlik haqida iqtiboslar"]
+  },
+  "local": ["dunyo tinchligi"],
+  "pages": {
+    "/": {
+      "title": "Tinchlik deklaratsiyasi: zo'ravonliksiz hayot va'dasi | 1💗1",
+      "description": "Har kim qo'shila oladigan tinchlik deklaratsiyasi: zo'ravonliksiz va majburlashsiz yashashga shaxsiy va'da, butun dunyo odamlaridan."
+    },
+    "/hascama": {
+      "title": "Tinchlik uchun imzo: tinchlik uchun petitsiya | 1💗1",
+      "description": "Bir daqiqada zo'ravonliksiz va majburlashsiz yashash va'dasini imzolang va o'z tilingizda tinchlik uchun petitsiyaga ismingizni qo'shing."
+    },
+    "/love": {
+      "title": "Tinchlik xaritasi: kim qo'shildi, jonli | 1💗1",
+      "description": "Jonli tinchlik xaritasi: qancha odam, qaysi mamlakatlardan, zo'ravonliksiz dunyo uchun xalq tinchlik harakatiga qo'shilgan."
+    },
+    "/quotes": {
+      "title": "Tinchlik haqida hikmatli so'zlar, barcha tillarda | 1💗1",
+      "description": "Barcha madaniyat va tillardan tinchlik haqida iqtiboslar, asl nusxada va tarjimada: yetakchilar, shoirlar va oddiy odamlardan."
+    },
+    "/home": {
+      "title": "Tinchlik harakati: oddiy odamlarning harakati | 1💗1",
+      "description": "Oddiy odamlarning tinchlik harakati: dunyo tinchligi uchun nima qila olaman va kelishuvga o'z tilimda qanday qo'shilaman."
+    }
+  }
+}

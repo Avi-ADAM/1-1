@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["àdéhùn àlàáfíà", "ìkéde àlàáfíà"],
+    "nonviolence_pledge": ["láìsí ìwà ipá", "ìlérí àlàáfíà"],
+    "world_peace_petition": ["ẹ̀bẹ̀ fún àlàáfíà àgbáyé"],
+    "sign_for_peace": ["fọwọ́ sí àlàáfíà", "fọwọ́ sí àdéhùn àlàáfíà"],
+    "how_to_help_peace": ["àlàáfíà àgbáyé", "bí a ṣe lè mú àlàáfíà wá"],
+    "non_coercion": ["láìsí ìfipámúniṣe", "òmìnira àti ààbò"],
+    "peace_movement": ["ẹgbẹ́ àlàáfíà"],
+    "peace_map": ["àwòrán àlàáfíà"],
+    "peace_quotes": ["ọ̀rọ̀ nípa àlàáfíà", "òwe nípa àlàáfíà"]
+  },
+  "local": ["àlàáfíà"],
+  "pages": {
+    "/": {
+      "title": "Àdéhùn àlàáfíà: ìlérí ara ẹni láìsí ìwà ipá | 1💗1",
+      "description": "Àdéhùn àlàáfíà tí ẹnikẹ́ni lè darapọ̀ mọ́: ìlérí ara ẹni láìsí ìwà ipá àti láìsí ìfipámúniṣe, láti ọ̀dọ̀ àwọn ènìyàn kárí ayé."
+    },
+    "/hascama": {
+      "title": "Fọwọ́ sí àdéhùn àlàáfíà: ìlérí àlàáfíà | 1💗1",
+      "description": "Fọwọ́ sí ìlérí láìsí ìwà ipá ní ìṣẹ́jú kan, kí o sì fi orúkọ rẹ kún ẹ̀bẹ̀ fún àlàáfíà àgbáyé, ní èdè rẹ."
+    },
+    "/love": {
+      "title": "Àwòrán àlàáfíà: àwọn tí ó ti darapọ̀, ní tààrà | 1💗1",
+      "description": "Àwòrán àlàáfíà ní tààrà: ènìyàn mélòó, láti orílẹ̀-èdè wo, ló ti darapọ̀ mọ́ ẹgbẹ́ àlàáfíà àwọn ará ìlú fún ayé tí kò ní ìwà ipá."
+    },
+    "/quotes": {
+      "title": "Ọ̀rọ̀ nípa àlàáfíà láti gbogbo èdè | 1💗1",
+      "description": "Ọ̀rọ̀ nípa àlàáfíà láti gbogbo àṣà àti èdè, ní èdè àkọ́kọ́ àti ní ìtumọ̀, láti ọ̀dọ̀ àwọn olórí, akéwì àti ará ìlú."
+    },
+    "/home": {
+      "title": "Ẹgbẹ́ àlàáfíà àwọn ará ìlú kárí ayé | 1💗1",
+      "description": "Ẹgbẹ́ àlàáfíà àwọn ará ìlú: bí a ṣe lè mú àlàáfíà àgbáyé wá, àti bí o ṣe lè darapọ̀ mọ́ àdéhùn náà ní èdè rẹ."
+    }
+  }
+}
