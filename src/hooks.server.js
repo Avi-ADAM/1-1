@@ -4,12 +4,7 @@ import {
   localizePath,
   splitLocalePath
 } from '$lib/config/localePath.js';
-import {
-  CONTACT_EMAIL,
-  PARENT_SITE_URL,
-  SITE_URL,
-  pageSeo
-} from '$lib/config/seo.js';
+import { pageSeo, structuredData } from '$lib/config/seo.js';
 
 const manifestLink = {
   he: "https://res.cloudinary.com/love1/raw/upload/v1749551626/manifest_with_new_routes_qktyc3.json?v=3",
@@ -55,23 +50,7 @@ function seoHead(seo, lang) {
     .filter((a) => a.ogLocale && a.hreflang !== lang)
     .map((a) => a.ogLocale);
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: seo.siteName,
-    alternateName: '1💗1',
-    url: `${SITE_URL}/`,
-    inLanguage: seo.htmlLang,
-    description: seo.description,
-    image: seo.image,
-    publisher: {
-      '@type': 'Organization',
-      name: '1💗1',
-      url: PARENT_SITE_URL,
-      email: CONTACT_EMAIL,
-      logo: seo.image
-    }
-  };
+  const jsonLd = structuredData(seo);
 
   return `  <link rel="canonical" href="${esc(seo.canonical)}" />
 ${alternates}

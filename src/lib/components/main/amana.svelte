@@ -927,14 +927,14 @@ const lines = document.getElementById("lines")
       >
         <div class="card-overlay"></div>
         <div class="card-inner d overflow-y-auto">
-          <h1
+          <h2 class="declaration-title"
             dir={$t('love.lang.dir')}
             style="color:#cc0066; text-shadow: 1px 1px black ; "
           >
             {formName
               ? $t('love.declaration.title', { name: formName })
               : $t('love.declaration.title_empty')}
-          </h1>
+          </h2>
           <ol class="steps" dir={$t('love.lang.dir')}>
             <li class="step step-now">
               <div class="step-head">
@@ -951,28 +951,28 @@ const lines = document.getElementById("lines")
                 {$t('love.declaration.body_3_start', { name: displayName })}
                 <div dir="ltr" class="logo-1lev1 font-bold flex flex-row">
                   <div class="flip">
-                    <h1
-                      class="font-bold text-transparent bg-clip-text bg-[length:auto_200%] animate-gradienty
+                    <span
+                      class="logo-char font-bold text-transparent bg-clip-text bg-[length:auto_200%] animate-gradienty
             bg-[linear-gradient(to_top,theme(colors.barbi),theme(colors.fuchsia.400),theme(colors.sky.400),theme(colors.mturk),theme(colors.sky.400),theme(colors.fuchsia.400),theme(colors.barbi))]"
                     >
                       1
-                    </h1>
+                    </span>
                   </div>
                   <div>
-                    <h1
-                      class="font-bold text-transparent bg-clip-text bg-[length:auto_200%] animate-gradienty
+                    <span
+                      class="logo-char font-bold text-transparent bg-clip-text bg-[length:auto_200%] animate-gradienty
           bg-[linear-gradient(to_top,theme(colors.barbi),theme(colors.fuchsia.400),theme(colors.sky.400),theme(colors.mturk),theme(colors.sky.400),theme(colors.fuchsia.400),theme(colors.barbi))]"
                     >
                       💗
-                    </h1>
+                    </span>
                   </div>
                   <div>
-                    <h1
-                      class="font-bold text-transparent bg-clip-text bg-[length:auto_200%] animate-gradienty
+                    <span
+                      class="logo-char font-bold text-transparent bg-clip-text bg-[length:auto_200%] animate-gradienty
             bg-[linear-gradient(to_top,theme(colors.barbi),theme(colors.fuchsia.400),theme(colors.sky.400),theme(colors.mturk),theme(colors.sky.400),theme(colors.fuchsia.400),theme(colors.barbi))]"
                     >
                       1
-                    </h1>
+                    </span>
                   </div>
                 </div>
                 {$t('love.declaration.body_3_end', { name: displayName })}
@@ -1294,7 +1294,18 @@ const lines = document.getElementById("lines")
     margin: 0 0.4em;
   }
 
-  .logo-1lev1 h1 {
+  /* Was an h1; keeps the look of one (see app.postcss) without competing
+     with the page's headline. */
+  .declaration-title {
+    font-size: 26px;
+    text-align: center;
+    margin: 0;
+  }
+
+  /* The three letters of the logo are spans, not h1s: a page has one h1,
+     and here it is the headline that names the agreement. */
+  .logo-1lev1 .logo-char {
+    display: inline-block;
     font-size: 1em;
     margin: 0;
   }

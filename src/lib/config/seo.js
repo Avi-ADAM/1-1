@@ -14,6 +14,7 @@
 
 import { LANGUAGES, localeMeta } from './locales.js';
 import { BARE_LOCALE, localizePath } from './localePath.js';
+import { PAGE_CONCEPTS } from '../seo/concepts.js';
 
 /** This site. Not 1lev1.com, which is the sister platform it registers into. */
 export const SITE_URL = 'https://agreement.1lev1.com';
@@ -71,6 +72,47 @@ const QUOTES = Object.fromEntries(
 
 /** @param {string} code */
 const about = (code) => ABOUT[code] ?? ABOUT[BARE_URL_LOCALE];
+
+/**
+ * `seo.json` for the locales that have one: the phrases its speakers search
+ * for (per concept in $lib/seo/concepts.js) and, per page, a title and
+ * description written around them. Optional — a language without it gets the
+ * title and description composed from its own copy, below.
+ *
+ * @type {Record<string, { concepts?: Record<string, string[]>, local?: string[], pages?: Record<string, { title?: string, description?: string }> }>}
+ */
+const SEO = Object.fromEntries(
+  Object.entries(
+    import.meta.glob('../translations/*/seo.json', {
+      eager: true,
+      import: 'default'
+    })
+  ).map(([path, json]) => [path.split('/').at(-2), json])
+);
+
+/**
+ * The search phrases a page targets in a language: the phrases of its
+ * concepts, in order, then the language's own `local` terms.
+ *
+ * @param {string} code
+ * @param {string} path
+ */
+export function pageKeywords(code, path) {
+  const s = SEO[code];
+  if (!s) return [];
+  const fromConcepts = (PAGE_CONCEPTS[path] ?? PAGE_CONCEPTS['/']).flatMap(
+    (id) => s.concepts?.[id] ?? []
+  );
+  return [...new Set([...fromConcepts, ...(s.local ?? [])])];
+}
+
+/**
+ * Every phrase a language lists, by concept — for llms.txt.
+ * @param {string} code
+ */
+export function languageConcepts(code) {
+  return SEO[code]?.concepts ?? {};
+}
 
 /** og:locale wants underscores and an uppercase region: he_IL, not he-IL. */
 const ogLocale = (/** @type {string} */ code) =>
@@ -155,18 +197,92 @@ export function pageSeo(code, pathname) {
   const path = canonicalPath(pathname);
   const c = copy(code);
   const q = QUOTES[code] ?? QUOTES[BARE_URL_LOCALE];
-  const page = (PAGES[path] ?? PAGES['/'])(c, about(code), q);
+  const composed = (PAGES[path] ?? PAGES['/'])(c, about(code), q);
+  // A language's own seo.json wins, field by field, over the composed pair.
+  const override = SEO[code]?.pages?.[path] ?? {};
+  const page = {
+    title: override.title || composed.title,
+    description: override.description || composed.description
+  };
 
   return {
     ...page,
+    code,
     /** The site's own name, in the reader's language. */
     siteName: c.site_title,
+    siteDescription: about(code).metaDescription,
+    joinLabel: about(code).ctaButton,
+    keywords: pageKeywords(code, path),
     ogLocale: ogLocale(code),
     htmlLang: localeMeta(code).htmlLang,
     dir: c.lang.dir,
+    path,
     canonical: localeUrl(path, code),
     alternates: alternates(path),
     image: OG_IMAGE
+  };
+}
+
+/** Profiles of the movement elsewhere, for the Organization's `sameAs`. */
+export const SAME_AS = [PARENT_SITE_URL, 'https://www.facebook.com/worldnonviolent'];
+
+/**
+ * schema.org graph for a page: who runs the site (Organization), the site
+ * (WebSite) and this page in this language (WebPage), linked by @id so search
+ * engines and AI systems read them as one entity in 75 languages rather than
+ * 75 unrelated pages. The agreement page also offers its action: joining.
+ *
+ * @param {ReturnType<typeof pageSeo>} seo
+ */
+export function structuredData(seo) {
+  const orgId = `${SITE_URL}/#organization`;
+  const siteId = `${SITE_URL}/#website`;
+  const agreementUrl = localeUrl('/hascama', seo.code);
+
+  /** @type {Record<string, any>} */
+  const webPage = {
+    '@type': 'WebPage',
+    '@id': `${seo.canonical}#webpage`,
+    url: seo.canonical,
+    name: seo.title,
+    description: seo.description,
+    inLanguage: seo.htmlLang,
+    isPartOf: { '@id': siteId },
+    publisher: { '@id': orgId },
+    primaryImageOfPage: seo.image,
+    potentialAction: {
+      '@type': 'JoinAction',
+      name: seo.joinLabel,
+      target: agreementUrl
+    }
+  };
+  if (seo.keywords.length) webPage.keywords = seo.keywords.join(', ');
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': orgId,
+        name: '1💗1',
+        alternateName: [seo.siteName, '1lev1', 'One Heart One'],
+        url: PARENT_SITE_URL,
+        email: CONTACT_EMAIL,
+        logo: seo.image,
+        sameAs: SAME_AS
+      },
+      {
+        '@type': 'WebSite',
+        '@id': siteId,
+        url: `${SITE_URL}/`,
+        name: seo.siteName,
+        alternateName: '1💗1',
+        description: seo.siteDescription,
+        inLanguage: LANGUAGES.map((l) => l.htmlLang),
+        publisher: { '@id': orgId }
+      },
+      webPage
+    ]
   };
 }
 
