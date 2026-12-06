@@ -19,6 +19,7 @@
   import { page } from '$app/state';
   import { browser } from '$app/environment';
   import { orderCountries } from '$lib/func/countryOrder.js';
+  import { countryLabels } from '$lib/func/countryNames.js';
 
   import { RingLoader } from 'svelte-loading-spinners';
   import { DialogOverlay, DialogContent } from 'svelte-accessible-dialog';
@@ -35,11 +36,10 @@
 
   function find_contry_id(contry_name_arr) {
     var arr = [];
-    let field = $lang === 'he' ? 'heb' : $lang === 'ar' ? 'ar' : 'label';
     for (let j = 0; j < contry_name_arr.length; j++) {
-      for (let i = 0; i < country.length; i++) {
-        if (country[i][field] === contry_name_arr[j]) {
-          arr.push(country[i].value);
+      for (const [id, label] of countryNames) {
+        if (label === contry_name_arr[j]) {
+          arr.push(id);
         }
       }
     }
@@ -369,16 +369,33 @@
   // The picker's order follows the reader: the country their request comes
   // from (coarse IP country / browser language regions, never the device's
   // location), then where their language is spoken, then A-Z in it.
-  const countryField = $derived($lang === 'he' ? 'heb' : $lang === 'ar' ? 'ar' : 'label');
+  // Names in the reader's language (curated Hebrew and Arabic, CLDR for the
+  // rest), by row id.
+  const countryNames = $derived(countryLabels(country, $lang));
   const countryOptions = $derived(
-    orderCountries(country, (c) => c[countryField], {
+    orderCountries(country, (c) => countryNames.get(c.value), {
       lang: $lang,
       acceptLanguage:
         page.data?.userAgent ??
         (browser && navigator.languages ? navigator.languages.join(',') : null),
       geoCountry: page.data?.geoCountry ?? null
-    }).map((c) => c[countryField])
+    }).map((c) => countryNames.get(c.value))
   );
+  // Switching language keeps the chosen countries, renamed into the new one.
+  let namesShown;
+  $effect(() => {
+    const names = countryNames;
+    if (namesShown && namesShown !== names && selected.length) {
+      const renamed = [];
+      for (const label of selected) {
+        for (const [id, old] of namesShown) {
+          if (old === label && names.has(id)) renamed.push(names.get(id));
+        }
+      }
+      selected = renamed;
+    }
+    namesShown = names;
+  });
   const name = `countries`;
   const placeholdr = { he: '', ar: '', en: '' };
   const pl = `${placeholdr}.${$lang}`;
@@ -627,7 +644,7 @@ const lines = document.getElementById("lines")
         let names = [];
         for (let id of $contriesi) {
           let c = country.find((c) => c.value == id);
-          if (c) names.push(c.heb);
+          if (c) names.push(countryNames.get(c.value));
         }
         selected = names;
       } else {
