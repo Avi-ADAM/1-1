@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["fredsdeklaration", "fredsöverenskommelse"],
+    "nonviolence_pledge": ["icke-våld", "löfte om icke-våld"],
+    "world_peace_petition": ["namninsamling för fred"],
+    "sign_for_peace": ["skriv under för fred"],
+    "how_to_help_peace": ["världsfred", "vad kan jag göra för fred"],
+    "non_coercion": ["utan tvång", "frihet och säkerhet"],
+    "peace_movement": ["fredsrörelsen", "fredsrörelse"],
+    "peace_map": ["fredskartan"],
+    "peace_quotes": ["citat om fred"]
+  },
+  "local": ["världsfred"],
+  "pages": {
+    "/": {
+      "title": "Fredsdeklaration: ett personligt löfte om icke-våld | 1💗1",
+      "description": "En fredsdeklaration som alla kan ansluta sig till: ett personligt löfte om icke-våld och utan tvång, från människor i hela världen."
+    },
+    "/hascama": {
+      "title": "Skriv under för fred: namninsamling för fred | 1💗1",
+      "description": "Skriv på ett löfte om icke-våld och utan tvång på en minut, och lägg till ditt namn i en namninsamling för fred, på ditt eget språk."
+    },
+    "/love": {
+      "title": "Fredskartan: vem som har anslutit sig, live | 1💗1",
+      "description": "Fredskartan live: hur många människor, från vilka länder, som redan har anslutit sig till en fredsrörelse underifrån för en värld utan våld."
+    },
+    "/quotes": {
+      "title": "Citat om fred på alla språk | 1💗1",
+      "description": "Citat om fred från alla kulturer och språk, i original och översatta, från ledare, poeter och vanliga människor."
+    },
+    "/home": {
+      "title": "En global fredsrörelse underifrån | 1💗1",
+      "description": "En fredsrörelse av vanliga människor: vad kan jag göra för fred, och hur ansluter jag mig till överenskommelsen på mitt eget språk."
+    }
+  }
+}

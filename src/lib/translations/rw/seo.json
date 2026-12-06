@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["amasezerano y'amahoro"],
+    "nonviolence_pledge": ["nta rugomo", "isezerano ry'amahoro"],
+    "world_peace_petition": ["ubusabe bw'amahoro ku isi"],
+    "sign_for_peace": ["shyira umukono ku mahoro"],
+    "how_to_help_peace": ["amahoro ku isi"],
+    "non_coercion": ["nta gahato", "ubwisanzure n'umutekano"],
+    "peace_movement": ["ihuriro ry'amahoro"],
+    "peace_map": ["ikarita y'amahoro"],
+    "peace_quotes": ["amagambo y'amahoro"]
+  },
+  "local": ["amahoro"],
+  "pages": {
+    "/": {
+      "title": "Amasezerano y'amahoro: isezerano ry'umuntu ku giti cye | 1💗1",
+      "description": "Amasezerano y'amahoro umuntu wese ashobora kwinjiramo: isezerano ryo kubaho nta rugomo kandi nta gahato, ry'abantu bo ku isi hose."
+    },
+    "/hascama": {
+      "title": "Shyira umukono ku mahoro: isezerano ry'amahoro | 1💗1",
+      "description": "Mu munota umwe shyira umukono ku isezerano ry'amahoro, wongere izina ryawe ku busabe bw'amahoro ku isi, mu rurimi rwawe."
+    },
+    "/love": {
+      "title": "Ikarita y'amahoro: abamaze kwinjira, imbonankubone | 1💗1",
+      "description": "Ikarita y'amahoro imbonankubone: abantu bangahe, baturutse mu bihugu ibihe, bamaze kwinjira mu ihuriro ry'amahoro ry'abaturage."
+    },
+    "/quotes": {
+      "title": "Amagambo y'amahoro mu ndimi zose | 1💗1",
+      "description": "Amagambo y'amahoro aturuka mu mico n'indimi zose, mu rurimi rw'umwimerere no mu busemuzi, y'abayobozi, abasizi n'abantu basanzwe."
+    },
+    "/home": {
+      "title": "Ihuriro ry'amahoro ry'abantu basanzwe | 1💗1",
+      "description": "Ihuriro ry'amahoro ry'abantu basanzwe: uko twazana amahoro ku isi, n'uko wakwinjira mu masezerano mu rurimi rwawe."
+    }
+  }
+}

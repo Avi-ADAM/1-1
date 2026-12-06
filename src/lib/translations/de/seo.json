@@ -1,47 +1,16 @@
 {
   "concepts": {
-    "peace_declaration": [
-      "Friedenserklärung",
-      "Erklärung für den Frieden"
-    ],
-    "nonviolence_pledge": [
-      "Gewaltfreiheit",
-      "Gewaltlosigkeit",
-      "Selbstverpflichtung zur Gewaltfreiheit"
-    ],
-    "world_peace_petition": [
-      "Petition für Frieden",
-      "Petition unterschreiben"
-    ],
-    "sign_for_peace": [
-      "für den Frieden unterschreiben",
-      "Friedenserklärung unterschreiben"
-    ],
-    "how_to_help_peace": [
-      "was kann ich für den Frieden tun",
-      "was kann man für den Weltfrieden tun"
-    ],
-    "non_coercion": [
-      "Nichtaggressionsprinzip",
-      "Freiheit und Sicherheit",
-      "ohne Zwang"
-    ],
-    "peace_movement": [
-      "Friedensbewegung"
-    ],
-    "peace_map": [
-      "Friedenskarte",
-      "Karte des Friedens"
-    ],
-    "peace_quotes": [
-      "Zitate Frieden",
-      "Sprüche über Frieden",
-      "Friedenszitate"
-    ]
+    "peace_declaration": ["Friedenserklärung", "Erklärung für den Frieden"],
+    "nonviolence_pledge": ["Gewaltfreiheit", "Gewaltlosigkeit", "Selbstverpflichtung zur Gewaltfreiheit"],
+    "world_peace_petition": ["Petition für Frieden", "Petition unterschreiben"],
+    "sign_for_peace": ["für den Frieden unterschreiben", "Friedenserklärung unterschreiben"],
+    "how_to_help_peace": ["was kann ich für den Frieden tun", "was kann man für den Weltfrieden tun"],
+    "non_coercion": ["Nichtaggressionsprinzip", "Freiheit und Sicherheit", "ohne Zwang"],
+    "peace_movement": ["Friedensbewegung"],
+    "peace_map": ["Friedenskarte", "Karte des Friedens"],
+    "peace_quotes": ["Zitate Frieden", "Sprüche über Frieden", "Friedenszitate"]
   },
-  "local": [
-    "Weltfrieden"
-  ],
+  "local": ["Weltfrieden"],
   "pages": {
     "/": {
       "title": "Friedenserklärung: eine Selbstverpflichtung | 1💗1",

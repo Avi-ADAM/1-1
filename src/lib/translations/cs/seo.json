@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["deklarace míru", "dohoda o míru"],
+    "nonviolence_pledge": ["nenásilí", "závazek nenásilí"],
+    "world_peace_petition": ["petice za mír", "podepsat petici"],
+    "sign_for_peace": ["podepsat za mír", "podepište za mír"],
+    "how_to_help_peace": ["mír ve světě", "světový mír", "co mohu udělat pro mír"],
+    "non_coercion": ["princip neagrese", "bez donucení", "svoboda a bezpečnost"],
+    "peace_movement": ["mírové hnutí"],
+    "peace_map": ["mapa míru"],
+    "peace_quotes": ["citáty o míru"]
+  },
+  "local": ["mír ve světě"],
+  "pages": {
+    "/": {
+      "title": "Deklarace míru: osobní závazek nenásilí | 1💗1",
+      "description": "Deklarace míru, ke které se může připojit každý: osobní závazek nenásilí a bez donucení, od lidí z celého světa. Váš krok pro mír ve světě."
+    },
+    "/hascama": {
+      "title": "Podepište za mír: petice za mír | 1💗1",
+      "description": "Podepište za minutu závazek nenásilí a bez donucení a připojte své jméno k petici za mír, ve svém jazyce."
+    },
+    "/love": {
+      "title": "Mapa míru: kdo se už připojil, živě | 1💗1",
+      "description": "Živá mapa míru: kolik lidí a ze kterých zemí se už připojilo k mírovému hnutí zdola za svět bez násilí."
+    },
+    "/quotes": {
+      "title": "Citáty o míru ve všech jazycích | 1💗1",
+      "description": "Citáty o míru ze všech kultur a jazyků, v originále i v překladu, od vůdců, básníků i obyčejných lidí."
+    },
+    "/home": {
+      "title": "Mírové hnutí obyčejných lidí | 1💗1",
+      "description": "Mírové hnutí obyčejných lidí: co mohu udělat pro mír ve světě a jak se připojit k dohodě ve svém jazyce."
+    }
+  }
+}

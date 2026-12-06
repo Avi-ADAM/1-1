@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["boyokani ya kimya"],
+    "nonviolence_pledge": ["kozanga mobulu", "elaka ya kimya"],
+    "world_peace_petition": ["mokanda ya kosenga kimya na mokili"],
+    "sign_for_peace": ["tia sinyatili mpo na kimya"],
+    "how_to_help_peace": ["kimya na mokili"],
+    "non_coercion": ["kozanga kotindika na makasi", "bonsomi mpe libateli"],
+    "peace_movement": ["lisanga ya kimya"],
+    "peace_map": ["karte ya kimya"],
+    "peace_quotes": ["maloba ya kimya"]
+  },
+  "local": ["kimya"],
+  "pages": {
+    "/": {
+      "title": "Boyokani ya kimya: elaka ya moto na moto | 1💗1",
+      "description": "Boyokani ya kimya oyo moto nyonso akoki kokota: elaka ya kozala kozanga mobulu mpe kozanga kotindika na makasi, ya bato ya mokili mobimba."
+    },
+    "/hascama": {
+      "title": "Tia sinyatili mpo na kimya: elaka ya kimya | 1💗1",
+      "description": "Na minuti moko tia sinyatili na elaka ya kimya, mpe bakisa nkombo na yo na mokanda ya kosenga kimya na mokili, na lokota na yo."
+    },
+    "/love": {
+      "title": "Karte ya kimya: banani bakoti, na mbala moko | 1💗1",
+      "description": "Karte ya kimya na mbala moko: bato boni, ya mikili nini, bakoti na lisanga ya kimya ya bato mpo na mokili ezangi mobulu."
+    },
+    "/quotes": {
+      "title": "Maloba ya kimya na minoko nyonso | 1💗1",
+      "description": "Maloba ya kimya euti na bonkoko mpe minoko nyonso, na lokota ya ebandeli mpe na libongoli, ya bakambi, bayembi mpe bato ya pamba."
+    },
+    "/home": {
+      "title": "Lisanga ya kimya ya bato ya pamba | 1💗1",
+      "description": "Lisanga ya kimya ya bato ya pamba: ndenge nini tokoki komema kimya na mokili, mpe ndenge ya kokota na boyokani na lokota na yo."
+    }
+  }
+}

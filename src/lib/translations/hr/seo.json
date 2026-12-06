@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["deklaracija o miru", "sporazum o miru"],
+    "nonviolence_pledge": ["nenasilje", "obećanje nenasilja"],
+    "world_peace_petition": ["peticija za mir", "potpiši peticiju"],
+    "sign_for_peace": ["potpiši za mir"],
+    "how_to_help_peace": ["mir u svijetu", "što mogu učiniti za mir"],
+    "non_coercion": ["bez prisile", "sloboda i sigurnost"],
+    "peace_movement": ["pokret za mir"],
+    "peace_map": ["karta mira"],
+    "peace_quotes": ["citati o miru", "mir u svijetu citati"]
+  },
+  "local": ["mir u svijetu"],
+  "pages": {
+    "/": {
+      "title": "Deklaracija o miru: osobno obećanje nenasilja | 1💗1",
+      "description": "Deklaracija o miru kojoj se može pridružiti svatko: osobno obećanje nenasilja i bez prisile, od ljudi iz cijelog svijeta. Vaš korak za mir u svijetu."
+    },
+    "/hascama": {
+      "title": "Potpiši za mir: peticija za mir | 1💗1",
+      "description": "Potpiši u minuti obećanje nenasilja i bez prisile i dodaj svoje ime: peticija za mir u svijetu, na tvom jeziku."
+    },
+    "/love": {
+      "title": "Karta mira: tko se već pridružio, uživo | 1💗1",
+      "description": "Karta mira uživo: koliko se ljudi, iz kojih zemalja, već pridružilo narodnom pokretu za mir, za svijet bez nasilja."
+    },
+    "/quotes": {
+      "title": "Citati o miru na svim jezicima | 1💗1",
+      "description": "Citati o miru iz svih kultura i jezika, u izvorniku i u prijevodu: vođa, pjesnika i običnih ljudi."
+    },
+    "/home": {
+      "title": "Pokret za mir običnih ljudi | 1💗1",
+      "description": "Pokret za mir običnih ljudi: što mogu učiniti za mir u svijetu i kako se pridružiti sporazumu na svom jeziku."
+    }
+  }
+}

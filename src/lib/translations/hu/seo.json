@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["béke nyilatkozat", "békenyilatkozat"],
+    "nonviolence_pledge": ["erőszakmentesség", "fogadalom az erőszakmentességre"],
+    "world_peace_petition": ["petíció aláírása", "petíció a békéért"],
+    "sign_for_peace": ["aláírás a békéért"],
+    "how_to_help_peace": ["világbéke", "mit tehetek a békéért"],
+    "non_coercion": ["kényszer nélkül", "szabadság és biztonság"],
+    "peace_movement": ["békemozgalom"],
+    "peace_map": ["a béke térképe"],
+    "peace_quotes": ["idézetek a békéről", "béke idézetek"]
+  },
+  "local": ["világbéke"],
+  "pages": {
+    "/": {
+      "title": "Béke nyilatkozat: személyes fogadalom | 1💗1",
+      "description": "Béke nyilatkozat, amelyhez bárki csatlakozhat: személyes fogadalom az erőszakmentességre és a kényszer nélküli életre, emberektől szerte a világon."
+    },
+    "/hascama": {
+      "title": "Aláírás a békéért: petíció a békéért | 1💗1",
+      "description": "Írd alá egy perc alatt a fogadalmat az erőszakmentességre, és tedd hozzá a neved: petíció a békéért, a saját nyelveden."
+    },
+    "/love": {
+      "title": "A béke térképe: ki csatlakozott már, élőben | 1💗1",
+      "description": "A béke térképe élőben: hány ember, mely országokból csatlakozott már egy alulról jövő békemozgalomhoz az erőszakmentes világért."
+    },
+    "/quotes": {
+      "title": "Idézetek a békéről minden nyelven | 1💗1",
+      "description": "Béke idézetek minden kultúrából és nyelvből, eredetiben és fordításban: vezetőktől, költőktől és hétköznapi emberektől."
+    },
+    "/home": {
+      "title": "Békemozgalom: hétköznapi emberek mozgalma | 1💗1",
+      "description": "Hétköznapi emberek békemozgalma: mit tehetek a békéért és a világbékéért, és hogyan csatlakozhatok a megállapodáshoz a saját nyelvemen."
+    }
+  }
+}

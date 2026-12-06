@@ -1,48 +1,16 @@
 {
   "concepts": {
-    "peace_declaration": [
-      "declaração de paz",
-      "declaração pela paz mundial",
-      "carta da paz"
-    ],
-    "nonviolence_pledge": [
-      "não violência",
-      "compromisso com a não violência"
-    ],
-    "world_peace_petition": [
-      "petição pela paz",
-      "assinar petição"
-    ],
-    "sign_for_peace": [
-      "assinar pela paz",
-      "assine pela paz"
-    ],
-    "how_to_help_peace": [
-      "o que posso fazer para promover a paz",
-      "paz mundial"
-    ],
-    "non_coercion": [
-      "princípio da não agressão",
-      "não agressão",
-      "liberdade e segurança"
-    ],
-    "peace_movement": [
-      "movimento pela paz",
-      "movimento pacifista"
-    ],
-    "peace_map": [
-      "mapa da paz"
-    ],
-    "peace_quotes": [
-      "frases de paz",
-      "frases sobre a paz",
-      "mensagens de paz"
-    ]
+    "peace_declaration": ["declaração de paz", "declaração pela paz mundial", "carta da paz"],
+    "nonviolence_pledge": ["não violência", "compromisso com a não violência"],
+    "world_peace_petition": ["petição pela paz", "assinar petição"],
+    "sign_for_peace": ["assinar pela paz", "assine pela paz"],
+    "how_to_help_peace": ["o que posso fazer para promover a paz", "paz mundial"],
+    "non_coercion": ["princípio da não agressão", "não agressão", "liberdade e segurança"],
+    "peace_movement": ["movimento pela paz", "movimento pacifista"],
+    "peace_map": ["mapa da paz"],
+    "peace_quotes": ["frases de paz", "frases sobre a paz", "mensagens de paz"]
   },
-  "local": [
-    "paz mundial",
-    "cultura de paz"
-  ],
+  "local": ["paz mundial", "cultura de paz"],
   "pages": {
     "/": {
       "title": "Declaração de paz: um compromisso de não violência | 1💗1",

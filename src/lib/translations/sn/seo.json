@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["chibvumirano cherunyararo"],
+    "nonviolence_pledge": ["pasina mhirizhonga", "vimbiso yerunyararo"],
+    "world_peace_petition": ["chikumbiro cherunyararo pasi rose"],
+    "sign_for_peace": ["saina runyararo"],
+    "how_to_help_peace": ["runyararo pasi rose"],
+    "non_coercion": ["pasina kumanikidzwa", "rusununguko nekuchengeteka"],
+    "peace_movement": ["sangano rerunyararo"],
+    "peace_map": ["mepu yerunyararo"],
+    "peace_quotes": ["mashoko erunyararo"]
+  },
+  "local": ["runyararo"],
+  "pages": {
+    "/": {
+      "title": "Chibvumirano cherunyararo: vimbiso yemunhu | 1💗1",
+      "description": "Chibvumirano cherunyararo chinogona kupindwa nemunhu wese: vimbiso yemunhu yekurarama pasina mhirizhonga uye pasina kumanikidzwa, yevanhu pasi rose."
+    },
+    "/hascama": {
+      "title": "Saina runyararo: vimbiso yerunyararo | 1💗1",
+      "description": "Saina muminiti imwe vimbiso yerunyararo, uwedzere zita rako pachikumbiro cherunyararo pasi rose, nemutauro wako."
+    },
+    "/love": {
+      "title": "Mepu yerunyararo: vakatopinda, mhenyu | 1💗1",
+      "description": "Mepu yerunyararo mhenyu: vanhu vangani, vanobva kunyika dzipi, vakatopinda musangano rerunyararo revanhu kuti pave nenyika isina mhirizhonga."
+    },
+    "/quotes": {
+      "title": "Mashoko erunyararo mumitauro yose | 1💗1",
+      "description": "Mashoko erunyararo anobva mutsika nemitauro yose, mumutauro wepakutanga uye mushanduro, evatungamiri, vadetembi nevanhu vanowanikwa."
+    },
+    "/home": {
+      "title": "Sangano rerunyararo revanhu vanowanikwa | 1💗1",
+      "description": "Sangano rerunyararo revanhu vanowanikwa: tingaunza sei runyararo pasi rose, uye ungapinda sei muchibvumirano nemutauro wako."
+    }
+  }
+}

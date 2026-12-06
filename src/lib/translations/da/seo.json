@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["fredserklæring"],
+    "nonviolence_pledge": ["ikkevold", "løfte om ikkevold"],
+    "world_peace_petition": ["underskriftindsamling for fred", "underskriftindsamling"],
+    "sign_for_peace": ["skriv under for fred"],
+    "how_to_help_peace": ["verdensfred", "hvad kan jeg gøre for fred"],
+    "non_coercion": ["uden tvang", "frihed og sikkerhed"],
+    "peace_movement": ["fredsbevægelsen", "fredsbevægelse"],
+    "peace_map": ["fredskortet"],
+    "peace_quotes": ["citater om fred"]
+  },
+  "local": ["verdensfred"],
+  "pages": {
+    "/": {
+      "title": "Fredserklæring: et personligt løfte om ikkevold | 1💗1",
+      "description": "En fredserklæring som alle kan tilslutte sig: et personligt løfte om ikkevold og uden tvang, fra mennesker over hele verden."
+    },
+    "/hascama": {
+      "title": "Skriv under for fred: underskriftindsamling | 1💗1",
+      "description": "Skriv på et minut under på et løfte om ikkevold og uden tvang, og sæt dit navn på en underskriftindsamling for fred, på dit eget sprog."
+    },
+    "/love": {
+      "title": "Fredskortet: hvem der har tilsluttet sig, live | 1💗1",
+      "description": "Fredskortet live: hvor mange mennesker, fra hvilke lande, der allerede har tilsluttet sig en fredsbevægelse nedefra for en verden uden vold."
+    },
+    "/quotes": {
+      "title": "Citater om fred på alle sprog | 1💗1",
+      "description": "Citater om fred fra alle kulturer og sprog, på originalsproget og oversat, fra ledere, digtere og almindelige mennesker."
+    },
+    "/home": {
+      "title": "En global fredsbevægelse nedefra | 1💗1",
+      "description": "En fredsbevægelse af almindelige mennesker: hvad kan jeg gøre for fred, og hvordan tilslutter jeg mig aftalen på mit eget sprog."
+    }
+  }
+}

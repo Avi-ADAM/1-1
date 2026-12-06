@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["heshiiska nabadda", "baaqa nabadda"],
+    "nonviolence_pledge": ["rabshad la'aan", "ballan nabadeed"],
+    "world_peace_petition": ["codsi nabadeed"],
+    "sign_for_peace": ["u saxiix nabadda"],
+    "how_to_help_peace": ["nabadda adduunka"],
+    "non_coercion": ["qasab la'aan", "xorriyad iyo nabadgelyo"],
+    "peace_movement": ["dhaqdhaqaaqa nabadda"],
+    "peace_map": ["khariidadda nabadda"],
+    "peace_quotes": ["maahmaahyo nabadda", "erayo ku saabsan nabadda"]
+  },
+  "local": ["nabad"],
+  "pages": {
+    "/": {
+      "title": "Heshiiska nabadda: ballan shakhsi ah | 1💗1",
+      "description": "Heshiiska nabadda oo qof kastaa ku biiri karo: ballan shakhsi ah oo rabshad la'aan iyo qasab la'aan ah, oo ka timid dad adduunka oo dhan ah."
+    },
+    "/hascama": {
+      "title": "U saxiix nabadda: ballan nabadeed | 1💗1",
+      "description": "Hal daqiiqo ku saxiix ballan nabadeed, kuna dar magacaaga codsi nabadeed, adigoo isticmaalaya luqaddaada."
+    },
+    "/love": {
+      "title": "Khariidadda nabadda: yaa ku biiray, toos | 1💗1",
+      "description": "Khariidadda nabadda oo toos ah: immisa qof, wadamo kee ka yimid, ayaa ku biiray dhaqdhaqaaqa nabadda ee dadweynaha si adduun rabshad la'aan ah loo helo."
+    },
+    "/quotes": {
+      "title": "Maahmaahyo nabadda ah, luqad kasta | 1💗1",
+      "description": "Erayo ku saabsan nabadda oo ka yimid dhaqan iyo luqad kasta, asalka iyo turjumaadda, hoggaamiyeyaal, gabayaa iyo dad caadi ah."
+    },
+    "/home": {
+      "title": "Dhaqdhaqaaqa nabadda ee dadka caadiga ah | 1💗1",
+      "description": "Dhaqdhaqaaqa nabadda ee dadka caadiga ah: sidee loo gaari karaa nabadda adduunka, iyo sida aad ugu biiri karto heshiiska luqaddaada."
+    }
+  }
+}

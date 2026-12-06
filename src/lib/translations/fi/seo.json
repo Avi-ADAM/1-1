@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["rauhanjulistus", "rauhansopimus"],
+    "nonviolence_pledge": ["väkivallattomuus", "lupaus väkivallattomuudesta"],
+    "world_peace_petition": ["adressi rauhan puolesta", "allekirjoita adressi"],
+    "sign_for_peace": ["allekirjoita rauhan puolesta"],
+    "how_to_help_peace": ["maailmanrauha", "mitä voin tehdä rauhan puolesta"],
+    "non_coercion": ["ilman pakkoa", "vapaus ja turvallisuus"],
+    "peace_movement": ["rauhanliike"],
+    "peace_map": ["rauhan kartta"],
+    "peace_quotes": ["mietelauseita rauhasta", "sitaatteja rauhasta"]
+  },
+  "local": ["maailmanrauha"],
+  "pages": {
+    "/": {
+      "title": "Rauhanjulistus: henkilökohtainen lupaus | 1💗1",
+      "description": "Rauhanjulistus, johon kuka tahansa voi liittyä: henkilökohtainen lupaus väkivallattomuudesta ja elämästä ilman pakkoa, ihmisiltä ympäri maailmaa."
+    },
+    "/hascama": {
+      "title": "Allekirjoita rauhan puolesta: adressi | 1💗1",
+      "description": "Allekirjoita minuutissa lupaus väkivallattomuudesta ja lisää nimesi adressiin rauhan puolesta, omalla kielelläsi."
+    },
+    "/love": {
+      "title": "Rauhan kartta: ketkä ovat liittyneet, livenä | 1💗1",
+      "description": "Rauhan kartta livenä: kuinka moni ihminen, mistä maista, on jo liittynyt ruohonjuuritason rauhanliikkeeseen väkivallattoman maailman puolesta."
+    },
+    "/quotes": {
+      "title": "Mietelauseita rauhasta kaikilla kielillä | 1💗1",
+      "description": "Sitaatteja rauhasta kaikista kulttuureista ja kielistä, alkukielellä ja käännettynä: johtajilta, runoilijoilta ja tavallisilta ihmisiltä."
+    },
+    "/home": {
+      "title": "Tavallisten ihmisten maailmanlaajuinen rauhanliike | 1💗1",
+      "description": "Tavallisten ihmisten rauhanliike: mitä voin tehdä rauhan puolesta, ja miten liityn sopimukseen omalla kielelläni."
+    }
+  }
+}

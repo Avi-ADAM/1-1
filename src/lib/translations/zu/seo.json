@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["isivumelwano sokuthula"],
+    "nonviolence_pledge": ["ngaphandle kodlame", "isithembiso sokuthula"],
+    "world_peace_petition": ["isicelo sokuthula emhlabeni"],
+    "sign_for_peace": ["sayinela ukuthula"],
+    "how_to_help_peace": ["ukuthula emhlabeni"],
+    "non_coercion": ["ngaphandle kokuphoqa", "inkululeko nokuphepha"],
+    "peace_movement": ["inhlangano yokuthula"],
+    "peace_map": ["ibalazwe lokuthula"],
+    "peace_quotes": ["izisho ngokuthula", "amazwi okuthula"]
+  },
+  "local": ["ukuthula"],
+  "pages": {
+    "/": {
+      "title": "Isivumelwano sokuthula: isithembiso somuntu siqu | 1💗1",
+      "description": "Isivumelwano sokuthula noma ubani angajoyina kuso: isithembiso somuntu siqu sokuphila ngaphandle kodlame nangaphandle kokuphoqa, sabantu emhlabeni wonke."
+    },
+    "/hascama": {
+      "title": "Sayinela ukuthula: isithembiso sokuthula | 1💗1",
+      "description": "Sayina ngomzuzu owodwa isithembiso sokuthula, bese wengeza igama lakho esicelweni sokuthula emhlabeni, ngolimi lwakho."
+    },
+    "/love": {
+      "title": "Ibalazwe lokuthula: abasejoyinile, bukhoma | 1💗1",
+      "description": "Ibalazwe lokuthula bukhoma: bangaki abantu, abavela emazweni maphi, asebejoyine inhlangano yokuthula yabantu ukuze kube nomhlaba ongenalo udlame."
+    },
+    "/quotes": {
+      "title": "Izisho ngokuthula ezilimini zonke | 1💗1",
+      "description": "Amazwi okuthula avela kuwo wonke amasiko nezilimi, ngolimi lwasekuqaleni nangokuhunyushwa, avela kubaholi, izimbongi nabantu abavamile."
+    },
+    "/home": {
+      "title": "Inhlangano yokuthula yabantu abavamile | 1💗1",
+      "description": "Inhlangano yokuthula yabantu abavamile: singakwenza kanjani ukuthula emhlabeni, nokuthi ungajoyina kanjani isivumelwano ngolimi lwakho."
+    }
+  }
+}

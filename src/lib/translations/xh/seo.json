@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["isivumelwano soxolo"],
+    "nonviolence_pledge": ["ngaphandle kobundlobongela", "isithembiso soxolo"],
+    "world_peace_petition": ["isicelo soxolo ehlabathini"],
+    "sign_for_peace": ["tyikitya uxolo"],
+    "how_to_help_peace": ["uxolo ehlabathini"],
+    "non_coercion": ["ngaphandle kokunyanzelwa", "inkululeko nokhuseleko"],
+    "peace_movement": ["umbutho woxolo"],
+    "peace_map": ["imephu yoxolo"],
+    "peace_quotes": ["amazwi ngoxolo"]
+  },
+  "local": ["uxolo"],
+  "pages": {
+    "/": {
+      "title": "Isivumelwano soxolo: isithembiso somntu | 1💗1",
+      "description": "Isivumelwano soxolo nabani na anokuzibandakanya kuso: isithembiso somntu sokuphila ngaphandle kobundlobongela nangaphandle kokunyanzelwa, sabantu behlabathi."
+    },
+    "/hascama": {
+      "title": "Tyikitya uxolo: isithembiso soxolo | 1💗1",
+      "description": "Tyikitya kumzuzu omnye isithembiso soxolo, wongeze igama lakho kwisicelo soxolo ehlabathini, ngolwimi lwakho."
+    },
+    "/love": {
+      "title": "Imephu yoxolo: abasele bezibandakanyile | 1💗1",
+      "description": "Imephu yoxolo ngqo: bangaphi abantu, abavela kumazwe aphi, abasele bezibandakanya nomzabalazo woxolo, umbutho woxolo wabantu."
+    },
+    "/quotes": {
+      "title": "Amazwi ngoxolo kuzo zonke iilwimi | 1💗1",
+      "description": "Amazwi ngoxolo avela kuzo zonke iinkcubeko neelwimi, ngolwimi lwantlandlolo nangokuguqulelwa, avela kwiinkokeli, iimbongi nabantu abaqhelekileyo."
+    },
+    "/home": {
+      "title": "Umbutho woxolo wabantu abaqhelekileyo | 1💗1",
+      "description": "Umbutho woxolo wabantu abaqhelekileyo: singenza ntoni ngoxolo ehlabathini, nendlela yokuzibandakanya nesivumelwano ngolwimi lwakho."
+    }
+  }
+}
