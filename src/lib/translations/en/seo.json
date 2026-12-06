@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["declaration of peace", "peace declaration"],
+    "nonviolence_pledge": ["peace pledge", "non-violence pledge", "non violence"],
+    "world_peace_petition": ["petition for world peace", "petition for peace", "world peace pledge"],
+    "sign_for_peace": ["sign for peace", "sign the peace pledge"],
+    "how_to_help_peace": ["contribute to world peace", "how to help world peace"],
+    "non_coercion": ["non-coercion", "non aggression principle", "freedom and security"],
+    "peace_movement": ["peace movement"],
+    "peace_map": ["peace map"],
+    "peace_quotes": ["quotes about peace", "peace quotes"]
+  },
+  "local": ["world peace"],
+  "pages": {
+    "/": {
+      "title": "Declaration of Peace: a Personal Non-Violence Pledge | 1💗1",
+      "description": "A declaration of peace anyone can join: a personal pledge of non-violence and non-coercion, signed by people across the world. Your step toward world peace."
+    },
+    "/hascama": {
+      "title": "Sign for Peace: the World Peace Pledge | 1💗1",
+      "description": "Sign a one-minute pledge of non-violence and non-coercion, and add your name to a petition for world peace, in your own language."
+    },
+    "/love": {
+      "title": "Peace Map: Who Has Joined, Live | 1💗1",
+      "description": "The live peace map: how many people, in which countries, have already joined a grassroots peace movement for a world without violence."
+    },
+    "/quotes": {
+      "title": "Quotes About Peace in Every Language | 1💗1",
+      "description": "Quotes about peace from every culture and language, shown in the original and in translation, from leaders, poets and ordinary people."
+    },
+    "/home": {
+      "title": "A Global Grassroots Peace Movement | 1💗1",
+      "description": "A peace movement of ordinary people: what you can do to contribute to world peace, and how to join the agreement in your own language."
+    }
+  }
+}
