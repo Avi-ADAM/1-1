@@ -1,0 +1,141 @@
+{
+    "site_title": "Karte ya kimya",
+    "site_subtitle": "Boyokani ya mokili mobimba mpo na bonsomi mpe libateli",
+    "title": "Boyokani nyonso",
+    "tooltip": {
+        "Name": "Nkombo",
+        "iso3": "ISO3",
+        "Agrees": "Boyokani"
+    },
+    "legend": {
+        "title": "Ndimbola",
+        "high": "Mingi (100+)",
+        "medium": "Ya katikati (10-99)",
+        "low": "Moke (1-9)",
+        "none": "Naino te"
+    },
+    "scroll": "Kitá na nse",
+    "cta": {
+        "header": "💗 Olingi kokota na karte?",
+        "sub": "Sangana na nkóto ya bato oyo baponi kofanda na boyokani ya bato nyonso",
+        "btn1": "Tyá sinyatili na boyokani",
+        "btn2": "Banda kosala masanga",
+        "footer": "Osili kotya sinyatili? Malamu mingi! Sikoyo salá ete emoneli ekoma solo"
+    },
+    "stats": {
+        "title": "Mitángo ya ntango oyo",
+        "total": "Boyokani nyonso",
+        "top": "Ekólo ya liboso",
+        "countries": "Bikólo oyo bizali kosala"
+    },
+    "loading": "Zelá moke",
+    "hero_title": "Boyokani ya mokili mobimba mpo na bonsomi mpe libateli",
+    "hero_subtitle": "Ekuke ya emoneli ya mokili oyo etongami na bolingo, bonsomi mpe libateli mpo na bato nyonso. Poná etape na yo oyo elandi.",
+    "card_agreement_title": "Boyokani 📜",
+    "card_agreement_desc": "Tángá maloba nyonso ya boyokani mpe sangana na mbongwana ya lisolo.",
+    "card_love_title": "Karte ya boyokani 🗺️",
+    "card_love_desc": "Talá bato boni basili kosangana na emoneli ya bolingo mpe bonsomi.",
+    "card_about_title": "Mpo na biso 🌍",
+    "card_about_desc": "Yeba biso, emoneli na biso mpe ntina oyo tobandaki mobembo oyo.",
+    "btn_agreement": "Na boyokani!",
+    "btn_love": "Talá bato boni bayokani",
+    "btn_about": "Kotánga",
+    "form": {
+        "name_label": "Liloba ya:",
+        "name_placeholder": "nkombo na ngai",
+        "country_label": "ya:",
+        "country_placeholder": "Esika na ngai",
+        "email_label": "Imeyili:",
+        "email_placeholder": "imeyili na ngai",
+        "submit_title": "finá mpo na bonsomi",
+        "error_name": "Nkombo esengeli",
+        "error_email": "Imeyili ya solo esengeli",
+        "error_country": "Poná ata esika moko",
+        "error_name_taken": "Nkombo oyo esili kozwama",
+        "submit_button": "Nandimi 💗"
+    },
+    "declaration": {
+        "title": "Liloba ya bonsomi ya {{name}}:",
+        "body_1": "Ngai, {{name}}, nakosalela makambo ya mobulu ata mokolo moko te mpe nakosala moto moko mabe te.",
+        "body_2": "Mpo ngai, {{name}}, nalingi te kokoma mwana-mawa ya mobulu, mpe mpo ezali na bokonzi te, motuya te, mokano te, kondima te, mbongo te to litomba te oyo ekoki kolongisa kosala bomoi ya moto mabe na mobulu to na makasi.",
+        "body_3_start": "Lisusu, namipesi kokela, kotambwisa mpe kosilisa bokeseni na platforme ",
+        "body_3_end": " na nzela ya boyokani ya bato nyonso.",
+        "body_4": "Ntango {{countries}} mobimba ekosangana na Boyokani oyo, ngai, {{name}}, nakotika bibundeli na ngai mpe bapolisi oyo bazali na bibundeli mpe basalaka na nkombo ya leta ya {{countries}}.",
+        "body_5": "Nakotika mpe bibundeli ya basoda ya {{countries}} ntango bato nyonso ya mokili bakosangana na Boyokani oyo.",
+        "body_6": "Nandimi bolamu oyo ezali kati na bato, mpe nazali na elikya ete ntango bato nyonso ya mokili bakotya sinyatili na Boyokani oyo, mobulu, matata mpe makasi ekotika kozala banzela ya kosolola kati na bato.",
+        "title_empty": "Liloba na ngai:",
+        "default_name": "moto oyo atyi sinyatili",
+        "step1_title": "Etape ya liboso — kobanda lelo",
+        "step2_title": "Etape ya mibale — ntango ekólo na ngai mobimba ekosangana",
+        "step3_title": "Etape ya misato — ntango bato nyonso ya mokili bakosangana",
+        "mutual_badge": "Ekosala kaka soki bato nyonso bayokani na mbala moko",
+        "reassurance": "Liloba moke kasi ya ntina: etape ya mibale mpe ya misato ekosala kaka soki bato nyonso bayokani. Kino wana, otiki eloko moko te. Otyi kaka sinyatili mpo na moto oyo ozali lelo."
+    },
+    "status": {
+        "loading": "zelá moke",
+        "success": "esalemi! tokosolola na yo",
+        "error": "libunga",
+        "try_again": "meká lisusu"
+    },
+    "menu": {
+        "suggest_change": "pesá likanisi ya kobongola maloba",
+        "translate": "kobongola na monoko mosusu",
+        "about": "mpo na biso",
+        "map": "Karte ya boyokani",
+        "register": "Komikomisa na 1💗1"
+    },
+    "maze": {
+        "title": "Ozali kobungisa nzela? Tóyeba makambo malamu!",
+        "site_intro": "Lokasa oyo ezali lokasa ya liboso ya",
+        "agreement_name": "Boyokani ya mokili mobimba mpo na bonsomi",
+        "is_fabric": "oyo ezali « elamba » oyo etambwisami na site",
+        "prerequisite": "Lokasa oyo ezali mpe likambo esengeli liboso ya komikomisa na",
+        "after_agreement": "Sima ya kotondisa boyokani mpe kofina buto, komikomisa efungwami na",
+        "details_title": "Na bozindo:",
+        "about_1lev1_title": "1💗1 ezali nini?",
+        "about_1lev1_body": "1💗1 ezali site mosusu mpo na kotambwisa boyokani. Ekoki koyanganisa mpe kotambwisa masanga oyo babengaka bilamba, zingazinga ya ndoto to mokano nyonso. Kati na elamba, okoki kosolola mpo na boyokani mpe kokóma na mokano moko. Boyokani ezali mpo na makambo nyonso oyo elamba esalaka — kokabola misala, biloko mpe mbongo oyo ekoti.",
+        "about_fabric_title": "Boyokani ya mokili mobimba mpo na bonsomi",
+        "about_fabric_body": "Elamba moko ya 1💗1 ezali Boyokani ya mokili mobimba mpo na bonsomi. Mokano na yango ezali koyanganisa boyokani ya bato nyonso mpo na kosala na bonsomi. Lokola bilamba ya 1💗1 esalaka na bonsomi, koyokana na yango ezali likambo esengeli mpo na komikomisa.",
+        "how_works": "Esalaka ndenge nini?",
+        "step1": "Komá nkombo na yo, esika na yo mpe imeyili na yo awa likolo — maloba ekobongwana mpo na yo",
+        "step2": "Finá buto ya mokili mpo na kotinda boyokani",
+        "step3": "Komikomisa na 1💗1 ekofungwama mbala moko sima na yango",
+        "visit_1lev1": "Kende na 1💗1",
+        "label": "Monoko"
+    },
+    "lang": {
+        "dir": "ltr"
+    },
+    "hascama": {
+        "headline": "Biso nyonso toyokani kala mpo na mokili ezangi mobulu. Tómonisa yango.",
+        "counter": "Bato {{count}} basili koloba",
+        "explain_1_title": "Mokakatano",
+        "explain_1": "Na monoko nyonso mpe na bonkoko nyonso, bato balingaka likambo moko: bomoi ezangi mobulu mpe makasi. Kasi bitumba ezali kaka.",
+        "explain_2_title": "Solo ya pete",
+        "explain_2": "Ebele ya bato oyo bafandaka nyɛ́ bayokani. Kaka moto moko te atángaki bango.",
+        "explain_3_title": "Mosilisi",
+        "explain_3": "Lokasa moko, liloba moko ya moto ye moko — mobembo ya matambe miliare 9. Oyo ezali ya yo."
+    },
+    "lovemap": {
+        "live": "Na ntango oyo · ebongwanaka miniti nyonso",
+        "people_agreed": "bato basili koyokana kofanda kozanga kosala moto moko mabe,",
+        "in_countries": "na bikólo {{count}}",
+        "lead": "Pɔ́nɛ nyonso oyo ezali kongɛnga ezali esika moto moko asili kopona boyokani na esika ya makasi. Ndenge oyo bolukiluki moko ezalaka na ebandeli na yango — mpe sinyatili nyonso ezali kopelisa pɔ́nɛ mosusu.",
+        "be_first": "Moto moko te naino awa — ekoki kozala ete sinyatili ya liboso ekozala ya yo?",
+        "legend_few": "Moke",
+        "legend_many": "Mingi",
+        "legend_beacon": "Bato batyi sinyatili awa",
+        "rounds_value": "Mbala {{rounds}}",
+        "rounds_label": "kino bato nyonso ya mokili — soki moto na moto amemi kaka bato mibale",
+        "countries_title": "Esika bolukiluki ezali kofanda kala",
+        "more_countries": "mpe bikólo mosusu {{count}}",
+        "milestone_label": "Mokano oyo elandi",
+        "milestone": "lisusu {{left}} mpo na kokóma bato {{goal}}",
+        "two_text": "Mbongwana ekouta likolo te. Elekaka uta moto na moto: moto nyonso oyo atyi sinyatili apesaka yango na bato mibale, mpe moko na moko na bango na bato mibale mosusu.",
+        "share_btn": "Pesá yango na bato mibale 💗",
+        "share_text": "Bato {{count}} basili koloba ete bakosala moto moko mabe ata mokolo moko te. Ngai mpe. Okosangana na biso?",
+        "copied": "Lien ekopiami ✓",
+        "strip_title": "Bolukiluki ezali kokola",
+        "strip_cta": "Talá karte na ntango oyo"
+    }
+}

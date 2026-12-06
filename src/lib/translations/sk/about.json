@@ -1,0 +1,42 @@
+{
+  "pageTitle": "O nás | Dohoda za mier a bezpečnosť",
+  "metaDescription": "Celosvetová platforma na osobné vyhlásenie nenásilia a nedonucovania",
+  "dir": "ltr",
+  "heroTitle": "Jednoduchá pravda:",
+  "heroSubtitle": "Na mierovom svete sa už zhodneme",
+  "heroLead": "V každom jazyku, kultúre a národe zdieľajú ľudia rovnakú základnú túžbu — žiť bez násilia a donútenia. A predsa vojny, útlak a konflikty pokračujú. Jedno spoločné vyhlásenie mení všetko.",
+  "visionTitle": "Vízia",
+  "visionText": "Celosvetová digitálna platforma, na ktorej ľudia zo všetkých národov osobne vyhlasujú svoj záväzok k nenásiliu a nedonucovaniu — a spoločne dokazujú, že mlčiaca väčšina túži po rovnakom mierovom svete.",
+  "missionTitle": "Poslanie",
+  "missionText": "Byť praktickým nástrojom na obnovu dôvery medzi znepriatelenými spoločenstvami a národmi. Obchádzame inštitucionálnu diplomaciu a vytvárame skutočnú zhodu zdola — mier zdola nahor.",
+  "principleTitle": "Hlavná zásada",
+  "principleText": "Databáza dohôd dokáže, že mlčiaca väčšina sveta zdieľa základnú túžbu po živote bez násilia a donútenia, napriek hlbokým politickým a kultúrnym rozdielom.",
+  "audienceTabs": [
+    {
+      "id": "nezna",
+      "label": "Nežná revolúcia",
+      "title": "Zmena bez jediného výstrelu",
+      "text": "V novembri 1989 vyšli do ulíc Bratislavy, Košíc a ďalších miest desaťtisíce ľudí — s kľúčmi a sviečkami namiesto zbraní. Krajina sa zmenila bez krviprelievania. Táto dohoda žiada len to isté, v prvej osobe: nikoho k ničomu nebudem nútiť silou. Nežiada vás, aby ste zmenili svoje názory či vieru — len aby ste nahlas povedali to, čomu už veríte."
+    },
+    {
+      "id": "pruty",
+      "label": "Svätoplukove prúty",
+      "title": "Spolu sa nezlomíme",
+      "text": "Podľa starej legendy dal kráľ Svätopluk svojim trom synom zväzok troch prútov. Jednotlivo ich zlomili ľahko, spolu ani jeden. Kým budete svorní, povedal, nikto vás nepremôže. Podpis tu je malý krok v tom duchu — pridávate sa k ľuďom, ktorí uprednostňujú dohodu pred silou."
+    }
+  ],
+  "infographic1Alt": "Jednoduchá pravda - už sa zhodneme",
+  "infographic2Alt": "Jedno ľudstvo, jedna dohoda - cesta k svetovému mieru",
+  "infographic1Caption": "Zásady dohody 1💗1",
+  "infographic2Caption": "Cesta k svetovému mieru a slobode",
+  "peaceTitle": "Legenda o Svätoplukových prútoch",
+  "peaceText": "Kým budete svorní ako tieto tri prúty,\nnikto vás nepremôže.",
+  "journeyTitle": "Cesta 9 miliárd krokov",
+  "journeyText": "Skutočný mier príde, až keď si 9 miliárd ľudí bude dôverovať natoľko, aby zložili zbrane určené na donucovanie a podrobovanie druhých.\nTáto platforma nie je morálny únik — je to miesto, kde zisťujeme, že ľudia na druhej strane plota s nadšením súhlasia s presne tými istými posvätnými hodnotami slobody a mieru.\nJe to cesta 9 miliárd krokov. Môžete urobiť len ten svoj jeden krok, a je dôležité, aby ste ho urobili — pretože nikto iný ho za vás urobiť nemôže.",
+  "ctaTitle": "Pridajte sa k dohode",
+  "ctaText": "Vyhláste svoj záväzok k mierovému svetu",
+  "ctaButton": "Podpísať dohodu",
+  "contactText": "Otázky a kontakt:",
+  "communityLinkText": "Celosvetová dohoda",
+  "teamLinkText": "Pridajte sa k tímu alebo podporte prácu na 1💗1"
+}

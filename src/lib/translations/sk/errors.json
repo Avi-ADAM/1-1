@@ -1,0 +1,11 @@
+{
+  "not_found": "Stránka sa nenašla",
+  "not_found_text": "Odkaz môže byť nefunkčný alebo sa stránka presunula. Nebojte sa — cesta späť je krátka.",
+  "error": "Niečo sa pokazilo",
+  "error_text": "Pri načítaní tejto stránky nastal problém. Môžete to skúsiť znova alebo prejsť na niektorú z hlavných stránok.",
+  "home": "Domovská stránka",
+  "agree": "Podpísať dohodu",
+  "map": "Mapa dohôd",
+  "retry": "Skúsiť znova",
+  "code": "Kód chyby"
+}

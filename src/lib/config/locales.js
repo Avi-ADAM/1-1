@@ -91,7 +91,13 @@ export const LANGUAGES = [
   { code: 'hr', name: 'Croatian', label: 'Hrvatski', flag: '🇭🇷', dir: 'ltr', htmlLang: 'hr-HR' },
   { code: 'da', name: 'Danish', label: 'Dansk', flag: '🇩🇰', dir: 'ltr', htmlLang: 'da-DK' },
   { code: 'fi', name: 'Finnish', label: 'Suomi', flag: '🇫🇮', dir: 'ltr', htmlLang: 'fi-FI' },
-  { code: 'no', name: 'Norwegian', label: 'Norsk', flag: '🇳🇴', dir: 'ltr', htmlLang: 'nb-NO' }
+  { code: 'no', name: 'Norwegian', label: 'Norsk', flag: '🇳🇴', dir: 'ltr', htmlLang: 'nb-NO' },
+  { code: 'sk', name: 'Slovak', label: 'Slovenčina', flag: '🇸🇰', dir: 'ltr', htmlLang: 'sk-SK' },
+  { code: 'be', name: 'Belarusian', label: 'Беларуская', flag: '🌍', dir: 'ltr', htmlLang: 'be-BY' },
+  { code: 'hy', name: 'Armenian', label: 'Հայերեն', flag: '🇦🇲', dir: 'ltr', htmlLang: 'hy-AM', font: 'Noto Sans Armenian' },
+  { code: 'ka', name: 'Georgian', label: 'ქართული', flag: '🇬🇪', dir: 'ltr', htmlLang: 'ka-GE', font: 'Noto Sans Georgian' },
+  { code: 'ti', name: 'Tigrinya', label: 'ትግርኛ', flag: '🌍', dir: 'ltr', htmlLang: 'ti-ER', font: 'Noto Sans Ethiopic' },
+  { code: 'ln', name: 'Lingala', label: 'Lingála', flag: '🇨🇩', dir: 'ltr', htmlLang: 'ln-CD' }
 ];
 
 export const DEFAULT_LOCALE = 'he';
