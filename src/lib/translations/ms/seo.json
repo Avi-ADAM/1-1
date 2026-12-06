@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["deklarasi keamanan sejagat", "perjanjian keamanan"],
+    "nonviolence_pledge": ["tanpa keganasan", "anti keganasan", "ikrar tanpa keganasan"],
+    "world_peace_petition": ["petisyen keamanan", "tandatangan petisyen"],
+    "sign_for_peace": ["tandatangan untuk keamanan"],
+    "how_to_help_peace": ["cara mengekalkan keamanan dunia", "keamanan sejagat"],
+    "non_coercion": ["tanpa paksaan", "kebebasan dan keselamatan"],
+    "peace_movement": ["gerakan keamanan sejagat", "gerakan keamanan"],
+    "peace_map": ["peta keamanan"],
+    "peace_quotes": ["kata kata keamanan", "quotes keamanan"]
+  },
+  "local": ["keamanan sejagat", "keamanan dunia"],
+  "pages": {
+    "/": {
+      "title": "Deklarasi keamanan sejagat: ikrar tanpa keganasan | 1💗1",
+      "description": "Deklarasi keamanan sejagat yang boleh disertai sesiapa sahaja: ikrar peribadi tanpa keganasan dan tanpa paksaan, daripada orang di seluruh dunia."
+    },
+    "/hascama": {
+      "title": "Tandatangan untuk keamanan: petisyen keamanan | 1💗1",
+      "description": "Tandatangan dalam seminit ikrar tanpa keganasan dan tanpa paksaan, dan tambah nama anda pada petisyen keamanan, dalam bahasa anda sendiri."
+    },
+    "/love": {
+      "title": "Peta keamanan: siapa yang sudah menyertai | 1💗1",
+      "description": "Peta keamanan secara langsung: berapa ramai orang, dari negara mana, telah menyertai gerakan keamanan sejagat akar umbi untuk dunia tanpa keganasan."
+    },
+    "/quotes": {
+      "title": "Kata kata keamanan dari semua bahasa | 1💗1",
+      "description": "Quotes keamanan dari semua budaya dan bahasa, dalam bahasa asal dan terjemahan, daripada pemimpin, penyair dan orang biasa."
+    },
+    "/home": {
+      "title": "Gerakan keamanan sejagat orang biasa | 1💗1",
+      "description": "Gerakan keamanan orang biasa: cara mengekalkan keamanan dunia, dan cara menyertai perjanjian ini dalam bahasa anda sendiri."
+    }
+  }
+}

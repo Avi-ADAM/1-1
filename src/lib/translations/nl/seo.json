@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["vredesverklaring", "verklaring voor vrede"],
+    "nonviolence_pledge": ["geweldloosheid", "belofte van geweldloosheid"],
+    "world_peace_petition": ["petitie voor vrede", "petitie tekenen"],
+    "sign_for_peace": ["teken voor vrede", "teken de vredesverklaring"],
+    "how_to_help_peace": ["wereldvrede", "wat kan ik doen voor vrede"],
+    "non_coercion": ["zonder dwang", "vrijheid en veiligheid", "non-agressieprincipe"],
+    "peace_movement": ["vredesbeweging"],
+    "peace_map": ["vredeskaart"],
+    "peace_quotes": ["citaten over vrede", "spreuken over vrede"]
+  },
+  "local": ["wereldvrede"],
+  "pages": {
+    "/": {
+      "title": "Vredesverklaring: een persoonlijke belofte | 1💗1",
+      "description": "Een vredesverklaring waar iedereen zich bij kan aansluiten: een persoonlijke belofte van geweldloosheid en zonder dwang, van mensen over de hele wereld."
+    },
+    "/hascama": {
+      "title": "Teken voor vrede: petitie voor vrede | 1💗1",
+      "description": "Teken in een minuut een belofte van geweldloosheid en zonder dwang, en zet je naam onder een petitie voor vrede, in je eigen taal."
+    },
+    "/love": {
+      "title": "Vredeskaart: wie zich al heeft aangesloten | 1💗1",
+      "description": "De live vredeskaart: hoeveel mensen, uit welke landen, zich al hebben aangesloten bij een vredesbeweging van onderop, voor een wereld zonder geweld."
+    },
+    "/quotes": {
+      "title": "Citaten over vrede in alle talen | 1💗1",
+      "description": "Spreuken over vrede uit alle culturen en talen, in het origineel en vertaald, van leiders, dichters en gewone mensen."
+    },
+    "/home": {
+      "title": "Een wereldwijde vredesbeweging van onderop | 1💗1",
+      "description": "Een vredesbeweging van gewone mensen: wat kan ik doen voor vrede, en hoe sluit ik me in mijn eigen taal aan bij het akkoord."
+    }
+  }
+}

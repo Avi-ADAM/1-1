@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["deklarasyon ng kapayapaan", "kasunduan para sa kapayapaan"],
+    "nonviolence_pledge": ["pangako ng kapayapaan", "walang karahasan", "non violence"],
+    "world_peace_petition": ["petisyon para sa kapayapaan sa mundo", "petisyon para sa kapayapaan"],
+    "sign_for_peace": ["pumirma para sa kapayapaan", "lumagda para sa kapayapaan"],
+    "how_to_help_peace": ["kapayapaan sa mundo", "paano makakatulong sa kapayapaan"],
+    "non_coercion": ["walang pamimilit", "kalayaan at seguridad"],
+    "peace_movement": ["kilusang pangkapayapaan"],
+    "peace_map": ["mapa ng kapayapaan"],
+    "peace_quotes": ["quotes tungkol sa kapayapaan", "kasabihan tungkol sa kapayapaan"]
+  },
+  "local": ["kapayapaan sa mundo"],
+  "pages": {
+    "/": {
+      "title": "Deklarasyon ng kapayapaan: pangakong walang karahasan | 1💗1",
+      "description": "Isang deklarasyon ng kapayapaan na puwedeng salihan ng kahit sino: personal na pangako ng walang karahasan at walang pamimilit, mula sa buong mundo."
+    },
+    "/hascama": {
+      "title": "Pumirma para sa kapayapaan: pangako ng kapayapaan | 1💗1",
+      "description": "Pumirma sa loob ng isang minuto sa pangakong walang karahasan at walang pamimilit, at idagdag ang pangalan mo sa petisyon para sa kapayapaan."
+    },
+    "/love": {
+      "title": "Mapa ng kapayapaan: sino na ang sumali, live | 1💗1",
+      "description": "Ang live na mapa ng kapayapaan: ilang tao, at mula sa aling mga bansa, ang sumali na sa kilusang pangkapayapaan para sa mundong walang karahasan."
+    },
+    "/quotes": {
+      "title": "Quotes tungkol sa kapayapaan sa bawat wika | 1💗1",
+      "description": "Mga kasabihan tungkol sa kapayapaan mula sa bawat kultura at wika, sa orihinal at may salin, mula sa mga lider, makata at karaniwang tao."
+    },
+    "/home": {
+      "title": "Kilusang pangkapayapaan ng karaniwang tao | 1💗1",
+      "description": "Isang kilusang pangkapayapaan ng karaniwang tao: paano makakatulong sa kapayapaan sa mundo, at paano sumali sa kasunduan sa sarili mong wika."
+    }
+  }
+}

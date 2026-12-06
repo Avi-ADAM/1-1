@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["azimio la amani", "tamko la amani"],
+    "nonviolence_pledge": ["bila vurugu", "ahadi ya kutotumia vurugu"],
+    "world_peace_petition": ["ombi la amani duniani", "sahihi kwa amani"],
+    "sign_for_peace": ["weka sahihi kwa amani", "saini kwa amani"],
+    "how_to_help_peace": ["kuleta amani duniani", "jinsi ya kudumisha amani"],
+    "non_coercion": ["bila kulazimisha", "uhuru na usalama"],
+    "peace_movement": ["harakati za amani", "vuguvugu la amani"],
+    "peace_map": ["ramani ya amani"],
+    "peace_quotes": ["maneno ya amani", "methali za amani", "nukuu za amani"]
+  },
+  "local": ["amani duniani"],
+  "pages": {
+    "/": {
+      "title": "Azimio la amani: ahadi ya kutotumia vurugu | 1💗1",
+      "description": "Azimio la amani ambalo mtu yeyote anaweza kujiunga nalo: ahadi binafsi ya kuishi bila vurugu na bila kulazimisha, ya watu duniani kote."
+    },
+    "/hascama": {
+      "title": "Weka sahihi kwa amani: ahadi ya amani | 1💗1",
+      "description": "Weka sahihi kwa dakika moja kwenye ahadi ya kutotumia vurugu na bila kulazimisha, na ongeza jina lako kwenye ombi la amani duniani."
+    },
+    "/love": {
+      "title": "Ramani ya amani: nani amejiunga, moja kwa moja | 1💗1",
+      "description": "Ramani ya amani moja kwa moja: watu wangapi, kutoka nchi zipi, wamejiunga na harakati za amani za watu wa kawaida kwa dunia bila vurugu."
+    },
+    "/quotes": {
+      "title": "Maneno ya amani kutoka kila lugha | 1💗1",
+      "description": "Methali za amani na nukuu kutoka kila utamaduni na lugha, kwa lugha asili na kwa tafsiri, za viongozi, washairi na watu wa kawaida."
+    },
+    "/home": {
+      "title": "Harakati za amani za watu wa kawaida | 1💗1",
+      "description": "Harakati za amani za watu wa kawaida: jinsi ya kudumisha amani na kuleta amani duniani, na jinsi ya kujiunga na makubaliano kwa lugha yako."
+    }
+  }
+}

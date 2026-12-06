@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["kasepakatan katentreman", "deklarasi katentreman"],
+    "nonviolence_pledge": ["tanpa kekerasan", "janji tanpa kekerasan"],
+    "world_peace_petition": ["petisi katentreman donya", "petisi online"],
+    "sign_for_peace": ["tapak asma kanggo katentreman", "tanda tangan kanggo katentreman"],
+    "how_to_help_peace": ["katentreman donya", "carane njaga katentreman"],
+    "non_coercion": ["tanpa peksaan", "kamardikan lan keamanan"],
+    "peace_movement": ["gerakan katentreman"],
+    "peace_map": ["peta katentreman"],
+    "peace_quotes": ["tembung bijak katentreman", "kata kata bijak bahasa jawa"]
+  },
+  "local": ["katentreman"],
+  "pages": {
+    "/": {
+      "title": "Kasepakatan katentreman: janji tanpa kekerasan | 1💗1",
+      "description": "Kasepakatan katentreman sing saben wong bisa mèlu: janji pribadi tanpa kekerasan lan tanpa peksaan, saka wong-wong ing saindhenging donya."
+    },
+    "/hascama": {
+      "title": "Tapak asma kanggo katentreman: janji tanpa kekerasan | 1💗1",
+      "description": "Tapak asma sajroning sak menit ing janji tanpa kekerasan lan tanpa peksaan, lan tambahna jenengmu ing petisi katentreman donya."
+    },
+    "/love": {
+      "title": "Peta katentreman: sapa sing wis mèlu, langsung | 1💗1",
+      "description": "Peta katentreman langsung: pirang wong, saka negara ngendi waé, sing wis mèlu gerakan katentreman rakyat kanggo donya tanpa kekerasan."
+    },
+    "/quotes": {
+      "title": "Tembung bijak katentreman saka kabèh basa | 1💗1",
+      "description": "Tembung bijak katentreman saka kabèh budaya lan basa, ing basa asli lan terjemahané, saka pamimpin, pujangga lan wong biyasa."
+    },
+    "/home": {
+      "title": "Gerakan katentreman saka wong biyasa | 1💗1",
+      "description": "Gerakan katentreman saka wong biyasa: carane njaga katentreman donya, lan carane mèlu kasepakatan nganggo basamu dhéwé."
+    }
+  }
+}

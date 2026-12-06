@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["declarație pentru pace", "declarația de pace"],
+    "nonviolence_pledge": ["nonviolență", "angajament de nonviolență"],
+    "world_peace_petition": ["petiție pentru pace", "semnează petiția"],
+    "sign_for_peace": ["semnează pentru pace"],
+    "how_to_help_peace": ["pace în lume", "ce pot face pentru pace", "pacea mondială"],
+    "non_coercion": ["principiul neagresiunii", "fără constrângere", "libertate și securitate"],
+    "peace_movement": ["mișcarea pentru pace"],
+    "peace_map": ["harta păcii"],
+    "peace_quotes": ["citate despre pace", "maxime despre pace"]
+  },
+  "local": ["pace în lume"],
+  "pages": {
+    "/": {
+      "title": "Declarație pentru pace: un angajament personal | 1💗1",
+      "description": "O declarație pentru pace la care se poate alătura oricine: un angajament personal de nonviolență și fără constrângere, de la oameni din toată lumea."
+    },
+    "/hascama": {
+      "title": "Semnează pentru pace: petiție pentru pace | 1💗1",
+      "description": "Semnează într-un minut un angajament de nonviolență și fără constrângere și adaugă-ți numele la o petiție pentru pace, în limba ta."
+    },
+    "/love": {
+      "title": "Harta păcii: cine s-a alăturat, în direct | 1💗1",
+      "description": "Harta păcii în direct: câți oameni, din ce țări, s-au alăturat deja unei mișcări pentru pace de jos în sus, pentru o lume fără violență."
+    },
+    "/quotes": {
+      "title": "Citate despre pace în toate limbile | 1💗1",
+      "description": "Maxime despre pace din toate culturile și limbile, în original și în traducere, de la lideri, poeți și oameni obișnuiți."
+    },
+    "/home": {
+      "title": "Mișcarea pentru pace a oamenilor obișnuiți | 1💗1",
+      "description": "O mișcare pentru pace a oamenilor obișnuiți: ce pot face pentru pace în lume și cum mă alătur acordului în limba mea."
+    }
+  }
+}

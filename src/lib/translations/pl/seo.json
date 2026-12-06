@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["deklaracja pokoju", "deklaracja pokojowa"],
+    "nonviolence_pledge": ["bez przemocy", "niestosowanie przemocy"],
+    "world_peace_petition": ["petycja o pokój", "podpisz petycję"],
+    "sign_for_peace": ["podpisz dla pokoju", "podpisz deklarację pokoju"],
+    "how_to_help_peace": ["pokój na świecie", "co mogę zrobić dla pokoju"],
+    "non_coercion": ["zasada nieagresji", "bez przymusu", "wolność i bezpieczeństwo"],
+    "peace_movement": ["ruch pokojowy"],
+    "peace_map": ["mapa pokoju"],
+    "peace_quotes": ["cytaty o pokoju", "sentencje o pokoju"]
+  },
+  "local": ["pokój na świecie"],
+  "pages": {
+    "/": {
+      "title": "Deklaracja pokoju: osobiste zobowiązanie | 1💗1",
+      "description": "Deklaracja pokoju, do której może dołączyć każdy: osobiste zobowiązanie do życia bez przemocy i bez przymusu, podpisane przez ludzi z całego świata."
+    },
+    "/hascama": {
+      "title": "Podpisz deklarację pokoju: petycja o pokój | 1💗1",
+      "description": "Podpisz deklarację pokoju w minutę: zobowiązanie do niestosowania przemocy i przymusu. Dodaj swoje imię do petycji, w swoim języku."
+    },
+    "/love": {
+      "title": "Mapa pokoju: kto już dołączył, na żywo | 1💗1",
+      "description": "Mapa pokoju na żywo: ile osób, z jakich krajów, dołączyło już do oddolnego ruchu pokojowego na rzecz świata bez przemocy."
+    },
+    "/quotes": {
+      "title": "Cytaty o pokoju we wszystkich językach | 1💗1",
+      "description": "Cytaty o pokoju ze wszystkich kultur i języków, w oryginale i w tłumaczeniu: przywódców, poetów i zwykłych ludzi."
+    },
+    "/home": {
+      "title": "Oddolny, światowy ruch pokojowy | 1💗1",
+      "description": "Ruch pokojowy zwykłych ludzi: co mogę zrobić dla pokoju na świecie i jak dołączyć do porozumienia w swoim języku."
+    }
+  }
+}

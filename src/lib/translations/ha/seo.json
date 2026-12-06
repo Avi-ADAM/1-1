@@ -1,0 +1,36 @@
+{
+  "concepts": {
+    "peace_declaration": ["yarjejeniyar zaman lafiya", "sanarwar zaman lafiya"],
+    "nonviolence_pledge": ["babu tashin hankali", "alkawarin zaman lafiya"],
+    "world_peace_petition": ["takardar koke don zaman lafiya", "koke don zaman lafiya"],
+    "sign_for_peace": ["sa hannu don zaman lafiya"],
+    "how_to_help_peace": ["zaman lafiya a duniya", "yadda za a samar da zaman lafiya"],
+    "non_coercion": ["ba tare da tilastawa ba", "'yanci da tsaro"],
+    "peace_movement": ["ƙungiyar zaman lafiya", "gwagwarmayar zaman lafiya"],
+    "peace_map": ["taswirar zaman lafiya"],
+    "peace_quotes": ["kalamai game da zaman lafiya", "maganganu kan zaman lafiya"]
+  },
+  "local": ["zaman lafiya"],
+  "pages": {
+    "/": {
+      "title": "Yarjejeniyar zaman lafiya: alkawari na kai | 1💗1",
+      "description": "Yarjejeniyar zaman lafiya da kowa zai iya shiga: alkawari na kai na babu tashin hankali kuma ba tare da tilastawa ba, daga mutane a duk duniya."
+    },
+    "/hascama": {
+      "title": "Sa hannu don zaman lafiya: alkawarin zaman lafiya | 1💗1",
+      "description": "Sa hannu cikin minti ɗaya a kan alkawarin babu tashin hankali, ka ƙara sunanka a takardar koke don zaman lafiya, da harshenka."
+    },
+    "/love": {
+      "title": "Taswirar zaman lafiya: wa ya shiga, kai tsaye | 1💗1",
+      "description": "Taswirar zaman lafiya kai tsaye: mutane nawa, daga waɗanne ƙasashe, suka shiga ƙungiyar zaman lafiya ta talakawa don duniya babu tashin hankali."
+    },
+    "/quotes": {
+      "title": "Kalamai game da zaman lafiya a kowane harshe | 1💗1",
+      "description": "Kalamai game da zaman lafiya daga kowace al'ada da harshe, a asali da fassara, daga shugabanni, mawaƙa da talakawa."
+    },
+    "/home": {
+      "title": "Ƙungiyar zaman lafiya ta talakawa a duniya | 1💗1",
+      "description": "Ƙungiyar zaman lafiya ta talakawa: yadda za a samar da zaman lafiya a duniya, da yadda za ka shiga yarjejeniyar da harshenka."
+    }
+  }
+}
