@@ -126,6 +126,9 @@ export async function handle({ event, resolve }) {
 
   event.locals.lang = lang;
   event.locals.userAgent = event.request.headers.get('accept-language');
+  // The country Vercel's edge places this request's IP in: coarse, from the
+  // request itself, never the device's location. Orders the country picker.
+  event.locals.geoCountry = event.request.headers.get('x-vercel-ip-country') || null;
   event.locals.isDesktop = event.request.headers.get('sec-ch-ua-mobile') === '?0';
   event.locals.tok = event.cookies.get('jwt') || false;
   event.locals.uid = event.cookies.get('id') || false;

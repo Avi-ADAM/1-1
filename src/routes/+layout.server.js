@@ -1,5 +1,6 @@
 export function load({ locals }) {
   const userAgent = locals.userAgent;
+  const geoCountry = locals.geoCountry ?? null;
   const lang = locals.lang
   const uid = locals.uid
   const isDesktop = locals.isDesktop
@@ -9,6 +10,7 @@ export function load({ locals }) {
     email,
     isDesktop,
     userAgent,
+    geoCountry,
     lang,
     uid,
     un

@@ -16,6 +16,9 @@
   import { fpval } from '../registration/fpval.js';
   import { regHelper } from '../../stores/regHelper.js';
   import { t } from '$lib/translations';
+  import { page } from '$app/state';
+  import { browser } from '$app/environment';
+  import { orderCountries } from '$lib/func/countryOrder.js';
 
   import { RingLoader } from 'svelte-loading-spinners';
   import { DialogOverlay, DialogContent } from 'svelte-accessible-dialog';
@@ -363,6 +366,19 @@
     { value: 244, label: 'Zambia', heb: 'זמביה' },
     { value: 243, label: 'Zimbabwe', heb: 'זימבבואה' }
   ];
+  // The picker's order follows the reader: the country their request comes
+  // from (coarse IP country / browser language regions, never the device's
+  // location), then where their language is spoken, then A-Z in it.
+  const countryField = $derived($lang === 'he' ? 'heb' : $lang === 'ar' ? 'ar' : 'label');
+  const countryOptions = $derived(
+    orderCountries(country, (c) => c[countryField], {
+      lang: $lang,
+      acceptLanguage:
+        page.data?.userAgent ??
+        (browser && navigator.languages ? navigator.languages.join(',') : null),
+      geoCountry: page.data?.geoCountry ?? null
+    }).map((c) => c[countryField])
+  );
   const name = `countries`;
   const placeholdr = { he: '', ar: '', en: '' };
   const pl = `${placeholdr}.${$lang}`;
@@ -849,9 +865,7 @@ const lines = document.getElementById("lines")
             inputClass="!bg-gold !text-barbi"
             liSelectedClass="!bg-barbi !text-gold"
             placeholder={$t('love.form.country_placeholder')}
-            options={country.map(
-              (c) => c[$lang === 'he' ? 'heb' : $lang === 'ar' ? 'ar' : 'label']
-            )}
+            options={countryOptions}
           />
         </div>
         {#if erorims == true}
