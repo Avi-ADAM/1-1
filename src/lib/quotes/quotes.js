@@ -442,6 +442,48 @@ export const QUOTES = [
     source: 'Tsumo yechiShona',
     iso3: ['ZWE']
   },
+  {
+    id: 'sgovorna',
+    langs: ['bg'],
+    text: 'Сговорна дружина\nпланина повдига.',
+    source: 'Българска поговорка',
+    iso3: ['BGR']
+  },
+  {
+    id: 'sloga',
+    langs: ['sr'],
+    text: 'Слога кућу гради,\nа неслога је руши.',
+    source: 'Српска пословица',
+    iso3: ['SRB']
+  },
+  {
+    id: 'gundulic',
+    langs: ['hr'],
+    text: 'O lijepa, o draga, o slatka slobodo,\ndar u kom sva blaga višnji nam Bog je dô.',
+    source: 'Ivan Gundulić, Dubravka (1628.)',
+    iso3: ['HRV']
+  },
+  {
+    id: 'hjerterum',
+    langs: ['da'],
+    text: 'Hvor der er hjerterum,\ner der husrum.',
+    source: 'Dansk ordsprog',
+    iso3: ['DNK']
+  },
+  {
+    id: 'sopu',
+    langs: ['fi'],
+    text: 'Sopu sijaa antaa.',
+    source: 'Suomalainen sananlasku',
+    iso3: ['FIN']
+  },
+  {
+    id: 'bekker',
+    langs: ['no'],
+    text: 'Mange bekker små\ngjør en stor å.',
+    source: 'Norsk ordtak',
+    iso3: ['NOR']
+  },
   // Sayings from the about page tabs
   {
     id: 'manush',

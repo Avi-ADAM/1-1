@@ -108,6 +108,12 @@
     "izandla": ["Una mano lava la otra.","Proverbio xhosa"],
     "nabad": ["Paz y leche: un deseo de paz y abundancia.","Saludo somalí"],
     "abishyize": ["Para quienes se mantienen unidos, nada es imposible.","Proverbio de Ruanda"],
-    "chara": ["Un solo pulgar no puede aplastar un piojo.","Proverbio shona"]
+    "chara": ["Un solo pulgar no puede aplastar un piojo.","Proverbio shona"],
+    "sgovorna": ["Una compañía unida levanta una montaña.","Proverbio búlgaro"],
+    "sloga": ["La concordia construye la casa y la discordia la derriba.","Proverbio serbio"],
+    "gundulic": ["Oh hermosa, oh querida, oh dulce libertad: el don en que Dios en lo alto nos dio todos los tesoros.","Ivan Gundulić, Dubravka (1628)"],
+    "hjerterum": ["Donde hay sitio en el corazón, hay sitio en la casa.","Proverbio danés"],
+    "sopu": ["La concordia hace sitio.","Proverbio finlandés"],
+    "bekker": ["Muchos arroyos pequeños hacen un gran río.","Proverbio noruego"]
   }
 }
