@@ -484,6 +484,48 @@ export const QUOTES = [
     source: 'Norsk ordtak',
     iso3: ['NOR']
   },
+  {
+    id: 'svatopluk',
+    langs: ['sk'],
+    text: 'Kým budete svorní ako tieto tri prúty,\nnikto vás nepremôže.',
+    source: 'Legenda o Svätoplukových prútoch',
+    iso3: ['SVK']
+  },
+  {
+    id: 'kupala',
+    langs: ['be'],
+    text: 'А чаго ж, чаго захацелася ім,\nПагарджаным век, ім, сляпым, глухім?\nЛюдзьмі звацца.',
+    source: 'Янка Купала, «А хто там ідзе?» (1907)',
+    iso3: ['BLR']
+  },
+  {
+    id: 'patarag',
+    langs: ['hy'],
+    text: 'Խաղաղություն ամենեցուն։',
+    source: 'Հայ եկեղեցու Սուրբ Պատարագից',
+    iso3: ['ARM']
+  },
+  {
+    id: 'vepkhistkaosani',
+    langs: ['ka'],
+    text: 'რაც გასცე, შენია,\nრაც არა — დაკარგულია.',
+    source: 'შოთა რუსთაველი, „ვეფხისტყაოსანი“',
+    iso3: ['GEO']
+  },
+  {
+    id: 'hadnet',
+    langs: ['ti'],
+    text: 'ሓድነት ሓይሊ እዩ።',
+    source: 'ምስላ ትግርኛ',
+    iso3: ['ERI']
+  },
+  {
+    id: 'mosapi',
+    langs: ['ln'],
+    text: 'Mosapi moko\nesukolaka elongi te.',
+    source: 'Lisese ya Lingala',
+    iso3: ['COD', 'COG']
+  },
   // Sayings from the about page tabs
   {
     id: 'manush',
