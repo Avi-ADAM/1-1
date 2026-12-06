@@ -4,7 +4,7 @@ import {
   localizePath,
   splitLocalePath
 } from '$lib/config/localePath.js';
-import { pageSeo, structuredData } from '$lib/config/seo.js';
+import { SITE_URL, pageSeo, structuredData } from '$lib/config/seo.js';
 
 const manifestLink = {
   he: "https://res.cloudinary.com/love1/raw/upload/v1749551626/manifest_with_new_routes_qktyc3.json?v=3",
@@ -53,6 +53,9 @@ function seoHead(seo, lang) {
   const jsonLd = structuredData(seo);
 
   return `  <link rel="canonical" href="${esc(seo.canonical)}" />
+  <link rel="alternate" type="text/markdown" title="llms.txt" href="${esc(
+    `${SITE_URL}/${lang}/llms.txt`
+  )}" />
 ${alternates}
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="${esc(seo.siteName)}" />

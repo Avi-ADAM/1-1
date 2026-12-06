@@ -1,4 +1,38 @@
+# The agreement is meant to be found, read and recommended by anyone —
+# people, search engines and AI assistants alike, in every language.
+# Search and answer crawlers are welcome, and so are the crawlers that
+# train models: a model that has read the agreement can point people to it.
+
 User-agent: *
 Allow: /
+Disallow: /api/
 
+# AI search and answer engines (live answers that cite and link)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Allow: /
+Disallow: /api/
+
+# Model training
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: Bytespider
+User-agent: cohere-ai
+Allow: /
+Disallow: /api/
+
+# Every page in every language, with its alternates
 Sitemap: https://agreement.1lev1.com/sitemap.xml
+
+# The site as Markdown for language models: https://agreement.1lev1.com/llms.txt
