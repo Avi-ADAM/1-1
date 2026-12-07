@@ -255,7 +255,11 @@ export function pageSeo(code, pathname) {
 }
 
 /** Profiles of the movement elsewhere, for the Organization's `sameAs`. */
-export const SAME_AS = [PARENT_SITE_URL, 'https://www.facebook.com/worldnonviolent'];
+export const SAME_AS = [
+  PARENT_SITE_URL,
+  'https://www.facebook.com/worldnonviolent',
+  'https://www.wikidata.org/wiki/Q142406858'
+];
 
 /**
  * schema.org graph for a page: who runs the site (Organization), the site
