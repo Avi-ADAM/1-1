@@ -28,6 +28,15 @@ export const OG_IMAGE =
   'https://res.cloudinary.com/love1/image/upload/v1640020897/cropped-PicsArt_01-28-07.49.25-1_wvt4qz.png';
 
 /**
+ * The share card of a language: its headline, name and "sign" button,
+ * drawn by `scripts/og-images.js` into static/og/<code>.jpg (run it again
+ * after changing those strings or adding a language).
+ * @param {string} code
+ */
+export const ogImage = (code) => `${SITE_URL}/og/${code}.jpg`;
+export const OG_IMAGE_SIZE = { width: 1200, height: 630 };
+
+/**
  * A URL with no language prefix is served in this language (see
  * `localePath.js`), so it is what x-default and the English alternate both
  * point at.
@@ -89,6 +98,25 @@ const SEO = Object.fromEntries(
     })
   ).map(([path, json]) => [path.split('/').at(-2), json])
 );
+
+/**
+ * `faq.json` for the locales that have one: the questions and answers shown
+ * at the end of the about page, published here as FAQPage. Optional, no
+ * fallback — see $lib/content/faq.js.
+ *
+ * @type {Record<string, { title: string, items: { q: string, a: string }[] }>}
+ */
+const FAQ = Object.fromEntries(
+  Object.entries(
+    import.meta.glob('../translations/*/faq.json', {
+      eager: true,
+      import: 'default'
+    })
+  ).map(([path, json]) => [path.split('/').at(-2), json])
+);
+
+/** The FAQ of a language, or null. @param {string} code */
+export const languageFaq = (code) => FAQ[code] ?? null;
 
 /**
  * The search phrases a page targets in a language: the phrases of its
@@ -213,13 +241,16 @@ export function pageSeo(code, pathname) {
     siteDescription: about(code).metaDescription,
     joinLabel: about(code).ctaButton,
     keywords: pageKeywords(code, path),
+    /** Only the about page shows the questions and answers. */
+    faq: path === '/' ? languageFaq(code) : null,
     ogLocale: ogLocale(code),
     htmlLang: localeMeta(code).htmlLang,
     dir: c.lang.dir,
     path,
     canonical: localeUrl(path, code),
     alternates: alternates(path),
-    image: OG_IMAGE
+    image: ogImage(code),
+    imageAlt: `${c.site_title} — ${c.hascama?.headline ?? about(code).heroSubtitle}`
   };
 }
 
@@ -257,6 +288,15 @@ export function structuredData(seo) {
     }
   };
   if (seo.keywords.length) webPage.keywords = seo.keywords.join(', ');
+  // The questions and answers the page shows, word for word.
+  if (seo.faq?.items?.length) {
+    webPage['@type'] = ['WebPage', 'FAQPage'];
+    webPage.mainEntity = seo.faq.items.map(({ q, a }) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a }
+    }));
+  }
 
   return {
     '@context': 'https://schema.org',
@@ -268,7 +308,7 @@ export function structuredData(seo) {
         alternateName: [seo.siteName, '1lev1', 'One Heart One'],
         url: PARENT_SITE_URL,
         email: CONTACT_EMAIL,
-        logo: seo.image,
+        logo: OG_IMAGE,
         sameAs: SAME_AS
       },
       {

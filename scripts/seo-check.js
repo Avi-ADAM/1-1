@@ -104,4 +104,35 @@ if (missing.length) {
   console.log(`\nNo seo.json yet (${missing.length}): ${missing.join(' ')}`);
 }
 
+// The share card of every language (scripts/og-images.js draws them).
+const checked = only.length ? LANGUAGES.filter((l) => only.includes(l.code)) : LANGUAGES;
+const noCard = checked.filter(({ code }) => !existsSync(join(root, 'static/og', `${code}.jpg`)));
+if (noCard.length) {
+  failed = true;
+  const codes = noCard.map((l) => l.code).join(' ');
+  console.log(`\n✗ No share card (${noCard.length}): ${codes} — run node scripts/og-images.js ${codes}`);
+}
+
+// Questions and answers (translations/<code>/faq.json): optional, but a
+// language without one shows no FAQ and publishes no FAQPage.
+const noFaq = [];
+for (const { code } of checked) {
+  const p = join(tdir, code, 'faq.json');
+  if (!existsSync(p)) {
+    noFaq.push(code);
+    continue;
+  }
+  try {
+    const faq = JSON.parse(readFileSync(p, 'utf8'));
+    if (!faq.title || !Array.isArray(faq.items) || !faq.items.every((i) => i.q && i.a)) {
+      failed = true;
+      console.log(`✗ ${code}/faq.json needs a title and items of { q, a }`);
+    }
+  } catch (e) {
+    failed = true;
+    console.log(`✗ ${code}/faq.json: invalid JSON — ${e.message}`);
+  }
+}
+if (noFaq.length) console.log(`\nNo faq.json yet (${noFaq.length}): ${noFaq.join(' ')}`);
+
 process.exit(failed ? 1 : 0);

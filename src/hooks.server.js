@@ -4,7 +4,12 @@ import {
   localizePath,
   splitLocalePath
 } from '$lib/config/localePath.js';
-import { SITE_URL, pageSeo, structuredData } from '$lib/config/seo.js';
+import {
+  SITE_URL,
+  OG_IMAGE_SIZE,
+  pageSeo,
+  structuredData
+} from '$lib/config/seo.js';
 
 const manifestLink = {
   he: "https://res.cloudinary.com/love1/raw/upload/v1749551626/manifest_with_new_routes_qktyc3.json?v=3",
@@ -63,7 +68,10 @@ ${alternates}
   <meta property="og:description" content="${esc(seo.description)}" />
   <meta property="og:url" content="${esc(seo.canonical)}" />
   <meta property="og:image" content="${esc(seo.image)}" />
-  <meta property="og:image:alt" content="${esc(seo.siteName)}" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="${OG_IMAGE_SIZE.width}" />
+  <meta property="og:image:height" content="${OG_IMAGE_SIZE.height}" />
+  <meta property="og:image:alt" content="${esc(seo.imageAlt)}" />
   <meta property="og:locale" content="${esc(seo.ogLocale)}" />
 ${ogAlternates
   .map(
@@ -74,6 +82,7 @@ ${ogAlternates
   <meta name="twitter:title" content="${esc(seo.title)}" />
   <meta name="twitter:description" content="${esc(seo.description)}" />
   <meta name="twitter:image" content="${esc(seo.image)}" />
+  <meta name="twitter:image:alt" content="${esc(seo.imageAlt)}" />
   <script type="application/ld+json">${JSON.stringify(jsonLd).replace(
     /</g,
     '\\u003c'

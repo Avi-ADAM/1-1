@@ -11,9 +11,9 @@
 | 1 — תיקונים טכניים: sitemap לכל שפה, `h1` יחיד, JSON-LD מקושר | ✅ |
 | 2 — כתובת לכל שפה `/<lang>/...`, הפניות 301 מ־`?lang=` ומ־`/en/` | ✅ |
 | 3 — מושגים (`src/lib/seo/concepts.js`) + `seo.json` לכל שפה + `npm run seo:check` | ✅ |
-| 4 — מחקר מילים: ✅ עברית, אנגלית. שאר השפות — עם ה־skill `seo-locale` ו־`scripts/seo-suggest.js` | חלקי |
-| 5 — עמוד שאלות ותשובות ופסקת "מה זה" | ⏳ |
-| 6 — תמונת שיתוף לכל שפה | ⏳ |
+| 4 — מחקר מילים: `seo.json` לכל 74 השפות (ה־skill `seo-locale`, `scripts/seo-suggest.js`). כמחצית נכתבו בלי נתוני השלמה אוטומטית — כדאי בדיקה של דובר/ת שפת אם | ✅ |
+| 5 — שאלות ותשובות בסוף עמוד הבית (`translations/<code>/faq.json`), כ־FAQPage ב־JSON-LD וב־llms.txt: ✅ עברית, אנגלית. שאר השפות — ⏳ (שפה בלי קובץ לא מציגה שאלות) | חלקי |
+| 6 — תמונת שיתוף לכל שפה: `static/og/<code>.jpg`, נוצרות ב־`node scripts/og-images.js` (להריץ שוב אחרי שינוי כותרת או כפתור) | ✅ |
 | 7 — `robots.txt` מפורש ל־AI, `/llms.txt`, `/<lang>/llms.txt`, `/llms-full.txt` | ✅ · Bing/IndexNow, ויקידאטה, אזכורים — ⏳ (דורש את המשתמש) |
 | 8 — מדידה | ⏳ |
 
