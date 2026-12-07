@@ -31,9 +31,14 @@
   import { useProgress } from '@threlte/extras';
   const { progress } = useProgress();
   import { track } from '@vercel/analytics';
+  import { pulse } from '$lib/func/pulse.js';
+  import { onMount } from 'svelte';
   $effect(() => {
     console.log('amana', $progress);
   });
+
+  // The signup funnel on pulse.1lev1.com ($lib/func/pulse.js): the form was shown.
+  onMount(() => pulse('agreement_view', { from: signatureSource() }));
 
   function find_contry_id(contry_name_arr) {
     var arr = [];
@@ -456,8 +461,12 @@
     if (isSubmitting) return;
 
     track('tryToSign', {}, { flags: ['tryToSign'] });
+    pulse('agreement_sign_try', { from: signatureSource() });
 
     if (!validate()) {
+      pulse('agreement_sign_invalid', {
+        field: formErrors.name ? 'name' : formErrors.email ? 'email' : 'countries'
+      });
       setTimeout(scrollToFirstInvalid, 0);
       return;
     }
@@ -489,6 +498,7 @@
       const result = await response.json();
 
       if (result.errors) {
+        pulse('agreement_sign_invalid', { field: result.alreadySigned ? 'already' : 'error' });
         throw new Error(result.errors[0].message);
       }
       meData = result.data.createChezin;
@@ -516,6 +526,11 @@
       // Back to an agent-prepared signup on 1lev1.com, when that is where they
       // came from (and only then — see agentReturnUrl).
       const agentBack = agentReturnUrl(returnParam, meData.data.id);
+      // Before any of the redirects below: the tracker sends with keepalive.
+      pulse('agreement_sign_ok', {
+        from: signatureSource(),
+        back: agentBack ? 'agent' : sisterReturnUrl(returnParam) ? 'sister' : returnParam ? 'main' : 'stay'
+      });
       if (agentBack) {
         window.location.href = agentBack;
         return;
