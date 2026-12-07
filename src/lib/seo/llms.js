@@ -16,7 +16,8 @@ import {
   SITE_URL,
   PARENT_SITE_URL,
   CONTACT_EMAIL,
-  localeUrl
+  localeUrl,
+  languageFaq
 } from '$lib/config/seo.js';
 
 const byCode = (/** @type {Record<string, any>} */ files) =>
@@ -86,6 +87,21 @@ function declaration(code) {
 }
 
 /**
+ * A language's questions and answers as Markdown, or nothing.
+ * @param {string} code
+ * @param {string} [title]  heading to use instead of the file's own
+ */
+function faqSection(code, title) {
+  const faq = languageFaq(code);
+  if (!faq?.items?.length) return [];
+  return [
+    `## ${title ?? faq.title}`,
+    '',
+    ...faq.items.flatMap(({ q, a }) => [`### ${q}`, '', a, ''])
+  ];
+}
+
+/**
  * One language's page, in that language.
  * @param {string} code
  * @param {Counts} counts
@@ -133,6 +149,7 @@ export function languageDoc(code, counts) {
     '',
     a.journeyText,
     '',
+    ...faqSection(code),
     '## Links',
     '',
     `- [${a.ctaButton}](${localeUrl('/hascama', code)})`,
@@ -181,6 +198,7 @@ ${live}
 - Each page has its own URL per language: ${SITE_URL}/<language-code>/<page>, e.g. ${localeUrl('/hascama', 'es')}. English has no prefix.
 - Contact: ${CONTACT_EMAIL}
 
+${faqSection('en', 'Questions and answers').join('\n')}
 ## Languages
 
 ${LANGUAGES.map(

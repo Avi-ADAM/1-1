@@ -13,6 +13,8 @@
   // The about copy, one file per locale — shared with the other route that
   // renders it. `+page.js` loads the visitor's language before the first render.
   import { hasAbout, loadAbout, aboutFor } from '$lib/content/about.js';
+  // Questions and answers, for the languages that have their own (see faq.js).
+  import { loadFaq, faqFor } from '$lib/content/faq.js';
 
   // ── Infographic images (place in /static/infographics/) ──────────────────
   //const INFOGRAPHIC_1 = '/he/infographic-consensus.png'; // unnamed.png  → rename
@@ -73,6 +75,14 @@
     }
   };
   let consensus = $derived(CONSENSUS[currentLang] || CONSENSUS.en);
+  let faq = $state(untrack(() => faqFor(currentLang)));
+  $effect(() => {
+    const code = currentLang;
+    loadFaq(code).then((f) => {
+      if (code === currentLang) faq = f;
+    });
+  });
+
   let isRTL = $derived(RTL_LOCALES.includes(currentLang));
 
   // The STA"M font is a Hebrew scribal typeface — it says nothing in Persian,
@@ -323,6 +333,35 @@
       </p>
     </div>
   </div>
+
+  <!-- ── Questions and answers ─────────────────────────────────────────── -->
+  {#if faq}
+    <section id="faq" class="max-w-3xl mx-auto px-6 pb-12" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="text-2xl sm:text-3xl font-bold text-pink-400 mb-6 text-center">
+        {faq.title}
+      </h2>
+      <div class="space-y-3">
+        {#each faq.items as item, i (i)}
+          <details
+            class="group rounded-2xl bg-white/5 border border-white/10 open:border-pink-500/30 open:bg-white/[0.07] transition-colors"
+          >
+            <summary
+              class="cursor-pointer list-none flex items-start justify-between gap-4 p-5 text-white font-semibold leading-snug"
+            >
+              <h3 class="text-base sm:text-lg">{item.q}</h3>
+              <span
+                class="shrink-0 text-pink-400 text-xl leading-none transition-transform group-open:rotate-45"
+                aria-hidden="true">+</span
+              >
+            </summary>
+            <p class="px-5 pb-5 -mt-1 text-white/80 leading-relaxed whitespace-pre-line">
+              {item.a}
+            </p>
+          </details>
+        {/each}
+      </div>
+    </section>
+  {/if}
 
   <!-- ── CTA ────────────────────────────────────────────────────────────── -->
   <div class="max-w-xl mx-auto px-6 pb-10 text-center">
