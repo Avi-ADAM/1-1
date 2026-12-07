@@ -29,7 +29,13 @@ export const EVENTS = Object.freeze({
   /** The form stopped them, and where: name | email | countries | already | error. */
   agreement_sign_invalid: ['field'],
   /** /api/chezin accepted the signature. `back` = where it sends them: main | sister | agent | stay. */
-  agreement_sign_ok: ['from', 'back']
+  agreement_sign_ok: ['from', 'back'],
+  /**
+   * Once per tab, where the visit came from ($lib/func/arrival.js): `source`
+   * a bucket (google | chatgpt | facebook | direct ...), `kind` search | ai |
+   * social | site | tagged | direct, `lang` the page's language, `page` about | hascama | ...
+   */
+  agreement_arrive: ['source', 'kind', 'lang', 'page']
 });
 
 /** The 1lev1.com website in our Umami. Public by nature: it is in every page. */

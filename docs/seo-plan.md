@@ -15,7 +15,7 @@
 | 5 — שאלות ותשובות בסוף עמוד הבית (`translations/<code>/faq.json`), כ־FAQPage ב־JSON-LD וב־llms.txt: ✅ עברית, אנגלית. שאר השפות — ⏳ (שפה בלי קובץ לא מציגה שאלות) | חלקי |
 | 6 — תמונת שיתוף לכל שפה: `static/og/<code>.jpg`, נוצרות ב־`node scripts/og-images.js` (להריץ שוב אחרי שינוי כותרת או כפתור) | ✅ |
 | 7 — `robots.txt` מפורש ל־AI, `/llms.txt`, `/<lang>/llms.txt`, `/llms-full.txt` | ✅ · Bing/IndexNow, ויקידאטה, אזכורים — ⏳ (דורש את המשתמש) |
-| 8 — מדידה | ⏳ |
+| 8 — מדידה: אירוע `agreement_arrive` (מקור ההגעה, כולל צ'אטים, ושפה) ב־pulse.1lev1.com, ומדריך ב־[seo-measurement.md](seo-measurement.md). IndexNow: `node scripts/indexnow.js` | ✅ |
 
 ---
 

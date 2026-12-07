@@ -2,9 +2,14 @@ import { browser } from '$app/environment';
 import { locale, loadTranslations } from '$lib/translations';
 import { splitLocalePath, BARE_LOCALE } from '$lib/config/localePath.js';
 import { loadPulse } from '$lib/func/pulse.js';
+import { reportArrival } from '$lib/func/arrival.js';
 
 // Our own analytics (pulse.1lev1.com), beside Vercel's: see $lib/func/pulse.js.
-if (browser) loadPulse();
+// The arrival (where the visit came from) is read now, on the landing page.
+if (browser) {
+  loadPulse();
+  reportArrival();
+}
 
 export const load = async ({ url, data }) => {
   // The language is the URL's (`/es/...`, or English for a bare path). Read
