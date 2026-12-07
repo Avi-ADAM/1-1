@@ -1,4 +1,5 @@
 <script>
+  import { page } from '$app/state';
   import { lhref } from '$lib/func/lhref.js';
   import { t, locale } from '$lib/translations';
   import LanguageSelect from '$lib/components/LanguageSelect.svelte';
@@ -25,7 +26,13 @@
   // from the cookie / ?lang= / Accept-Language on the server. Deriving it
   // (rather than starting at 'he' and correcting after hydration) means the
   // server already renders this page in the visitor's own language.
-  let currentLang = $derived(hasAbout($locale) ? $locale : DEFAULT_LOCALE);
+  // The page's own language (from its URL, via the layout's load) rather than
+  // the i18n store: on the server that store is shared by every request, so
+  // two requests at once could render one language's page with the other's
+  // copy, or with copy not loaded at all.
+  let currentLang = $derived(
+    hasAbout(page.data.lang) ? page.data.lang : DEFAULT_LOCALE
+  );
   let activeTab = $state(0);
 
   // ── Background image rotation ─────────────────────────────────────────────
