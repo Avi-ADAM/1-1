@@ -86,14 +86,18 @@
           ? 'opacity-100 scale-105'
           : 'opacity-0 scale-100'}"
       >
-        <picture>
-          <source srcset="/bg/{bg}.png" type="image/webp" />
-          <img
-            src="/bg/{bg}.png"
-            alt={content.heroSubtitle}
-            class="w-full h-full object-cover"
-          />
-        </picture>
+        <!-- WebP at 2400px wide: about 80 KB instead of 7-8 MB of PNG.
+             Only the first slide loads up front; the next one waits. -->
+        <img
+          src="/bg/{bg}.webp"
+          alt={content.heroSubtitle}
+          width="2400"
+          height="526"
+          loading={i === 0 ? 'eager' : 'lazy'}
+          fetchpriority={i === 0 ? 'high' : 'auto'}
+          decoding="async"
+          class="w-full h-full object-cover"
+        />
       </div>
     {/each}
 
@@ -374,8 +378,12 @@
     style="aspect-ratio: 1881/836; min-height: 300px;"
   >
     <img
-      src="/bg/1.png"
+      src="/bg/1.webp"
       alt="background decoration"
+      width="1600"
+      height="711"
+      loading="lazy"
+      decoding="async"
       class="w-full h-full object-cover"
     />
     <!-- Gradient: Dimmed at top, full brightness at bottom -->
