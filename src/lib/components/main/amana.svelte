@@ -39,6 +39,18 @@
 
   // The signup funnel on pulse.1lev1.com ($lib/func/pulse.js): the form was shown.
   onMount(() => pulse('agreement_view', { from: signatureSource() }));
+  // A page served from the CDN carries no visitor country (see hooks.server.js),
+  // so ask for it once here to order the country picker.
+  let geoFromApi = $state(null);
+  onMount(() => {
+    if (page.data?.geoCountry) return;
+    fetch('/api/geo')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((body) => {
+        if (body?.country) geoFromApi = body.country;
+      })
+      .catch(() => {});
+  });
 
   function find_contry_id(contry_name_arr) {
     var arr = [];
@@ -384,7 +396,7 @@
       acceptLanguage:
         page.data?.userAgent ??
         (browser && navigator.languages ? navigator.languages.join(',') : null),
-      geoCountry: page.data?.geoCountry ?? null
+      geoCountry: page.data?.geoCountry ?? geoFromApi
     }).map((c) => countryNames.get(c.value))
   );
   // Switching language keeps the chosen countries, renamed into the new one.
