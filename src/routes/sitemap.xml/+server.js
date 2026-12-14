@@ -38,7 +38,9 @@ ${urls}
   return new Response(body, {
     headers: {
       'Content-Type': 'application/xml',
-      'Cache-Control': 'public, max-age=3600'
+      // s-maxage lets Vercel's CDN keep it: without it every request rebuilt the
+      // ~2.6 MB file in a function (Fast Origin Transfer).
+      'Cache-Control': 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800'
     }
   });
 }

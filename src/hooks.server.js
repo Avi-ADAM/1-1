@@ -153,6 +153,29 @@ function preferredBareRedirect(event) {
   return localizePath(url.pathname, preferred) + url.search;
 }
 
+/** Cookies that mark a signed-in visitor; their pages are never shared. */
+const SIGNED_IN_COOKIES = ['jwt', 'id', 'un', 'email'];
+
+/**
+ * A page that Vercel's CDN may keep and serve to everyone: a document request
+ * for a URL with a language prefix (`/es/hascama`), from a visitor who is not
+ * signed in. Bare English URLs are left out, because they redirect by the
+ * visitor's cookie and browser language, which the CDN would not see.
+ */
+function isShareablePage(event) {
+  if (!isDocumentRequest(event)) return false;
+  if (!splitLocalePath(event.url.pathname).code) return false;
+  return !SIGNED_IN_COOKIES.some((name) => event.cookies.get(name));
+}
+
+/**
+ * How long the CDN keeps a shareable page: an hour fresh, then served stale
+ * for up to a day while one request rebuilds it in the background. Crawlers
+ * walking every language were rebuilding every page in a function on every
+ * visit (Fast Origin Transfer). A new deployment starts with an empty cache.
+ */
+const SHARED_PAGE_CACHE = 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400';
+
 /** @type {import('@sveltejs/kit').Handle} */
 export async function handle({ event, resolve }) {
   if (isDocumentRequest(event)) {
@@ -173,11 +196,17 @@ export async function handle({ event, resolve }) {
   // requests, so a slow page could render with another visitor's language.
   const lang = getLanguage(event);
 
+  const shareable = isShareablePage(event);
+
   event.locals.lang = lang;
-  event.locals.userAgent = event.request.headers.get('accept-language');
+  // A page the CDN shares must not carry one visitor's browser language or
+  // country: the picker then reads navigator.languages and /api/geo instead.
+  event.locals.userAgent = shareable ? null : event.request.headers.get('accept-language');
   // The country Vercel's edge places this request's IP in: coarse, from the
   // request itself, never the device's location. Orders the country picker.
-  event.locals.geoCountry = event.request.headers.get('x-vercel-ip-country') || null;
+  event.locals.geoCountry = shareable
+    ? null
+    : event.request.headers.get('x-vercel-ip-country') || null;
   event.locals.isDesktop = event.request.headers.get('sec-ch-ua-mobile') === '?0';
   event.locals.tok = event.cookies.get('jwt') || false;
   event.locals.uid = event.cookies.get('id') || false;
@@ -191,7 +220,7 @@ export async function handle({ event, resolve }) {
 
   const seo = pageSeo(lang, splitLocalePath(event.url.pathname).path);
 
-  return await resolve(event, {
+  const response = await resolve(event, {
     transformPageChunk: ({ html }) => {
       let out = fill(html, '%lang%', esc(lang));
       out = fill(out, '%title%', esc(seo.title));
@@ -202,6 +231,16 @@ export async function handle({ event, resolve }) {
       return out;
     }
   });
+
+  if (
+    shareable &&
+    response.status === 200 &&
+    !response.headers.has('cache-control') &&
+    !response.headers.has('set-cookie')
+  ) {
+    response.headers.set('cache-control', SHARED_PAGE_CACHE);
+  }
+  return response;
 }
 
 // Uncomment if using Sentry
