@@ -212,16 +212,10 @@ regHelperL = 0;
   }
 </script>
 
-<svelte:head>
-  <script>
-    nl_pos = 'br';
-    nl_color = 'pink';
-    nl_compact = '1';
-    nl_accordion = '1';
-  </script>
-  <script src="https://1lev1.com/nagishli.js?v=2.3" charset="utf-8" defer>
-  </script>
-</svelte:head>
+<!-- The NagishLi toolbar was loaded here from https://1lev1.com/nagishli.js.
+     The main site removed that file in August 2026 (it never ran: the library
+     needs a <nagishli> element no page had, and jQuery 1.8 from a CDN), so every
+     visit to this page asked www for a script that answers 404. -->
 
 <div class="main">
   {#if kvar}
