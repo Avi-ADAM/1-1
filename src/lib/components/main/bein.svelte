@@ -163,82 +163,9 @@
       ti: "ስምምዕኹም ተቐቢልና ኢና 💗",
       ln: "Boyokani na yo ezwami 💗"
     },
-    number: {
-      he: 'מספר החתימה שלך: {n}',
-      en: 'You are signer #{n}',
-      ar: 'أنت الموقّع رقم {n}',
-      fa: 'شما امضاکنندهٔ شمارهٔ {n} هستید',
-      es: 'Eres la firma n.º {n}',
-      fr: 'Vous êtes la signature n° {n}',
-      de: 'Du bist Unterschrift Nr. {n}',
-      hu: 'Te vagy a(z) {n}. aláíró',
-      ru: 'Ваша подпись № {n}',
-      zh: '你是第 {n} 位签署者',
-      ja: 'あなたは {n} 人目の署名者です',
-      pt: "Você é a pessoa signatária nº {n}",
-      id: "Anda penanda tangan ke-{n}",
-      hi: "आप हस्ताक्षर करने वाले {n}वें व्यक्ति हैं",
-      bn: "আপনি {n} নম্বর স্বাক্ষরকারী",
-      ur: "آپ دستخط کرنے والے {n}ویں فرد ہیں",
-      tr: "{n}. imzacı sizsiniz",
-      vi: "Bạn là người ký thứ {n}",
-      it: "Sei la firma n. {n}",
-      ko: "당신은 {n}번째 서명자입니다",
-      fil: "Ikaw ang ika-{n} na lumagda",
-      sw: "Wewe ni msaini wa {n}",
-      ha: "Kai ne mai sa hannu na {n}",
-      jv: "Kowé sing tandha tangan nomer {n}",
-      th: "คุณคือผู้ลงนามคนที่ {n}",
-      am: "እርስዎ {n}ኛው ፈራሚ ነዎት",
-      mr: "तुम्ही {n} वे स्वाक्षरीकर्ते आहात",
-      te: "మీరు {n}వ సంతకందారు",
-      ta: "நீங்கள் {n}-வது கையெழுத்திட்டவர்",
-      gu: "તમે {n}મા સહી કરનાર છો",
-      kn: "ನೀವು {n}ನೇ ಸಹಿದಾರರು",
-      pa: "ਤੁਸੀਂ {n}ਵੇਂ ਦਸਤਖ਼ਤ ਕਰਨ ਵਾਲੇ ਹੋ",
-      pnb: "تُسیں {n}ویں دستخط کرن والے او",
-      pl: "Twój podpis ma numer {n}",
-      uk: "Ваш підпис має номер {n}",
-      nl: "Je handtekening heeft nummer {n}",
-      ro: "Semnătura ta are numărul {n}",
-      ms: "Tandatangan anda bernombor {n}",
-      yo: "Nọ́ńbà ìfọwọ́sí rẹ ni {n}",
-      ig: "Mbinye aka gị bụ nọmba {n}",
-      om: "Mallattoon kee lakkoofsa {n}",
-      uz: "Imzoingiz raqami {n}",
-      az: "İmzanızın nömrəsi {n}",
-      my: "သင့်လက်မှတ် နံပါတ်မှာ {n}",
-      or: "ଆପଣଙ୍କ ଦସ୍ତଖତର ନମ୍ବର {n}",
-      ml: "നിങ്ങളുടെ ഒപ്പിന്റെ നമ്പർ {n}",
-      ne: "तपाईंको हस्ताक्षर नम्बर {n} हो",
-      si: "ඔබේ අත්සනේ අංකය {n}",
-      ps: "ستاسو د لاسلیک شمېره {n} ده",
-      ckb: "ژمارەی واژووەکەت {n}ە",
-      ku: "Hejmara îmzeya te {n} e",
-      su: "Tanda tangan anjeun nomer {n}",
-      el: "Η υπογραφή σου έχει τον αριθμό {n}",
-      cs: "Váš podpis má číslo {n}",
-      sv: "Din underskrift har nummer {n}",
-      kk: "Қолтаңбаңыздың нөмірі — {n}",
-      zu: "Isiginesha yakho iyinombolo {n}",
-      xh: "Umtyikityo wakho yinombolo {n}",
-      so: "Saxiixaagu waa lambarka {n}",
-      rw: "Umukono wawe ni nimero {n}",
-      sn: "Siginecha yako inhamba {n}",
-      km: "ហត្ថលេខារបស់អ្នកជាលេខ {n}",
-      bg: "Вашият подпис е номер {n}",
-      sr: "Ваш потпис је број {n}",
-      hr: "Vaš potpis je broj {n}",
-      da: "Din underskrift er nummer {n}",
-      fi: "Allekirjoituksesi on numero {n}",
-      no: "Signaturen din er nummer {n}",
-      sk: "Váš podpis má číslo {n}",
-      be: "Ваш подпіс мае нумар {n}",
-      hy: "Ձեր ստորագրության համարն է {n}",
-      ka: "თქვენი ხელმოწერის ნომერია {n}",
-      ti: "ፊርማኹም ቁጽሪ {n} እዩ",
-      ln: "Sinyatili na yo ezali motango {n}"
-    },
+    // How many have signed so far. Every other language says it with the
+    // counter of the agreement page (love.hascama.counter).
+    number: { he: 'מספר החותמים עד עכשיו: {n}' },
     headline: {
       he: 'הצעד הבא: להסביר לשני אנשים',
       en: 'Next step: explain it to two people',
@@ -1314,6 +1241,11 @@
   const pick = (/** @type {Record<string,string>} */ map) => map[$lang] ?? map.en;
   const fill = (/** @type {string} */ s, /** @type {Record<string, string|number>} */ v) =>
     s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
+  let countLine = $derived(
+    T.number[$lang]
+      ? fill(T.number[$lang], { n: idx.toLocaleString() })
+      : $t('love.hascama.counter', { count: idx.toLocaleString() })
+  );
 
   // ── personal link ──────────────────────────────────────────────────────
   /** @param {string} key */
@@ -1413,7 +1345,7 @@
       <p class="received">
         {pick(T.received)}
         {#if idx > 1}
-          <span class="num">· {fill(pick(T.number), { n: idx.toLocaleString() })}</span>
+          <span class="num">· {countLine}</span>
         {/if}
       </p>
     </header>
