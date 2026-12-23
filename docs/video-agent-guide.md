@@ -58,9 +58,9 @@
 
 **קונטקסט:** אנימציית מידע (Remotion). ציר של שלוש מדרגות: היום / כשכל המדינה / כשכל האנושות. מדגישים: אף אחד לא מוותר על כלום לבד — הכול בהדדיות מלאה ובו-זמנית.
 
-- **עברית:** "ההסכמה בנויה כמו מדרגות: היום — אני מתחייב רק על עצמי. כשכל המדינה שלי תסכים — נניח יחד את הנשק האישי. וכשכל האנושות תסכים — יתפרקו כל הצבאות בו-זמנית. אף אחד לא מוותר לבד. אף אחד לא ראשון. רק ביחד."
-- **English:** "The agreement is built like steps: today — I commit only for myself. When my whole country agrees — we lay down our personal weapons together. And when all of humanity agrees — every army disarms at the same moment. No one gives up anything alone. No one goes first. Only together."
-- **العربية:** "الاتفاقية مبنية كدرجات سُلَّم: اليوم — ألتزم عن نفسي فقط. عندما يوافق بلدي كله — نضع السلاح الشخصي معًا. وعندما توافق البشرية كلها — تُنزع أسلحة كل الجيوش في اللحظة نفسها. لا أحد يتنازل وحده. لا أحد يبدأ أولًا. فقط معًا."
+- **עברית:** "ההסכמה בנויה כמו מדרגות: היום — אני מתחייב רק על עצמי. כשכל המדינה שלי תרגיש בטוחה — נשמור זה על זה בלי שוטרים חמושים. וכשכל האנושות תרגיש בטוחה — יתפרקו כל הצבאות בו-זמנית. אף אחד לא מוותר לבד. אף אחד לא ראשון. רק ביחד."
+- **English:** "The agreement is built like steps: today — I commit only for myself. When my whole country feels safe — we look out for one another without armed police. And when all of humanity feels safe — every army disarms at the same moment. No one gives up anything alone. No one goes first. Only together."
+- **العربية:** "الاتفاقية مبنية كدرجات سُلَّم: اليوم — ألتزم عن نفسي فقط. عندما يشعر بلدي كله بالأمان — نحمي بعضنا بعضًا من دون شرطة مسلحة. وعندما تشعر البشرية كلها بالأمان — تُنزع أسلحة كل الجيوش في اللحظة نفسها. لا أحد يتنازل وحده. لا أحد يبدأ أولًا. فقط معًا."
 
 ### סצנה 6 — המפה החיה (50–58 שנ')
 
