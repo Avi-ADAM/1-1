@@ -51,25 +51,23 @@
         "error_name": "Ana buƙatar suna",
         "error_email": "Ana buƙatar ingantaccen imel",
         "error_country": "Zaɓi aƙalla wuri ɗaya",
-        "error_name_taken": "An riga an ɗauki wannan sunan",
         "submit_button": "Na amince 💗"
     },
     "declaration": {
         "title": "Sanarwar 'Yancin Kai ta {{name}}:",
-        "body_1": "Ni, {{name}}, ba zan taɓa amfani da tashin hankali ko cutar da kowa ba.",
-        "body_2": "Domin ni, {{name}}, ba na so in zama wanda tashin hankali ya shafa, kuma domin babu wani iko, daraja, manufa, imani, kuɗi ko amfani da zai halatta cutar da rayuwar mutum ta hanyar tashin hankali ko tilastawa.",
-        "body_3_start": "Ban da haka, na yi alƙawarin ƙirƙira, gudanarwa da warware saɓani a dandalin ",
-        "body_3_end": " ta hanyar amincewar juna.",
-        "body_4": "Lokacin da dukkan {{countries}} ta sa hannu kan wannan Yarjejeniya, ni, {{name}}, zan ajiye makamaina da 'yan sanda masu makami da ke aiki a madadin Ƙasar {{countries}}.",
-        "body_5": "Zan kuma ajiye makaman sojojin {{countries}} lokacin da dukkan 'yan Adam suka sa hannu kan wannan Yarjejeniya.",
-        "body_6": "Na yarda da alherin da ke cikin ɗan Adam, kuma ina fata cewa lokacin da dukkan 'yan Adam suka sa hannu kan wannan Yarjejeniya, tashin hankali, rikici da tilastawa ba za su ƙara zama hanyar sadarwa tsakanin mutane ba.",
+        "body_1": "Ni, {{name}}, ba na so in cutar da kowane mutum, kuma ba zan taɓa cutar da kowane mutum ba.",
+        "body_2": "Domin a ra'ayina babu wani iko, daraja, manufa, imani, kuɗi ko amfani da zai iya halatta cutar da mutum, tashin hankali da tilastawa da ƙarfi.",
+        "body_3_start": "Ni, {{name}}, kullum zan ƙirƙira kuma in gudanar da haɗin gwiwa a dandalin ",
+        "body_3_end": ", in kuma warware saɓanin da ke cikinsu, ta hanyar amincewar juna kaɗai.",
+        "body_4": "Lokacin da dukkan al'ummar {{countries}} suka amince da wannan Yarjejeniya suka kuma rayu bisa gare ta, ni, {{name}}, tare da duk sauran mutane, zan ajiye makamaina da 'yan sanda masu makami da Ƙasar {{countries}} take naɗawa da sunana, kuma za mu rayu bisa amincewar juna.",
+        "body_5": "Lokacin da dukkan 'yan Adam suka amince da wannan Yarjejeniya suka kuma rayu bisa gare ta, ni, {{name}}, zan ajiye makaman sojojin {{countries}}, yayin da dukkan sojojin duniya suke ajiye nasu makaman a lokaci guda, kuma za mu zama al'ummar ɗan Adam marar makamai kuma mai 'yanci.",
+        "body_6": "Na dogara ga ainihin alherin da ke cikin ɗan Adam, don haka ina fata kuma ina sa rai cewa lokacin da dukkan 'yan Adam suka amince, tashin hankali, faɗa da tilastawa da ƙarfi za su daina zama hanyar sadarwar mutane.",
         "title_empty": "Sanarwata:",
         "default_name": "wanda ya sa hannu a ƙasa",
-        "step1_title": "Mataki na Farko — Daga Yau",
-        "step2_title": "Mataki na Biyu — Idan Dukkan Ƙasata ta Shiga",
-        "step3_title": "Mataki na Uku — Idan Dukkan 'Yan Adam Suka Shiga",
-        "mutual_badge": "Yana aiki ne kawai idan akwai cikakkiyar daidaito a lokaci guda",
-        "reassurance": "Ƙaramin bayani amma mai muhimmanci: mataki na biyu da na uku suna aiki ne kawai idan akwai cikakkiyar daidaito daga kowane ɓangare. Har zuwa lokacin, ba ka bar komai ba. Ka sa hannu ne kawai a kan wanda kake a yau."
+        "step1_title": "Daga Yau",
+        "step2_title": "Idan Dukkan Ƙasata ta Shiga",
+        "step3_title": "Idan Dukkan 'Yan Adam Suka Shiga",
+        "reassurance": "Mataki na biyu da na uku suna aiki ne kawai idan akwai cikakkiyar daidaito daga kowane ɓangare. Har zuwa lokacin, ba ka bar komai ba."
     },
     "status": {
         "loading": "a jira ɗan lokaci",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Yarjejeniyar Duniya don 'Yanci",
         "about_fabric_body": "Ɗaya daga cikin saƙoƙin 1💗1 ita ce Yarjejeniyar Duniya don 'Yanci. Manufarta ita ce haɗa amincewar 'yan Adam kan rayuwa ta 'yanci. Saboda saƙoƙin 1💗1 suna aiki cikin 'yanci, amincewa da wannan sharaɗi ne na rajista.",
         "how_works": "Yaya yake aiki?",
-        "step1": "Cika sunanka, wurinka da imel a sama — rubutun zai dace da kai",
-        "step2": "Danna maɓallin duniya don aika yarjejeniyar",
         "step3": "Nan take rajistar 1💗1 za ta buɗe",
         "visit_1lev1": "Ziyarci 1💗1",
         "label": "Harshe"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Dukkanmu mun riga mun amince da duniya babu tashin hankali. Mu tabbatar da hakan.",
+        "headline": "Dukkanmu mun riga mun amince da duniya babu tashin hankali",
         "counter": "Mutane {{count}} sun riga sun yi sanarwa",
-        "explain_1_title": "Matsalar",
-        "explain_1": "A kowane harshe da al'ada mutane suna son abu ɗaya: rayuwa babu tashin hankali da tilastawa. Duk da haka akwai yaƙe-yaƙe.",
-        "explain_2_title": "Gaskiya mai sauƙi",
-        "explain_2": "Yawancin mutane masu shiru sun amince. Kawai ba a taɓa ƙirga su ba.",
-        "explain_3_title": "Mafita",
-        "explain_3": "Shafi ɗaya, sanarwa ɗaya ta kai — tafiyar matakai biliyan 9. Wannan matakin naka ne."
+        "lead": "A kowane harshe da al'ada mutane suna son abu ɗaya: rayuwa babu tashin hankali da tilastawa. Duk da haka akwai yaƙe-yaƙe.",
+        "clean_view": "Sauƙaƙan kallo"
     },
     "lovemap": {
         "live": "Kai tsaye · ana sabuntawa kowane minti",

@@ -1,4 +1,4 @@
-// Orders the country picker of the declaration form (amana.svelte) for the
+// Orders the country picker of the declaration form (agreement/Agreement.svelte) for the
 // person reading it: the country their request comes from first, then the
 // regions their browser's languages name, then the countries that speak the
 // page's language, then everyone else alphabetically in that language.
@@ -7,7 +7,7 @@
 // edge's IP country (`x-vercel-ip-country`) and region subtags such as the
 // `IL` of `he-IL` in Accept-Language. Never the device's precise location.
 
-/** ISO 3166-1 alpha-2 for each country row id (Strapi ids, as in amana.svelte). */
+/** ISO 3166-1 alpha-2 for each country row id (Strapi ids, as in agreement/countryRows.js). */
 export const ISO_BY_ID = {
   1: 'AL', 2: 'AS', 3: 'AO', 4: 'AI', 5: 'AQ', 6: 'AG', 7: 'AD', 8: 'AR', 9: 'AW',
   10: 'AU', 11: 'AF', 12: 'AT', 13: 'DZ', 14: 'AM', 15: 'AZ', 16: 'BS', 17: 'BH',

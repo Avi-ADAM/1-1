@@ -51,25 +51,23 @@
         "error_name": "A név megadása kötelező",
         "error_email": "Adj meg egy érvényes e-mail-címet",
         "error_country": "Válassz legalább egy helyet",
-        "error_name_taken": "Ez a név már foglalt",
         "submit_button": "Egyetértek 💗"
     },
     "declaration": {
         "title": "{{name}} függetlenségi nyilatkozata:",
-        "body_1": "Én, {{name}}, senkit sem akarok bántani, és soha nem fogok erőszakot alkalmazni senkivel szemben.",
-        "body_2": "Mert én, {{name}}, magam sem akarok erőszak áldozata lenni, és mert nincs olyan hatalom, eszme, cél, hit, pénz vagy érdek, amely igazolná, hogy bárki életét erőszakkal vagy kényszerrel sértsük meg.",
-        "body_3_start": "Ezen felül vállalom, hogy a ",
-        "body_3_end": " felületén minden közös munkát kölcsönös egyetértésben hozok létre és viszek tovább, és a nézeteltéréseket is így rendezem.",
-        "body_4": "Amikor {{countries}} egész lakossága aláírja ezt a megállapodást, én, {{name}}, a többiekkel együtt lemondok a fegyvereimről és azokról a fegyveres rendőrökről is, akiket {{countries}} állama az én nevemben állít ki.",
-        "body_5": "Ugyanígy lemondok {{countries}} hadseregének fegyvereiről is, amikor az egész emberiség aláírja ezt a megállapodást, és a világ összes hadserege egyszerre teszi le a fegyvert.",
-        "body_6": "Hiszek az emberben rejlő alapvető jóságban, és remélem, hogy amikor az egész emberiség aláírja ezt a megállapodást, az erőszak, a harc és a kényszer megszűnik az emberi érintkezés formája lenni.",
+        "body_1": "Én, {{name}}, senkit sem akarok bántani, és soha senkit nem fogok bántani.",
+        "body_2": "Mert véleményem szerint nincs olyan hatalom, érték, cél, hit, pénz vagy érdek, amely igazolhatná egy ember bántását, az erőszakot és az erővel való kényszerítést.",
+        "body_3_start": "Én, {{name}}, a ",
+        "body_3_end": " felületén működő társulásokat mindig csak kölcsönös egyetértésben hozom létre és viszem tovább, és a bennük felmerülő nézeteltéréseket is csak így rendezem.",
+        "body_4": "Amikor {{countries}} egész lakossága egyetért ezzel a megállapodással és aszerint él, én, {{name}}, az összes többi emberrel együtt lemondok a fegyvereimről és azokról a fegyveres rendőrökről, akiket {{countries}} állama az én nevemben állít ki, és kölcsönös egyetértésben fogunk élni.",
+        "body_5": "Amikor az egész emberiség egyetért ezzel a megállapodással és aszerint él, én, {{name}}, lemondok {{countries}} hadseregének fegyvereiről, miközben a világ összes hadserege egyszerre mond le a sajátjáról, és fegyvermentes, szabad emberiséggé válunk.",
+        "body_6": "Bízom az emberben rejlő alapvető jóságban, ezért remélem és várom, hogy amikor az egész emberiség egyetért, az erőszak, a harc és az erővel való kényszerítés megszűnik az emberi érintkezés formája lenni.",
         "title_empty": "Az én nyilatkozatom:",
         "default_name": "az alulírott",
-        "step1_title": "Első fok — már a mai naptól",
-        "step2_title": "Második fok — amikor az egész országom csatlakozik",
-        "step3_title": "Harmadik fok — amikor az egész emberiség csatlakozik",
-        "mutual_badge": "Csak teljes és egyidejű kölcsönösség esetén lép életbe",
-        "reassurance": "Egy apró, de fontos megjegyzés: a második és a harmadik fok kizárólag teljes kölcsönösség mellett lép életbe. Addig semmiről nem mondtál le. Csak arra írtad alá a nevedet, aki ma is vagy."
+        "step1_title": "Már a mai naptól",
+        "step2_title": "Amikor az egész országom csatlakozik",
+        "step3_title": "Amikor az egész emberiség csatlakozik",
+        "reassurance": "A második és a harmadik fok kizárólag teljes kölcsönösség mellett lép életbe. Addig semmiről nem mondtál le."
     },
     "status": {
         "loading": "egy pillanat türelmet",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Világméretű egyetértés a szabadságról",
         "about_fabric_body": "Az 1💗1 egyik szövete a Világméretű egyetértés a szabadságról. Célja, hogy összegyűjtse az emberiség egyetértését a kényszer nélküli együttélésről. Mivel az 1💗1-en a szövetek szabadon működnek, ez az egyetértés a regisztráció előfeltétele.",
         "how_works": "Hogyan működik?",
-        "step1": "Írd be fent a neved, a helyed és az e-mail-címed — a szöveg személyre szabódik",
-        "step2": "Kattints a földgömb gombra a megállapodás elküldéséhez",
         "step3": "Közvetlenül utána megnyílik a regisztráció az 1💗1-re",
         "visit_1lev1": "Irány az 1💗1",
         "label": "Nyelv"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Egy erőszak nélküli világról már régen egyetértünk. Bizonyítsuk be.",
+        "headline": "Egy erőszak nélküli világról már régen egyetértünk",
         "counter": "{{count}} ember már nyilatkozott",
-        "explain_1_title": "A gond",
-        "explain_1": "Minden nyelven és minden kultúrában ugyanazt akarják az emberek: erőszak és kényszer nélküli életet. Háborúk mégis vannak.",
-        "explain_2_title": "Az egyszerű igazság",
-        "explain_2": "A csendes többség egyetért. Csak eddig soha senki nem számolta meg.",
-        "explain_3_title": "A megoldás",
-        "explain_3": "Egy oldal, egy személyes nyilatkozat — kilencmilliárd lépésnyi út. Ez a lépés a tiéd."
+        "lead": "Minden nyelven és minden kultúrában ugyanazt akarják az emberek: erőszak és kényszer nélküli életet. Háborúk mégis vannak.",
+        "clean_view": "Letisztult nézet"
     },
     "lovemap": {
         "live": "Élő · percenként frissül",

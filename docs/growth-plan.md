@@ -19,7 +19,7 @@
   - `1.0b` (Strapi): שדה `invitedBy` (string) ב־`src/api/chezin/content-types/chezin/schema.json`.
   - `1.0main`: `/api/chezin` מקבל `invitedBy` (רק מספר, לא המזהה של החותם עצמו) וכותב אותו במוטציה נפרדת
     `chezinSetInvitedBy` (qids.js + qidsAccess.js) — best effort, כשל שם לא מפיל חתימה. בדיקות ב־`server.test.ts`.
-  - `1-1`: `src/lib/func/invitedBy.js`; נשלח מ־`amana` / `amanaen` / `amanar`.
+  - `1-1`: `src/lib/func/invitedBy.js`; נשלח מ־`agreement/Agreement.svelte`.
   - **סדר פריסה:** Strapi (1.0b) קודם, אחר כך 1.0main. ה־1-1 בטוח בכל סדר (1.0main בגרסה הישנה מתעלם מהשדה).
 - [ ] "העץ שלי" — כמה חתמו דרכי ודרכם. דורש endpoint שסופר לפי `invitedBy`. אחרי זה להציג בעמוד אחרי החתימה.
 - [ ] הורדת חיכוך: סיפור → הצהרה → שם → חתימה; אימייל אופציונלי.

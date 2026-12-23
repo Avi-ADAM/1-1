@@ -51,25 +51,23 @@
         "error_name": "Igama liyafuneka",
         "error_email": "Kufuneka i-imeyile esebenzayo",
         "error_country": "Khetha ubuncinane indawo enye",
-        "error_name_taken": "Eli gama sele lithathiwe",
         "submit_button": "Ndiyavuma 💗"
     },
     "declaration": {
         "title": "Isibhengezo Senkululeko — {{name}}:",
-        "body_1": "Mna, {{name}}, andisoze ndisebenzise ubundlobongela okanye ndenzakalise nabani na.",
-        "body_2": "Kuba mna, {{name}}, andifuni ukuba lixhoba lobundlobongela, kwaye kuba akukho gunya, xabiso, njongo, nkolo, mali okanye mdla unokuthethelela ukwenzakalisa ubomi bomntu ngobundlobongela okanye ngokunyanzela.",
-        "body_3_start": "Ngaphezu koko, ndizibophelela ekudaleni, ekulawuleni nasekusombululeni ukungavisisani kwiqonga ",
-        "body_3_end": " ngemvumelwano.",
-        "body_4": "Xa lonke ilizwe {{countries}} lisayine esi Sivumelwano, mna, {{name}}, ndiza kuyeka izixhobo zam namapolisa axhobileyo asebenzela urhulumente {{countries}}.",
-        "body_5": "Ndiza kuyeka nezixhobo zomkhosi welizwe {{countries}} xa lonke uluntu lusayine esi Sivumelwano.",
-        "body_6": "Ndiyakuthemba ukulunga kwendalo kwabantu, kwaye ndinethemba lokuba xa lonke uluntu lusayine esi Sivumelwano, ubundlobongela, iingxabano nokunyanzela kuya kuyeka ukuba yindlela abantu abanxibelelana ngayo.",
+        "body_1": "Mna, {{name}}, andifuni kwenzakalisa nawuphi na umntu, kwaye andisoze ndenzakalise nawuphi na umntu.",
+        "body_2": "Kuba ngokwembono yam akukho gunya, xabiso, njongo, nkolo, mali okanye mdla unokuthethelela ukwenzakalisa umntu, ubundlobongela nokunyanzela ngenkani.",
+        "body_3_start": "Mna, {{name}}, ndiya kuhlala ndisakha ndiqhuba intsebenziswano eqongeni ",
+        "body_3_end": ", ndisombulule nokungavisisani okukuyo, ngemvumelwano yomntu wonke kuphela.",
+        "body_4": "Xa bonke abantu belizwe {{countries}} besivuma esi Sivumelwano kwaye bephila ngokwaso, mna, {{name}}, kunye nabo bonke abanye, ndiya kuyeka izixhobo zam namapolisa axhobileyo amiselwa ngurhulumente {{countries}} egameni lam, kwaye siya kuphila ngemvumelwano.",
+        "body_5": "Xa lonke uluntu lusivuma esi Sivumelwano kwaye luphila ngokwaso, mna, {{name}}, ndiya kuyeka izixhobo zomkhosi welizwe {{countries}}, ngelixa yonke imikhosi yehlabathi iyeka izixhobo zayo ngaxeshanye, kwaye siya kuba luluntu olungenazixhobo nolukhululekileyo.",
+        "body_6": "Ndiyakuthemba ukulunga okusisiseko okusemntwini, ngoko ke ndinethemba kwaye ndilindele ukuba xa lonke uluntu luvuma, ubundlobongela, ukulwa nokunyanzela ngenkani kuya kuyeka ukuba luhlobo lonxibelelwano lwabantu.",
         "title_empty": "Isibhengezo Sam:",
         "default_name": "otyikityileyo",
-        "step1_title": "Inyathelo Lokuqala — Ukususela Namhlanje",
-        "step2_title": "Inyathelo Lesibini — Xa Lonke Ilizwe Lam Lijoyina",
-        "step3_title": "Inyathelo Lesithathu — Xa Lonke Uluntu Lujoyina",
-        "mutual_badge": "Kusebenza kuphela xa bonke bevumelana ngokupheleleyo ngaxeshanye",
-        "reassurance": "Inqaku elincinci kodwa elibalulekileyo: inyathelo lesibini nelesithathu asebenza kuphela xa bonke bevumelana ngokupheleleyo. De kube lelo xesha — akukho nto uyiyekileyo. Utyikitye kuphela oko sele ukuko namhlanje."
+        "step1_title": "Ukususela Namhlanje",
+        "step2_title": "Xa Lonke Ilizwe Lam Lijoyina",
+        "step3_title": "Xa Lonke Uluntu Lujoyina",
+        "reassurance": "Inyathelo lesibini nelesithathu asebenza kuphela xa bonke bevumelana ngokupheleleyo. De kube lelo xesha, akukho nto uyiyekileyo."
     },
     "status": {
         "loading": "nceda ulinde kancinci",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Imvumelwano Yehlabathi Ngenkululeko",
         "about_fabric_body": "Enye yee-fabric ku-1💗1 yiMvumelwano Yehlabathi Ngenkululeko. Injongo yayo kukudibanisa imvumelwano yoluntu ngobomi obukhululekileyo. Ekubeni ii-fabric ku-1💗1 zisebenza ngokukhululekileyo, ukuvumelana noku kuyimfuneko yokubhalisa.",
         "how_works": "Isebenza njani?",
-        "step1": "Gcwalisa igama lakho, indawo ne-imeyile ngentla — umbhalo uza kulungiselelwa wena",
-        "step2": "Cofa iqhosha lehlabathi ukuze uthumele isivumelwano",
         "step3": "Ukubhalisa ku-1💗1 kuya kuvuleka kwangoko emva koko",
         "visit_1lev1": "Tyelela i-1💗1",
         "label": "Ulwimi"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Sonke sele sivumelana ngehlabathi elingenabundlobongela. Masikungqine.",
+        "headline": "Sonke sele sivumelana ngehlabathi elingenabundlobongela",
         "counter": "Abantu abayi-{{count}} sele bebhengezile",
-        "explain_1_title": "Ingxaki",
-        "explain_1": "Kuzo zonke iilwimi neenkcubeko abantu bafuna into enye: ubomi obungenabundlobongela nokunyanzelwa. Kodwa iimfazwe zisekho.",
-        "explain_2_title": "Inyaniso elula",
-        "explain_2": "Uninzi oluthe cwaka luyavuma. Kuphela nje alukaze lubalwe.",
-        "explain_3_title": "Isisombululo",
-        "explain_3": "Iphepha elinye, isibhengezo esinye somntu — uhambo lwamanyathelo aziibhiliyoni ezisi-9. Eli linyathelo lakho."
+        "lead": "Kuzo zonke iilwimi neenkcubeko abantu bafuna into enye: ubomi obungenabundlobongela nokunyanzelwa. Kodwa iimfazwe zisekho.",
+        "clean_view": "Imbonakalo elula"
     },
     "lovemap": {
         "live": "Ngqo · kuhlaziywa rhoqo ngomzuzu",

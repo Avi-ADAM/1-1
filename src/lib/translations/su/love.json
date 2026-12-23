@@ -51,25 +51,23 @@
         "error_name": "Ngaran kudu dieusian",
         "error_email": "Surélék anu bener kudu dieusian",
         "error_country": "Pilih sahenteuna hiji tempat",
-        "error_name_taken": "Ngaran ieu geus dipaké",
         "submit_button": "Abdi satuju 💗"
     },
     "declaration": {
         "title": "Pernyataan Kamerdékaan — {{name}}:",
-        "body_1": "Abdi, {{name}}, moal pernah ngagunakeun kekerasan atawa nganyenyeri saha waé.",
-        "body_2": "Sabab abdi, {{name}}, teu hayang jadi korban kekerasan, sarta teu aya kakawasaan, ajén, tujuan, kapercayaan, duit atawa kapentingan anu bisa ngabenerkeun nganyenyeri nyawa manusa ku kekerasan atawa paksaan.",
-        "body_3_start": "Salian ti éta, abdi jangji pikeun nyieun, ngajalankeun jeung ngaréngsékeun pasualan dina platform ",
-        "body_3_end": " ngaliwatan kasapukan babarengan.",
-        "body_4": "Lamun sakabéh {{countries}} nandatanganan Konvénsi ieu, abdi, {{name}}, bakal ngantunkeun pakarang abdi jeung pulisi bersenjata anu ngalalakon atas nami nagara {{countries}}.",
-        "body_5": "Abdi ogé bakal ngantunkeun pakarang tentara {{countries}} lamun sakabéh umat manusa nandatanganan Konvénsi ieu.",
-        "body_6": "Abdi percaya kana kahadéan bawaan umat manusa sarta ngarep-ngarep yén lamun sakabéh umat manusa nandatanganan Konvénsi ieu, kekerasan, konflik jeung paksaan moal deui jadi cara jalma silih gaul.",
+        "body_1": "Abdi, {{name}}, teu hayang nganyenyeri saha waé jeung moal pernah nganyenyeri saha waé.",
+        "body_2": "Sabab numutkeun abdi teu aya kakawasaan, ajén, tujuan, kapercayaan, duit atawa kapentingan anu bisa ngabenerkeun nganyenyeri manusa, kekerasan jeung paksaan ku kakuatan.",
+        "body_3_start": "Abdi, {{name}}, bakal salawasna ngawangun jeung ngajalankeun kamitraan dina platform ",
+        "body_3_end": ", sarta ngaréngsékeun béda pamadegan di jerona, ngan ku kasapukan babarengan.",
+        "body_4": "Lamun sakabéh pangeusi {{countries}} satuju kana Konvénsi ieu jeung hirup luyu jeung éta, abdi, {{name}}, babarengan jeung sakabéh nu séjén, bakal ngantunkeun pakarang abdi jeung pulisi bersenjata anu diangkat ku nagara {{countries}} atas nami abdi, sarta urang bakal hirup ku kasapukan babarengan.",
+        "body_5": "Lamun sakabéh umat manusa satuju kana Konvénsi ieu jeung hirup luyu jeung éta, abdi, {{name}}, bakal ngantunkeun pakarang tentara {{countries}}, nalika sakabéh tentara di dunya sakaligus ngantunkeun pakarangna, sarta urang bakal jadi umat manusa anu tanpa pakarang jeung merdéka.",
+        "body_6": "Abdi percaya kana kahadéan dasar dina diri manusa, ku kituna abdi ngarep-ngarep jeung ngadagoan yén lamun sakabéh umat manusa satuju, kekerasan, perang jeung paksaan ku kakuatan moal deui jadi wangun komunikasi manusa.",
         "title_empty": "Pernyataan abdi:",
         "default_name": "anu nandatanganan",
-        "step1_title": "Léngkah kahiji — ti poé ieu",
-        "step2_title": "Léngkah kadua — lamun sakabéh nagara abdi gabung",
-        "step3_title": "Léngkah katilu — lamun sakabéh umat manusa gabung",
-        "mutual_badge": "Ngan lumaku ku timbal balik anu pinuh jeung sakaligus",
-        "reassurance": "Catetan leutik tapi penting: léngkah kadua jeung katilu ngan lumaku ku timbal balik anu pinuh. Nepi ka harita, anjeun teu ngantunkeun nanaon. Anjeun ngan nandatanganan saha anjeun ayeuna."
+        "step1_title": "Ti poé ieu",
+        "step2_title": "Lamun sakabéh nagara abdi gabung",
+        "step3_title": "Lamun sakabéh umat manusa gabung",
+        "reassurance": "Léngkah kadua jeung katilu ngan lumaku ku timbal balik anu pinuh. Nepi ka harita, anjeun teu ngantunkeun nanaon."
     },
     "status": {
         "loading": "antosan sakedap",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Kasapukan Dunya pikeun Kabébasan",
         "about_fabric_body": "Salah sahiji anyaman di 1💗1 nyaéta Kasapukan Dunya pikeun Kabébasan. Tujuanana ngahijikeun kasapukan umat manusa ngeunaan hirup anu bébas. Kusabab anyaman di 1💗1 jalan sacara bébas, satuju kana ieu jadi sarat pendaptaran.",
         "how_works": "Kumaha cara jalanna?",
-        "step1": "Eusian ngaran, tempat jeung surélék di luhur — téks bakal jadi pribadi",
-        "step2": "Pencét tombol globe pikeun ngirim kasapukan",
         "step3": "Langsung, pendaptaran di 1💗1 bakal dibuka",
         "visit_1lev1": "Datangan 1💗1",
         "label": "Basa"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Urang sadaya geus satuju kana dunya tanpa kekerasan. Hayu urang buktikeun.",
+        "headline": "Urang sadaya geus satuju kana dunya tanpa kekerasan",
         "counter": "{{count}} jalma geus nyieun pernyataan",
-        "explain_1_title": "Masalahna",
-        "explain_1": "Dina unggal basa jeung budaya, jalma hayang hal anu sarua: hirup tanpa kekerasan jeung paksaan. Tapi perang masih aya.",
-        "explain_2_title": "Kabeneran anu basajan",
-        "explain_2": "Mayoritas anu jempé geus satuju. Ngan can aya anu kungsi ngitung maranéhna.",
-        "explain_3_title": "Solusina",
-        "explain_3": "Hiji kaca, hiji pernyataan pribadi — perjalanan 9 miliar léngkah. Léngkah ieu milik anjeun."
+        "lead": "Dina unggal basa jeung budaya, jalma hayang hal anu sarua: hirup tanpa kekerasan jeung paksaan. Tapi perang masih aya.",
+        "clean_view": "Témbongan basajan"
     },
     "lovemap": {
         "live": "Langsung · diropéa unggal menit",

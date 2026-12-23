@@ -51,25 +51,23 @@
         "error_name": "Ad gerekli",
         "error_email": "Geçerli bir e-posta gerekli",
         "error_country": "En az bir yer seçin",
-        "error_name_taken": "Bu ad zaten alınmış",
         "submit_button": "Kabul ediyorum 💗"
     },
     "declaration": {
         "title": "{{name}} — Bağımsızlık Bildirgesi:",
-        "body_1": "Ben, {{name}}, asla şiddete başvurmayacağım ve kimseye zarar vermeyeceğim.",
-        "body_2": "Çünkü ben, {{name}}, şiddetin kurbanı olmak istemiyorum; ve hiçbir otorite, değer, amaç, inanç, para ya da çıkar, bir insanın hayatına şiddet veya zorlamayla zarar vermeyi haklı kılamaz.",
-        "body_3_start": "Ayrıca anlaşmazlıkları ",
-        "body_3_end": " platformunda karşılıklı rızayla oluşturmayı, yönetmeyi ve çözmeyi taahhüt ediyorum.",
-        "body_4": "{{countries}} halkının tamamı bu Sözleşme'yi imzaladığında, ben, {{name}}, silahlarımdan ve {{countries}} devleti adına görev yapan silahlı polisten vazgeçeceğim.",
-        "body_5": "Tüm insanlık bu Sözleşme'yi imzaladığında {{countries}} ordusunun silahlarından da vazgeçeceğim.",
-        "body_6": "İnsanlığın özündeki iyiliğe güveniyorum ve umuyorum ki tüm insanlık bu Sözleşme'yi imzaladığında şiddet, çatışma ve zorlama artık insanlar arasında bir iletişim biçimi olmaktan çıkacak.",
+        "body_1": "Ben, {{name}}, hiçbir insana zarar vermek istemiyorum ve asla hiçbir insana zarar vermeyeceğim.",
+        "body_2": "Çünkü bence hiçbir otorite, değer, amaç, inanç, para ya da çıkar, bir insana zarar vermeyi, şiddeti ve güç kullanarak zorlamayı haklı kılamaz.",
+        "body_3_start": "Ben, {{name}}, ",
+        "body_3_end": " platformundaki ortaklıkları her zaman yalnızca karşılıklı rızayla kuracak ve yürütecek, içlerindeki anlaşmazlıkları da yalnızca karşılıklı rızayla çözeceğim.",
+        "body_4": "{{countries}} halkının tamamı bu Sözleşme'yi kabul edip ona göre yaşadığında, ben, {{name}}, diğer herkesle birlikte silahlarımdan ve {{countries}} devletinin benim adıma görevlendirdiği silahlı polislerden vazgeçeceğim ve karşılıklı rızayla yaşayacağız.",
+        "body_5": "Tüm insanlık bu Sözleşme'yi kabul edip ona göre yaşadığında, dünyanın bütün orduları aynı anda silahlarından vazgeçerken ben, {{name}}, {{countries}} ordusunun silahlarından vazgeçeceğim ve silahsızlanmış, özgür bir insanlık olacağız.",
+        "body_6": "İnsanın özündeki temel iyiliğe güveniyorum; bu yüzden tüm insanlık kabul ettiğinde şiddetin, çatışmaların ve güç kullanarak zorlamanın bir insani iletişim biçimi olmaktan çıkacağını umuyor ve bekliyorum.",
         "title_empty": "Bildirgem:",
         "default_name": "aşağıda imzası bulunan",
-        "step1_title": "Birinci Adım — Bugünden İtibaren",
-        "step2_title": "İkinci Adım — Bütün Ülkem Katıldığında",
-        "step3_title": "Üçüncü Adım — Tüm İnsanlık Katıldığında",
-        "mutual_badge": "Yalnızca tam ve eşzamanlı karşılıklılıkla geçerli olur",
-        "reassurance": "Küçük ama önemli bir not: ikinci ve üçüncü adımlar yalnızca tam karşılıklılıkla geçerli olur. O zamana kadar hiçbir şeyden vazgeçmiş olmazsınız. Sadece bugün zaten olduğunuz kişi için imza atmış olursunuz."
+        "step1_title": "Bugünden İtibaren",
+        "step2_title": "Bütün Ülkem Katıldığında",
+        "step3_title": "Tüm İnsanlık Katıldığında",
+        "reassurance": "İkinci ve üçüncü adımlar yalnızca tam karşılıklılıkla geçerli olur. O zamana kadar hiçbir şeyden vazgeçmiş olmazsınız."
     },
     "status": {
         "loading": "bir saniye lütfen",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Özgürlük için Dünya Uzlaşısı",
         "about_fabric_body": "1💗1'deki dokumalardan biri Özgürlük için Dünya Uzlaşısı'dır. Amacı, insanlığın özgür bir yaşam biçimi üzerindeki uzlaşısını bir araya getirmektir. 1💗1'deki dokumalar özgürce işlediği için bu uzlaşıyı kabul etmek kaydın ön koşuludur.",
         "how_works": "Nasıl işliyor?",
-        "step1": "Yukarıya adınızı, yerinizi ve e-postanızı yazın — metin size göre kişiselleşecek",
-        "step2": "Uzlaşıyı göndermek için dünya düğmesine tıklayın",
         "step3": "Hemen ardından 1💗1 kaydı açılacak",
         "visit_1lev1": "1💗1'i ziyaret et",
         "label": "Dil"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Hepimiz zaten şiddetsiz bir dünya üzerinde uzlaşıyoruz. Hadi bunu kanıtlayalım.",
+        "headline": "Hepimiz zaten şiddetsiz bir dünya üzerinde uzlaşıyoruz",
         "counter": "{{count}} kişi şimdiden bildirdi",
-        "explain_1_title": "Sorun",
-        "explain_1": "Her dilde ve her kültürde insanlar aynı şeyi ister: şiddetsiz ve zorlamasız bir hayat. Yine de savaşlar var.",
-        "explain_2_title": "Basit gerçek",
-        "explain_2": "Sessiz çoğunluk hemfikir. Sadece hiç sayılmadı.",
-        "explain_3_title": "Çözüm",
-        "explain_3": "Tek bir sayfa, tek bir kişisel bildiri — 9 milyar adımlık bir yolculuk. Bu adım sizin."
+        "lead": "Her dilde ve her kültürde insanlar aynı şeyi ister: şiddetsiz ve zorlamasız bir hayat. Yine de savaşlar var.",
+        "clean_view": "Sade görünüm"
     },
     "lovemap": {
         "live": "Canlı · her dakika güncellenir",

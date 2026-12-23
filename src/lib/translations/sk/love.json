@@ -51,25 +51,23 @@
         "error_name": "Meno je povinné",
         "error_email": "Zadajte platný e-mail",
         "error_country": "Vyberte aspoň jedno miesto",
-        "error_name_taken": "Toto meno je už obsadené",
         "submit_button": "Súhlasím 💗"
     },
     "declaration": {
         "title": "Vyhlásenie nezávislosti — {{name}}:",
-        "body_1": "Ja, {{name}}, nikdy nepoužijem násilie ani nikomu neublížim.",
-        "body_2": "Pretože ja, {{name}}, nechcem byť obeťou násilia, a pretože neexistuje žiadna moc, hodnota, cieľ, viera, peniaze ani záujem, ktoré by ospravedlňovali ohrozenie ľudského života násilím alebo donútením.",
-        "body_3_start": "Okrem toho sa zaväzujem vytvárať, riadiť a riešiť nezhody na platforme ",
-        "body_3_end": " prostredníctvom vzájomnej dohody.",
-        "body_4": "Keď celá krajina {{countries}} pristúpi k tomuto dohovoru, ja, {{name}}, sa vzdám svojich zbraní a ozbrojených policajtov, ktorí konajú v mene štátu {{countries}}.",
-        "body_5": "Vzdám sa aj zbraní armády krajiny {{countries}}, keď k tomuto dohovoru pristúpi celé ľudstvo.",
-        "body_6": "Verím vo vrodenú dobrotu ľudstva a dúfam, že keď celé ľudstvo podpíše tento dohovor, násilie, konflikty a donútenie prestanú byť spôsobmi, akými spolu ľudia komunikujú.",
+        "body_1": "Ja, {{name}}, nechcem ublížiť žiadnemu človeku a nikdy žiadnemu človeku neublížim.",
+        "body_2": "Pretože podľa mňa neexistuje žiadna moc, hodnota, cieľ, viera, peniaze ani záujem, ktoré by mohli ospravedlniť ublíženie človeku, násilie a donútenie silou.",
+        "body_3_start": "Ja, {{name}}, budem partnerstvá na platforme ",
+        "body_3_end": " vždy vytvárať a viesť a nezhody v nich riešiť len na základe vzájomného súhlasu.",
+        "body_4": "Keď celé obyvateľstvo krajiny {{countries}} bude s týmto dohovorom súhlasiť a žiť podľa neho, ja, {{name}}, sa spolu so všetkými ostatnými vzdám svojich zbraní a ozbrojených policajtov, ktorých štát {{countries}} vymenúva v mojom mene, a budeme žiť vo vzájomnom súhlase.",
+        "body_5": "Keď celé ľudstvo bude s týmto dohovorom súhlasiť a žiť podľa neho, ja, {{name}}, sa vzdám zbraní armády krajiny {{countries}}, pričom sa svojich zbraní súčasne vzdajú všetky armády sveta, a staneme sa demilitarizovaným a slobodným ľudstvom.",
+        "body_6": "Verím v základné dobro v človeku, a preto dúfam a očakávam, že keď bude celé ľudstvo súhlasiť, násilie, boje a donútenie silou prestanú byť formou ľudskej komunikácie.",
         "title_empty": "Moje vyhlásenie:",
         "default_name": "podpísaná osoba",
-        "step1_title": "Prvý krok — odo dneška",
-        "step2_title": "Druhý krok — keď sa pridá celá moja krajina",
-        "step3_title": "Tretí krok — keď sa pridá celé ľudstvo",
-        "mutual_badge": "Platí iba pri úplnej a súčasnej vzájomnosti",
-        "reassurance": "Malá, ale dôležitá poznámka: druhý a tretí krok platia iba pri úplnej vzájomnosti. Dovtedy sa ničoho nevzdávate. Len podpisujete to, kým už dnes ste."
+        "step1_title": "Odo dneška",
+        "step2_title": "Keď sa pridá celá moja krajina",
+        "step3_title": "Keď sa pridá celé ľudstvo",
+        "reassurance": "Druhý a tretí krok platia iba pri úplnej vzájomnosti. Dovtedy sa ničoho nevzdávate."
     },
     "status": {
         "loading": "moment, prosím",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Celosvetový konsenzus za slobodu",
         "about_fabric_body": "Jedným z tkanív na 1💗1 je Celosvetový konsenzus za slobodu. Jeho cieľom je zjednotiť súhlas ľudstva so slobodným konaním. Keďže tkanivá na 1💗1 fungujú slobodne, súhlas s ním je podmienkou registrácie.",
         "how_works": "Ako to funguje?",
-        "step1": "Vyplňte vyššie svoje meno, miesto a e-mail — text sa prispôsobí vám",
-        "step2": "Kliknutím na tlačidlo so zemeguľou odošlite dohodu",
         "step3": "Hneď potom sa otvorí registrácia do 1💗1",
         "visit_1lev1": "Navštíviť 1💗1",
         "label": "Jazyk"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Na svete bez násilia sa už všetci zhodneme. Dokážme to.",
+        "headline": "Na svete bez násilia sa už všetci zhodneme",
         "counter": "{{count}} ľudí sa už vyjadrilo",
-        "explain_1_title": "Problém",
-        "explain_1": "V každom jazyku a kultúre chcú ľudia to isté: život bez násilia a donútenia. A predsa sú vojny.",
-        "explain_2_title": "Jednoduchá pravda",
-        "explain_2": "Mlčiaca väčšina súhlasí. Len ju nikto nikdy nespočítal.",
-        "explain_3_title": "Riešenie",
-        "explain_3": "Jedna stránka, jedno osobné vyhlásenie — cesta 9 miliárd krokov. Tento krok je váš."
+        "lead": "V každom jazyku a kultúre chcú ľudia to isté: život bez násilia a donútenia. A predsa sú vojny.",
+        "clean_view": "Jednoduché zobrazenie"
     },
     "lovemap": {
         "live": "Naživo · aktualizuje sa každú minútu",

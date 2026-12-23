@@ -18,7 +18,8 @@ const ALIASES = {
 /** Country rows in Strapi that are counted as Palestine on the map. */
 const PALESTINE_IDS = new Set([167, 246]);
 
-function mapName(country) {
+/** The name the map files use for a Strapi country row. @param {{ id: number, name: string }} country */
+export function mapName(country) {
   if (PALESTINE_IDS.has(country.id)) return 'Palestine';
   return ALIASES[country.name] ?? country.name;
 }

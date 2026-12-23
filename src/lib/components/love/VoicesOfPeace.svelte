@@ -75,10 +75,10 @@
   </div>
 
   <div class="controls">
-    <!-- In a right-to-left page the row is mirrored, so are the glyphs. -->
-    <button class="arrow" onclick={() => go(-1)} aria-label={copy.ui.prev}>{dir === 'rtl' ? '›' : '‹'}</button>
+    <!-- ‹ and › are brackets to the browser: it mirrors them itself in right-to-left text. -->
+    <button class="arrow" onclick={() => go(-1)} aria-label={copy.ui.prev}>‹</button>
     <span class="pos" dir="ltr">{index + 1} / {list.length}</span>
-    <button class="arrow" onclick={() => go(1)} aria-label={copy.ui.next}>{dir === 'rtl' ? '‹' : '›'}</button>
+    <button class="arrow" onclick={() => go(1)} aria-label={copy.ui.next}>›</button>
     <a class="all" href={lhref('/quotes')}>{copy.ui.all} <span aria-hidden="true">{dir === 'rtl' ? '←' : '→'}</span></a>
   </div>
 </section>

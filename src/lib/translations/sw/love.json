@@ -51,25 +51,23 @@
         "error_name": "Jina linahitajika",
         "error_email": "Barua pepe sahihi inahitajika",
         "error_country": "Chagua angalau mahali pamoja",
-        "error_name_taken": "Jina hili limeshachukuliwa",
         "submit_button": "Nakubali 💗"
     },
     "declaration": {
         "title": "Tamko la Uhuru la {{name}}:",
-        "body_1": "Mimi, {{name}}, sitatumia kamwe vurugu wala kumdhuru mtu yeyote.",
-        "body_2": "Kwa sababu mimi, {{name}}, sitaki kuwa mhanga wa vurugu, na kwa sababu hakuna mamlaka, thamani, lengo, imani, fedha wala maslahi yanayohalalisha kudhuru maisha ya mtu kwa vurugu au kulazimisha.",
-        "body_3_start": "Zaidi ya hayo, ninaahidi kuanzisha, kusimamia na kutatua tofauti kwenye jukwaa la ",
-        "body_3_end": " kwa makubaliano ya pande zote.",
-        "body_4": "Wakati {{countries}} yote itakapotia saini Mkataba huu, mimi, {{name}}, nitaacha silaha zangu na polisi wenye silaha wanaofanya kazi kwa niaba ya Dola ya {{countries}}.",
-        "body_5": "Pia nitaacha silaha za jeshi la {{countries}} wakati binadamu wote watakapotia saini Mkataba huu.",
-        "body_6": "Ninaamini wema ulio ndani ya ubinadamu, na ninatumaini kwamba binadamu wote watakapotia saini Mkataba huu, vurugu, migogoro na kulazimishana havitakuwa tena njia za mawasiliano kati ya watu.",
+        "body_1": "Mimi, {{name}}, sitaki kumdhuru mtu yeyote na sitamdhuru mtu yeyote kamwe.",
+        "body_2": "Kwa sababu kwa maoni yangu hakuna mamlaka, thamani, lengo, imani, fedha wala maslahi yanayoweza kuhalalisha kumdhuru mtu, vurugu na kulazimisha kwa nguvu.",
+        "body_3_start": "Mimi, {{name}}, daima nitaanzisha na kuendesha ushirikiano kwenye jukwaa la ",
+        "body_3_end": ", na kutatua tofauti ndani yake, kwa makubaliano ya pande zote pekee.",
+        "body_4": "Wakati wananchi wote wa {{countries}} watakapokubali Mkataba huu na kuishi kwa kuufuata, mimi, {{name}}, pamoja na wengine wote, nitaacha silaha zangu na polisi wenye silaha ambao Dola ya {{countries}} huwateua kwa jina langu, nasi tutaishi kwa makubaliano ya pande zote.",
+        "body_5": "Wakati binadamu wote watakapokubali Mkataba huu na kuishi kwa kuufuata, mimi, {{name}}, nitaacha silaha za jeshi la {{countries}}, huku majeshi yote ya dunia yakiacha silaha zao kwa wakati mmoja, nasi tutakuwa binadamu wasio na silaha na walio huru.",
+        "body_6": "Ninaamini wema wa msingi ulio ndani ya mwanadamu, na kwa hiyo ninatumaini na kutarajia kwamba binadamu wote watakapokubali, vurugu, mapigano na kulazimisha kwa nguvu havitakuwa tena aina ya mawasiliano ya binadamu.",
         "title_empty": "Tamko Langu:",
         "default_name": "aliyetia saini hapa chini",
-        "step1_title": "Hatua ya Kwanza — Kuanzia Leo",
-        "step2_title": "Hatua ya Pili — Nchi Yangu Yote Itakapojiunga",
-        "step3_title": "Hatua ya Tatu — Binadamu Wote Watakapojiunga",
-        "mutual_badge": "Inafanya kazi tu kwa usawa kamili na wa wakati mmoja",
-        "reassurance": "Taarifa ndogo lakini muhimu: hatua ya pili na ya tatu zinaanza kufanya kazi tu kwa usawa kamili wa pande zote. Hadi wakati huo, hujaacha chochote. Umesaini tu kwa ajili ya mtu ulivyo tayari leo."
+        "step1_title": "Kuanzia Leo",
+        "step2_title": "Nchi Yangu Yote Itakapojiunga",
+        "step3_title": "Binadamu Wote Watakapojiunga",
+        "reassurance": "Hatua ya pili na ya tatu zinaanza kufanya kazi tu kwa usawa kamili wa pande zote. Hadi wakati huo, hujaacha chochote."
     },
     "status": {
         "loading": "subiri kidogo tafadhali",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Maridhiano ya Dunia kwa Uhuru",
         "about_fabric_body": "Moja ya vitambaa kwenye 1💗1 ni Maridhiano ya Dunia kwa Uhuru. Lengo lake ni kuunganisha makubaliano ya binadamu juu ya maisha huru. Kwa kuwa vitambaa kwenye 1💗1 vinaendeshwa kwa uhuru, kukubali hili ni sharti la usajili.",
         "how_works": "Inafanyaje kazi?",
-        "step1": "Jaza jina lako, mahali na barua pepe hapo juu — maandishi yatakuwa yako binafsi",
-        "step2": "Bofya kitufe cha dunia kutuma makubaliano",
         "step3": "Usajili wa 1💗1 utafunguka mara moja baadaye",
         "visit_1lev1": "Tembelea 1💗1",
         "label": "Lugha"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Sote tayari tunakubaliana juu ya dunia isiyo na vurugu. Tuthibitishe.",
+        "headline": "Sote tayari tunakubaliana juu ya dunia isiyo na vurugu",
         "counter": "Watu {{count}} wameshatoa tamko",
-        "explain_1_title": "Tatizo",
-        "explain_1": "Katika kila lugha na utamaduni watu wanataka kitu kimoja: maisha bila vurugu wala kulazimishwa. Hata hivyo kuna vita.",
-        "explain_2_title": "Ukweli rahisi",
-        "explain_2": "Walio wengi walio kimya wanakubali. Hawajawahi tu kuhesabiwa.",
-        "explain_3_title": "Suluhisho",
-        "explain_3": "Ukurasa mmoja, tamko moja la binafsi — safari ya hatua bilioni 9. Hatua hii ni yako."
+        "lead": "Katika kila lugha na utamaduni watu wanataka kitu kimoja: maisha bila vurugu wala kulazimishwa. Hata hivyo kuna vita.",
+        "clean_view": "Mwonekano rahisi"
     },
     "lovemap": {
         "live": "Moja kwa moja · inasasishwa kila dakika",

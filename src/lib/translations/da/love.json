@@ -51,25 +51,23 @@
         "error_name": "Navn skal udfyldes",
         "error_email": "Der kræves en gyldig e-mail",
         "error_country": "Vælg mindst ét sted",
-        "error_name_taken": "Navnet er allerede taget",
         "submit_button": "Jeg er enig 💗"
     },
     "declaration": {
         "title": "Uafhængighedserklæring — {{name}}:",
-        "body_1": "Jeg, {{name}}, vil aldrig bruge vold eller skade nogen.",
-        "body_2": "For jeg, {{name}}, ønsker ikke at blive offer for vold, og der findes ingen myndighed, værdi, formål, tro, penge eller interesse, der retfærdiggør at skade et menneskes liv med vold eller tvang.",
-        "body_3_start": "Desuden forpligter jeg mig til at skabe, håndtere og løse uenigheder på platformen ",
-        "body_3_end": " gennem gensidig enighed.",
-        "body_4": "Når hele {{countries}} har tilsluttet sig denne konvention, vil jeg, {{name}}, give afkald på mine våben og på de bevæbnede politibetjente, der handler på vegne af staten {{countries}}.",
-        "body_5": "Jeg vil også give afkald på våbnene i {{countries}}s hær, når hele menneskeheden har tilsluttet sig denne konvention.",
-        "body_6": "Jeg tror på menneskehedens iboende godhed, og jeg håber, at når hele menneskeheden har underskrevet denne konvention, vil vold, konflikt og tvang ophøre med at være måder, mennesker kommunikerer på.",
+        "body_1": "Jeg, {{name}}, ønsker ikke at skade noget menneske og vil aldrig skade noget menneske.",
+        "body_2": "For efter min mening findes der ingen myndighed, værdi, formål, tro, penge eller interesse, der kan retfærdiggøre at skade et menneske, vold eller tvang med magt.",
+        "body_3_start": "Jeg, {{name}}, vil altid kun skabe og drive partnerskaber på platformen ",
+        "body_3_end": " og løse uenigheder i dem ved gensidigt samtykke.",
+        "body_4": "Når hele befolkningen i {{countries}} er enig i denne konvention og lever efter den, vil jeg, {{name}}, sammen med alle de andre give afkald på mine våben og på de bevæbnede politibetjente, som staten {{countries}} udpeger i mit navn, og vi vil leve i gensidigt samtykke.",
+        "body_5": "Når hele menneskeheden er enig i denne konvention og lever efter den, vil jeg, {{name}}, give afkald på våbnene i hæren i {{countries}}, idet alle verdens hære samtidig giver afkald på deres, og vi bliver en demilitariseret og fri menneskehed.",
+        "body_6": "Jeg har tillid til det grundlæggende gode i mennesket, og derfor håber og forventer jeg, at når hele menneskeheden er enig, vil vold, kamp og tvang med magt ophøre med at være en form for menneskelig kommunikation.",
         "title_empty": "Min erklæring:",
         "default_name": "undertegnede",
-        "step1_title": "Første skridt — fra i dag",
-        "step2_title": "Andet skridt — når hele mit land er med",
-        "step3_title": "Tredje skridt — når hele menneskeheden er med",
-        "mutual_badge": "Træder kun i kraft ved fuld og samtidig gensidighed",
-        "reassurance": "En lille, men vigtig bemærkning: andet og tredje skridt træder kun i kraft ved fuld gensidighed. Indtil da har du ikke opgivet noget. Du har kun skrevet under på den, du allerede er i dag."
+        "step1_title": "Fra i dag",
+        "step2_title": "Når hele mit land er med",
+        "step3_title": "Når hele menneskeheden er med",
+        "reassurance": "Andet og tredje skridt træder kun i kraft ved fuld gensidighed. Indtil da har du ikke opgivet noget."
     },
     "status": {
         "loading": "et øjeblik",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Verdensomspændende konsensus for frihed",
         "about_fabric_body": "Et af vævene på 1💗1 er Verdensomspændende konsensus for frihed. Målet er at samle menneskehedens enighed om fri adfærd. Da vævene på 1💗1 fungerer frit, er enighed om den en forudsætning for at tilmelde sig.",
         "how_works": "Hvordan virker det?",
-        "step1": "Udfyld dit navn, sted og din e-mail ovenfor — teksten bliver personlig",
-        "step2": "Klik på globusknappen for at sende aftalen",
         "step3": "Tilmeldingen til 1💗1 åbner straks derefter",
         "visit_1lev1": "Besøg 1💗1",
         "label": "Sprog"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Vi er allerede enige om en verden uden vold. Lad os bevise det.",
+        "headline": "Vi er allerede enige om en verden uden vold",
         "counter": "{{count}} mennesker har allerede erklæret det",
-        "explain_1_title": "Problemet",
-        "explain_1": "På alle sprog og i alle kulturer ønsker mennesker det samme: et liv uden vold og tvang. Og alligevel er der krig.",
-        "explain_2_title": "Den enkle sandhed",
-        "explain_2": "Det tavse flertal er enigt. Det er bare aldrig blevet talt op.",
-        "explain_3_title": "Løsningen",
-        "explain_3": "Én side, én personlig erklæring — en rejse på 9 milliarder skridt. Dette skridt er dit."
+        "lead": "På alle sprog og i alle kulturer ønsker mennesker det samme: et liv uden vold og tvang. Og alligevel er der krig.",
+        "clean_view": "Enkel visning"
     },
     "lovemap": {
         "live": "Live · opdateres hvert minut",

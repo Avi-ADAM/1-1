@@ -51,25 +51,23 @@
         "error_name": "Ime je obavezno",
         "error_email": "Potrebna je ispravna e-pošta",
         "error_country": "Odaberite barem jedno mjesto",
-        "error_name_taken": "To je ime već zauzeto",
         "submit_button": "Slažem se 💗"
     },
     "declaration": {
         "title": "Izjava o neovisnosti — {{name}}:",
-        "body_1": "Ja, {{name}}, nikada neću upotrijebiti nasilje niti ću ikome nauditi.",
-        "body_2": "Jer ja, {{name}}, ne želim biti žrtva nasilja, i jer ne postoji vlast, vrijednost, cilj, vjera, novac ili interes koji opravdava ugrožavanje nečijeg života nasiljem ili prisilom.",
-        "body_3_start": "Osim toga, obvezujem se da ću stvarati, voditi i rješavati nesuglasice na platformi ",
-        "body_3_end": " putem međusobnog dogovora.",
-        "body_4": "Kada cijela zemlja {{countries}} pristupi ovoj Konvenciji, ja, {{name}}, odreći ću se svojeg oružja i naoružanih policajaca koji djeluju u ime države {{countries}}.",
-        "body_5": "Odreći ću se i oružja vojske zemlje {{countries}} kada cijelo čovječanstvo pristupi ovoj Konvenciji.",
-        "body_6": "Vjerujem u urođenu dobrotu čovječanstva i nadam se da, kada cijelo čovječanstvo potpiše ovu Konvenciju, nasilje, sukobi i prisila više neće biti oblici ljudske komunikacije.",
+        "body_1": "Ja, {{name}}, ne želim nauditi nijednom čovjeku i nikada neću nauditi nijednom čovjeku.",
+        "body_2": "Jer po mojem mišljenju ne postoji vlast, vrijednost, cilj, vjera, novac ili interes koji bi mogao opravdati nanošenje zla čovjeku, nasilje i prisilu silom.",
+        "body_3_start": "Ja, {{name}}, uvijek ću stvarati i voditi partnerstva na platformi ",
+        "body_3_end": " i rješavati nesuglasice u njima samo uz međusobni pristanak.",
+        "body_4": "Kada se cjelokupno stanovništvo zemlje {{countries}} složi s ovom Konvencijom i bude živjelo po njoj, ja, {{name}}, zajedno sa svima ostalima odreći ću se svojeg oružja i naoružanih policajaca koje država {{countries}} imenuje u moje ime, i živjet ćemo uz međusobni pristanak.",
+        "body_5": "Kada se cijelo čovječanstvo složi s ovom Konvencijom i bude živjelo po njoj, ja, {{name}}, odreći ću se oružja vojske zemlje {{countries}}, dok se istodobno sve vojske svijeta odriču svojega, i postat ćemo demilitarizirano i slobodno čovječanstvo.",
+        "body_6": "Vjerujem u temeljnu dobrotu u čovjeku i zato se nadam i očekujem da će, kada se cijelo čovječanstvo složi, nasilje, borbe i prisila silom prestati biti oblik ljudske komunikacije.",
         "title_empty": "Moja izjava:",
         "default_name": "potpisnik/potpisnica",
-        "step1_title": "Prvi korak — od danas",
-        "step2_title": "Drugi korak — kada se cijela moja zemlja pridruži",
-        "step3_title": "Treći korak — kada se cijelo čovječanstvo pridruži",
-        "mutual_badge": "Stupa na snagu samo uz potpunu i istodobnu uzajamnost",
-        "reassurance": "Mala, ali važna napomena: drugi i treći korak stupaju na snagu samo uz potpunu uzajamnost. Do tada se ničega ne odričete. Samo potpisujete ono što već jeste danas."
+        "step1_title": "Od danas",
+        "step2_title": "Kada se cijela moja zemlja pridruži",
+        "step3_title": "Kada se cijelo čovječanstvo pridruži",
+        "reassurance": "Drugi i treći korak stupaju na snagu samo uz potpunu uzajamnost. Do tada se ničega ne odričete."
     },
     "status": {
         "loading": "samo trenutak",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Svjetski konsenzus za slobodu",
         "about_fabric_body": "Jedno od tkanja na 1💗1 je Svjetski konsenzus za slobodu. Cilj mu je ujediniti suglasnost čovječanstva o slobodnom ponašanju. Budući da tkanja na 1💗1 djeluju slobodno, suglasnost s njim uvjet je za registraciju.",
         "how_works": "Kako funkcionira?",
-        "step1": "Upišite svoje ime, mjesto i e-poštu iznad — tekst će biti personaliziran",
-        "step2": "Kliknite gumb s globusom da pošaljete sporazum",
         "step3": "Odmah nakon toga otvorit će se registracija na 1💗1",
         "visit_1lev1": "Posjetite 1💗1",
         "label": "Jezik"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Svi se već slažemo oko svijeta bez nasilja. Dokažimo to.",
+        "headline": "Svi se već slažemo oko svijeta bez nasilja",
         "counter": "{{count}} ljudi već je dalo izjavu",
-        "explain_1_title": "Problem",
-        "explain_1": "U svakom jeziku i kulturi ljudi žele isto: život bez nasilja i prisile. Pa ipak, ratovi postoje.",
-        "explain_2_title": "Jednostavna istina",
-        "explain_2": "Tiha većina se slaže. Samo nikada nije prebrojana.",
-        "explain_3_title": "Rješenje",
-        "explain_3": "Jedna stranica, jedna osobna izjava — put od 9 milijardi koraka. Ovaj je vaš."
+        "lead": "U svakom jeziku i kulturi ljudi žele isto: život bez nasilja i prisile. Pa ipak, ratovi postoje.",
+        "clean_view": "Jednostavan prikaz"
     },
     "lovemap": {
         "live": "Uživo · osvježava se svake minute",

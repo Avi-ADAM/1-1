@@ -7,7 +7,7 @@
   //const emaili = page.url.searchParams.get('code')
   import { goto } from '$app/navigation';
   import { userName } from '$lib/stores/store.js';
-  import Amana1 from '$lib/components/main/amana.svelte';
+  import Agreement from '$lib/components/agreement/Agreement.svelte';
   import One from '$lib/components/main/bein.svelte';
   import { show } from '$lib/components/registration/store-show.js';
   import { contriesi } from '$lib/components/registration/contries.js';
@@ -17,6 +17,8 @@
   import { email } from '$lib/components/registration/email.js';
   import { linkos } from '$lib/stores/linkos.js';
 
+
+  const inAYear = () => new Date(Date.now() + 365 * 864e5).toUTCString();
 
   let idx = $state(1);
   let error;
@@ -80,11 +82,11 @@
       email.set(decodeURIComponent(page.url.searchParams.get('em')));
       //cuontry freeppid
       document.cookie =
-        `email=${decodeURIComponent(page.url.searchParams.get('em'))}; expires=` +
-        new Date(2026, 0, 1).toUTCString();
+        `email=${decodeURIComponent(page.url.searchParams.get('em'))}; path=/; expires=` +
+        inAYear();
       document.cookie =
-        `un=${page.url.searchParams.get('un')}; expires=` +
-        new Date(2026, 0, 1).toUTCString();
+        `un=${page.url.searchParams.get('un')}; path=/; expires=` +
+        inAYear();
       liUN.set(decodeURIComponent(page.url.searchParams.get('un')));
       const array = page.url.searchParams.get('con').split(',');
 
@@ -217,13 +219,13 @@ regHelperL = 0;
      needs a <nagishli> element no page had, and jQuery 1.8 from a CDN), so every
      visit to this page asked www for a script that answers 404. -->
 
-<div class="main">
+<div class="main" class:signed={kvar || regHelperL == 1}>
   {#if kvar}
     <One {idx} />
   {:else if regHelperL == 1}
     <One {idx} />
   {:else if regHelperL == 0}
-    <Amana1 {idx} />
+    <Agreement {idx} />
   {/if}
 </div>
 
@@ -245,36 +247,17 @@ regHelperL = 0;
     box-sizing: border-box;
   }
 
+  .main {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  /* The hearts map (1.1 MB) is the backdrop of the page after signing only. */
   @media (min-width: 1100px) {
-    .main {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      width: 100%;
-      min-height: 100vh;
-      box-sizing: border-box;
-      margin: 0px;
-      background-image: url(https://res.cloudinary.com/love1/image/upload/v1639597594/Prismatic-Hearts-World-Map-4_ge7z9u.svg);
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: cover;
-    }
-  }
-
-  @media (max-width: 1099px) {
-    .main {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-    }
-  }
-
-  @media (max-width: 720px) {
-    .main {
-      flex: 1;
-      display: flex;
-      width: 100vw;
-      padding: 0;
+    .signed {
+      background: #000
+        url(https://res.cloudinary.com/love1/image/upload/v1639597594/Prismatic-Hearts-World-Map-4_ge7z9u.svg)
+        center / cover no-repeat;
     }
   }
 </style>

@@ -9,10 +9,12 @@
    * @property {any} copy the reader's quotes.json
    * @property {string} [href] link for the whole card
    * @property {boolean} [large]
+   * @property {boolean} [compact] who said it and in what language share one line under the words;
+   *   the text size comes from `--quote` (px), set by whoever holds the card
    */
 
   /** @type {Props} */
-  let { quote, code, copy, href = undefined, large = false } = $props();
+  let { quote, code, copy, href = undefined, large = false, compact = false } = $props();
 
   let v = $derived(viewOf(quote, code, copy));
   let meta = $derived(localeMeta(v.originalLang));
@@ -24,20 +26,27 @@
   {href}
   class="qcard"
   class:large
+  class:compact
   class:own={v.own}
   dir={localeDir(code)}
 >
-  <div class="lang">
-    <span class="flag" aria-hidden="true">{meta.flag}</span>
+  {#snippet language()}
     <span lang={meta.htmlLang} dir={meta.dir}>{meta.label}</span>
     {#if v.own}<span class="own-badge">{copy?.ui?.own}</span>{/if}
-  </div>
+  {/snippet}
+
+  {#if !compact}
+    <div class="lang">
+      <span class="flag" aria-hidden="true">{meta.flag}</span>
+      {@render language()}
+    </div>
+  {/if}
 
   <blockquote>
     {#if v.translated}
       <p class="text">{v.text}</p>
       <p class="original" lang={meta.htmlLang} dir={meta.dir}>
-        {#each lines(v.original) as l, i}{#if i}<br />{/if}{l}{/each}
+        {#each lines(v.original) as l, i}{#if i}{' '}<br />{/if}{l}{/each}
       </p>
     {:else}
       <p class="text" lang={meta.htmlLang} dir={meta.dir}>
@@ -46,7 +55,11 @@
     {/if}
   </blockquote>
 
-  <figcaption>— {v.source}</figcaption>
+  {#if compact}
+    <figcaption><span class="who">— {v.source}</span> <span class="lang">{@render language()}</span></figcaption>
+  {:else}
+    <figcaption>— {v.source}</figcaption>
+  {/if}
 </svelte:element>
 
 <style>
@@ -109,5 +122,30 @@
     font-size: 13px;
     color: #ff9ccb;
     margin-top: auto;
+  }
+  .compact {
+    gap: 8px;
+    padding: 14px 20px 12px;
+  }
+  .compact blockquote {
+    margin-block: auto;
+  }
+  .compact .text {
+    font-size: var(--quote, 17px);
+    line-height: 1.45;
+    text-wrap: balance;
+  }
+  .compact .original {
+    margin-top: 0.5em;
+    font-size: max(12px, calc(var(--quote, 17px) * 0.78));
+    line-height: 1.4;
+  }
+  .compact figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2px 14px;
+    margin-top: 0;
   }
 </style>

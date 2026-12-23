@@ -51,25 +51,23 @@
         "error_name": "Zita rinodiwa",
         "error_email": "Email chaiyo inodiwa",
         "error_country": "Sarudza nzvimbo imwe chete zvirinani",
-        "error_name_taken": "Zita iri ratotorwa",
         "submit_button": "Ndinobvuma 💗"
     },
     "declaration": {
         "title": "Chiziviso cheRusununguko — {{name}}:",
-        "body_1": "Ini, {{name}}, handimbofi ndakashandisa mhirizhonga kana kukuvadza munhu upi zvake.",
-        "body_2": "Nokuti ini, {{name}}, handidi kuva nyajambwa wemhirizhonga, uye nokuti hapana simba, kukosha, chinangwa, kutenda, mari kana chido chinoruramisa kukuvadza upenyu hwemunhu nemhirizhonga kana kumanikidza.",
-        "body_3_start": "Uyezve, ndinozvipira kugadzira, kutonga nekugadzirisa kusawirirana pachikuva che",
-        "body_3_end": " nekubvumirana.",
-        "body_4": "Kana nyika yose ye{{countries}} yasaina Chibvumirano ichi, ini, {{name}}, ndichasiya zvombo zvangu nemapurisa ane zvombo anoshandira hurumende ye{{countries}}.",
-        "body_5": "Ndichasiyawo zvombo zveuto re{{countries}} kana vanhu vose vepasi pose vasaina Chibvumirano ichi.",
-        "body_6": "Ndinovimba nekunaka kwakasikwa kwevanhu, uye ndinotarisira kuti kana vanhu vose vasaina Chibvumirano ichi, mhirizhonga, kurwisana nekumanikidza zvicharega kuva nzira yekutaurirana kwevanhu.",
+        "body_1": "Ini, {{name}}, handidi kukuvadza munhu upi zvake, uye handimbofi ndakakuvadza munhu upi zvake.",
+        "body_2": "Nokuti mukuona kwangu hapana simba, kukosha, chinangwa, kutenda, mari kana chido chingaruramisa kukuvadza munhu, mhirizhonga nekumanikidza nechisimba.",
+        "body_3_start": "Ini, {{name}}, nguva dzose ndichavaka nekufambisa mibatanidzwa iri pachikuva che",
+        "body_3_end": ", nekugadzirisa kusawirirana kuri mairi, nekubvumirana chete.",
+        "body_4": "Kana vanhu vose ve{{countries}} vabvumirana neChibvumirano ichi uye vachirarama maererano nacho, ini, {{name}}, pamwe chete nevamwe vose, ndichasiya zvombo zvangu nemapurisa ane zvombo anogadzwa nehurumende ye{{countries}} muzita rangu, uye tichararama nekubvumirana.",
+        "body_5": "Kana vanhu vose vepasi pose vabvumirana neChibvumirano ichi uye vachirarama maererano nacho, ini, {{name}}, ndichasiya zvombo zveuto re{{countries}}, panguva imwe chete iyo mauto ose epasi rose anosiya zvombo zvawo, uye tichava vanhu vasina zvombo uye vakasununguka.",
+        "body_6": "Ndinovimba nekunaka kwepakutanga kuri mumunhu, saka ndine tariro uye ndinotarisira kuti kana vanhu vose vabvumirana, mhirizhonga, kurwa nekumanikidza nechisimba zvicharega kuva nzira yekutaurirana kwevanhu.",
         "title_empty": "Chiziviso Changu:",
         "default_name": "asaina",
-        "step1_title": "Nhanho Yekutanga — Kubva Nhasi",
-        "step2_title": "Nhanho Yechipiri — Kana Nyika Yangu Yose Yabatana",
-        "step3_title": "Nhanho Yechitatu — Kana Vanhu Vose Vabatana",
-        "mutual_badge": "Zvinoshanda chete kana paine kubvumirana kwakazara panguva imwe chete",
-        "reassurance": "Chiyeuchidzo chidiki asi chakakosha: nhanho yechipiri neyechitatu dzinoshanda chete kana paine kubvumirana kwakazara. Kusvikira ipapo — hapana chawasiya. Wasaina chete zvauri kare nhasi."
+        "step1_title": "Kubva Nhasi",
+        "step2_title": "Kana Nyika Yangu Yose Yabatana",
+        "step3_title": "Kana Vanhu Vose Vabatana",
+        "reassurance": "Nhanho yechipiri neyechitatu dzinoshanda chete kana paine kubvumirana kwakazara. Kusvikira ipapo, hapana chawasiya."
     },
     "status": {
         "loading": "mira zvishoma",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Kubvumirana kweNyika Yose paRusununguko",
         "about_fabric_body": "Imwe yefabric dziri pa1💗1 ndiKubvumirana kweNyika Yose paRusununguko. Chinangwa chayo kubatanidza kubvumirana kwevanhu pahupenyu husununguka. Sezvo fabric dziri pa1💗1 dzichishanda zvakasununguka, kubvumirana neizvi kunodiwa kuti unyorese.",
         "how_works": "Zvinoshanda sei?",
-        "step1": "Zadza zita rako, nzvimbo neemail kumusoro — mashoko achagadzirirwa iwe",
-        "step2": "Baya bhatani renyika kuti utumire chibvumirano",
         "step3": "Kunyoresa pa1💗1 kuchavhurika pakarepo mushure meizvozvo",
         "visit_1lev1": "Shanyira 1💗1",
         "label": "Mutauro"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Tose tinotobvumirana panyika isina mhirizhonga. Ngatizviratidze.",
+        "headline": "Tose tinotobvumirana panyika isina mhirizhonga",
         "counter": "Vanhu {{count}} vatozivisa",
-        "explain_1_title": "Dambudziko",
-        "explain_1": "Mumitauro yose netsika dzose vanhu vanoda chinhu chimwe chete: upenyu husina mhirizhonga nekumanikidzwa. Asi hondo dzichiripo.",
-        "explain_2_title": "Chokwadi chiri nyore",
-        "explain_2": "Vazhinji vakanyarara vanobvuma. Asi havana kumboverengwa.",
-        "explain_3_title": "Mhinduro",
-        "explain_3": "Peji imwe, chiziviso chimwe chemunhu — rwendo rwenhanho mabhiriyoni mapfumbamwe. Iyi ndiyo nhanho yako."
+        "lead": "Mumitauro yose netsika dzose vanhu vanoda chinhu chimwe chete: upenyu husina mhirizhonga nekumanikidzwa. Asi hondo dzichiripo.",
+        "clean_view": "Maonero ari nyore"
     },
     "lovemap": {
         "live": "Mhenyu · zvinovandudzwa miniti yega yega",

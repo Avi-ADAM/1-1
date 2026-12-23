@@ -6,6 +6,13 @@
 
   let dir = $derived(localeDir($locale));
 
+  // The form's own words, so the steps always match what the page shows.
+  let howTo = $derived([
+    ['name', 'country', 'email'].map((f) => $t(`love.form.${f}_placeholder`)).join(' · '),
+    $t('love.form.submit_button'),
+    $t('love.maze.step3')
+  ]);
+
 </script>
 
 <div class="maze-overlay" {dir}>
@@ -50,10 +57,10 @@
     <!-- How it works steps -->
     <div class="section-label">{$t('love.maze.how_works')}</div>
     <div class="steps">
-      {#each [1, 2, 3] as n}
+      {#each howTo as step, i}
         <div class="step">
-          <div class="step-num">{n}</div>
-          <span>{$t(`love.maze.step${n}`)}</span>
+          <div class="step-num">{i + 1}</div>
+          <span>{step}</span>
         </div>
       {/each}
     </div>

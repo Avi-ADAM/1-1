@@ -1,4 +1,4 @@
-// The names the declaration form's country picker (amana.svelte) shows, in
+// The names the declaration form's country picker (agreement/CountryPicker.svelte) shows, in
 // the reader's language: the curated Hebrew names in the country rows, the
 // curated Arabic file, and for every other language the browser's own CLDR
 // names (Intl.DisplayNames). Rows CLDR has no name for — the two Palestine

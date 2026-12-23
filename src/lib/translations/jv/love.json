@@ -51,25 +51,23 @@
         "error_name": "Jeneng kudu diisi",
         "error_email": "Email kudu bener",
         "error_country": "Pilih paling ora siji panggonan",
-        "error_name_taken": "Jeneng iki wis dienggo",
         "submit_button": "Aku sarujuk 💗"
     },
     "declaration": {
         "title": "Pratelan Kamardikan {{name}}:",
-        "body_1": "Aku, {{name}}, ora bakal migunakaké kekerasan utawa nglarani sapa waé.",
-        "body_2": "Amarga aku, {{name}}, ora kepéngin dadi korban kekerasan, lan amarga ora ana panguwasa, ajining urip, ancas, kapitayan, dhuwit utawa kapentingan sing bisa mbenerake nglarani uripé manungsa kanthi kekerasan utawa peksan.",
-        "body_3_start": "Saliyané iku, aku janji bakal nggawé, ngatur lan ngrampungaké prabédan panemu ing platform ",
-        "body_3_end": " kanthi sarujuk bebarengan.",
-        "body_4": "Yèn kabèh {{countries}} wis tandha tangan Konvènsi iki, aku, {{name}}, bakal nyèlèhaké gegamanku lan polisi bersenjata sing makarya atas jenengé Negara {{countries}}.",
-        "body_5": "Aku uga bakal nyèlèhaké gegaman tentara {{countries}} yèn kabèh manungsa wis tandha tangan Konvènsi iki.",
-        "body_6": "Aku pitados marang kabecikan sing ana ing jiwané manungsa, lan aku ngarep-arep yèn kabèh manungsa wis tandha tangan Konvènsi iki, kekerasan, pasulayan lan peksan ora dadi cara sesrawungan antarané manungsa manèh.",
+        "body_1": "Aku, {{name}}, ora kepéngin nglarani manungsa siji waé lan ora bakal tau nglarani manungsa siji waé.",
+        "body_2": "Amarga miturut panemuku ora ana panguwasa, ajining urip, ancas, kapitayan, dhuwit utawa kapentingan sing bisa mbenerake tumindak nglarani manungsa, kekerasan lan peksan nganggo kekuwatan.",
+        "body_3_start": "Aku, {{name}}, bakal tansah mbangun lan nglakokaké kemitraan ing platform ",
+        "body_3_end": ", lan ngrampungaké prabédan panemu ing njeroné, mung kanthi sarujuk bebarengan.",
+        "body_4": "Yèn kabèh pedunung {{countries}} wis sarujuk karo Konvènsi iki lan urip miturut isiné, aku, {{name}}, bebarengan karo kabèh liyané, bakal nyèlèhaké gegamanku lan polisi bersenjata sing diangkat Negara {{countries}} atas jenengku, lan kita bakal urip kanthi sarujuk bebarengan.",
+        "body_5": "Yèn kabèh manungsa wis sarujuk karo Konvènsi iki lan urip miturut isiné, aku, {{name}}, bakal nyèlèhaké gegaman tentara {{countries}}, nalika kabèh tentara ing donya nyèlèhaké gegamané ing wektu sing padha, lan kita bakal dadi umat manungsa sing tanpa gegaman lan mardika.",
+        "body_6": "Aku pitados marang kabecikan dhasar ing jiwané manungsa, mula aku ngarep-arep lan ngentèni yèn kabèh manungsa wis sarujuk, kekerasan, perang lan peksan nganggo kekuwatan ora bakal dadi wujud sesrawungan manungsa manèh.",
         "title_empty": "Pratelanku:",
         "default_name": "sing tandha tangan ing ngisor iki",
-        "step1_title": "Langkah Kapisan — Wiwit Dina Iki",
-        "step2_title": "Langkah Kapindho — Yèn Sanegaraku Mèlu",
-        "step3_title": "Langkah Katelu — Yèn Kabèh Manungsa Mèlu",
-        "mutual_badge": "Mung lumaku yèn ana timbal balik sing jangkep lan bebarengan",
-        "reassurance": "Cathetan cilik nanging wigati: langkah kapindho lan katelu mung lumaku yèn ana timbal balik sing jangkep. Nganti wektu iku, kowé durung nyèlèhaké apa-apa. Kowé mung tandha tangan kanggo sapa kowé wis saiki."
+        "step1_title": "Wiwit Dina Iki",
+        "step2_title": "Yèn Sanegaraku Mèlu",
+        "step3_title": "Yèn Kabèh Manungsa Mèlu",
+        "reassurance": "Langkah kapindho lan katelu mung lumaku yèn ana timbal balik sing jangkep. Nganti wektu iku, kowé durung nyèlèhaké apa-apa."
     },
     "status": {
         "loading": "sekedhap nggih",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Kasepakatan Donya kanggo Kamardikan",
         "about_fabric_body": "Salah siji tenunan ing 1💗1 yaiku Kasepakatan Donya kanggo Kamardikan. Ancasé nyawijèkaké sarujuké manungsa bab urip sing mardika. Amarga tenunan ing 1💗1 mlaku kanthi mardika, sarujuk karo iki dadi syarat pendaftaran.",
         "how_works": "Kepiyé carané?",
-        "step1": "Isi jeneng, panggonan lan emailmu ing dhuwur — tulisané bakal cocog karo kowé",
-        "step2": "Klik tombol bumi kanggo ngirim kasepakatan",
         "step3": "Sanalika pendaftaran 1💗1 bakal kabukak",
         "visit_1lev1": "Mampir ing 1💗1",
         "label": "Basa"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Kita kabèh wis sarujuk marang donya tanpa kekerasan. Ayo dibuktèkaké.",
+        "headline": "Kita kabèh wis sarujuk marang donya tanpa kekerasan",
         "counter": "{{count}} wong wis mratélakaké",
-        "explain_1_title": "Masalahé",
-        "explain_1": "Ing saben basa lan budaya, manungsa kepéngin bab sing padha: urip tanpa kekerasan lan peksan. Nanging isih ana perang.",
-        "explain_2_title": "Kasunyatan sing prasaja",
-        "explain_2": "Akèh-akèhé wong sing meneng wis sarujuk. Mung durung tau diétung.",
-        "explain_3_title": "Pemecahané",
-        "explain_3": "Siji kaca, siji pratelan pribadi — lelampahan 9 milyar langkah. Langkah iki duwèkmu."
+        "lead": "Ing saben basa lan budaya, manungsa kepéngin bab sing padha: urip tanpa kekerasan lan peksan. Nanging isih ana perang.",
+        "clean_view": "Tampilan prasaja"
     },
     "lovemap": {
         "live": "Langsung · dianyari saben menit",

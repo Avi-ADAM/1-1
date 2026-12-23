@@ -51,25 +51,23 @@
         "error_name": "Numele este obligatoriu",
         "error_email": "Este necesar un e-mail valid",
         "error_country": "Alege cel puțin un loc",
-        "error_name_taken": "Acest nume este deja folosit",
         "submit_button": "Sunt de acord 💗"
     },
     "declaration": {
         "title": "Declarație de Independență — {{name}}:",
-        "body_1": "Eu, {{name}}, nu voi folosi niciodată violența și nu voi face rău nimănui.",
-        "body_2": "Pentru că eu, {{name}}, nu vreau să fiu victimă a violenței, și pentru că nu există putere, valoare, scop, credință, bani sau interes care să justifice vătămarea vieții unui om prin violență sau constrângere.",
-        "body_3_start": "În plus, mă angajez să creez, să port și să rezolv disputele pe platforma ",
-        "body_3_end": " prin acord reciproc.",
-        "body_4": "Când toți locuitorii din {{countries}} vor semna această Convenție, eu, {{name}}, voi renunța la armele mele și la poliția înarmată care acționează în numele statului {{countries}}.",
-        "body_5": "Voi renunța și la armele armatei din {{countries}} când întreaga omenire va semna această Convenție.",
-        "body_6": "Am încredere în bunătatea înnăscută a omenirii și sper că, atunci când întreaga omenire va semna această Convenție, violența, conflictul și constrângerea nu vor mai fi moduri de comunicare între oameni.",
+        "body_1": "Eu, {{name}}, nu vreau să fac rău niciunui om și nu voi face niciodată rău niciunui om.",
+        "body_2": "Pentru că, după părerea mea, nu există putere, valoare, scop, credință, bani sau interes care să poată justifica vătămarea unui om, violența și constrângerea prin forță.",
+        "body_3_start": "Eu, {{name}}, voi crea și voi conduce întotdeauna parteneriatele de pe platforma ",
+        "body_3_end": " și voi rezolva neînțelegerile din cadrul lor numai prin consimțământ reciproc.",
+        "body_4": "Când întreaga populație din {{countries}} va fi de acord cu această Convenție și va trăi potrivit ei, eu, {{name}}, voi renunța, împreună cu toți ceilalți, la armele mele și la polițiștii înarmați pe care statul {{countries}} îi numește în numele meu, și vom trăi prin consimțământ reciproc.",
+        "body_5": "Când întreaga omenire va fi de acord cu această Convenție și va trăi potrivit ei, eu, {{name}}, voi renunța la armele armatei din {{countries}}, în timp ce toate armatele lumii vor renunța simultan la ale lor, și vom deveni o omenire demilitarizată și liberă.",
+        "body_6": "Am încredere în bunătatea fundamentală a omului și de aceea sper și mă aștept ca, atunci când întreaga omenire va fi de acord, violența, luptele și constrângerea prin forță să înceteze să mai fie o formă de comunicare umană.",
         "title_empty": "Declarația mea:",
         "default_name": "persoana semnatară",
-        "step1_title": "Pasul unu — de azi",
-        "step2_title": "Pasul doi — când se alătură toată țara mea",
-        "step3_title": "Pasul trei — când se alătură întreaga omenire",
-        "mutual_badge": "Intră în vigoare doar cu reciprocitate deplină și simultană",
-        "reassurance": "O notă mică, dar importantă: pașii doi și trei intră în vigoare doar cu reciprocitate deplină. Până atunci nu renunți la nimic. Semnezi doar ceea ce ești deja astăzi."
+        "step1_title": "De azi",
+        "step2_title": "Când se alătură toată țara mea",
+        "step3_title": "Când se alătură întreaga omenire",
+        "reassurance": "Pașii doi și trei intră în vigoare doar cu reciprocitate deplină. Până atunci nu renunți la nimic."
     },
     "status": {
         "loading": "un moment",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Consensul Mondial pentru Libertate",
         "about_fabric_body": "Una dintre țesăturile din 1💗1 este Consensul Mondial pentru Libertate. Scopul ei este să unească acordul omenirii asupra unei vieți libere. Pentru că țesăturile din 1💗1 funcționează în libertate, acordul cu aceasta este o condiție pentru înregistrare.",
         "how_works": "Cum funcționează?",
-        "step1": "Completează mai sus numele, locul și e-mailul — textul devine personal",
-        "step2": "Apasă butonul cu globul pentru a trimite acordul",
         "step3": "Imediat după, se deschide înregistrarea la 1💗1",
         "visit_1lev1": "Vizitează 1💗1",
         "label": "Limbă"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Suntem deja de acord cu o lume fără violență. Hai să o dovedim.",
+        "headline": "Suntem deja de acord cu o lume fără violență",
         "counter": "{{count}} de oameni au semnat deja declarația",
-        "explain_1_title": "Problema",
-        "explain_1": "În fiecare limbă și cultură, oamenii vor același lucru: o viață fără violență și constrângere. Și totuși există războaie.",
-        "explain_2_title": "Un adevăr simplu",
-        "explain_2": "Majoritatea tăcută este de acord. Doar că nimeni nu a numărat-o vreodată.",
-        "explain_3_title": "Soluția",
-        "explain_3": "O pagină, o declarație personală — o călătorie de 9 miliarde de pași. Acest pas este al tău."
+        "lead": "În fiecare limbă și cultură, oamenii vor același lucru: o viață fără violență și constrângere. Și totuși există războaie.",
+        "clean_view": "Vizualizare simplă"
     },
     "lovemap": {
         "live": "În direct · actualizat în fiecare minut",

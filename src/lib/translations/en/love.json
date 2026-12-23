@@ -51,25 +51,23 @@
         "error_name": "Name is required",
         "error_email": "Valid email is required",
         "error_country": "Choose at least one place",
-        "error_name_taken": "The name is already taken",
         "submit_button": "I agree 💗"
     },
     "declaration": {
         "title": "{{name}}'s Declaration of Independence:",
-        "body_1": "I, {{name}}, will never use violence or harm anyone.",
-        "body_2": "Because I, {{name}}, do not want to be a victim of violence, and because there is no authority, value, purpose, faith, money, or interest that justifies harming a person's life through violence or coercion.",
-        "body_3_start": "Furthermore, I commit to creating, managing, and resolving disagreements on the ",
-        "body_3_end": " platform through mutual agreement.",
-        "body_4": "When the entire {{countries}} becomes a signatory to this Convention, I, {{name}}, will relinquish my weapons and the armed policemen acting on behalf of the {{countries}} State.",
-        "body_5": "I will also give up the weapons of the {{countries}} Army when all of humanity becomes a signatory to this Convention.",
-        "body_6": "I trust in the inherent goodness of humanity, and I hope that when all of humanity signs this Convention, violence, conflict, and coercion will cease to be forms of human communication.",
+        "body_1": "I, {{name}}, do not want to harm anyone, and I will never harm anyone.",
+        "body_2": "Because I believe there is no authority, value, purpose, faith, money or interest that could justify harming a person, violence or coercion by force.",
+        "body_3_start": "I, {{name}}, will always create and take part in, and resolve disagreements within, the \"fabrics\" (partnerships) run on ",
+        "body_3_end": " only by mutual consent.",
+        "body_4": "When the entire population of {{countries}} agrees to this Convention and lives by it, I, {{name}}, will give up, together with everyone else, my weapons and the armed police officers whom the State of {{countries}} appoints in my name, and we will live by mutual consent.",
+        "body_5": "When all of humanity agrees to this Convention and lives by it, I, {{name}}, will give up the weapons of the army of {{countries}}, as all the armies of the world simultaneously give up theirs, and we will become a demilitarized and free humanity.",
+        "body_6": "I trust in the basic goodness of people, and so I hope and expect that when all of humanity agrees, violence, fighting and coercion by force will cease to be a form of human communication.",
         "title_empty": "My Declaration:",
         "default_name": "the undersigned",
-        "step1_title": "Step One — Starting Today",
-        "step2_title": "Step Two — When My Whole Country Joins",
-        "step3_title": "Step Three — When All of Humanity Joins",
-        "mutual_badge": "Unlocks only with full, simultaneous mutuality",
-        "reassurance": "A small, important note: steps two and three take effect only with full mutuality. Until then — you have given up nothing. You have only signed for who you already are today."
+        "step1_title": "Already today",
+        "step2_title": "When my whole country agrees",
+        "step3_title": "When all of humanity agrees",
+        "reassurance": "Parts two and three take effect only when everyone agrees, and all at the same time. Until then you have given up nothing."
     },
     "status": {
         "loading": "one moment please",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Worldwide Consensus for Freedom",
         "about_fabric_body": "One of the fabrics on 1💗1 is the Worldwide Consensus for Freedom. Its goal is to unite humanity's agreement on free conduct. Since fabrics on 1💗1 operate freely, agreeing to this is a prerequisite for registration.",
         "how_works": "How does it work?",
-        "step1": "Fill in your name, location and email above — the text will be personalized",
-        "step2": "Click the globe button to submit the agreement",
         "step3": "Registration to 1💗1 will open immediately after",
         "visit_1lev1": "Visit 1💗1",
         "label": "Language"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "We all already agree on a world without violence. Let's prove it.",
+        "headline": "We all already agree on a peaceful world",
         "counter": "{{count}} people have already declared",
-        "explain_1_title": "The problem",
-        "explain_1": "In every language and culture people want the same thing: a life without violence and coercion. And yet there are wars.",
-        "explain_2_title": "The simple truth",
-        "explain_2": "The silent majority agrees. It has simply never been counted.",
-        "explain_3_title": "The solution",
-        "explain_3": "One page, one personal declaration — a journey of 9 billion steps. This one is yours."
+        "lead": "People are free when they act mutually and by consent. Every language, culture and country accepts these values, and still there are wars, coercion and violence.",
+        "clean_view": "Clean view"
     },
     "lovemap": {
         "live": "Live · updates every minute",

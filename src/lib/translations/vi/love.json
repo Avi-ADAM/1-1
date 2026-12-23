@@ -51,25 +51,23 @@
         "error_name": "Cần nhập tên",
         "error_email": "Cần một email hợp lệ",
         "error_country": "Hãy chọn ít nhất một nơi",
-        "error_name_taken": "Tên này đã có người dùng",
         "submit_button": "Tôi đồng ý 💗"
     },
     "declaration": {
         "title": "Tuyên ngôn Độc lập của {{name}}:",
-        "body_1": "Tôi, {{name}}, sẽ không bao giờ dùng bạo lực hay làm hại bất kỳ ai.",
-        "body_2": "Bởi vì tôi, {{name}}, không muốn trở thành nạn nhân của bạo lực, và bởi vì không có quyền lực, giá trị, mục đích, đức tin, tiền bạc hay lợi ích nào biện minh được cho việc dùng bạo lực hay cưỡng ép để làm hại cuộc sống của một con người.",
-        "body_3_start": "Hơn nữa, tôi cam kết tạo lập, quản lý và giải quyết các bất đồng trên nền tảng ",
-        "body_3_end": " bằng sự đồng thuận lẫn nhau.",
-        "body_4": "Khi toàn thể {{countries}} cùng ký Công ước này, tôi, {{name}}, sẽ từ bỏ vũ khí của mình và lực lượng cảnh sát vũ trang hoạt động nhân danh nhà nước {{countries}}.",
-        "body_5": "Tôi cũng sẽ từ bỏ vũ khí của quân đội {{countries}} khi toàn nhân loại cùng ký Công ước này.",
-        "body_6": "Tôi tin vào bản chất tốt đẹp vốn có của con người, và tôi hy vọng rằng khi toàn nhân loại ký Công ước này, bạo lực, xung đột và cưỡng ép sẽ không còn là cách con người giao tiếp với nhau.",
+        "body_1": "Tôi, {{name}}, không muốn làm hại bất kỳ ai và sẽ không bao giờ làm hại bất kỳ ai.",
+        "body_2": "Bởi vì theo tôi, không có quyền lực, giá trị, mục đích, đức tin, tiền bạc hay lợi ích nào có thể biện minh cho việc làm hại con người, cho bạo lực và cưỡng ép bằng vũ lực.",
+        "body_3_start": "Tôi, {{name}}, sẽ luôn tạo lập và điều hành các quan hệ hợp tác trên nền tảng ",
+        "body_3_end": ", cũng như giải quyết các bất đồng trong đó, chỉ bằng sự đồng thuận lẫn nhau.",
+        "body_4": "Khi toàn thể người dân {{countries}} đồng ý với Công ước này và sống theo đó, tôi, {{name}}, cùng với tất cả những người khác, sẽ từ bỏ vũ khí của mình và các cảnh sát vũ trang mà nhà nước {{countries}} bổ nhiệm nhân danh tôi, và chúng ta sẽ sống bằng sự đồng thuận lẫn nhau.",
+        "body_5": "Khi toàn nhân loại đồng ý với Công ước này và sống theo đó, tôi, {{name}}, sẽ từ bỏ vũ khí của quân đội {{countries}}, khi tất cả quân đội trên thế giới đồng thời từ bỏ vũ khí của mình, và chúng ta sẽ trở thành một nhân loại phi vũ trang và tự do.",
+        "body_6": "Tôi tin vào điều thiện căn bản trong con người, và vì thế tôi hy vọng và mong đợi rằng khi toàn nhân loại đồng ý, bạo lực, giao tranh và cưỡng ép bằng vũ lực sẽ không còn là một hình thức giao tiếp của con người.",
         "title_empty": "Tuyên bố của tôi:",
         "default_name": "người ký tên dưới đây",
-        "step1_title": "Bước một — Bắt đầu từ hôm nay",
-        "step2_title": "Bước hai — Khi cả đất nước tôi tham gia",
-        "step3_title": "Bước ba — Khi toàn nhân loại tham gia",
-        "mutual_badge": "Chỉ có hiệu lực khi có sự có đi có lại đầy đủ và đồng thời",
-        "reassurance": "Một lưu ý nhỏ nhưng quan trọng: bước hai và bước ba chỉ có hiệu lực khi có sự có đi có lại đầy đủ. Cho đến lúc đó, bạn chưa từ bỏ điều gì cả. Bạn chỉ ký cho con người mà bạn vốn đã là hôm nay."
+        "step1_title": "Bắt đầu từ hôm nay",
+        "step2_title": "Khi cả đất nước tôi tham gia",
+        "step3_title": "Khi toàn nhân loại tham gia",
+        "reassurance": "Bước hai và bước ba chỉ có hiệu lực khi có sự có đi có lại đầy đủ. Cho đến lúc đó, bạn chưa từ bỏ điều gì cả."
     },
     "status": {
         "loading": "xin chờ một chút",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Đồng thuận Toàn cầu vì Tự do",
         "about_fabric_body": "Một trong những tấm dệt trên 1💗1 là Đồng thuận Toàn cầu vì Tự do. Mục tiêu của nó là gom lại sự đồng thuận của nhân loại về một cách sống tự do. Vì các tấm dệt trên 1💗1 vận hành tự do, việc đồng ý với điều này là điều kiện để đăng ký.",
         "how_works": "Hoạt động thế nào?",
-        "step1": "Điền tên, nơi ở và email của bạn ở trên — văn bản sẽ được cá nhân hóa",
-        "step2": "Nhấn nút quả địa cầu để gửi bản đồng thuận",
         "step3": "Việc đăng ký 1💗1 sẽ mở ngay sau đó",
         "visit_1lev1": "Truy cập 1💗1",
         "label": "Ngôn ngữ"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Tất cả chúng ta đều đã đồng ý về một thế giới không bạo lực. Hãy cùng chứng minh điều đó.",
+        "headline": "Tất cả chúng ta đều đã đồng ý về một thế giới không bạo lực",
         "counter": "{{count}} người đã tuyên bố",
-        "explain_1_title": "Vấn đề",
-        "explain_1": "Ở mọi ngôn ngữ và nền văn hóa, con người đều muốn cùng một điều: một cuộc sống không bạo lực và không cưỡng ép. Vậy mà vẫn có chiến tranh.",
-        "explain_2_title": "Sự thật giản dị",
-        "explain_2": "Số đông thầm lặng đều đồng ý. Chỉ là chưa ai từng đếm họ.",
-        "explain_3_title": "Giải pháp",
-        "explain_3": "Một trang, một lời tuyên bố cá nhân — hành trình 9 tỷ bước chân. Bước này là của bạn."
+        "lead": "Ở mọi ngôn ngữ và nền văn hóa, con người đều muốn cùng một điều: một cuộc sống không bạo lực và không cưỡng ép. Vậy mà vẫn có chiến tranh.",
+        "clean_view": "Giao diện đơn giản"
     },
     "lovemap": {
         "live": "Trực tiếp · cập nhật mỗi phút",

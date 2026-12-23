@@ -51,25 +51,23 @@
         "error_name": "Imię jest wymagane",
         "error_email": "Wymagany jest poprawny e-mail",
         "error_country": "Wybierz co najmniej jedno miejsce",
-        "error_name_taken": "To imię jest już zajęte",
         "submit_button": "Zgadzam się 💗"
     },
     "declaration": {
         "title": "Deklaracja Niepodległości — {{name}}:",
-        "body_1": "Ja, {{name}}, nigdy nie użyję przemocy ani nikogo nie skrzywdzę.",
-        "body_2": "Ponieważ ja, {{name}}, nie chcę być ofiarą przemocy, i ponieważ nie istnieje władza, wartość, cel, wiara, pieniądze ani interes, które usprawiedliwiałyby krzywdzenie życia człowieka przemocą lub przymusem.",
-        "body_3_start": "Ponadto zobowiązuję się tworzyć, prowadzić i rozwiązywać spory na platformie ",
-        "body_3_end": " w drodze wzajemnej zgody.",
-        "body_4": "Gdy cały {{countries}} podpisze tę Konwencję, ja, {{name}}, zrezygnuję z mojej broni i z uzbrojonej policji działającej w imieniu państwa {{countries}}.",
-        "body_5": "Zrezygnuję także z broni armii {{countries}}, gdy cała ludzkość podpisze tę Konwencję.",
-        "body_6": "Ufam wrodzonej dobroci ludzkości i mam nadzieję, że gdy cała ludzkość podpisze tę Konwencję, przemoc, konflikt i przymus przestaną być sposobami porozumiewania się między ludźmi.",
+        "body_1": "Ja, {{name}}, nie chcę skrzywdzić żadnego człowieka i nigdy żadnego człowieka nie skrzywdzę.",
+        "body_2": "Ponieważ moim zdaniem nie istnieje władza, wartość, cel, wiara, pieniądze ani interes, które mogłyby usprawiedliwić krzywdzenie człowieka, przemoc i przymus siłą.",
+        "body_3_start": "Ja, {{name}}, zawsze będę tworzyć i prowadzić partnerstwa na platformie ",
+        "body_3_end": " oraz rozwiązywać w nich spory wyłącznie za obopólną zgodą.",
+        "body_4": "Gdy cała ludność kraju {{countries}} zgodzi się na tę Konwencję i będzie według niej żyć, ja, {{name}}, wraz ze wszystkimi innymi zrezygnuję z mojej broni i z uzbrojonych policjantów, których państwo {{countries}} wyznacza w moim imieniu, i będziemy żyć za obopólną zgodą.",
+        "body_5": "Gdy cała ludzkość zgodzi się na tę Konwencję i będzie według niej żyć, ja, {{name}}, zrezygnuję z broni armii kraju {{countries}}, gdy jednocześnie wszystkie armie świata zrezygnują ze swojej, i staniemy się ludzkością zdemilitaryzowaną i wolną.",
+        "body_6": "Ufam podstawowemu dobru w człowieku, dlatego mam nadzieję i oczekuję, że gdy cała ludzkość się zgodzi, przemoc, walki i przymus siłą przestaną być formą ludzkiej komunikacji.",
         "title_empty": "Moja deklaracja:",
         "default_name": "osoba niżej podpisana",
-        "step1_title": "Krok pierwszy — od dziś",
-        "step2_title": "Krok drugi — gdy dołączy cały mój kraj",
-        "step3_title": "Krok trzeci — gdy dołączy cała ludzkość",
-        "mutual_badge": "Wchodzi w życie tylko przy pełnej i jednoczesnej wzajemności",
-        "reassurance": "Mała, ale ważna uwaga: krok drugi i trzeci wchodzą w życie tylko przy pełnej wzajemności. Do tego czasu z niczego nie rezygnujesz. Podpisujesz tylko to, kim już dziś jesteś."
+        "step1_title": "Od dziś",
+        "step2_title": "Gdy dołączy cały mój kraj",
+        "step3_title": "Gdy dołączy cała ludzkość",
+        "reassurance": "Krok drugi i trzeci wchodzą w życie tylko przy pełnej wzajemności. Do tego czasu z niczego nie rezygnujesz."
     },
     "status": {
         "loading": "chwileczkę",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Światowy Konsensus na rzecz Wolności",
         "about_fabric_body": "Jedną z tkanin w 1💗1 jest Światowy Konsensus na rzecz Wolności. Jego celem jest połączenie zgody ludzkości co do wolnego życia. Ponieważ tkaniny w 1💗1 działają swobodnie, zgoda na to jest warunkiem rejestracji.",
         "how_works": "Jak to działa?",
-        "step1": "Wpisz powyżej imię, miejsce i e-mail — tekst zostanie spersonalizowany",
-        "step2": "Kliknij przycisk z globusem, aby wysłać porozumienie",
         "step3": "Zaraz potem otworzy się rejestracja w 1💗1",
         "visit_1lev1": "Odwiedź 1💗1",
         "label": "Język"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Wszyscy już zgadzamy się na świat bez przemocy. Udowodnijmy to.",
+        "headline": "Wszyscy już zgadzamy się na świat bez przemocy",
         "counter": "{{count}} osób już złożyło deklarację",
-        "explain_1_title": "Problem",
-        "explain_1": "W każdym języku i kulturze ludzie chcą tego samego: życia bez przemocy i przymusu. A jednak są wojny.",
-        "explain_2_title": "Prosta prawda",
-        "explain_2": "Milcząca większość się zgadza. Po prostu nikt jej nigdy nie policzył.",
-        "explain_3_title": "Rozwiązanie",
-        "explain_3": "Jedna strona, jedna osobista deklaracja — podróż 9 miliardów kroków. Ten krok jest twój."
+        "lead": "W każdym języku i kulturze ludzie chcą tego samego: życia bez przemocy i przymusu. A jednak są wojny.",
+        "clean_view": "Prosty widok"
     },
     "lovemap": {
         "live": "Na żywo · aktualizacja co minutę",

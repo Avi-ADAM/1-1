@@ -51,25 +51,23 @@
         "error_name": "Namn krävs",
         "error_email": "En giltig e-postadress krävs",
         "error_country": "Välj minst en plats",
-        "error_name_taken": "Namnet är redan upptaget",
         "submit_button": "Jag håller med 💗"
     },
     "declaration": {
         "title": "Självständighetsförklaring — {{name}}:",
-        "body_1": "Jag, {{name}}, kommer aldrig att använda våld eller skada någon.",
-        "body_2": "För att jag, {{name}}, inte vill bli utsatt för våld, och för att det inte finns någon makt, något värde, syfte, någon tro, några pengar eller intressen som rättfärdigar att en människas liv skadas genom våld eller tvång.",
-        "body_3_start": "Dessutom åtar jag mig att skapa, hantera och lösa oenigheter på plattformen ",
-        "body_3_end": " genom ömsesidig överenskommelse.",
-        "body_4": "När hela {{countries}} har anslutit sig till denna konvention ska jag, {{name}}, avstå från mina vapen och från de beväpnade poliser som agerar på uppdrag av staten {{countries}}.",
-        "body_5": "Jag avstår också från vapnen i armén i {{countries}} när hela mänskligheten har anslutit sig till denna konvention.",
-        "body_6": "Jag litar på människans inneboende godhet och hoppas att våld, konflikt och tvång upphör att vara sätt för människor att kommunicera när hela mänskligheten har skrivit under denna konvention.",
+        "body_1": "Jag, {{name}}, vill inte skada någon människa och kommer aldrig att skada någon människa.",
+        "body_2": "För enligt min mening finns det ingen makt, inget värde, syfte, ingen tro, inga pengar eller intressen som kan rättfärdiga att en människa skadas, våld eller tvång med makt.",
+        "body_3_start": "Jag, {{name}}, kommer alltid att skapa och driva partnerskap på plattformen ",
+        "body_3_end": ", och lösa oenigheter i dem, endast genom ömsesidigt samtycke.",
+        "body_4": "När hela befolkningen i {{countries}} samtycker till denna konvention och lever efter den ska jag, {{name}}, tillsammans med alla andra avstå från mina vapen och från de beväpnade poliser som staten {{countries}} utser i mitt namn, och vi ska leva i ömsesidigt samtycke.",
+        "body_5": "När hela mänskligheten samtycker till denna konvention och lever efter den ska jag, {{name}}, avstå från vapnen i armén i {{countries}}, samtidigt som alla världens arméer avstår från sina, och vi blir en demilitariserad och fri mänsklighet.",
+        "body_6": "Jag litar på det grundläggande goda i människan, och därför hoppas och förväntar jag mig att våld, strider och tvång med makt upphör att vara en form av mänsklig kommunikation när hela mänskligheten samtycker.",
         "title_empty": "Min förklaring:",
         "default_name": "undertecknad",
-        "step1_title": "Steg ett — från och med i dag",
-        "step2_title": "Steg två — när hela mitt land ansluter sig",
-        "step3_title": "Steg tre — när hela mänskligheten ansluter sig",
-        "mutual_badge": "Gäller bara vid full och samtidig ömsesidighet",
-        "reassurance": "En liten men viktig anmärkning: steg två och tre gäller bara vid full ömsesidighet. Fram till dess har du inte gett upp något. Du har bara skrivit under på den du redan är i dag."
+        "step1_title": "Från och med i dag",
+        "step2_title": "När hela mitt land ansluter sig",
+        "step3_title": "När hela mänskligheten ansluter sig",
+        "reassurance": "Steg två och tre gäller bara vid full ömsesidighet. Fram till dess har du inte gett upp något."
     },
     "status": {
         "loading": "ett ögonblick",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Världsomfattande samförstånd för frihet",
         "about_fabric_body": "En av vävarna på 1💗1 är Världsomfattande samförstånd för frihet. Målet är att samla mänsklighetens samtycke till ett fritt liv. Eftersom vävarna på 1💗1 fungerar fritt är det ett villkor för registrering att man håller med om detta.",
         "how_works": "Hur fungerar det?",
-        "step1": "Fyll i namn, plats och e-post ovan — texten anpassas efter dig",
-        "step2": "Klicka på jordglobsknappen för att skicka avtalet",
         "step3": "Registreringen till 1💗1 öppnas direkt efteråt",
         "visit_1lev1": "Besök 1💗1",
         "label": "Språk"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Vi är alla redan överens om en värld utan våld. Låt oss bevisa det.",
+        "headline": "Vi är alla redan överens om en värld utan våld",
         "counter": "{{count}} personer har redan gett sin förklaring",
-        "explain_1_title": "Problemet",
-        "explain_1": "I alla språk och kulturer vill människor samma sak: ett liv utan våld och tvång. Ändå finns det krig.",
-        "explain_2_title": "Den enkla sanningen",
-        "explain_2": "Den tysta majoriteten håller med. Den har bara aldrig räknats.",
-        "explain_3_title": "Lösningen",
-        "explain_3": "En sida, en personlig förklaring — en resa på 9 miljarder steg. Det här steget är ditt."
+        "lead": "I alla språk och kulturer vill människor samma sak: ett liv utan våld och tvång. Ändå finns det krig.",
+        "clean_view": "Enkel vy"
     },
     "lovemap": {
         "live": "Live · uppdateras varje minut",

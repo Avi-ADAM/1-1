@@ -51,25 +51,23 @@
         "error_name": "Igama liyadingeka",
         "error_email": "Kudingeka i-imeyili evumelekile",
         "error_country": "Khetha okungenani indawo eyodwa",
-        "error_name_taken": "Leli gama selithathiwe",
         "submit_button": "Ngiyavuma 💗"
     },
     "declaration": {
         "title": "Isimemezelo Senkululeko — {{name}}:",
-        "body_1": "Mina, {{name}}, angisoze ngasebenzisa udlame noma ngilimaze muntu.",
-        "body_2": "Ngoba mina, {{name}}, angifuni ukuba yisisulu sodlame, futhi ngoba alikho igunya, inani, inhloso, ukholo, imali noma inzuzo ethethelela ukulimaza impilo yomuntu ngodlame noma ngokuphoqa.",
-        "body_3_start": "Ngaphezu kwalokho, ngizibophezela ukudala, ukuphatha nokuxazulula ukungaboni ngaso linye enkundleni ",
-        "body_3_end": " ngokuvumelana.",
-        "body_4": "Lapho lonke izwe {{countries}} selisayine lesi Sivumelwano, mina, {{name}}, ngizodela izikhali zami namaphoyisa ahlomile asebenzela umbuso {{countries}}.",
-        "body_5": "Ngizodela nezikhali zebutho lezwe {{countries}} lapho sonke isintu sesisayine lesi Sivumelwano.",
-        "body_6": "Ngiyethemba ubuhle bemvelo bobuntu, futhi ngiyathemba ukuthi lapho sonke isintu sesisayine lesi Sivumelwano, udlame, izingxabano nokuphoqa kuzoyeka ukuba yindlela abantu abaxhumana ngayo.",
+        "body_1": "Mina, {{name}}, angifuni ukulimaza noma yimuphi umuntu, futhi angisoze ngalimaza noma yimuphi umuntu.",
+        "body_2": "Ngoba ngokombono wami alikho igunya, inani, inhloso, ukholo, imali noma inzuzo engathethelela ukulimaza umuntu, udlame nokuphoqa ngendluzula.",
+        "body_3_start": "Mina, {{name}}, ngiyohlala ngakha futhi ngiqhuba ukubambisana enkundleni ",
+        "body_3_end": ", futhi ngixazulule ukungaboni ngaso linye okukukho, ngokuvumelana kwabo bonke kuphela.",
+        "body_4": "Lapho bonke abantu bezwe {{countries}} sebevumelana nalesi Sivumelwano futhi bephila ngokwaso, mina, {{name}}, kanye nabo bonke abanye, ngiyodela izikhali zami namaphoyisa ahlomile aqokwa umbuso {{countries}} egameni lami, futhi siyophila ngokuvumelana.",
+        "body_5": "Lapho sonke isintu sesivumelana nalesi Sivumelwano futhi siphila ngokwaso, mina, {{name}}, ngiyodela izikhali zebutho lezwe {{countries}}, ngenkathi wonke amabutho omhlaba edela izikhali zawo ngasikhathi sinye, futhi siyoba yisintu esingenazikhali nesikhululekile.",
+        "body_6": "Ngiyabethemba ubuhle obuyisisekelo obukumuntu, ngakho-ke nginethemba futhi ngilindele ukuthi lapho sonke isintu sesivuma, udlame, ukulwa nokuphoqa ngendluzula kuyoyeka ukuba uhlobo lokuxhumana kwabantu.",
         "title_empty": "Isimemezelo Sami:",
         "default_name": "osayinile",
-        "step1_title": "Isinyathelo Sokuqala — Kusukela Namuhla",
-        "step2_title": "Isinyathelo Sesibili — Lapho Lonke Izwe Lami Lijoyina",
-        "step3_title": "Isinyathelo Sesithathu — Lapho Sonke Isintu Sijoyina",
-        "mutual_badge": "Kusebenza kuphela uma kuvumelana bonke ngokugcwele ngesikhathi esisodwa",
-        "reassurance": "Inothi elincane kodwa elibalulekile: isinyathelo sesibili nesesithathu zisebenza kuphela uma kuvumelana bonke ngokugcwele. Kuze kube yileso sikhathi — awudelanga lutho. Usayinele kuphela lokho osuvele ukuyikho namuhla."
+        "step1_title": "Kusukela Namuhla",
+        "step2_title": "Lapho Lonke Izwe Lami Lijoyina",
+        "step3_title": "Lapho Sonke Isintu Sijoyina",
+        "reassurance": "Isinyathelo sesibili nesesithathu zisebenza kuphela uma kuvumelana bonke ngokugcwele. Kuze kube yileso sikhathi, awudelanga lutho."
     },
     "status": {
         "loading": "sicela ulinde kancane",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Ukuvumelana Komhlaba Wonke Ngenkululeko",
         "about_fabric_body": "Enye yama-fabric ku-1💗1 wukuVumelana Komhlaba Wonke Ngenkululeko. Inhloso yayo ukuhlanganisa ukuvumelana kwesintu ngempilo ekhululekile. Njengoba ama-fabric ku-1💗1 esebenza ngokukhululeka, ukuvumelana nalokhu kuyimfuneko yokubhalisa.",
         "how_works": "Kusebenza kanjani?",
-        "step1": "Gcwalisa igama lakho, indawo ne-imeyili ngenhla — umbhalo uzovumelaniswa nawe",
-        "step2": "Chofoza inkinobho yembulunga ukuze uthumele isivumelwano",
         "step3": "Ukubhalisa ku-1💗1 kuzovuleka ngokushesha ngemva kwalokho",
         "visit_1lev1": "Vakashela i-1💗1",
         "label": "Ulimi"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Sonke sesivele sivumelana ngomhlaba ongenalo udlame. Masikufakazele.",
+        "headline": "Sonke sesivele sivumelana ngomhlaba ongenalo udlame",
         "counter": "Abantu abangu-{{count}} sebememezele",
-        "explain_1_title": "Inkinga",
-        "explain_1": "Kuzo zonke izilimi namasiko abantu bafuna into efanayo: impilo engenadlame nokuphoqa. Kodwa izimpi zisekhona.",
-        "explain_2_title": "Iqiniso elilula",
-        "explain_2": "Iningi elithulile liyavuma. Nje alikaze libalwe.",
-        "explain_3_title": "Isixazululo",
-        "explain_3": "Ikhasi elilodwa, isimemezelo esisodwa somuntu siqu — uhambo lwezinyathelo eziyizigidigidi ezi-9. Lesi yisinyathelo sakho."
+        "lead": "Kuzo zonke izilimi namasiko abantu bafuna into efanayo: impilo engenadlame nokuphoqa. Kodwa izimpi zisekhona.",
+        "clean_view": "Ukubuka okulula"
     },
     "lovemap": {
         "live": "Bukhoma · kuvuselelwa njalo ngomzuzu",

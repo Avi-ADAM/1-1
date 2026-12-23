@@ -51,25 +51,23 @@
         "error_name": "Nav pêwîst e",
         "error_email": "E-nameyeke rast pêwîst e",
         "error_country": "Herî kêm cihekî hilbijêre",
-        "error_name_taken": "Ev nav berê hatiye girtin",
         "submit_button": "Ez razî me 💗"
     },
     "declaration": {
         "title": "Daxuyaniya Serxwebûnê — {{name}}:",
-        "body_1": "Ez, {{name}}, qet şîdetê bi kar naynim û zirarê nadim tu kesî.",
-        "body_2": "Ji ber ku ez, {{name}}, naxwazim bibim qurbaniya şîdetê, û ji ber ku tu desthilat, nirx, armanc, bawerî, pere an berjewendî tune ku zirardana jiyana mirovan bi şîdet an bi zorê rewa bike.",
-        "body_3_start": "Herwiha, ez soz didim ku nakokiyan li ser platforma ",
-        "body_3_end": " bi lihevkirina hevbeş biafirînim, bimeşînim û çareser bikim.",
-        "body_4": "Dema ku hemû {{countries}} vê Peymanê îmze bike, ez, {{name}}, dê dev ji çekên xwe û ji polîsên çekdar ên ku bi navê dewleta {{countries}} kar dikin berdim.",
-        "body_5": "Dema ku hemû mirovahî vê Peymanê îmze bike, ez dê dev ji çekên artêşa {{countries}} jî berdim.",
-        "body_6": "Ez bi qencîya xwezayî ya mirovahiyê bawer dikim û hêvî dikim ku dema hemû mirovahî vê Peymanê îmze bike, şîdet, pevçûn û zor êdî nebin rêyên têkiliya di navbera mirovan de.",
+        "body_1": "Ez, {{name}}, naxwazim zirarê bidim tu mirovî û ez ê qet zirarê nedim tu mirovî.",
+        "body_2": "Ji ber ku bi dîtina min tu desthilat, nirx, armanc, bawerî, pere an berjewendî tune ku bikaribe zirardana mirovan, şîdet û zordariya bi hêzê rewa bike.",
+        "body_3_start": "Ez, {{name}}, ê hevkariyên li ser platforma ",
+        "body_3_end": " her tim tenê bi lihevkirina hevbeş biafirînim û bimeşînim û nakokiyên di wan de jî tenê bi vî awayî çareser bikim.",
+        "body_4": "Dema ku hemû gelê {{countries}} vê Peymanê bipejirîne û li gorî wê bijî, ez, {{name}}, ê bi hemû kesên din re dev ji çekên xwe û ji polîsên çekdar ên ku dewleta {{countries}} bi navê min tayîn dike berdim, û em ê bi lihevkirina hevbeş bijîn.",
+        "body_5": "Dema ku hemû mirovahî vê Peymanê bipejirîne û li gorî wê bijî, ez, {{name}}, ê dev ji çekên artêşa {{countries}} berdim, di heman demê de ku hemû artêşên cîhanê bi hev re dev ji çekên xwe berdidin, û em ê bibin mirovahiyeke bêçek û azad.",
+        "body_6": "Ez bi qenciya bingehîn a di mirovan de bawer dikim, loma ez hêvî dikim û li bendê me ku dema hemû mirovahî bipejirîne, şîdet, şer û zordariya bi hêzê êdî nebin şêweyekî têkiliya mirovan.",
         "title_empty": "Daxuyaniya min:",
         "default_name": "kesê îmzeker",
-        "step1_title": "Gava yekem — ji îro ve",
-        "step2_title": "Gava duyem — dema hemû welatê min tevlî bibe",
-        "step3_title": "Gava sêyem — dema hemû mirovahî tevlî bibe",
-        "mutual_badge": "Tenê bi hevberiyeke tevahî û hevdem dikeve meriyetê",
-        "reassurance": "Nîşeyeke biçûk lê girîng: gava duyem û sêyem tenê bi hevberiya tevahî dikevin meriyetê. Heta wê demê tu dev ji tiştekî bernadî. Tu tenê tiştê ku îro jixwe yî îmze dikî."
+        "step1_title": "Ji îro ve",
+        "step2_title": "Dema hemû welatê min tevlî bibe",
+        "step3_title": "Dema hemû mirovahî tevlî bibe",
+        "reassurance": "Gava duyem û sêyem tenê bi hevberiya tevahî dikevin meriyetê. Heta wê demê tu dev ji tiştekî bernadî."
     },
     "status": {
         "loading": "hinekî bisekine",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Lihevkirina Cîhanî ji bo Azadiyê",
         "about_fabric_body": "Yek ji çinînên di 1💗1 de Lihevkirina Cîhanî ji bo Azadiyê ye. Armanca wê ew e ku razîbûna mirovahiyê li ser jiyaneke azad bike yek. Ji ber ku çinînên 1💗1 bi azadî dixebitin, razîbûna bi vê re şertê tomarbûnê ye.",
         "how_works": "Ew çawa dixebite?",
-        "step1": "Li jor nav, cih û e-nameyê binivîse — nivîs dê bibe ya te",
-        "step2": "Ji bo şandina lihevkirinê bişkoka gogê bitikîne",
         "step3": "Yekser tomarbûna li 1💗1 vedibe",
         "visit_1lev1": "Serdana 1💗1 bike",
         "label": "Ziman"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Em hemû jixwe li ser cîhaneke bê şîdet li hev in. Werin em îspat bikin.",
+        "headline": "Em hemû jixwe li ser cîhaneke bê şîdet li hev in",
         "counter": "{{count}} kes berê daxuyanî dane",
-        "explain_1_title": "Pirsgirêk",
-        "explain_1": "Di her ziman û çandê de mirov heman tiştî dixwazin: jiyaneke bê şîdet û bê zor. Lê dîsa jî şer hene.",
-        "explain_2_title": "Rastiyeke hêsan",
-        "explain_2": "Piraniya bêdeng razî ye. Tenê kesî ew qet nejimartiye.",
-        "explain_3_title": "Çareserî",
-        "explain_3": "Rûpelek, daxuyaniyeke kesane — rêwîtiyeke 9 milyar gavan. Ev gav a te ye."
+        "lead": "Di her ziman û çandê de mirov heman tiştî dixwazin: jiyaneke bê şîdet û bê zor. Lê dîsa jî şer hene.",
+        "clean_view": "Dîmena sade"
     },
     "lovemap": {
         "live": "Zindî · her deqîqe tê nûkirin",

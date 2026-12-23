@@ -51,25 +51,23 @@
         "error_name": "Naam is verplicht",
         "error_email": "Een geldig e-mailadres is verplicht",
         "error_country": "Kies minstens één plek",
-        "error_name_taken": "Deze naam is al in gebruik",
         "submit_button": "Ik stem in 💗"
     },
     "declaration": {
         "title": "Onafhankelijkheidsverklaring — {{name}}:",
-        "body_1": "Ik, {{name}}, zal nooit geweld gebruiken en niemand kwaad doen.",
-        "body_2": "Omdat ik, {{name}}, geen slachtoffer van geweld wil zijn, en omdat er geen macht, waarde, doel, geloof, geld of belang bestaat dat het rechtvaardigt een mensenleven te schaden met geweld of dwang.",
-        "body_3_start": "Daarnaast verbind ik me ertoe geschillen te creëren, te voeren en op te lossen op het platform ",
-        "body_3_end": " door wederzijdse instemming.",
-        "body_4": "Wanneer heel {{countries}} dit Verdrag ondertekent, zal ik, {{name}}, afstand doen van mijn wapens en van de gewapende politie die optreedt namens de staat {{countries}}.",
-        "body_5": "Ik zal ook afstand doen van de wapens van het leger van {{countries}} wanneer de hele mensheid dit Verdrag ondertekent.",
-        "body_6": "Ik vertrouw op de aangeboren goedheid van de mensheid en hoop dat, wanneer de hele mensheid dit Verdrag ondertekent, geweld, conflict en dwang niet langer manieren zullen zijn waarop mensen met elkaar omgaan.",
+        "body_1": "Ik, {{name}}, wil geen enkel mens kwaad doen en zal nooit een mens kwaad doen.",
+        "body_2": "Want naar mijn mening bestaat er geen macht, waarde, doel, geloof, geld of belang dat het schaden van een mens, geweld en dwang met kracht kan rechtvaardigen.",
+        "body_3_start": "Ik, {{name}}, zal partnerschappen op het platform ",
+        "body_3_end": " altijd alleen met wederzijdse instemming aangaan en voeren, en meningsverschillen daarin ook alleen zo oplossen.",
+        "body_4": "Wanneer de hele bevolking van {{countries}} met dit Verdrag instemt en ernaar leeft, zal ik, {{name}}, samen met alle anderen afstand doen van mijn wapens en van de gewapende agenten die de staat {{countries}} in mijn naam aanstelt, en zullen we met wederzijdse instemming leven.",
+        "body_5": "Wanneer de hele mensheid met dit Verdrag instemt en ernaar leeft, zal ik, {{name}}, afstand doen van de wapens van het leger van {{countries}}, terwijl alle legers van de wereld tegelijkertijd afstand doen van de hunne, en worden we een gedemilitariseerde en vrije mensheid.",
+        "body_6": "Ik vertrouw op het fundamenteel goede in de mens, en daarom hoop en verwacht ik dat, wanneer de hele mensheid instemt, geweld, strijd en dwang met kracht niet langer een vorm van menselijke communicatie zullen zijn.",
         "title_empty": "Mijn verklaring:",
         "default_name": "de ondertekenaar",
-        "step1_title": "Stap één — vanaf vandaag",
-        "step2_title": "Stap twee — wanneer mijn hele land meedoet",
-        "step3_title": "Stap drie — wanneer de hele mensheid meedoet",
-        "mutual_badge": "Treedt alleen in werking bij volledige en gelijktijdige wederkerigheid",
-        "reassurance": "Een kleine maar belangrijke opmerking: stap twee en drie treden alleen in werking bij volledige wederkerigheid. Tot die tijd geef je niets op. Je ondertekent alleen wie je vandaag al bent."
+        "step1_title": "Vanaf vandaag",
+        "step2_title": "Wanneer mijn hele land meedoet",
+        "step3_title": "Wanneer de hele mensheid meedoet",
+        "reassurance": "Stap twee en drie treden alleen in werking bij volledige wederkerigheid. Tot die tijd geef je niets op."
     },
     "status": {
         "loading": "even geduld",
@@ -97,8 +95,6 @@
         "about_fabric_title": "De Wereldwijde Consensus voor Vrijheid",
         "about_fabric_body": "Een van de weefsels in 1💗1 is de Wereldwijde Consensus voor Vrijheid. Het doel is de instemming van de mensheid over een vrij leven te bundelen. Omdat weefsels in 1💗1 in vrijheid werken, is instemming hiermee een voorwaarde voor registratie.",
         "how_works": "Hoe werkt het?",
-        "step1": "Vul hierboven naam, plek en e-mail in — de tekst wordt persoonlijk",
-        "step2": "Klik op de knop met de wereldbol om de overeenkomst te versturen",
         "step3": "Direct daarna opent de registratie bij 1💗1",
         "visit_1lev1": "Bezoek 1💗1",
         "label": "Taal"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "We zijn het al eens over een wereld zonder geweld. Laten we het bewijzen.",
+        "headline": "We zijn het al eens over een wereld zonder geweld",
         "counter": "{{count}} mensen hebben de verklaring al ondertekend",
-        "explain_1_title": "Het probleem",
-        "explain_1": "In elke taal en cultuur willen mensen hetzelfde: een leven zonder geweld en dwang. Toch zijn er oorlogen.",
-        "explain_2_title": "Een eenvoudige waarheid",
-        "explain_2": "De zwijgende meerderheid is het al eens. Alleen heeft niemand haar ooit geteld.",
-        "explain_3_title": "De oplossing",
-        "explain_3": "Eén pagina, één persoonlijke verklaring — een reis van 9 miljard stappen. Deze stap is van jou."
+        "lead": "In elke taal en cultuur willen mensen hetzelfde: een leven zonder geweld en dwang. Toch zijn er oorlogen.",
+        "clean_view": "Eenvoudige weergave"
     },
     "lovemap": {
         "live": "Live · elke minuut bijgewerkt",

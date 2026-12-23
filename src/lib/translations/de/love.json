@@ -51,25 +51,23 @@
         "error_name": "Bitte gib einen Namen ein",
         "error_email": "Bitte gib eine gültige E-Mail-Adresse ein",
         "error_country": "Wähle mindestens einen Ort",
-        "error_name_taken": "Dieser Name ist bereits vergeben",
         "submit_button": "Ich stimme zu 💗"
     },
     "declaration": {
         "title": "Unabhängigkeitserklärung von {{name}}:",
-        "body_1": "Ich, {{name}}, werde niemals Gewalt anwenden und niemandem Schaden zufügen.",
-        "body_2": "Denn ich, {{name}}, will nicht Opfer von Gewalt werden, und weil es keine Autorität, keinen Wert, kein Ziel, keinen Glauben, kein Geld und kein Interesse gibt, das es rechtfertigen könnte, das Leben eines Menschen durch Gewalt oder Zwang zu verletzen.",
-        "body_3_start": "Darüber hinaus verpflichte ich mich, Verbindungen auf der Plattform ",
-        "body_3_end": " stets im gegenseitigen Einvernehmen zu knüpfen, zu führen und Meinungsverschiedenheiten ebenso zu lösen.",
-        "body_4": "Wenn die gesamte Bevölkerung von {{countries}} diese Vereinbarung unterzeichnet, werde ich, {{name}}, auf meine Waffen und auf die bewaffneten Polizeikräfte verzichten, die der Staat {{countries}} in meinem Namen einsetzt.",
-        "body_5": "Ebenso werde ich auf die Waffen der Armee von {{countries}} verzichten, wenn die gesamte Menschheit diese Vereinbarung unterzeichnet.",
-        "body_6": "Ich vertraue auf das Gute, das dem Menschen innewohnt, und hoffe, dass Gewalt, Kampf und Zwang aufhören, Formen menschlicher Kommunikation zu sein, sobald die ganze Menschheit diese Vereinbarung unterzeichnet.",
+        "body_1": "Ich, {{name}}, will keinem Menschen Schaden zufügen und werde niemals einem Menschen Schaden zufügen.",
+        "body_2": "Denn meiner Meinung nach gibt es keine Autorität, keinen Wert, kein Ziel, keinen Glauben, kein Geld und kein Interesse, das es rechtfertigen könnte, einen Menschen zu verletzen, Gewalt anzuwenden oder mit Gewalt zu zwingen.",
+        "body_3_start": "Ich, {{name}}, werde Partnerschaften auf der Plattform ",
+        "body_3_end": " stets nur im gegenseitigen Einvernehmen gründen und führen und Meinungsverschiedenheiten darin ebenso lösen.",
+        "body_4": "Wenn die gesamte Bevölkerung von {{countries}} dieser Vereinbarung zustimmt und nach ihr lebt, werde ich, {{name}}, gemeinsam mit allen anderen auf meine Waffen und auf die bewaffneten Polizeikräfte verzichten, die der Staat {{countries}} in meinem Namen einsetzt, und wir werden im gegenseitigen Einvernehmen leben.",
+        "body_5": "Wenn die gesamte Menschheit dieser Vereinbarung zustimmt und nach ihr lebt, werde ich, {{name}}, auf die Waffen der Armee von {{countries}} verzichten, während gleichzeitig alle Armeen der Welt auf ihre Waffen verzichten, und wir werden zu einer entmilitarisierten und freien Menschheit.",
+        "body_6": "Ich vertraue auf das grundlegend Gute im Menschen und hoffe und erwarte deshalb, dass Gewalt, Kampf und gewaltsamer Zwang aufhören, eine Form menschlicher Kommunikation zu sein, sobald die ganze Menschheit zustimmt.",
         "title_empty": "Meine Erklärung:",
         "default_name": "die unterzeichnende Person",
-        "step1_title": "Erste Stufe — ab heute",
-        "step2_title": "Zweite Stufe — wenn mein ganzes Land beitritt",
-        "step3_title": "Dritte Stufe — wenn die ganze Menschheit beitritt",
-        "mutual_badge": "Wird nur bei vollständiger und gleichzeitiger Gegenseitigkeit wirksam",
-        "reassurance": "Ein kleiner, aber wichtiger Hinweis: Die zweite und die dritte Stufe treten nur bei vollständiger Gegenseitigkeit in Kraft. Bis dahin hast du auf nichts verzichtet. Du hast nur für die Person unterschrieben, die du heute ohnehin schon bist."
+        "step1_title": "Ab heute",
+        "step2_title": "Wenn mein ganzes Land beitritt",
+        "step3_title": "Wenn die ganze Menschheit beitritt",
+        "reassurance": "Die zweite und die dritte Stufe treten nur bei vollständiger Gegenseitigkeit in Kraft. Bis dahin hast du auf nichts verzichtet."
     },
     "status": {
         "loading": "einen Moment bitte",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Weltweiter Konsens für Freiheit",
         "about_fabric_body": "Eines der Gewebe auf 1💗1 ist der Weltweite Konsens für Freiheit. Sein Ziel ist es, die Zustimmung der gesamten Menschheit zu einem freien Miteinander zu bündeln. Da die Gewebe auf 1💗1 frei arbeiten, ist diese Zustimmung Voraussetzung für die Registrierung.",
         "how_works": "Wie funktioniert das?",
-        "step1": "Trage oben Name, Ort und E-Mail ein — der Text wird persönlich angepasst",
-        "step2": "Klicke auf die Weltkugel, um die Vereinbarung abzusenden",
         "step3": "Unmittelbar danach öffnet sich die Registrierung auf 1💗1",
         "visit_1lev1": "Zu 1💗1",
         "label": "Sprache"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Wir sind uns über eine Welt ohne Gewalt längst einig. Beweisen wir es.",
+        "headline": "Wir sind uns über eine Welt ohne Gewalt längst einig",
         "counter": "{{count}} Menschen haben bereits erklärt",
-        "explain_1_title": "Das Problem",
-        "explain_1": "In jeder Sprache und jeder Kultur wollen Menschen dasselbe: ein Leben ohne Gewalt und Zwang. Und trotzdem gibt es Kriege.",
-        "explain_2_title": "Die einfache Wahrheit",
-        "explain_2": "Die schweigende Mehrheit ist einverstanden. Sie wurde nur nie gezählt.",
-        "explain_3_title": "Die Lösung",
-        "explain_3": "Eine Seite, eine persönliche Erklärung — eine Reise von 9 Milliarden Schritten. Dieser Schritt ist deiner."
+        "lead": "In jeder Sprache und jeder Kultur wollen Menschen dasselbe: ein Leben ohne Gewalt und Zwang. Und trotzdem gibt es Kriege.",
+        "clean_view": "Schlichte Ansicht"
     },
     "lovemap": {
         "live": "Live · jede Minute aktualisiert",

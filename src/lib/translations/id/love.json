@@ -51,25 +51,23 @@
         "error_name": "Nama wajib diisi",
         "error_email": "Masukkan email yang valid",
         "error_country": "Pilih setidaknya satu tempat",
-        "error_name_taken": "Nama ini sudah dipakai",
         "submit_button": "Saya setuju 💗"
     },
     "declaration": {
         "title": "Pernyataan Kemerdekaan {{name}}:",
-        "body_1": "Saya, {{name}}, tidak akan pernah menggunakan kekerasan atau menyakiti siapa pun.",
-        "body_2": "Karena saya, {{name}}, tidak ingin menjadi korban kekerasan, dan karena tidak ada otoritas, nilai, tujuan, keyakinan, uang, atau kepentingan apa pun yang membenarkan merugikan nyawa seseorang melalui kekerasan atau paksaan.",
-        "body_3_start": "Selain itu, saya berkomitmen untuk menciptakan, mengelola, dan menyelesaikan perbedaan pendapat di platform ",
-        "body_3_end": " melalui kesepakatan bersama.",
-        "body_4": "Ketika seluruh {{countries}} telah menandatangani Konvensi ini, saya, {{name}}, akan melepaskan senjata saya dan polisi bersenjata yang bertindak atas nama Negara {{countries}}.",
-        "body_5": "Saya juga akan melepaskan senjata tentara {{countries}} ketika seluruh umat manusia telah menandatangani Konvensi ini.",
-        "body_6": "Saya percaya pada kebaikan bawaan umat manusia, dan saya berharap ketika seluruh umat manusia menandatangani Konvensi ini, kekerasan, konflik, dan paksaan tidak lagi menjadi cara manusia berkomunikasi.",
+        "body_1": "Saya, {{name}}, tidak ingin menyakiti siapa pun dan tidak akan pernah menyakiti siapa pun.",
+        "body_2": "Karena menurut saya tidak ada otoritas, nilai, tujuan, keyakinan, uang, atau kepentingan apa pun yang dapat membenarkan tindakan menyakiti manusia, kekerasan, dan pemaksaan dengan kekuatan.",
+        "body_3_start": "Saya, {{name}}, akan selalu membangun dan menjalankan kemitraan di platform ",
+        "body_3_end": ", serta menyelesaikan perbedaan pendapat di dalamnya, hanya dengan persetujuan bersama.",
+        "body_4": "Ketika seluruh penduduk {{countries}} menyetujui Konvensi ini dan hidup menurutnya, saya, {{name}}, bersama semua orang lainnya, akan melepaskan senjata saya dan polisi bersenjata yang ditunjuk Negara {{countries}} atas nama saya, dan kita akan hidup dengan persetujuan bersama.",
+        "body_5": "Ketika seluruh umat manusia menyetujui Konvensi ini dan hidup menurutnya, saya, {{name}}, akan melepaskan senjata tentara {{countries}}, saat semua tentara di dunia secara serentak melepaskan senjata mereka, dan kita akan menjadi umat manusia yang bebas senjata dan merdeka.",
+        "body_6": "Saya percaya pada kebaikan dasar dalam diri manusia, dan karena itu saya berharap dan menantikan bahwa ketika seluruh umat manusia setuju, kekerasan, pertempuran, dan pemaksaan dengan kekuatan tidak lagi menjadi bentuk komunikasi manusia.",
         "title_empty": "Pernyataan Saya:",
         "default_name": "yang bertanda tangan di bawah ini",
-        "step1_title": "Langkah Pertama — Mulai Hari Ini",
-        "step2_title": "Langkah Kedua — Ketika Seluruh Negara Saya Bergabung",
-        "step3_title": "Langkah Ketiga — Ketika Seluruh Umat Manusia Bergabung",
-        "mutual_badge": "Hanya berlaku dengan timbal balik penuh dan serentak",
-        "reassurance": "Catatan kecil yang penting: langkah kedua dan ketiga hanya berlaku dengan timbal balik penuh. Sampai saat itu, Anda tidak melepaskan apa pun. Anda hanya menandatangani untuk diri Anda yang sekarang."
+        "step1_title": "Mulai Hari Ini",
+        "step2_title": "Ketika Seluruh Negara Saya Bergabung",
+        "step3_title": "Ketika Seluruh Umat Manusia Bergabung",
+        "reassurance": "Langkah kedua dan ketiga hanya berlaku dengan timbal balik penuh. Sampai saat itu, Anda tidak melepaskan apa pun."
     },
     "status": {
         "loading": "mohon tunggu sebentar",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Konsensus Sedunia untuk Kebebasan",
         "about_fabric_body": "Salah satu jalinan di 1💗1 adalah Konsensus Sedunia untuk Kebebasan. Tujuannya adalah menyatukan persetujuan umat manusia tentang kehidupan yang bebas. Karena jalinan di 1💗1 berjalan secara bebas, menyetujuinya menjadi syarat pendaftaran.",
         "how_works": "Bagaimana cara kerjanya?",
-        "step1": "Isi nama, lokasi, dan email Anda di atas — teksnya akan disesuaikan untuk Anda",
-        "step2": "Klik tombol bola dunia untuk mengirim kesepakatan",
         "step3": "Pendaftaran ke 1💗1 akan langsung terbuka setelahnya",
         "visit_1lev1": "Kunjungi 1💗1",
         "label": "Bahasa"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Kita semua sudah sepakat tentang dunia tanpa kekerasan. Mari kita buktikan.",
+        "headline": "Kita semua sudah sepakat tentang dunia tanpa kekerasan",
         "counter": "{{count}} orang sudah menyatakannya",
-        "explain_1_title": "Masalahnya",
-        "explain_1": "Di setiap bahasa dan budaya, orang menginginkan hal yang sama: hidup tanpa kekerasan dan paksaan. Namun perang tetap ada.",
-        "explain_2_title": "Kebenaran sederhana",
-        "explain_2": "Mayoritas yang diam setuju. Hanya saja mereka belum pernah dihitung.",
-        "explain_3_title": "Solusinya",
-        "explain_3": "Satu halaman, satu pernyataan pribadi — perjalanan 9 miliar langkah. Yang ini milik Anda."
+        "lead": "Di setiap bahasa dan budaya, orang menginginkan hal yang sama: hidup tanpa kekerasan dan paksaan. Namun perang tetap ada.",
+        "clean_view": "Tampilan sederhana"
     },
     "lovemap": {
         "live": "Langsung · diperbarui setiap menit",

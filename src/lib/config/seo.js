@@ -164,7 +164,7 @@ const PAGES = {
   }),
   '/hascama': (c) => ({
     title: `${plain(c.card_agreement_title)} | ${c.site_title}`,
-    description: `${c.hascama.headline} ${c.card_agreement_desc}`
+    description: `${c.hascama.headline} – ${c.card_agreement_desc}`
   }),
   '/love': (c) => ({
     title: `${plain(c.card_love_title)} | ${c.site_title}`,

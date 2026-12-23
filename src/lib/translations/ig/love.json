@@ -51,25 +51,23 @@
         "error_name": "Achọrọ aha",
         "error_email": "Achọrọ email ziri ezi",
         "error_country": "Họrọ opekata mpe otu ebe",
-        "error_name_taken": "E jirila aha a",
         "submit_button": "Ekwere m 💗"
     },
     "declaration": {
         "title": "Nkwupụta Nnwere Onwe — {{name}}:",
-        "body_1": "Mụ onwe m, {{name}}, agaghị eji ike ọjọọ ma ọ bụ merụọ onye ọ bụla ahụ.",
-        "body_2": "N'ihi na mụ onwe m, {{name}}, achọghị ịbụ onye ike ọjọọ metụtara, na n'ihi na ọ dịghị ike, ụkpụrụ, ebumnobi, okwukwe, ego ma ọ bụ uru ọ bụla nwere ike ịkwado imerụ ndụ mmadụ site n'ike ọjọọ ma ọ bụ mmanye.",
-        "body_3_start": "Ọzọkwa, ekwere m nkwa ịmepụta, ịgbaso na idozi esemokwu n'ikpo okwu ",
-        "body_3_end": " site na nkwekọrịta.",
-        "body_4": "Mgbe {{countries}} niile bịanyere aka na Nkwekọrịta a, mụ onwe m, {{name}}, ga-ahapụ ngwa agha m na ndị uwe ojii ji ngwa agha na-arụ ọrụ n'aha steeti {{countries}}.",
-        "body_5": "M ga-ahapụkwa ngwa agha ndị agha {{countries}} mgbe mmadụ niile nọ n'ụwa bịanyere aka na Nkwekọrịta a.",
-        "body_6": "Atụkwasịrị m obi n'ịdị mma e ji mụọ mmadụ, ma enwere m olileanya na mgbe mmadụ niile bịanyere aka na Nkwekọrịta a, ike ọjọọ, esemokwu na mmanye agaghị abụkwa ụzọ mmadụ si emeso ibe ha.",
+        "body_1": "Mụ onwe m, {{name}}, achọghị imerụ mmadụ ọ bụla ahụ, agaghịkwa m emerụ mmadụ ọ bụla ahụ ma ọlị.",
+        "body_2": "N'ihi na n'uche m, ọ dịghị ike ọchịchị, ụkpụrụ, ebumnobi, okwukwe, ego ma ọ bụ uru ọ bụla nwere ike ịkwado imerụ mmadụ ahụ, ime ihe ike na iji ike mmanye.",
+        "body_3_start": "Mụ onwe m, {{name}}, ga-eji naanị nkwekọrịta nke akụkụ niile na-emepụta ma na-eduzi mmekọrịta azụmahịa n'ikpo okwu ",
+        "body_3_end": " mgbe niile, na-edozikwa esemokwu dị n'ime ha.",
+        "body_4": "Mgbe ndị bi na {{countries}} niile kwenyere na Nkwekọrịta a ma na-ebi ndụ dịka o siri dị, mụ onwe m, {{name}}, mụ na ndị ọzọ niile, ga-ahapụ ngwa agha m na ndị uwe ojii ji ngwa agha nke steeti {{countries}} na-ahọpụta n'aha m, anyị ga-ebikwa n'nkwekọrịta.",
+        "body_5": "Mgbe mmadụ niile nọ n'ụwa kwenyere na Nkwekọrịta a ma na-ebi ndụ dịka o siri dị, mụ onwe m, {{name}}, ga-ahapụ ngwa agha ndị agha {{countries}}, ka ndị agha niile nke ụwa na-ahapụ nke ha n'otu oge ahụ, anyị ga-aghọkwa ụmụ mmadụ na-enweghị ngwa agha ma nwere onwe ha.",
+        "body_6": "Atụkwasịrị m obi n'ezi ịdị mma dị n'ime mmadụ, ya mere enwere m olileanya ma na-atụ anya na mgbe mmadụ niile kwenyere, ime ihe ike, ọgụ na iji ike mmanye agaghị abụkwa ụzọ mmadụ si akparịta ụka.",
         "title_empty": "Nkwupụta m:",
         "default_name": "onye bịanyere aka",
-        "step1_title": "Nzọụkwụ mbụ — site taa",
-        "step2_title": "Nzọụkwụ nke abụọ — mgbe obodo m niile sonyere",
-        "step3_title": "Nzọụkwụ nke atọ — mgbe mmadụ niile nọ n'ụwa sonyere",
-        "mutual_badge": "Ọ na-amalite naanị site na nkwekọrịta zuru ezu n'otu oge",
-        "reassurance": "Obere ihe dị mkpa: nzọụkwụ nke abụọ na nke atọ na-amalite naanị site na nkwekọrịta zuru ezu. Ruo mgbe ahụ, ị naghị ahapụ ihe ọ bụla. Ị na-abịanye aka naanị n'ihe ị bụworị taa."
+        "step1_title": "Site taa",
+        "step2_title": "Mgbe obodo m niile sonyere",
+        "step3_title": "Mgbe mmadụ niile nọ n'ụwa sonyere",
+        "reassurance": "Nzọụkwụ nke abụọ na nke atọ na-amalite naanị site na nkwekọrịta zuru ezu. Ruo mgbe ahụ, ị naghị ahapụ ihe ọ bụla."
     },
     "status": {
         "loading": "chere ntakịrị",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Nkwekọrịta Ụwa Maka Nnwere Onwe",
         "about_fabric_body": "Otu n'ime akwa a kpara akpa na 1💗1 bụ Nkwekọrịta Ụwa Maka Nnwere Onwe. Ebumnobi ya bụ ijikọ nkwenye mmadụ niile banyere ndụ nnwere onwe. Ebe ọ bụ na akwa a kpara akpa na 1💗1 na-arụ ọrụ na nnwere onwe, ikwenye na ya bụ ihe achọrọ maka ndebanye aha.",
         "how_works": "Kedu ka o si arụ ọrụ?",
-        "step1": "Tinye aha, ebe na email n'elu — ederede ahụ ga-abụ nke gị",
-        "step2": "Pịa bọtịnụ ụwa iji zipu nkwekọrịta ahụ",
         "step3": "Ozugbo, ndebanye aha na 1💗1 ga-emeghe",
         "visit_1lev1": "Gaa na 1💗1",
         "label": "Asụsụ"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Anyị niile ekwetalarị n'ụwa na-enweghị ike ọjọọ. Ka anyị gosi ya.",
+        "headline": "Anyị niile ekwetalarị n'ụwa na-enweghị ike ọjọọ",
         "counter": "Mmadụ {{count}} emeelarị nkwupụta ahụ",
-        "explain_1_title": "Nsogbu ahụ",
-        "explain_1": "N'asụsụ na omenala ọ bụla, mmadụ chọrọ otu ihe: ndụ na-enweghị ike ọjọọ na mmanye. Ma agha ka dị.",
-        "explain_2_title": "Eziokwu dị mfe",
-        "explain_2": "Ọtụtụ ndị gbachiri nkịtị ekwetalarị. Ọ bụ naanị na ọ dịbeghị onye gụrụ ha ọnụ.",
-        "explain_3_title": "Ngwọta ahụ",
-        "explain_3": "Otu ibe, otu nkwupụta onwe — njem nzọụkwụ ijeri 9. Nzọụkwụ a bụ nke gị."
+        "lead": "N'asụsụ na omenala ọ bụla, mmadụ chọrọ otu ihe: ndụ na-enweghị ike ọjọọ na mmanye. Ma agha ka dị.",
+        "clean_view": "Nlele dị mfe"
     },
     "lovemap": {
         "live": "Ugbu a · a na-emelite ya nkeji ọ bụla",

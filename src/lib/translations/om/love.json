@@ -51,25 +51,23 @@
         "error_name": "Maqaan barbaachisaadha",
         "error_email": "Imeeliin sirrii barbaachisaadha",
         "error_country": "Yoo xiqqaate bakka tokko filadhu",
-        "error_name_taken": "Maqaan kun duraan fudhatameera",
         "submit_button": "Nan walii gala 💗"
     },
     "declaration": {
         "title": "Labsii Walabummaa — {{name}}:",
-        "body_1": "Ani, {{name}}, gonkumaa humnaan hin fayyadamu, nama kamiyyuu hin miidhu.",
-        "body_2": "Sababni isaas ani, {{name}}, aarsaa humnaa ta'uu hin barbaadu, akkasumas aangoon, duudhaan, kaayyoon, amantaan, maallaqni ykn faayidaan lubbuu namaa humnaan ykn dirqisiisuun miidhuu sirreessu tokkollee hin jiru.",
-        "body_3_start": "Dabalataanis, waldhabdee waltajjii ",
-        "body_3_end": " irratti walii galteedhaan uumuu, geggeessuu fi furuuf of nan kenna.",
-        "body_4": "Yeroo {{countries}} guutuun Konvenshinii kana mallatteessu, ani, {{name}}, meeshaa waraanaa koo fi poolisii hidhatee maqaa mootummaa {{countries}}tiin hojjetu nan dhiisa.",
-        "body_5": "Yeroo dhala namaa hundi Konvenshinii kana mallatteessu, meeshaa waraanaa loltoota {{countries}} illee nan dhiisa.",
-        "body_6": "Gaarummaa uumamaan dhala namaa keessa jiru nan amana, yeroo dhala namaa hundi Konvenshinii kana mallatteessu humni, walitti bu'iinsi fi dirqisiisuun karaa namoonni wal-qunnamanii ta'uu akka dhaabatan abdiin qaba.",
+        "body_1": "Ani, {{name}}, nama kamiyyuu miidhuu hin barbaadu, yeroo kamiyyuus nama kamiyyuu hin miidhu.",
+        "body_2": "Sababni isaas akka yaada kootti aangoon, duudhaan, kaayyoon, amantaan, maallaqni ykn faayidaan nama miidhuu, goolii fi humnaan dirqisiisuu sirreessuu danda'u tokkollee hin jiru.",
+        "body_3_start": "Ani, {{name}}, yeroo hunda michummaa hojii waltajjii ",
+        "body_3_end": " irratti walii galtee waliiniitiin qofa nan uuma, nan geggeessa, waldhabdee isaan keessaas akkasuma qofa nan fura.",
+        "body_4": "Yeroo ummanni {{countries}} hundi Konvenshinii kanatti walii galee akka isaatti jiraatu, ani, {{name}}, warra kaan hunda waliin meeshaa waraanaa koo fi poolisoota hidhatan kanneen mootummaan {{countries}} maqaa kootiin muudu nan dhiisa, walii galtee waliiniitiinis ni jiraanna.",
+        "body_5": "Yeroo dhalli namaa hundi Konvenshinii kanatti walii galee akka isaatti jiraatu, yeroo loltoonni addunyaa hundi yeroo tokkotti meeshaa waraanaa isaanii dhiisan, ani, {{name}}, meeshaa waraanaa loltoota {{countries}} nan dhiisa, nutis dhala namaa meeshaa waraanaa hin qabnee fi bilisa ta'e ni taana.",
+        "body_6": "Gaarummaa bu'uuraa nama keessa jirutti nan amana, kanaaf yeroo dhalli namaa hundi walii galu gooliin, lolli fi humnaan dirqisiisuun bifa walqunnamtii namaa ta'uu akka dhaaban abdiin qaba, nan eegas.",
         "title_empty": "Labsii koo:",
         "default_name": "kan mallatteesse",
-        "step1_title": "Tarkaanfii tokkoffaa — har'aa jalqabee",
-        "step2_title": "Tarkaanfii lammaffaa — yeroo biyyi koo guutuun makamtu",
-        "step3_title": "Tarkaanfii sadaffaa — yeroo dhala namaa hundi makamu",
-        "mutual_badge": "Walii galtee guutuu fi yeroo tokkotti qofaan hojii irra oola",
-        "reassurance": "Yaadachiisa xiqqaa garuu barbaachisaa: tarkaanfiin lammaffaa fi sadaffaa walii galtee guutuu qofaan hojii irra oolu. Hamma sanaatti homaa hin dhiiftu. Kan ati har'a taate qofa mallatteessita."
+        "step1_title": "Har'aa jalqabee",
+        "step2_title": "Yeroo biyyi koo guutuun makamtu",
+        "step3_title": "Yeroo dhala namaa hundi makamu",
+        "reassurance": "Tarkaanfiin lammaffaa fi sadaffaa walii galtee guutuu qofaan hojii irra oolu. Hamma sanaatti homaa hin dhiiftu."
     },
     "status": {
         "loading": "xiqqoo eegi",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Walii Galtee Addunyaa Bilisummaaf",
         "about_fabric_body": "Wayyaa dha'ame 1💗1 keessaa tokko Walii Galtee Addunyaa Bilisummaaf. Kaayyoon isaa walii galtee dhala namaa jireenya bilisaa irratti walitti fiduudha. Wayyaan dha'ame 1💗1 keessaa bilisummaan waan hojjetuuf, kanatti walii galuun ulaagaa galmeeti.",
         "how_works": "Akkamitti hojjeta?",
-        "step1": "Olitti maqaa, bakka fi imeelii galchi — barreeffamni kan kee ta'a",
-        "step2": "Waliigaltee erguuf qabduu addunyaa tuqi",
         "step3": "Battalumatti galmeen 1💗1 ni banama",
         "visit_1lev1": "1💗1 daawwadhu",
         "label": "Afaan"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Hundi keenya duraan addunyaa humna malee jirtutti walii galleerra. Haa mirkaneessinu.",
+        "headline": "Hundi keenya duraan addunyaa humna malee jirtutti walii galleerra",
         "counter": "Namoonni {{count}} duraan labsii godhaniiru",
-        "explain_1_title": "Rakkoo",
-        "explain_1": "Afaan fi aadaa hunda keessatti namoonni waan tokko barbaadu: jireenya humnaa fi dirqisiisuu malee. Haa ta'u malee waraanni ammas jira.",
-        "explain_2_title": "Dhugaa salphaa",
-        "explain_2": "Caalmaan callisaa duraan walii galeera. Garuu namni tokkollee isa hin lakkoofne.",
-        "explain_3_title": "Furmaata",
-        "explain_3": "Fuula tokko, labsii dhuunfaa tokko — imala tarkaanfii biiliyoona 9. Tarkaanfiin kun kan keeti."
+        "lead": "Afaan fi aadaa hunda keessatti namoonni waan tokko barbaadu: jireenya humnaa fi dirqisiisuu malee. Haa ta'u malee waraanni ammas jira.",
+        "clean_view": "Mul’ata salphaa"
     },
     "lovemap": {
         "live": "Yeroo ammaa · daqiiqaa hundaan haaromfama",

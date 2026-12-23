@@ -51,25 +51,23 @@
         "error_name": "Kailangan ang pangalan",
         "error_email": "Kailangan ng wastong email",
         "error_country": "Pumili ng kahit isang lugar",
-        "error_name_taken": "May gumagamit na ng pangalang ito",
         "submit_button": "Sumasang-ayon ako 💗"
     },
     "declaration": {
         "title": "Pahayag ng Kalayaan ni {{name}}:",
-        "body_1": "Ako, si {{name}}, ay hindi kailanman gagamit ng dahas o mananakit ng sinuman.",
-        "body_2": "Sapagkat ako, si {{name}}, ay ayaw maging biktima ng dahas, at sapagkat walang kapangyarihan, pagpapahalaga, layunin, pananampalataya, pera o interes na makapagbibigay-katwiran sa pananakit sa buhay ng isang tao sa pamamagitan ng dahas o pamimilit.",
-        "body_3_start": "Bukod dito, nangangako akong bumuo, mamahala at lumutas ng mga hindi pagkakasundo sa platapormang ",
-        "body_3_end": " sa pamamagitan ng pagkakasundo ng isa't isa.",
-        "body_4": "Kapag ang buong {{countries}} ay lumagda na sa Kumbensyong ito, ako, si {{name}}, ay bibitaw sa aking mga armas at sa armadong pulis na kumikilos sa ngalan ng Estado ng {{countries}}.",
-        "body_5": "Bibitaw rin ako sa mga armas ng hukbo ng {{countries}} kapag ang buong sangkatauhan ay lumagda na sa Kumbensyong ito.",
-        "body_6": "Nagtitiwala ako sa likas na kabutihan ng sangkatauhan, at umaasa akong kapag lumagda na ang buong sangkatauhan sa Kumbensyong ito, ang dahas, alitan at pamimilit ay hindi na magiging paraan ng pakikipag-ugnayan ng tao sa kapwa.",
+        "body_1": "Ako, si {{name}}, ay ayaw manakit ng sinumang tao at hindi kailanman mananakit ng sinumang tao.",
+        "body_2": "Sapagkat sa palagay ko, walang kapangyarihan, pagpapahalaga, layunin, pananampalataya, pera o interes na makapagbibigay-katwiran sa pananakit ng tao, sa karahasan at sa sapilitang pamimilit.",
+        "body_3_start": "Ako, si {{name}}, ay laging bubuo at mamamahala ng mga pagsasosyo sa platapormang ",
+        "body_3_end": ", at lulutas ng mga hindi pagkakasundo sa mga ito, sa pamamagitan lamang ng pagsang-ayon ng bawat panig.",
+        "body_4": "Kapag ang buong populasyon ng {{countries}} ay sumang-ayon na sa Kumbensyong ito at namumuhay ayon dito, ako, si {{name}}, kasama ng lahat ng iba pa, ay bibitaw sa aking mga armas at sa mga armadong pulis na itinatalaga ng Estado ng {{countries}} sa aking ngalan, at mamumuhay tayo sa pagsang-ayon ng bawat isa.",
+        "body_5": "Kapag ang buong sangkatauhan ay sumang-ayon na sa Kumbensyong ito at namumuhay ayon dito, ako, si {{name}}, ay bibitaw sa mga armas ng hukbo ng {{countries}}, kasabay ng sabay-sabay na pagbitaw ng lahat ng hukbo sa mundo sa kanilang mga armas, at tayo ay magiging isang sangkatauhang walang armas at malaya.",
+        "body_6": "Nagtitiwala ako sa pangunahing kabutihan ng tao, kaya umaasa at inaasahan kong kapag sumang-ayon ang buong sangkatauhan, ang karahasan, labanan at sapilitang pamimilit ay hindi na magiging anyo ng pakikipag-ugnayan ng tao.",
         "title_empty": "Ang Aking Pahayag:",
         "default_name": "ang nakalagda sa ibaba",
-        "step1_title": "Unang Hakbang — Simula Ngayon",
-        "step2_title": "Ikalawang Hakbang — Kapag Sumama ang Buong Bansa Ko",
-        "step3_title": "Ikatlong Hakbang — Kapag Sumama ang Buong Sangkatauhan",
-        "mutual_badge": "Magkakabisa lamang kapag buo at sabay-sabay ang pagtutumbasan",
-        "reassurance": "Isang maliit pero mahalagang paalala: ang ikalawa at ikatlong hakbang ay magkakabisa lamang kapag buo ang pagtutumbasan. Hanggang doon, wala kang isinusuko. Pumirma ka lamang para sa kung sino ka na ngayon."
+        "step1_title": "Simula Ngayon",
+        "step2_title": "Kapag Sumama ang Buong Bansa Ko",
+        "step3_title": "Kapag Sumama ang Buong Sangkatauhan",
+        "reassurance": "Ang ikalawa at ikatlong hakbang ay magkakabisa lamang kapag buo ang pagtutumbasan. Hanggang doon, wala kang isinusuko."
     },
     "status": {
         "loading": "sandali lang po",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Pandaigdigang Pagkakasundo para sa Kalayaan",
         "about_fabric_body": "Isa sa mga habi sa 1💗1 ang Pandaigdigang Pagkakasundo para sa Kalayaan. Layunin nitong pag-isahin ang pagsang-ayon ng sangkatauhan sa malayang pamumuhay. Dahil malayang tumatakbo ang mga habi sa 1💗1, kailangang sumang-ayon dito bago magparehistro.",
         "how_works": "Paano ito gumagana?",
-        "step1": "Ilagay sa itaas ang iyong pangalan, lugar at email — iaangkop sa iyo ang teksto",
-        "step2": "I-click ang button na globo para ipadala ang kasunduan",
         "step3": "Agad pagkatapos, magbubukas ang pagpaparehistro sa 1💗1",
         "visit_1lev1": "Bisitahin ang 1💗1",
         "label": "Wika"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Sang-ayon na tayong lahat sa mundong walang dahas. Patunayan natin.",
+        "headline": "Sang-ayon na tayong lahat sa mundong walang dahas",
         "counter": "{{count}} tao na ang nagpahayag",
-        "explain_1_title": "Ang problema",
-        "explain_1": "Sa bawat wika at kultura, iisa ang gusto ng tao: buhay na walang dahas at pamimilit. Pero may digmaan pa rin.",
-        "explain_2_title": "Ang simpleng katotohanan",
-        "explain_2": "Sang-ayon ang tahimik na nakararami. Hindi lang sila kailanman nabilang.",
-        "explain_3_title": "Ang solusyon",
-        "explain_3": "Isang pahina, isang personal na pahayag — paglalakbay ng 9 bilyong hakbang. Iyo ang hakbang na ito."
+        "lead": "Sa bawat wika at kultura, iisa ang gusto ng tao: buhay na walang dahas at pamimilit. Pero may digmaan pa rin.",
+        "clean_view": "Simpleng ayos"
     },
     "lovemap": {
         "live": "Live · nag-a-update bawat minuto",

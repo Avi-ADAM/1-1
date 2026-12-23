@@ -51,25 +51,23 @@
         "error_name": "O nome é obrigatório",
         "error_email": "Informe um e-mail válido",
         "error_country": "Escolha pelo menos um lugar",
-        "error_name_taken": "Este nome já está em uso",
         "submit_button": "Eu concordo 💗"
     },
     "declaration": {
         "title": "Declaração de Independência de {{name}}:",
-        "body_1": "Eu, {{name}}, nunca usarei violência nem farei mal a ninguém.",
-        "body_2": "Porque eu, {{name}}, não quero ser vítima de violência, e porque não existe autoridade, valor, propósito, fé, dinheiro ou interesse que justifique ferir a vida de uma pessoa por meio de violência ou coerção.",
-        "body_3_start": "Além disso, comprometo-me a criar, administrar e resolver divergências na plataforma ",
-        "body_3_end": " por meio de acordo mútuo.",
-        "body_4": "Quando todo(a) {{countries}} se tornar signatário(a) desta Convenção, eu, {{name}}, abrirei mão das minhas armas e dos policiais armados que atuam em nome do Estado de {{countries}}.",
-        "body_5": "Também abrirei mão das armas do exército de {{countries}} quando toda a humanidade se tornar signatária desta Convenção.",
-        "body_6": "Confio na bondade inerente da humanidade e espero que, quando toda a humanidade assinar esta Convenção, a violência, o conflito e a coerção deixem de ser formas de comunicação humana.",
+        "body_1": "Eu, {{name}}, não quero fazer mal a nenhuma pessoa e nunca farei mal a nenhuma pessoa.",
+        "body_2": "Porque, na minha opinião, não existe autoridade, valor, propósito, fé, dinheiro ou interesse que possa justificar fazer mal a uma pessoa, a violência e a coerção pela força.",
+        "body_3_start": "Eu, {{name}}, sempre criarei e conduzirei as parcerias na plataforma ",
+        "body_3_end": ", e resolverei as divergências nelas, somente por consentimento mútuo.",
+        "body_4": "Quando toda a população de {{countries}} concordar com esta Convenção e viver de acordo com ela, eu, {{name}}, junto com todos os demais, abrirei mão das minhas armas e dos policiais armados que o Estado de {{countries}} nomeia em meu nome, e viveremos por consentimento mútuo.",
+        "body_5": "Quando toda a humanidade concordar com esta Convenção e viver de acordo com ela, eu, {{name}}, abrirei mão das armas do exército de {{countries}}, enquanto todos os exércitos do mundo abrem mão das suas simultaneamente, e nos tornaremos uma humanidade desmilitarizada e livre.",
+        "body_6": "Confio na bondade fundamental do ser humano e, por isso, tenho a esperança e a expectativa de que, quando toda a humanidade concordar, a violência, os combates e a coerção pela força deixarão de ser uma forma de comunicação humana.",
         "title_empty": "Minha declaração:",
         "default_name": "o(a) abaixo-assinado(a)",
-        "step1_title": "Primeiro passo — a partir de hoje",
-        "step2_title": "Segundo passo — quando todo o meu país aderir",
-        "step3_title": "Terceiro passo — quando toda a humanidade aderir",
-        "mutual_badge": "Só vale com reciprocidade plena e simultânea",
-        "reassurance": "Uma observação pequena e importante: o segundo e o terceiro passos só valem com reciprocidade plena. Até lá, você não abriu mão de nada. Você só assinou por quem você já é hoje."
+        "step1_title": "A partir de hoje",
+        "step2_title": "Quando todo o meu país aderir",
+        "step3_title": "Quando toda a humanidade aderir",
+        "reassurance": "O segundo e o terceiro passos só valem com reciprocidade plena. Até lá, você não abriu mão de nada."
     },
     "status": {
         "loading": "só um momento",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Consenso Mundial pela Liberdade",
         "about_fabric_body": "Uma das redes do 1💗1 é o Consenso Mundial pela Liberdade. Seu objetivo é unir o acordo da humanidade em torno de uma convivência livre. Como as redes do 1💗1 funcionam em liberdade, concordar com ele é pré-requisito para o cadastro.",
         "how_works": "Como funciona?",
-        "step1": "Preencha seu nome, local e e-mail acima — o texto será personalizado",
-        "step2": "Clique no botão do globo para enviar o acordo",
         "step3": "O cadastro no 1💗1 abrirá logo em seguida",
         "visit_1lev1": "Visitar o 1💗1",
         "label": "Idioma"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Todos nós já concordamos com um mundo sem violência. Vamos provar isso.",
+        "headline": "Todos nós já concordamos com um mundo sem violência",
         "counter": "{{count}} pessoas já declararam",
-        "explain_1_title": "O problema",
-        "explain_1": "Em todas as línguas e culturas, as pessoas querem a mesma coisa: uma vida sem violência e sem coerção. E mesmo assim existem guerras.",
-        "explain_2_title": "A verdade simples",
-        "explain_2": "A maioria silenciosa concorda. Ela só nunca foi contada.",
-        "explain_3_title": "A solução",
-        "explain_3": "Uma página, uma declaração pessoal — uma jornada de 9 bilhões de passos. Este é o seu."
+        "lead": "Em todas as línguas e culturas, as pessoas querem a mesma coisa: uma vida sem violência e sem coerção. E mesmo assim existem guerras.",
+        "clean_view": "Visual simples"
     },
     "lovemap": {
         "live": "Ao vivo · atualiza a cada minuto",

@@ -51,25 +51,23 @@
         "error_name": "Izina rirakenewe",
         "error_email": "Imeyili nyayo irakenewe",
         "error_country": "Hitamo nibura ahantu hamwe",
-        "error_name_taken": "Iri zina ryamaze gufatwa",
         "submit_button": "Ndabyemera 💗"
     },
     "declaration": {
         "title": "Itangazo ry'Ubwigenge — {{name}}:",
-        "body_1": "Njyewe, {{name}}, sinzigera nkoresha urugomo cyangwa ngo ngirire nabi umuntu uwo ari we wese.",
-        "body_2": "Kuko njyewe, {{name}}, ntashaka kuba igitambo cy'urugomo, kandi kuko nta butegetsi, agaciro, intego, ukwemera, amafaranga cyangwa inyungu byatuma kugirira nabi ubuzima bw'umuntu ukoresheje urugomo cyangwa agahato byemerwa.",
-        "body_3_start": "Byongeye kandi, niyemeje kurema, gucunga no gukemura amakimbirane ku rubuga ",
-        "body_3_end": " binyuze mu bwumvikane.",
-        "body_4": "Igihe igihugu cya {{countries}} cyose kizaba cyashyize umukono kuri aya Masezerano, njyewe, {{name}}, nzareka intwaro zanjye n'abapolisi bitwaje intwaro bakorera Leta ya {{countries}}.",
-        "body_5": "Nzareka kandi intwaro z'ingabo za {{countries}} igihe abantu bose bo ku isi bazaba bashyize umukono kuri aya Masezerano.",
-        "body_6": "Nizera ubugwaneza kamere bw'abantu, kandi nizeye ko igihe abantu bose bazaba bashyize umukono kuri aya Masezerano, urugomo, amakimbirane n'agahato bizareka kuba uburyo abantu bavugana.",
+        "body_1": "Njyewe, {{name}}, sinshaka kugirira nabi umuntu uwo ari we wese, kandi sinzigera ngirira nabi umuntu uwo ari we wese.",
+        "body_2": "Kuko uko mbibona, nta butegetsi, agaciro, intego, ukwemera, amafaranga cyangwa inyungu bishobora gutuma kugirira nabi umuntu, urugomo no guhatira abantu ku ngufu byemerwa.",
+        "body_3_start": "Njyewe, {{name}}, nzahora nshinga kandi nyobora ubufatanye bukorerwa ku rubuga ",
+        "body_3_end": ", nkanakemura ibyo tutumvikanaho muri bwo, binyuze gusa mu bwumvikane bwa bose.",
+        "body_4": "Igihe abaturage bose ba {{countries}} bazemera aya Masezerano kandi bakabaho bakurikije ibiyarimo, njyewe, {{name}}, hamwe n'abandi bose, nzareka intwaro zanjye n'abapolisi bitwaje intwaro Leta ya {{countries}} ishyiraho mu izina ryanjye, kandi tuzabaho mu bwumvikane.",
+        "body_5": "Igihe abantu bose bo ku isi bazemera aya Masezerano kandi bakabaho bakurikije ibiyarimo, njyewe, {{name}}, nzareka intwaro z'ingabo za {{countries}}, ubwo ingabo zose zo ku isi zizaba zirekera icyarimwe intwaro zazo, maze tube abantu batagira intwaro kandi bafite umudendezo.",
+        "body_6": "Nizera ubugwaneza bw'ibanze buri mu muntu, ni yo mpamvu nizeye kandi ntegereje ko igihe abantu bose bazaba babyemeye, urugomo, imirwano no guhatira abantu ku ngufu bizareka kuba uburyo abantu bavugana.",
         "title_empty": "Itangazo Ryanjye:",
         "default_name": "ushyizeho umukono",
-        "step1_title": "Intambwe ya Mbere — Guhera Uyu Munsi",
-        "step2_title": "Intambwe ya Kabiri — Igihe Igihugu Cyanjye Cyose Kizaba Cyifatanyije",
-        "step3_title": "Intambwe ya Gatatu — Igihe Abantu Bose Bazaba Bifatanyije",
-        "mutual_badge": "Bikurikizwa gusa iyo habayeho ubwumvikane bwuzuye kandi icyarimwe",
-        "reassurance": "Icyitonderwa gito ariko gikomeye: intambwe ya kabiri n'iya gatatu zikurikizwa gusa iyo habayeho ubwumvikane bwuzuye. Kugeza icyo gihe — nta na kimwe wigomwe. Washyize umukono gusa ku wo usanzwe uri we uyu munsi."
+        "step1_title": "Guhera Uyu Munsi",
+        "step2_title": "Igihe Igihugu Cyanjye Cyose Kizaba Cyifatanyije",
+        "step3_title": "Igihe Abantu Bose Bazaba Bifatanyije",
+        "reassurance": "Intambwe ya kabiri n'iya gatatu zikurikizwa gusa iyo habayeho ubwumvikane bwuzuye. Kugeza icyo gihe, nta na kimwe wigomwe."
     },
     "status": {
         "loading": "mwihangane gato",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Ubwumvikane bw'Isi yose ku Bwisanzure",
         "about_fabric_body": "Imwe muri fabric ziri kuri 1💗1 ni Ubwumvikane bw'Isi yose ku Bwisanzure. Intego yayo ni uguhuza ubwumvikane bw'abantu ku buzima bwisanzuye. Kubera ko fabric za 1💗1 zikora mu bwisanzure, kubyemera ni ngombwa kugira ngo wiyandikishe.",
         "how_works": "Bikora bite?",
-        "step1": "Uzuza hejuru izina ryawe, aho uri na imeyili — inyandiko izahuzwa nawe",
-        "step2": "Kanda buto y'isi kugira ngo wohereze amasezerano",
         "step3": "Kwiyandikisha kuri 1💗1 bizahita bifunguka",
         "visit_1lev1": "Sura 1💗1",
         "label": "Ururimi"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Twese dusanzwe twemeranya ku isi itarimo urugomo. Reka tubigaragaze.",
+        "headline": "Twese dusanzwe twemeranya ku isi itarimo urugomo",
         "counter": "Abantu {{count}} bamaze gutangaza",
-        "explain_1_title": "Ikibazo",
-        "explain_1": "Mu ndimi zose no mu mico yose abantu bashaka ikintu kimwe: ubuzima butarimo urugomo n'agahato. Nyamara intambara ziracyariho.",
-        "explain_2_title": "Ukuri koroshye",
-        "explain_2": "Benshi baceceka barabyemera. Gusa ntibigeze babarwa.",
-        "explain_3_title": "Igisubizo",
-        "explain_3": "Urupapuro rumwe, itangazo rimwe ry'umuntu ku giti cye — urugendo rw'intambwe miliyari 9. Iyi ni intambwe yawe."
+        "lead": "Mu ndimi zose no mu mico yose abantu bashaka ikintu kimwe: ubuzima butarimo urugomo n'agahato. Nyamara intambara ziracyariho.",
+        "clean_view": "Uburyo bworoshye"
     },
     "lovemap": {
         "live": "Ako kanya · bivugururwa buri munota",

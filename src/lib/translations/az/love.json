@@ -51,25 +51,23 @@
         "error_name": "Ad tələb olunur",
         "error_email": "Düzgün e-poçt tələb olunur",
         "error_country": "Ən azı bir yer seçin",
-        "error_name_taken": "Bu ad artıq istifadə olunur",
         "submit_button": "Razıyam 💗"
     },
     "declaration": {
         "title": "Müstəqillik bəyannaməsi — {{name}}:",
-        "body_1": "Mən, {{name}}, heç vaxt zorakılıq etməyəcəyəm və heç kimə zərər verməyəcəyəm.",
-        "body_2": "Çünki mən, {{name}}, zorakılığın qurbanı olmaq istəmirəm, və insan həyatına zorakılıq və ya məcburiyyətlə zərər verməyə haqq qazandıran heç bir hakimiyyət, dəyər, məqsəd, inanc, pul və ya maraq yoxdur.",
-        "body_3_start": "Bundan əlavə, mübahisələri ",
-        "body_3_end": " platformasında qarşılıqlı razılıq yolu ilə yaratmağı, aparmağı və həll etməyi öhdəmə götürürəm.",
-        "body_4": "Bütün {{countries}} bu Konvensiyanı imzaladıqda, mən, {{name}}, öz silahımdan və {{countries}} dövləti adından fəaliyyət göstərən silahlı polisdən imtina edəcəyəm.",
-        "body_5": "Bütün bəşəriyyət bu Konvensiyanı imzaladıqda, {{countries}} ordusunun silahından da imtina edəcəyəm.",
-        "body_6": "Mən bəşəriyyətin anadangəlmə xeyirxahlığına inanıram və ümid edirəm ki, bütün bəşəriyyət bu Konvensiyanı imzaladıqda zorakılıq, münaqişə və məcburiyyət insanlar arasında ünsiyyət üsulu olmaqdan çıxacaq.",
+        "body_1": "Mən, {{name}}, heç bir insana zərər vermək istəmirəm və heç vaxt heç bir insana zərər verməyəcəyəm.",
+        "body_2": "Çünki məncə, insana zərər verməyə, zorakılığa və güclə məcbur etməyə haqq qazandıra biləcək heç bir hakimiyyət, dəyər, məqsəd, inanc, pul və ya maraq yoxdur.",
+        "body_3_start": "Mən, {{name}}, ",
+        "body_3_end": " platformasındakı ortaqlıqları həmişə yalnız qarşılıqlı razılıqla yaradacaq, aparacaq və oradakı fikir ayrılıqlarını yalnız qarşılıqlı razılıqla həll edəcəyəm.",
+        "body_4": "{{countries}} əhalisinin hamısı bu Konvensiya ilə razılaşıb ona uyğun yaşadıqda, mən, {{name}}, hamı ilə birlikdə öz silahımdan və {{countries}} dövlətinin mənim adımdan təyin etdiyi silahlı polislərdən imtina edəcəyəm və qarşılıqlı razılıqla yaşayacağıq.",
+        "body_5": "Bütün bəşəriyyət bu Konvensiya ilə razılaşıb ona uyğun yaşadıqda, dünyanın bütün orduları eyni vaxtda silahlarından imtina edərkən, mən, {{name}}, {{countries}} ordusunun silahından imtina edəcəyəm və biz silahsızlaşmış, azad bəşəriyyətə çevriləcəyik.",
+        "body_6": "Mən insandakı təməl xeyirxahlığa inanıram və buna görə ümid edir və gözləyirəm ki, bütün bəşəriyyət razılaşdıqda zorakılıq, döyüş və güclə məcburetmə insanlar arasında ünsiyyət forması olmaqdan çıxacaq.",
         "title_empty": "Mənim bəyannaməm:",
         "default_name": "imzalayan",
-        "step1_title": "Birinci addım — bu gündən",
-        "step2_title": "İkinci addım — bütün ölkəm qoşulduqda",
-        "step3_title": "Üçüncü addım — bütün bəşəriyyət qoşulduqda",
-        "mutual_badge": "Yalnız tam və eyni zamanda qarşılıqlılıqla qüvvəyə minir",
-        "reassurance": "Kiçik, amma vacib qeyd: ikinci və üçüncü addımlar yalnız tam qarşılıqlılıqla qüvvəyə minir. O vaxta qədər heç nədən imtina etmirsiniz. Siz yalnız bu gün artıq kim olduğunuzu imzalayırsınız."
+        "step1_title": "Bu gündən",
+        "step2_title": "Bütün ölkəm qoşulduqda",
+        "step3_title": "Bütün bəşəriyyət qoşulduqda",
+        "reassurance": "İkinci və üçüncü addımlar yalnız tam qarşılıqlılıqla qüvvəyə minir. O vaxta qədər heç nədən imtina etmirsiniz."
     },
     "status": {
         "loading": "bir dəqiqə",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Azadlıq üçün dünya konsensusu",
         "about_fabric_body": "1💗1-dəki toxumalardan biri Azadlıq üçün dünya konsensusudur. Onun məqsədi bəşəriyyətin azad həyat barədə razılığını birləşdirməkdir. 1💗1-dəki toxumalar azad işlədiyi üçün buna razılıq qeydiyyat şərtidir.",
         "how_works": "Bu necə işləyir?",
-        "step1": "Yuxarıda ad, yer və e-poçtu daxil edin — mətn şəxsi olacaq",
-        "step2": "Razılaşmanı göndərmək üçün qlobus düyməsini basın",
         "step3": "Dərhal sonra 1💗1-də qeydiyyat açılacaq",
         "visit_1lev1": "1💗1-ə daxil olun",
         "label": "Dil"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Biz artıq zorakılıqsız dünyaya razıyıq. Gəlin bunu sübut edək.",
+        "headline": "Biz artıq zorakılıqsız dünyaya razıyıq",
         "counter": "{{count}} nəfər artıq bəyanat verib",
-        "explain_1_title": "Problem",
-        "explain_1": "Hər dildə və mədəniyyətdə insanlar eyni şeyi istəyir: zorakılıq və məcburiyyətsiz həyat. Buna baxmayaraq müharibələr var.",
-        "explain_2_title": "Sadə həqiqət",
-        "explain_2": "Səssiz çoxluq razıdır. Sadəcə onu heç kim heç vaxt saymayıb.",
-        "explain_3_title": "Həll",
-        "explain_3": "Bir səhifə, bir şəxsi bəyanat — 9 milyard addımlıq yol. Bu addım sizindir."
+        "lead": "Hər dildə və mədəniyyətdə insanlar eyni şeyi istəyir: zorakılıq və məcburiyyətsiz həyat. Buna baxmayaraq müharibələr var.",
+        "clean_view": "Sadə görünüş"
     },
     "lovemap": {
         "live": "Canlı · hər dəqiqə yenilənir",

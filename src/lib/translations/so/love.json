@@ -51,25 +51,23 @@
         "error_name": "Magaca waa loo baahan yahay",
         "error_email": "Iimayl sax ah ayaa loo baahan yahay",
         "error_country": "Dooro ugu yaraan hal meel",
-        "error_name_taken": "Magacan horay ayaa loo qaatay",
         "submit_button": "Waan oggolahay 💗"
     },
     "declaration": {
         "title": "Baaqa Madaxbannaanida — {{name}}:",
-        "body_1": "Aniga, {{name}}, weligay ma isticmaali doono rabshad, qofna waxyeello uma geysan doono.",
-        "body_2": "Sababtoo ah aniga, {{name}}, ma doonayo inaan noqdo dhibbane rabshad, iyo sababtoo ah ma jiro awood, qiime, ujeeddo, iimaan, lacag ama dan qiil u noqon karta in nolosha qof lagu waxyeelleeyo rabshad ama qasab.",
-        "body_3_start": "Intaas waxaa dheer, waxaan ballan qaadayaa inaan abuuro, maareeyo oo xalliyo khilaafaadka ku jira madasha ",
-        "body_3_end": " anigoo adeegsanaya is-oggolaansho.",
-        "body_4": "Marka dalka {{countries}} oo dhan uu ku biiro Heshiiskan, aniga, {{name}}, waan ka tanaasuli doonaa hubkayga iyo booliska hubeysan ee u shaqeeya dawladda {{countries}}.",
-        "body_5": "Waxaan sidoo kale ka tanaasuli doonaa hubka ciidamada {{countries}} marka aadanaha oo dhan ay ku biiraan Heshiiskan.",
-        "body_6": "Waxaan aaminsanahay wanaagga dabiiciga ah ee aadanaha, waxaanan rajaynayaa in marka aadanaha oo dhan ay saxiixaan Heshiiskan, rabshadda, colaadda iyo qasabku ay joojiyaan inay noqdaan qaab ay dadku isula xiriiraan.",
+        "body_1": "Aniga, {{name}}, ma doonayo inaan qofna waxyeelleeyo, weligayna qofna waxyeelleyn maayo.",
+        "body_2": "Sababtoo ah aragtidayda ma jiro awood, qiime, ujeeddo, iimaan, lacag ama dan qiil u noqon kara waxyeellaynta qof, rabshad iyo ku qasbid xoog ah.",
+        "body_3_start": "Aniga, {{name}}, had iyo jeer waxaan iskaashiyada madasha ",
+        "body_3_end": " ku abuuri doonaa, ku maamuli doonaa, khilaafaadka ka dhex dhashana ku xallin doonaa oggolaansho labada dhinac ah oo keliya.",
+        "body_4": "Marka dadweynaha {{countries}} oo dhan ay oggolaadaan Heshiiskan oo ay ku noolaadaan, aniga, {{name}}, anigoo la jira dadka kale oo dhan, waan ka tanaasuli doonaa hubkayga iyo booliska hubeysan ee dawladda {{countries}} ay magacayga ku magacawdo, waxaanan ku noolaan doonnaa is-oggolaansho.",
+        "body_5": "Marka aadanaha oo dhan ay oggolaadaan Heshiiskan oo ay ku noolaadaan, aniga, {{name}}, waan ka tanaasuli doonaa hubka ciidamada {{countries}}, iyadoo ciidamada adduunka oo dhan ay isku mar ka tanaasulayaan hubkooda, waxaanan noqon doonnaa aadane hub la'aan ah oo xor ah.",
+        "body_6": "Waxaan ku kalsoonahay wanaagga aasaasiga ah ee qofka ku jira, sidaas darteed waxaan rajaynayaa oo filayaa in marka aadanaha oo dhan ay oggolaadaan, rabshadda, dagaalka iyo ku qasbidda xoogga ahi ay joogsadaan inay ahaadaan nooc ka mid ah isgaarsiinta aadanaha.",
         "title_empty": "Baaqayga:",
         "default_name": "saxiixaha",
-        "step1_title": "Tallaabada Koowaad — Laga Bilaabo Maanta",
-        "step2_title": "Tallaabada Labaad — Marka Dalkayga oo Dhan Uu Ku Biiro",
-        "step3_title": "Tallaabada Saddexaad — Marka Aadanaha oo Dhan Ay Ku Biiraan",
-        "mutual_badge": "Waxay dhaqan galaysaa oo keliya marka la helo is-oggolaansho buuxa oo isku mar ah",
-        "reassurance": "Xusuus yar oo muhiim ah: tallaabooyinka labaad iyo saddexaad waxay dhaqan galaan oo keliya marka la helo is-oggolaansho buuxa. Ilaa waqtigaas — waxba kama tanaasulin. Waxaad saxiixday oo keliya qofka aad maanta tahay."
+        "step1_title": "Laga Bilaabo Maanta",
+        "step2_title": "Marka Dalkayga oo Dhan Uu Ku Biiro",
+        "step3_title": "Marka Aadanaha oo Dhan Ay Ku Biiraan",
+        "reassurance": "Tallaabooyinka labaad iyo saddexaad waxay dhaqan galaan oo keliya marka la helo is-oggolaansho buuxa. Ilaa waqtigaas, waxba kama tanaasulin."
     },
     "status": {
         "loading": "fadlan in yar sug",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Is-oggolaanshaha Caalamiga ah ee Xorriyadda",
         "about_fabric_body": "Mid ka mid ah fabric-yada 1💗1 waa Is-oggolaanshaha Caalamiga ah ee Xorriyadda. Ujeeddadeedu waa in la mideeyo is-oggolaanshaha aadanaha ee nolol xor ah. Maadaama fabric-yada 1💗1 ay si xor ah u shaqeeyaan, ku raacidda tan waa shardi diiwaangelinta.",
         "how_works": "Sidee u shaqeysaa?",
-        "step1": "Kor ku buuxi magacaaga, meeshaada iyo iimaylkaaga — qoraalka ayaa adiga laguu habeyn doonaa",
-        "step2": "Riix badhanka adduunka si aad u dirto heshiiska",
         "step3": "Diiwaangelinta 1💗1 ayaa isla markiiba furmi doonta",
         "visit_1lev1": "Booqo 1💗1",
         "label": "Luqadda"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Dhammaanteen horay ayaan ugu heshiinnay adduun aan rabshad lahayn. Aan caddeyno.",
+        "headline": "Dhammaanteen horay ayaan ugu heshiinnay adduun aan rabshad lahayn",
         "counter": "{{count}} qof ayaa horay u baaqay",
-        "explain_1_title": "Dhibaatada",
-        "explain_1": "Luqad kasta iyo dhaqan kasta dadku waxay doonayaan isku shay: nolol aan rabshad iyo qasab lahayn. Haddana dagaallo ayaa jira.",
-        "explain_2_title": "Xaqiiqda fudud",
-        "explain_2": "Inta badan ee aamusan way oggol yihiin. Kaliya weligood lama tirin.",
-        "explain_3_title": "Xalka",
-        "explain_3": "Hal bog, hal baaq shakhsi ah — safar 9 bilyan oo tallaabo ah. Tani waa tallaabadaada."
+        "lead": "Luqad kasta iyo dhaqan kasta dadku waxay doonayaan isku shay: nolol aan rabshad iyo qasab lahayn. Haddana dagaallo ayaa jira.",
+        "clean_view": "Muuqaal fudud"
     },
     "lovemap": {
         "live": "Toos · waxaa la cusbooneysiiyaa daqiiqad kasta",

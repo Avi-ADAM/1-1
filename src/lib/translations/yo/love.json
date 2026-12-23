@@ -51,25 +51,23 @@
         "error_name": "A nílò orúkọ",
         "error_email": "A nílò ímeèlì tó tọ́",
         "error_country": "Yan ó kéré tán ibì kan",
-        "error_name_taken": "Wọ́n ti lo orúkọ yìí",
         "submit_button": "Mo fọwọ́ sí i 💗"
     },
     "declaration": {
         "title": "Ìkéde Òmìnira — {{name}}:",
-        "body_1": "Èmi, {{name}}, kò ní lo ìwà ipá láé, n kò sì ní ṣe ẹnikẹ́ni léṣe.",
-        "body_2": "Nítorí pé èmi, {{name}}, kò fẹ́ jẹ́ ẹni tí ìwà ipá bá, àti nítorí pé kò sí agbára, ìlànà, èrò, ìgbàgbọ́, owó tàbí àǹfààní kankan tó lè dá ṣíṣe ẹ̀mí ènìyàn léṣe láre pẹ̀lú ìwà ipá tàbí ìfipámúni.",
-        "body_3_start": "Ní àfikún, mo ṣèlérí láti dá, láti ṣe àti láti yanjú àwọn aáwọ̀ lórí pèpéle ",
-        "body_3_end": " nípasẹ̀ ìfọwọ́sowọ́pọ̀.",
-        "body_4": "Nígbà tí gbogbo {{countries}} bá fọwọ́ sí Àdéhùn yìí, èmi, {{name}}, yóò kọ ohun ìjà mi sílẹ̀ àti ọlọ́pàá tó ń gbé ohun ìjà ní orúkọ ìjọba {{countries}}.",
-        "body_5": "Èmi yóò tún kọ ohun ìjà ológun {{countries}} sílẹ̀ nígbà tí gbogbo ọmọ aráyé bá fọwọ́ sí Àdéhùn yìí.",
-        "body_6": "Mo gbẹ́kẹ̀lé oore àbínibí ọmọ aráyé, mo sì ní ìrètí pé nígbà tí gbogbo ọmọ aráyé bá fọwọ́ sí Àdéhùn yìí, ìwà ipá, ìjà àti ìfipámúni kò ní jẹ́ ọ̀nà tí ènìyàn ń gbà bá ara wọn lò mọ́.",
+        "body_1": "Èmi, {{name}}, kò fẹ́ ṣe ẹnikẹ́ni léṣe, n kò sì ní ṣe ẹnikẹ́ni léṣe láé.",
+        "body_2": "Nítorí pé ní èrò mi, kò sí agbára, ìlànà, èrò, ìgbàgbọ́, owó tàbí àǹfààní kankan tó lè dá ṣíṣe ènìyàn léṣe, ìwà ipá àti fífi agbára múni láre.",
+        "body_3_start": "Èmi, {{name}}, yóò máa dá àjọṣepọ̀ sílẹ̀, èmi yóò sì máa darí rẹ̀ lórí pèpéle ",
+        "body_3_end": ", èmi yóò sì máa yanjú aáwọ̀ inú rẹ̀, nípasẹ̀ ìfohùnṣọ̀kan gbogbo ènìyàn nìkan.",
+        "body_4": "Nígbà tí gbogbo ará ìlú {{countries}} bá gbà Àdéhùn yìí tí wọ́n sì ń gbé ìgbé ayé wọn gẹ́gẹ́ bí ó ti wí, èmi, {{name}}, pẹ̀lú gbogbo àwọn yòókù, yóò kọ ohun ìjà mi sílẹ̀ àti àwọn ọlọ́pàá tó ń gbé ohun ìjà tí ìjọba {{countries}} ń yàn ní orúkọ mi, a ó sì máa gbé pẹ̀lú ìfohùnṣọ̀kan.",
+        "body_5": "Nígbà tí gbogbo ọmọ aráyé bá gbà Àdéhùn yìí tí wọ́n sì ń gbé ìgbé ayé wọn gẹ́gẹ́ bí ó ti wí, èmi, {{name}}, yóò kọ ohun ìjà ológun {{countries}} sílẹ̀, bí gbogbo ọmọ ogun àgbáyé ṣe ń kọ tiwọn sílẹ̀ ní àkókò kan náà, a ó sì di ọmọ aráyé tí kò ní ohun ìjà tó sì ní òmìnira.",
+        "body_6": "Mo gbẹ́kẹ̀lé oore ìpìlẹ̀ tó wà nínú ènìyàn, nítorí náà mo ní ìrètí, mo sì ń retí pé nígbà tí gbogbo ọmọ aráyé bá gbà, ìwà ipá, ìjà àti fífi agbára múni kò ní jẹ́ ọ̀nà ìbánisọ̀rọ̀ ènìyàn mọ́.",
         "title_empty": "Ìkéde mi:",
         "default_name": "ẹni tó fọwọ́ sí i",
-        "step1_title": "Ìgbésẹ̀ kìíní — láti òní lọ",
-        "step2_title": "Ìgbésẹ̀ kejì — nígbà tí gbogbo orílẹ̀-èdè mi bá darapọ̀",
-        "step3_title": "Ìgbésẹ̀ kẹta — nígbà tí gbogbo ọmọ aráyé bá darapọ̀",
-        "mutual_badge": "Ó máa bẹ̀rẹ̀ iṣẹ́ nìkan pẹ̀lú ìfọwọ́sowọ́pọ̀ pípé ní àkókò kan náà",
-        "reassurance": "Àkíyèsí kékeré ṣùgbọ́n pàtàkì: ìgbésẹ̀ kejì àti kẹta máa bẹ̀rẹ̀ iṣẹ́ nìkan pẹ̀lú ìfọwọ́sowọ́pọ̀ pípé. Títí di ìgbà yẹn, o kò kọ ohunkóhun sílẹ̀. Ohun tí o jẹ́ lónìí nìkan ni o ń fọwọ́ sí."
+        "step1_title": "Láti òní lọ",
+        "step2_title": "Nígbà tí gbogbo orílẹ̀-èdè mi bá darapọ̀",
+        "step3_title": "Nígbà tí gbogbo ọmọ aráyé bá darapọ̀",
+        "reassurance": "Ìgbésẹ̀ kejì àti kẹta máa bẹ̀rẹ̀ iṣẹ́ nìkan pẹ̀lú ìfọwọ́sowọ́pọ̀ pípé. Títí di ìgbà yẹn, o kò kọ ohunkóhun sílẹ̀."
     },
     "status": {
         "loading": "dúró díẹ̀",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Ìfọwọ́sowọ́pọ̀ Àgbáyé fún Òmìnira",
         "about_fabric_body": "Ọ̀kan lára àwọn aṣọ híhun nínú 1💗1 ni Ìfọwọ́sowọ́pọ̀ Àgbáyé fún Òmìnira. Èrò rẹ̀ ni láti so ìfọwọ́sí ọmọ aráyé lórí ìgbésí ayé òmìnira pọ̀. Nítorí pé àwọn aṣọ híhun nínú 1💗1 ń ṣiṣẹ́ ní òmìnira, ìfọwọ́sí èyí jẹ́ ohun tí a nílò fún ìforúkọsílẹ̀.",
         "how_works": "Báwo ló ṣe ń ṣiṣẹ́?",
-        "step1": "Kọ orúkọ, ibi àti ímeèlì sókè — ọ̀rọ̀ náà máa di tìrẹ",
-        "step2": "Tẹ bọ́tìnì àgbáyé láti fi àdéhùn náà ránṣẹ́",
         "step3": "Lẹ́sẹ̀kẹsẹ̀, ìforúkọsílẹ̀ ní 1💗1 máa ṣí",
         "visit_1lev1": "Ṣàbẹ̀wò sí 1💗1",
         "label": "Èdè"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Gbogbo wa ti fọwọ́ sí ayé tí kò ní ìwà ipá. Ẹ jẹ́ ká fi hàn.",
+        "headline": "Gbogbo wa ti fọwọ́ sí ayé tí kò ní ìwà ipá",
         "counter": "Ènìyàn {{count}} ti ṣe ìkéde náà",
-        "explain_1_title": "Ìṣòro náà",
-        "explain_1": "Ní gbogbo èdè àti àṣà, ohun kan náà ni ènìyàn fẹ́: ìgbésí ayé láìsí ìwà ipá àti ìfipámúni. Síbẹ̀ ogun ṣì wà.",
-        "explain_2_title": "Òtítọ́ tó rọrùn",
-        "explain_2": "Àwọn ọ̀pọ̀ tí kò sọ̀rọ̀ ti fọwọ́ sí i. Ẹnikẹ́ni kàn kò tíì kà wọ́n rí.",
-        "explain_3_title": "Ojútùú náà",
-        "explain_3": "Ojú-ìwé kan, ìkéde ara-ẹni kan — ìrìn àjò ìgbésẹ̀ bílíọ̀nù 9. Ìgbésẹ̀ yìí jẹ́ tìrẹ."
+        "lead": "Ní gbogbo èdè àti àṣà, ohun kan náà ni ènìyàn fẹ́: ìgbésí ayé láìsí ìwà ipá àti ìfipámúni. Síbẹ̀ ogun ṣì wà.",
+        "clean_view": "Ìwò rírọrùn"
     },
     "lovemap": {
         "live": "Tààrà · ó ń yípadà ní ìṣẹ́jú kọ̀ọ̀kan",

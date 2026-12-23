@@ -51,25 +51,23 @@
         "error_name": "Nimi on pakollinen",
         "error_email": "Kelvollinen sähköposti vaaditaan",
         "error_country": "Valitse vähintään yksi paikka",
-        "error_name_taken": "Nimi on jo varattu",
         "submit_button": "Olen samaa mieltä 💗"
     },
     "declaration": {
         "title": "Itsenäisyysjulistus — {{name}}:",
-        "body_1": "Minä, {{name}}, en koskaan käytä väkivaltaa enkä vahingoita ketään.",
-        "body_2": "Sillä minä, {{name}}, en halua joutua väkivallan uhriksi, eikä ole olemassa valtaa, arvoa, päämäärää, uskoa, rahaa tai etua, joka oikeuttaisi vahingoittamaan ihmisen elämää väkivallalla tai pakottamalla.",
-        "body_3_start": "Lisäksi sitoudun luomaan, hoitamaan ja ratkaisemaan erimielisyydet ",
-        "body_3_end": " -alustalla yhteisellä sopimuksella.",
-        "body_4": "Kun koko {{countries}} on liittynyt tähän yleissopimukseen, minä, {{name}}, luovun aseistani ja {{countries}} -valtion puolesta toimivista aseistetuista poliiseista.",
-        "body_5": "Luovun myös {{countries}} -valtion armeijan aseista, kun koko ihmiskunta on liittynyt tähän yleissopimukseen.",
-        "body_6": "Uskon ihmiskunnan synnynnäiseen hyvyyteen ja toivon, että kun koko ihmiskunta allekirjoittaa tämän yleissopimuksen, väkivalta, konfliktit ja pakottaminen lakkaavat olemasta ihmisten tapoja olla yhteydessä toisiinsa.",
+        "body_1": "Minä, {{name}}, en halua vahingoittaa ketään ihmistä enkä koskaan vahingoita ketään ihmistä.",
+        "body_2": "Sillä mielestäni ei ole olemassa valtaa, arvoa, päämäärää, uskoa, rahaa tai etua, joka voisi oikeuttaa ihmisen vahingoittamisen, väkivallan tai voimalla pakottamisen.",
+        "body_3_start": "Minä, {{name}}, luon ja hoidan kumppanuuksia ",
+        "body_3_end": " -alustalla ja ratkaisen niissä syntyvät erimielisyydet aina vain yhteisellä suostumuksella.",
+        "body_4": "Kun koko väestö maassa {{countries}} hyväksyy tämän yleissopimuksen ja elää sen mukaan, minä, {{name}}, luovun yhdessä kaikkien muiden kanssa aseistani ja niistä aseistetuista poliiseista, jotka valtio {{countries}} nimittää minun nimissäni, ja elämme yhteisellä suostumuksella.",
+        "body_5": "Kun koko ihmiskunta hyväksyy tämän yleissopimuksen ja elää sen mukaan, minä, {{name}}, luovun maan {{countries}} armeijan aseista samalla kun kaikki maailman armeijat luopuvat yhtä aikaa omistaan, ja meistä tulee aseeton ja vapaa ihmiskunta.",
+        "body_6": "Luotan ihmisen perimmäiseen hyvyyteen, ja siksi toivon ja odotan, että kun koko ihmiskunta suostuu, väkivalta, taistelut ja voimalla pakottaminen lakkaavat olemasta ihmisten välisen viestinnän muoto.",
         "title_empty": "Julistukseni:",
         "default_name": "allekirjoittanut",
-        "step1_title": "Ensimmäinen askel — tästä päivästä alkaen",
-        "step2_title": "Toinen askel — kun koko maani on mukana",
-        "step3_title": "Kolmas askel — kun koko ihmiskunta on mukana",
-        "mutual_badge": "Astuu voimaan vain täydellä ja samanaikaisella vastavuoroisuudella",
-        "reassurance": "Pieni mutta tärkeä huomautus: toinen ja kolmas askel astuvat voimaan vain täydellä vastavuoroisuudella. Siihen asti et ole luopunut mistään. Olet vain allekirjoittanut sen, mitä jo tänään olet."
+        "step1_title": "Tästä päivästä alkaen",
+        "step2_title": "Kun koko maani on mukana",
+        "step3_title": "Kun koko ihmiskunta on mukana",
+        "reassurance": "Toinen ja kolmas askel astuvat voimaan vain täydellä vastavuoroisuudella. Siihen asti et ole luopunut mistään."
     },
     "status": {
         "loading": "hetkinen",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Maailmanlaajuinen konsensus vapaudesta",
         "about_fabric_body": "Yksi 1💗1:n kudoksista on Maailmanlaajuinen konsensus vapaudesta. Sen tavoite on yhdistää ihmiskunnan suostumus vapaaseen toimintaan. Koska 1💗1:n kudokset toimivat vapaasti, siihen sitoutuminen on rekisteröitymisen edellytys.",
         "how_works": "Miten se toimii?",
-        "step1": "Täytä nimesi, paikkasi ja sähköpostisi yllä — teksti muokkautuu sinulle",
-        "step2": "Lähetä sopimus painamalla maapallopainiketta",
         "step3": "Rekisteröityminen 1💗1:een avautuu heti sen jälkeen",
         "visit_1lev1": "Siirry 1💗1:een",
         "label": "Kieli"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Olemme jo kaikki samaa mieltä maailmasta ilman väkivaltaa. Todistetaan se.",
+        "headline": "Olemme jo kaikki samaa mieltä maailmasta ilman väkivaltaa",
         "counter": "{{count}} ihmistä on jo antanut julistuksensa",
-        "explain_1_title": "Ongelma",
-        "explain_1": "Jokaisessa kielessä ja kulttuurissa ihmiset haluavat samaa: elämää ilman väkivaltaa ja pakkoa. Ja silti sotia käydään.",
-        "explain_2_title": "Yksinkertainen totuus",
-        "explain_2": "Hiljainen enemmistö on samaa mieltä. Sitä ei vain ole koskaan laskettu.",
-        "explain_3_title": "Ratkaisu",
-        "explain_3": "Yksi sivu, yksi henkilökohtainen julistus — 9 miljardin askeleen matka. Tämä askel on sinun."
+        "lead": "Jokaisessa kielessä ja kulttuurissa ihmiset haluavat samaa: elämää ilman väkivaltaa ja pakkoa. Ja silti sotia käydään.",
+        "clean_view": "Selkeä näkymä"
     },
     "lovemap": {
         "live": "Reaaliajassa · päivittyy minuutin välein",

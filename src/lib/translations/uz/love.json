@@ -51,25 +51,23 @@
         "error_name": "Ism kiritilishi shart",
         "error_email": "Toʻgʻri e-pochta kiritilishi shart",
         "error_country": "Kamida bitta joyni tanlang",
-        "error_name_taken": "Bu ism allaqachon band",
         "submit_button": "Roziman 💗"
     },
     "declaration": {
         "title": "Mustaqillik bayonoti — {{name}}:",
-        "body_1": "Men, {{name}}, hech qachon zoʻravonlik qilmayman va hech kimga zarar yetkazmayman.",
-        "body_2": "Chunki men, {{name}}, zoʻravonlik qurboni boʻlishni istamayman, va inson hayotiga zoʻravonlik yoki majburlash bilan zarar yetkazishni oqlaydigan hech qanday hokimiyat, qadriyat, maqsad, eʼtiqod, pul yoki manfaat yoʻq.",
-        "body_3_start": "Bundan tashqari, men nizolarni ",
-        "body_3_end": " platformasida oʻzaro rozilik orqali yaratish, olib borish va hal qilish majburiyatini olaman.",
-        "body_4": "Butun {{countries}} ushbu Konvensiyani imzolaganda, men, {{name}}, oʻz qurolimdan va {{countries}} davlati nomidan ish yurituvchi qurolli politsiyadan voz kechaman.",
-        "body_5": "Butun insoniyat ushbu Konvensiyani imzolaganda, men {{countries}} armiyasining qurolidan ham voz kechaman.",
-        "body_6": "Men insoniyatning tugʻma ezguligiga ishonaman va butun insoniyat ushbu Konvensiyani imzolaganda zoʻravonlik, nizo va majburlash odamlar oʻrtasidagi muloqot usuli boʻlmay qolishiga umid qilaman.",
+        "body_1": "Men, {{name}}, hech bir insonga zarar yetkazishni istamayman va hech qachon hech bir insonga zarar yetkazmayman.",
+        "body_2": "Chunki menimcha, insonga zarar yetkazishni, zoʻravonlikni va kuch bilan majburlashni oqlay oladigan hech qanday hokimiyat, qadriyat, maqsad, eʼtiqod, pul yoki manfaat yoʻq.",
+        "body_3_start": "Men, {{name}}, ",
+        "body_3_end": " platformasidagi sherikliklarni doimo faqat oʻzaro rozilik bilan yarataman va yuritaman, ulardagi kelishmovchiliklarni ham faqat oʻzaro rozilik bilan hal qilaman.",
+        "body_4": "{{countries}} davlatining butun aholisi ushbu Konvensiyaga rozi boʻlib, unga muvofiq yashaganda, men, {{name}}, boshqa hamma bilan birga oʻz qurolimdan va {{countries}} davlati mening nomimdan tayinlaydigan qurolli politsiyachilardan voz kechaman va biz oʻzaro rozilik bilan yashaymiz.",
+        "body_5": "Butun insoniyat ushbu Konvensiyaga rozi boʻlib, unga muvofiq yashaganda, dunyodagi barcha armiyalar bir vaqtning oʻzida oʻz qurolidan voz kechar ekan, men, {{name}}, {{countries}} armiyasining qurolidan voz kechaman va biz qurolsizlangan, erkin insoniyatga aylanamiz.",
+        "body_6": "Men insondagi asosiy ezgulikka ishonaman, shuning uchun butun insoniyat rozi boʻlganda zoʻravonlik, janglar va kuch bilan majburlash insoniy muloqot shakli boʻlmay qolishiga umid qilaman va buni kutaman.",
         "title_empty": "Mening bayonotim:",
         "default_name": "imzolovchi",
-        "step1_title": "Birinchi qadam — bugundan",
-        "step2_title": "Ikkinchi qadam — butun mamlakatim qoʻshilganda",
-        "step3_title": "Uchinchi qadam — butun insoniyat qoʻshilganda",
-        "mutual_badge": "Faqat toʻliq va bir vaqtdagi oʻzaro munosabatda kuchga kiradi",
-        "reassurance": "Kichik, lekin muhim eslatma: ikkinchi va uchinchi qadamlar faqat toʻliq oʻzaro munosabatda kuchga kiradi. Ungacha siz hech narsadan voz kechmaysiz. Siz faqat bugun kim ekanligingizni imzolaysiz."
+        "step1_title": "Bugundan",
+        "step2_title": "Butun mamlakatim qoʻshilganda",
+        "step3_title": "Butun insoniyat qoʻshilganda",
+        "reassurance": "Ikkinchi va uchinchi qadamlar faqat toʻliq oʻzaro munosabatda kuchga kiradi. Ungacha siz hech narsadan voz kechmaysiz."
     },
     "status": {
         "loading": "bir daqiqa",
@@ -97,8 +95,6 @@
         "about_fabric_title": "Erkinlik uchun jahon konsensusi",
         "about_fabric_body": "1💗1 dagi toʻqimalardan biri — Erkinlik uchun jahon konsensusi. Uning maqsadi insoniyatning erkin hayot haqidagi roziligini birlashtirishdir. 1💗1 dagi toʻqimalar erkin ishlagani uchun bunga rozilik roʻyxatdan oʻtish shartidir.",
         "how_works": "Bu qanday ishlaydi?",
-        "step1": "Yuqorida ism, joy va e-pochtani kiriting — matn shaxsiy boʻladi",
-        "step2": "Kelishuvni yuborish uchun globus tugmasini bosing",
         "step3": "Darhol 1💗1 da roʻyxatdan oʻtish ochiladi",
         "visit_1lev1": "1💗1 ga kirish",
         "label": "Til"
@@ -107,14 +103,10 @@
         "dir": "ltr"
     },
     "hascama": {
-        "headline": "Biz allaqachon zoʻravonliksiz dunyoga rozimiz. Keling, buni isbotlaylik.",
+        "headline": "Biz allaqachon zoʻravonliksiz dunyoga rozimiz",
         "counter": "{{count}} kishi allaqachon bayonot berdi",
-        "explain_1_title": "Muammo",
-        "explain_1": "Har bir til va madaniyatda odamlar bir narsani xohlaydi: zoʻravonlik va majburlashsiz hayot. Shunga qaramay urushlar davom etmoqda.",
-        "explain_2_title": "Oddiy haqiqat",
-        "explain_2": "Jim koʻpchilik rozi. Shunchaki uni hech kim hech qachon sanamagan.",
-        "explain_3_title": "Yechim",
-        "explain_3": "Bitta sahifa, bitta shaxsiy bayonot — 9 milliard qadamlik yoʻl. Bu qadam sizniki."
+        "lead": "Har bir til va madaniyatda odamlar bir narsani xohlaydi: zoʻravonlik va majburlashsiz hayot. Shunga qaramay urushlar davom etmoqda.",
+        "clean_view": "Oddiy koʻrinish"
     },
     "lovemap": {
         "live": "Jonli · har daqiqada yangilanadi",
