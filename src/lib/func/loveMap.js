@@ -4,6 +4,7 @@
 // /api/love-map so the browser never needs a cross-origin request.
 
 export const UPSTREAM_LOVE_MAP_URL = 'https://www.1lev1.com/api/love-map';
+export const UPSTREAM_SIGNERS_URL = 'https://www.1lev1.com/api/chezin';
 export const LOVE_MAP_URL = '/api/love-map';
 
 /** Everyone alive: the size of "all of humanity" in the movement's goal. */
@@ -27,25 +28,33 @@ export function mapName(country) {
 /**
  * @typedef {Object} LoveCounts
  * @property {Map<string, number>} byName signers per map country name
- * @property {number} total all signers
+ * @property {number} total how many people signed
  * @property {number} countries countries with at least one signer
  * @property {{ name: string, agrees: number }[]} ranked countries, most signers first
  */
 
-/** @returns {LoveCounts} */
-export function toCounts(rows = []) {
+/**
+ * Someone who signed for two countries counts in both, so the countries add up
+ * to more than the people: `signers` is the number of people, and the sum only
+ * stands in for it when it is not known.
+ *
+ * @param {{ id: number, name: string, agrees: number }[]} [rows]
+ * @param {number | null} [signers]
+ * @returns {LoveCounts}
+ */
+export function toCounts(rows = [], signers = null) {
   const byName = new Map();
-  let total = 0;
+  let sum = 0;
   for (const row of rows) {
     if (!row?.agrees) continue;
     const name = mapName(row);
     byName.set(name, (byName.get(name) ?? 0) + row.agrees);
-    total += row.agrees;
+    sum += row.agrees;
   }
   const ranked = [...byName]
     .map(([name, agrees]) => ({ name, agrees }))
     .sort((a, b) => b.agrees - a.agrees);
-  return { byName, total, countries: ranked.length, ranked };
+  return { byName, total: signers || sum, countries: ranked.length, ranked };
 }
 
 /** Loads the counts; never throws — an outage shows an empty map, not an error page. */
@@ -54,7 +63,7 @@ export async function loadCounts(fetchFn = fetch) {
     const res = await fetchFn(LOVE_MAP_URL);
     if (!res.ok) throw new Error(`love-map ${res.status}`);
     const body = await res.json();
-    return toCounts(body.countries ?? []);
+    return toCounts(body.countries ?? [], body.signers);
   } catch (e) {
     console.error('[love] signer counts failed:', e);
     return toCounts([]);

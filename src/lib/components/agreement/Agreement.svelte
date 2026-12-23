@@ -18,7 +18,7 @@
   import { pulse } from '$lib/func/pulse.js';
   import { orderCountries } from '$lib/func/countryOrder.js';
   import { countryLabels } from '$lib/func/countryNames.js';
-  import { loadCounts, mapName } from '$lib/func/loveMap.js';
+  import { mapName } from '$lib/func/loveMap.js';
   import { rememberSignature, signatureSource, sisterReturnUrl } from '$lib/func/sisterReturn.js';
   import { agentReturnUrl } from '$lib/func/agentReturn.js';
   import { invitedBy } from '$lib/func/invitedBy.js';
@@ -36,8 +36,8 @@
   import Stage from './Stage.svelte';
   import { COUNTRY_ROWS } from './countryRows.js';
 
-  /** @type {{ idx?: number }} idx: how many have signed */
-  let { idx = 1 } = $props();
+  /** @type {{ counts?: import('$lib/func/loveMap.js').LoveCounts | null }} who signed, by country and in all */
+  let { counts = null } = $props();
 
   // The signup funnel on pulse.1lev1.com ($lib/func/pulse.js): the form was shown.
   onMount(() => pulse('agreement_view', { from: signatureSource() }));
@@ -284,8 +284,6 @@
   }
 
   // ── the world: who signed, and what each culture says about peace ───────
-  /** @type {ReturnType<typeof import('$lib/func/loveMap.js').toCounts> | null} */
-  let counts = $state.raw(null);
   /** @type {typeof import('$lib/quotes/quotes.js') | null} */
   let qmod = $state.raw(null);
   let qcopy = $state.raw(null);
@@ -295,7 +293,6 @@
   let qlist = $state.raw([]);
 
   onMount(() => {
-    loadCounts().then((c) => (counts = c));
     import('./heartLand.json').then((m) => {
       isoOf = new Map(m.default.countries.map((c) => [c[0], c[1]]));
     });
@@ -513,7 +510,7 @@
       <h1>{$t('love.hascama.headline')}</h1>
       <p class="lead">{$t('love.hascama.lead')}</p>
       <p class="counter">
-        {#if idx > 1}<span transition:fade>{$t('love.hascama.counter', { count: fmt(idx) })}</span>{/if}
+        {#if counts?.total}<span transition:fade>{$t('love.hascama.counter', { count: fmt(counts.total) })}</span>{/if}
       </p>
       <a class="go" href="#declaration">
         {plainTitle}

@@ -14,19 +14,23 @@
   import { fpval } from '$lib/components/registration/fpval.js';
   import { regHelper } from '$lib/stores/regHelper.js';
   import { onMount } from 'svelte';
+  import { loadCounts } from '$lib/func/loveMap.js';
   import { email } from '$lib/components/registration/email.js';
   import { linkos } from '$lib/stores/linkos.js';
 
 
   const inAYear = () => new Date(Date.now() + 365 * 864e5).toUTCString();
 
-  let idx = $state(1);
+  /** @type {import('$lib/func/loveMap.js').LoveCounts | null} who signed, by country and in all */
+  let counts = $state.raw(null);
+  let idx = $derived(counts?.total || 1);
   let error;
 
   let user = 0;
 
   let kvar = $state();
   onMount(async () => {
+    loadCounts().then((c) => (counts = c));
     const x = page.url.searchParams.get('ref');
     const nameParam = page.url.searchParams.get('name');
     const emailParam = page.url.searchParams.get('email');
@@ -156,17 +160,6 @@
           console.log('Registration failed with ' + error);
         });
     }
-    let error1;
-    try {
-      const res = await fetch('https://www.1lev1.com/api/chezin', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'list' })
-      }).then((r) => r.json());
-      idx = res.data.chezins.meta.pagination.total;
-    } catch (e) {
-      error1 = e;
-    }
   });
 
   let regHelperL = $state(-1);
@@ -225,7 +218,7 @@ regHelperL = 0;
   {:else if regHelperL == 1}
     <One {idx} />
   {:else if regHelperL == 0}
-    <Agreement {idx} />
+    <Agreement {counts} />
   {/if}
 </div>
 
