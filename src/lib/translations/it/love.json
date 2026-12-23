@@ -59,14 +59,14 @@
         "body_2": "Perché, a mio parere, non esiste autorità, valore, scopo, fede, denaro o interesse che possa giustificare il fare del male a una persona, la violenza e la costrizione con la forza.",
         "body_3_start": "Io, {{name}}, creerò e condurrò sempre le collaborazioni sulla piattaforma ",
         "body_3_end": ", e risolverò i disaccordi al loro interno, solo con il consenso reciproco.",
-        "body_4": "Quando l'intera popolazione di {{countries}} accetterà questa Convenzione e vivrà secondo essa, io, {{name}}, rinuncerò, insieme a tutti gli altri, alle mie armi e ai poliziotti armati che lo Stato di {{countries}} nomina a mio nome, e vivremo nel consenso reciproco.",
-        "body_5": "Quando tutta l'umanità accetterà questa Convenzione e vivrà secondo essa, io, {{name}}, rinuncerò alle armi dell'esercito di {{countries}}, mentre tutti gli eserciti del mondo rinunceranno contemporaneamente alle loro, e diventeremo un'umanità smilitarizzata e libera.",
+        "body_4": "Oggi ho bisogno della polizia solo come mezzo per proteggere la mia incolumità e quella delle persone che mi sono care. Il giorno in cui io, {{name}}, e l'intera popolazione di {{countries}} ci sentiremo al sicuro anche senza poliziotti armati, e tutti tranne me avranno già accettato di prenderci cura gli uni degli altri senza di loro, accetterò anch'io, e vivremo nel consenso reciproco.",
+        "body_5": "Anche dell'esercito oggi ho bisogno solo come mezzo per proteggere la mia incolumità e quella delle persone che mi sono care. Il giorno in cui io, {{name}}, e tutta l'umanità ci sentiremo al sicuro anche senza eserciti, e tutti tranne me avranno già accettato che tutti gli eserciti del mondo rinuncino contemporaneamente alle loro armi, accetterò anch'io di rinunciare alle armi dell'esercito di {{countries}}, e diventeremo un'umanità smilitarizzata e libera.",
         "body_6": "Confido nella bontà fondamentale dell'essere umano, e perciò spero e mi aspetto che, quando tutta l'umanità sarà d'accordo, la violenza, i combattimenti e la costrizione con la forza smetteranno di essere una forma di comunicazione umana.",
         "title_empty": "La mia dichiarazione:",
         "default_name": "il/la sottoscritto/a",
         "step1_title": "Da oggi",
-        "step2_title": "Quando aderisce tutto il mio Paese",
-        "step3_title": "Quando aderisce tutta l'umanità",
+        "step2_title": "Quando tutto il mio Paese si sentirà al sicuro",
+        "step3_title": "Quando tutta l'umanità si sentirà al sicuro",
         "reassurance": "Il secondo e il terzo passo entrano in vigore solo con una piena reciprocità. Fino ad allora non hai rinunciato a nulla."
     },
     "status": {

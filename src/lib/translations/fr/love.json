@@ -60,14 +60,14 @@
         "body_2": "Car, à mon avis, il n'y a aucune autorité, valeur, but, foi, argent ou intérêt qui puisse justifier de blesser une personne, la violence et la contrainte par la force.",
         "body_3_start": "Moi, {{name}}, je créerai et mènerai toujours les partenariats sur la plateforme ",
         "body_3_end": ", et j'y résoudrai les désaccords, uniquement par consentement mutuel.",
-        "body_4": "Lorsque toute la population de {{countries}} acceptera cette Convention et vivra selon elle, moi, {{name}}, je renoncerai, avec tous les autres, à mes armes et aux policiers armés que l'État de {{countries}} nomme en mon nom, et nous vivrons par consentement mutuel.",
-        "body_5": "Lorsque toute l'humanité acceptera cette Convention et vivra selon elle, moi, {{name}}, je renoncerai aux armes de l'armée de {{countries}}, tandis que toutes les armées du monde renonceront simultanément aux leurs, et nous deviendrons une humanité démilitarisée et libre.",
+        "body_4": "Aujourd'hui, je n'ai besoin de la police que comme moyen de protéger mon intégrité physique et celle des personnes qui me sont chères. Le jour où moi, {{name}}, et toute la population de {{countries}} nous sentirons en sécurité même sans policiers armés, et où tous sauf moi auront déjà accepté que nous veillions les uns sur les autres sans eux, j'accepterai moi aussi, et nous vivrons par consentement mutuel.",
+        "body_5": "L'armée aussi, je n'en ai besoin aujourd'hui que comme moyen de protéger mon intégrité physique et celle des personnes qui me sont chères. Le jour où moi, {{name}}, et toute l'humanité nous sentirons en sécurité même sans armées, et où tous sauf moi auront déjà accepté que toutes les armées du monde renoncent simultanément à leurs armes, j'accepterai moi aussi de renoncer aux armes de l'armée de {{countries}}, et nous deviendrons une humanité démilitarisée et libre.",
         "body_6": "J'ai confiance en la bonté fondamentale de l'être humain, et c'est pourquoi j'espère et je m'attends à ce que, lorsque toute l'humanité sera d'accord, la violence, les combats et la contrainte par la force cessent d'être une forme de communication humaine.",
         "title_empty": "Ma Déclaration :",
         "default_name": "soussigné(e)",
         "step1_title": "Dès aujourd'hui",
-        "step2_title": "Quand tout mon pays aura adhéré",
-        "step3_title": "Quand toute l'humanité aura adhéré",
+        "step2_title": "Quand tout mon pays se sentira en sécurité",
+        "step3_title": "Quand toute l'humanité se sentira en sécurité",
         "reassurance": "Les étapes deux et trois n'entrent en vigueur qu'avec une réciprocité totale. Jusque-là, vous n'avez renoncé à rien."
     },
     "status": {

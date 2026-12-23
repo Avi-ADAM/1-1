@@ -59,14 +59,14 @@
         "body_2": "Denn meiner Meinung nach gibt es keine Autorität, keinen Wert, kein Ziel, keinen Glauben, kein Geld und kein Interesse, das es rechtfertigen könnte, einen Menschen zu verletzen, Gewalt anzuwenden oder mit Gewalt zu zwingen.",
         "body_3_start": "Ich, {{name}}, werde Partnerschaften auf der Plattform ",
         "body_3_end": " stets nur im gegenseitigen Einvernehmen gründen und führen und Meinungsverschiedenheiten darin ebenso lösen.",
-        "body_4": "Wenn die gesamte Bevölkerung von {{countries}} dieser Vereinbarung zustimmt und nach ihr lebt, werde ich, {{name}}, gemeinsam mit allen anderen auf meine Waffen und auf die bewaffneten Polizeikräfte verzichten, die der Staat {{countries}} in meinem Namen einsetzt, und wir werden im gegenseitigen Einvernehmen leben.",
-        "body_5": "Wenn die gesamte Menschheit dieser Vereinbarung zustimmt und nach ihr lebt, werde ich, {{name}}, auf die Waffen der Armee von {{countries}} verzichten, während gleichzeitig alle Armeen der Welt auf ihre Waffen verzichten, und wir werden zu einer entmilitarisierten und freien Menschheit.",
+        "body_4": "Heute brauche ich die Polizei nur als Mittel, um meine körperliche Unversehrtheit und die der Menschen zu schützen, die mir lieb sind. An dem Tag, an dem ich, {{name}}, und die gesamte Bevölkerung von {{countries}} uns auch ohne bewaffnete Polizeikräfte sicher fühlen und alle außer mir bereits zugestimmt haben, ohne sie aufeinander achtzugeben, werde auch ich zustimmen, und wir werden im gegenseitigen Einvernehmen leben.",
+        "body_5": "Auch die Armee brauche ich heute nur als Mittel, um meine körperliche Unversehrtheit und die der Menschen zu schützen, die mir lieb sind. An dem Tag, an dem ich, {{name}}, und die gesamte Menschheit uns auch ohne Armeen sicher fühlen und alle außer mir bereits zugestimmt haben, dass alle Armeen der Welt gleichzeitig auf ihre Waffen verzichten, werde auch ich zustimmen, auf die Waffen der Armee von {{countries}} zu verzichten, und wir werden zu einer entmilitarisierten und freien Menschheit.",
         "body_6": "Ich vertraue auf das grundlegend Gute im Menschen und hoffe und erwarte deshalb, dass Gewalt, Kampf und gewaltsamer Zwang aufhören, eine Form menschlicher Kommunikation zu sein, sobald die ganze Menschheit zustimmt.",
         "title_empty": "Meine Erklärung:",
         "default_name": "die unterzeichnende Person",
         "step1_title": "Ab heute",
-        "step2_title": "Wenn mein ganzes Land beitritt",
-        "step3_title": "Wenn die ganze Menschheit beitritt",
+        "step2_title": "Wenn sich mein ganzes Land sicher fühlt",
+        "step3_title": "Wenn sich die ganze Menschheit sicher fühlt",
         "reassurance": "Die zweite und die dritte Stufe treten nur bei vollständiger Gegenseitigkeit in Kraft. Bis dahin hast du auf nichts verzichtet."
     },
     "status": {

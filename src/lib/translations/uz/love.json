@@ -59,14 +59,14 @@
         "body_2": "Chunki menimcha, insonga zarar yetkazishni, zoʻravonlikni va kuch bilan majburlashni oqlay oladigan hech qanday hokimiyat, qadriyat, maqsad, eʼtiqod, pul yoki manfaat yoʻq.",
         "body_3_start": "Men, {{name}}, ",
         "body_3_end": " platformasidagi sherikliklarni doimo faqat oʻzaro rozilik bilan yarataman va yuritaman, ulardagi kelishmovchiliklarni ham faqat oʻzaro rozilik bilan hal qilaman.",
-        "body_4": "{{countries}} davlatining butun aholisi ushbu Konvensiyaga rozi boʻlib, unga muvofiq yashaganda, men, {{name}}, boshqa hamma bilan birga oʻz qurolimdan va {{countries}} davlati mening nomimdan tayinlaydigan qurolli politsiyachilardan voz kechaman va biz oʻzaro rozilik bilan yashaymiz.",
-        "body_5": "Butun insoniyat ushbu Konvensiyaga rozi boʻlib, unga muvofiq yashaganda, dunyodagi barcha armiyalar bir vaqtning oʻzida oʻz qurolidan voz kechar ekan, men, {{name}}, {{countries}} armiyasining qurolidan voz kechaman va biz qurolsizlangan, erkin insoniyatga aylanamiz.",
+        "body_4": "Bugun politsiya menga faqat oʻzimning va men uchun aziz insonlarning jismoniy daxlsizligini himoya qilish vositasi sifatida kerak. Men, {{name}}, va {{countries}} davlatining butun aholisi qurolli politsiyachilarsiz ham oʻzimizni xavfsiz his qiladigan va mendan boshqa hamma ularsiz bir-birini asrashga allaqachon rozi boʻlgan kuni men ham rozi boʻlaman va biz oʻzaro rozilik bilan yashaymiz.",
+        "body_5": "Armiya ham bugun menga faqat oʻzimning va men uchun aziz insonlarning jismoniy daxlsizligini himoya qilish vositasi sifatida kerak. Men, {{name}}, va butun insoniyat armiyalarsiz ham oʻzimizni xavfsiz his qiladigan va mendan boshqa hamma dunyodagi barcha armiyalar bir vaqtning oʻzida oʻz qurolidan voz kechishiga allaqachon rozi boʻlgan kuni men ham {{countries}} armiyasining qurolidan voz kechishga rozi boʻlaman va biz qurolsizlangan, erkin insoniyatga aylanamiz.",
         "body_6": "Men insondagi asosiy ezgulikka ishonaman, shuning uchun butun insoniyat rozi boʻlganda zoʻravonlik, janglar va kuch bilan majburlash insoniy muloqot shakli boʻlmay qolishiga umid qilaman va buni kutaman.",
         "title_empty": "Mening bayonotim:",
         "default_name": "imzolovchi",
         "step1_title": "Bugundan",
-        "step2_title": "Butun mamlakatim qoʻshilganda",
-        "step3_title": "Butun insoniyat qoʻshilganda",
+        "step2_title": "Butun mamlakatim oʻzini xavfsiz his qilganda",
+        "step3_title": "Butun insoniyat oʻzini xavfsiz his qilganda",
         "reassurance": "Ikkinchi va uchinchi qadamlar faqat toʻliq oʻzaro munosabatda kuchga kiradi. Ungacha siz hech narsadan voz kechmaysiz."
     },
     "status": {

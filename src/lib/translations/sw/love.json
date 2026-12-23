@@ -59,14 +59,14 @@
         "body_2": "Kwa sababu kwa maoni yangu hakuna mamlaka, thamani, lengo, imani, fedha wala maslahi yanayoweza kuhalalisha kumdhuru mtu, vurugu na kulazimisha kwa nguvu.",
         "body_3_start": "Mimi, {{name}}, daima nitaanzisha na kuendesha ushirikiano kwenye jukwaa la ",
         "body_3_end": ", na kutatua tofauti ndani yake, kwa makubaliano ya pande zote pekee.",
-        "body_4": "Wakati wananchi wote wa {{countries}} watakapokubali Mkataba huu na kuishi kwa kuufuata, mimi, {{name}}, pamoja na wengine wote, nitaacha silaha zangu na polisi wenye silaha ambao Dola ya {{countries}} huwateua kwa jina langu, nasi tutaishi kwa makubaliano ya pande zote.",
-        "body_5": "Wakati binadamu wote watakapokubali Mkataba huu na kuishi kwa kuufuata, mimi, {{name}}, nitaacha silaha za jeshi la {{countries}}, huku majeshi yote ya dunia yakiacha silaha zao kwa wakati mmoja, nasi tutakuwa binadamu wasio na silaha na walio huru.",
+        "body_4": "Leo ninahitaji polisi kama njia tu ya kulinda usalama wa mwili wangu na wa watu ninaowapenda. Siku ambayo mimi, {{name}}, na wananchi wote wa {{countries}} tutajihisi salama hata bila polisi wenye silaha, na watu wote isipokuwa mimi watakuwa tayari wamekubali kulindana bila wao, mimi pia nitakubali, nasi tutaishi kwa makubaliano ya pande zote.",
+        "body_5": "Jeshi pia ninalihitaji leo kama njia tu ya kulinda usalama wa mwili wangu na wa watu ninaowapenda. Siku ambayo mimi, {{name}}, na binadamu wote tutajihisi salama hata bila majeshi, na watu wote isipokuwa mimi watakuwa tayari wamekubali kwamba majeshi yote ya dunia yaache silaha zao kwa wakati mmoja, mimi pia nitakubali kuacha silaha za jeshi la {{countries}}, nasi tutakuwa binadamu wasio na silaha na walio huru.",
         "body_6": "Ninaamini wema wa msingi ulio ndani ya mwanadamu, na kwa hiyo ninatumaini na kutarajia kwamba binadamu wote watakapokubali, vurugu, mapigano na kulazimisha kwa nguvu havitakuwa tena aina ya mawasiliano ya binadamu.",
         "title_empty": "Tamko Langu:",
         "default_name": "aliyetia saini hapa chini",
         "step1_title": "Kuanzia Leo",
-        "step2_title": "Nchi Yangu Yote Itakapojiunga",
-        "step3_title": "Binadamu Wote Watakapojiunga",
+        "step2_title": "Nchi Yangu Yote Itakapojihisi Salama",
+        "step3_title": "Binadamu Wote Watakapojihisi Salama",
         "reassurance": "Hatua ya pili na ya tatu zinaanza kufanya kazi tu kwa usawa kamili wa pande zote. Hadi wakati huo, hujaacha chochote."
     },
     "status": {

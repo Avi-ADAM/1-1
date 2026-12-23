@@ -59,14 +59,14 @@
         "body_2": "Ngoba ngokombono wami alikho igunya, inani, inhloso, ukholo, imali noma inzuzo engathethelela ukulimaza umuntu, udlame nokuphoqa ngendluzula.",
         "body_3_start": "Mina, {{name}}, ngiyohlala ngakha futhi ngiqhuba ukubambisana enkundleni ",
         "body_3_end": ", futhi ngixazulule ukungaboni ngaso linye okukukho, ngokuvumelana kwabo bonke kuphela.",
-        "body_4": "Lapho bonke abantu bezwe {{countries}} sebevumelana nalesi Sivumelwano futhi bephila ngokwaso, mina, {{name}}, kanye nabo bonke abanye, ngiyodela izikhali zami namaphoyisa ahlomile aqokwa umbuso {{countries}} egameni lami, futhi siyophila ngokuvumelana.",
-        "body_5": "Lapho sonke isintu sesivumelana nalesi Sivumelwano futhi siphila ngokwaso, mina, {{name}}, ngiyodela izikhali zebutho lezwe {{countries}}, ngenkathi wonke amabutho omhlaba edela izikhali zawo ngasikhathi sinye, futhi siyoba yisintu esingenazikhali nesikhululekile.",
+        "body_4": "Namuhla ngiwadinga amaphoyisa kuphela njengendlela yokuvikela umzimba wami nemizimba yabantu engibathandayo. Ngosuku lapho mina, {{name}}, nabo bonke abantu bezwe {{countries}} sizizwa siphephile ngisho nangaphandle kwamaphoyisa ahlomile, futhi wonke umuntu ngaphandle kwami esevumile ukuthi sinakekelane ngaphandle kwawo, nami ngiyovuma, futhi siyophila ngokuvumelana.",
+        "body_5": "Nebutho ngilidinga namuhla kuphela njengendlela yokuvikela umzimba wami nemizimba yabantu engibathandayo. Ngosuku lapho mina, {{name}}, naso sonke isintu sizizwa siphephile ngisho nangaphandle kwamabutho, futhi wonke umuntu ngaphandle kwami esevumile ukuthi wonke amabutho omhlaba adele izikhali zawo ngasikhathi sinye, nami ngiyovuma ukudela izikhali zebutho lezwe {{countries}}, futhi siyoba yisintu esingenazikhali nesikhululekile.",
         "body_6": "Ngiyabethemba ubuhle obuyisisekelo obukumuntu, ngakho-ke nginethemba futhi ngilindele ukuthi lapho sonke isintu sesivuma, udlame, ukulwa nokuphoqa ngendluzula kuyoyeka ukuba uhlobo lokuxhumana kwabantu.",
         "title_empty": "Isimemezelo Sami:",
         "default_name": "osayinile",
         "step1_title": "Kusukela Namuhla",
-        "step2_title": "Lapho Lonke Izwe Lami Lijoyina",
-        "step3_title": "Lapho Sonke Isintu Sijoyina",
+        "step2_title": "Lapho Lonke Izwe Lami Lizizwa Liphephile",
+        "step3_title": "Lapho Sonke Isintu Sizizwa Siphephile",
         "reassurance": "Isinyathelo sesibili nesesithathu zisebenza kuphela uma kuvumelana bonke ngokugcwele. Kuze kube yileso sikhathi, awudelanga lutho."
     },
     "status": {

@@ -59,14 +59,14 @@
         "body_2": "Mert véleményem szerint nincs olyan hatalom, érték, cél, hit, pénz vagy érdek, amely igazolhatná egy ember bántását, az erőszakot és az erővel való kényszerítést.",
         "body_3_start": "Én, {{name}}, a ",
         "body_3_end": " felületén működő társulásokat mindig csak kölcsönös egyetértésben hozom létre és viszem tovább, és a bennük felmerülő nézeteltéréseket is csak így rendezem.",
-        "body_4": "Amikor {{countries}} egész lakossága egyetért ezzel a megállapodással és aszerint él, én, {{name}}, az összes többi emberrel együtt lemondok a fegyvereimről és azokról a fegyveres rendőrökről, akiket {{countries}} állama az én nevemben állít ki, és kölcsönös egyetértésben fogunk élni.",
-        "body_5": "Amikor az egész emberiség egyetért ezzel a megállapodással és aszerint él, én, {{name}}, lemondok {{countries}} hadseregének fegyvereiről, miközben a világ összes hadserege egyszerre mond le a sajátjáról, és fegyvermentes, szabad emberiséggé válunk.",
+        "body_4": "Ma a rendőrségre csak mint eszközre van szükségem, amely védi az én testi épségemet és a számomra kedves emberekét. Azon a napon, amikor én, {{name}}, és {{countries}} egész lakossága fegyveres rendőrök nélkül is biztonságban érezzük magunkat, és rajtam kívül már mindenki beleegyezett, hogy nélkülük vigyázunk egymásra, én is beleegyezem, és kölcsönös egyetértésben fogunk élni.",
+        "body_5": "A hadseregre is csak mint eszközre van ma szükségem, amely védi az én testi épségemet és a számomra kedves emberekét. Azon a napon, amikor én, {{name}}, és az egész emberiség hadseregek nélkül is biztonságban érezzük magunkat, és rajtam kívül már mindenki beleegyezett, hogy a világ összes hadserege egyszerre mondjon le a fegyvereiről, én is beleegyezem, hogy lemondjak {{countries}} hadseregének fegyvereiről, és fegyvermentes, szabad emberiséggé válunk.",
         "body_6": "Bízom az emberben rejlő alapvető jóságban, ezért remélem és várom, hogy amikor az egész emberiség egyetért, az erőszak, a harc és az erővel való kényszerítés megszűnik az emberi érintkezés formája lenni.",
         "title_empty": "Az én nyilatkozatom:",
         "default_name": "az alulírott",
         "step1_title": "Már a mai naptól",
-        "step2_title": "Amikor az egész országom csatlakozik",
-        "step3_title": "Amikor az egész emberiség csatlakozik",
+        "step2_title": "Amikor az egész országom biztonságban érzi magát",
+        "step3_title": "Amikor az egész emberiség biztonságban érzi magát",
         "reassurance": "A második és a harmadik fok kizárólag teljes kölcsönösség mellett lép életbe. Addig semmiről nem mondtál le."
     },
     "status": {

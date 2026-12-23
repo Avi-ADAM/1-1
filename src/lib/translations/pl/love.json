@@ -59,14 +59,14 @@
         "body_2": "Ponieważ moim zdaniem nie istnieje władza, wartość, cel, wiara, pieniądze ani interes, które mogłyby usprawiedliwić krzywdzenie człowieka, przemoc i przymus siłą.",
         "body_3_start": "Ja, {{name}}, zawsze będę tworzyć i prowadzić partnerstwa na platformie ",
         "body_3_end": " oraz rozwiązywać w nich spory wyłącznie za obopólną zgodą.",
-        "body_4": "Gdy cała ludność kraju {{countries}} zgodzi się na tę Konwencję i będzie według niej żyć, ja, {{name}}, wraz ze wszystkimi innymi zrezygnuję z mojej broni i z uzbrojonych policjantów, których państwo {{countries}} wyznacza w moim imieniu, i będziemy żyć za obopólną zgodą.",
-        "body_5": "Gdy cała ludzkość zgodzi się na tę Konwencję i będzie według niej żyć, ja, {{name}}, zrezygnuję z broni armii kraju {{countries}}, gdy jednocześnie wszystkie armie świata zrezygnują ze swojej, i staniemy się ludzkością zdemilitaryzowaną i wolną.",
+        "body_4": "Dziś policja jest mi potrzebna tylko jako środek ochrony mojej nietykalności cielesnej i nietykalności bliskich mi osób. W dniu, w którym ja, {{name}}, i cała ludność kraju {{countries}} będziemy czuć się bezpiecznie także bez uzbrojonych policjantów, a wszyscy oprócz mnie zgodzą się już troszczyć o siebie nawzajem bez nich, zgodzę się i ja, i będziemy żyć za obopólną zgodą.",
+        "body_5": "Także armia jest mi dziś potrzebna tylko jako środek ochrony mojej nietykalności cielesnej i nietykalności bliskich mi osób. W dniu, w którym ja, {{name}}, i cała ludzkość będziemy czuć się bezpiecznie także bez armii, a wszyscy oprócz mnie zgodzą się już, by wszystkie armie świata jednocześnie zrezygnowały ze swojej broni, ja również zgodzę się zrezygnować z broni armii kraju {{countries}}, i staniemy się ludzkością zdemilitaryzowaną i wolną.",
         "body_6": "Ufam podstawowemu dobru w człowieku, dlatego mam nadzieję i oczekuję, że gdy cała ludzkość się zgodzi, przemoc, walki i przymus siłą przestaną być formą ludzkiej komunikacji.",
         "title_empty": "Moja deklaracja:",
         "default_name": "osoba niżej podpisana",
         "step1_title": "Od dziś",
-        "step2_title": "Gdy dołączy cały mój kraj",
-        "step3_title": "Gdy dołączy cała ludzkość",
+        "step2_title": "Gdy cały mój kraj poczuje się bezpiecznie",
+        "step3_title": "Gdy cała ludzkość poczuje się bezpiecznie",
         "reassurance": "Krok drugi i trzeci wchodzą w życie tylko przy pełnej wzajemności. Do tego czasu z niczego nie rezygnujesz."
     },
     "status": {

@@ -59,14 +59,14 @@
         "body_2": "Sababni isaas akka yaada kootti aangoon, duudhaan, kaayyoon, amantaan, maallaqni ykn faayidaan nama miidhuu, goolii fi humnaan dirqisiisuu sirreessuu danda'u tokkollee hin jiru.",
         "body_3_start": "Ani, {{name}}, yeroo hunda michummaa hojii waltajjii ",
         "body_3_end": " irratti walii galtee waliiniitiin qofa nan uuma, nan geggeessa, waldhabdee isaan keessaas akkasuma qofa nan fura.",
-        "body_4": "Yeroo ummanni {{countries}} hundi Konvenshinii kanatti walii galee akka isaatti jiraatu, ani, {{name}}, warra kaan hunda waliin meeshaa waraanaa koo fi poolisoota hidhatan kanneen mootummaan {{countries}} maqaa kootiin muudu nan dhiisa, walii galtee waliiniitiinis ni jiraanna.",
-        "body_5": "Yeroo dhalli namaa hundi Konvenshinii kanatti walii galee akka isaatti jiraatu, yeroo loltoonni addunyaa hundi yeroo tokkotti meeshaa waraanaa isaanii dhiisan, ani, {{name}}, meeshaa waraanaa loltoota {{countries}} nan dhiisa, nutis dhala namaa meeshaa waraanaa hin qabnee fi bilisa ta'e ni taana.",
+        "body_4": "Har'a poolisiin kan na barbaachisu akka karaa nageenya qaama kootii fi kan namoota ani jaalladhuu ittiin eeganiitti qofa. Guyyaa anatti, {{name}}, fi ummata {{countries}} hundatti poolisoota hidhatan malees nageenyi dhaga'amu, akkasumas namoonni na malee jiran hundi isaan malee wal eeguuf duraan dursanii walii galan, anis walii nan gala, walii galtee waliiniitiinis ni jiraanna.",
+        "body_5": "Loltoonnis har'a kan na barbaachisan akka karaa nageenya qaama kootii fi kan namoota ani jaalladhuu ittiin eeganiitti qofa. Guyyaa anatti, {{name}}, fi dhala namaa hundatti loltoota malees nageenyi dhaga'amu, akkasumas namoonni na malee jiran hundi loltoonni addunyaa hundi yeroo tokkotti meeshaa waraanaa isaanii akka dhiisan duraan dursanii walii galan, anis meeshaa waraanaa loltoota {{countries}} dhiisuuf walii nan gala, nutis dhala namaa meeshaa waraanaa hin qabnee fi bilisa ta'e ni taana.",
         "body_6": "Gaarummaa bu'uuraa nama keessa jirutti nan amana, kanaaf yeroo dhalli namaa hundi walii galu gooliin, lolli fi humnaan dirqisiisuun bifa walqunnamtii namaa ta'uu akka dhaaban abdiin qaba, nan eegas.",
         "title_empty": "Labsii koo:",
         "default_name": "kan mallatteesse",
         "step1_title": "Har'aa jalqabee",
-        "step2_title": "Yeroo biyyi koo guutuun makamtu",
-        "step3_title": "Yeroo dhala namaa hundi makamu",
+        "step2_title": "Yeroo biyya koo guutuutti nageenyi dhaga'amu",
+        "step3_title": "Yeroo dhala namaa hundatti nageenyi dhaga'amu",
         "reassurance": "Tarkaanfiin lammaffaa fi sadaffaa walii galtee guutuu qofaan hojii irra oolu. Hamma sanaatti homaa hin dhiiftu."
     },
     "status": {

@@ -59,14 +59,14 @@
         "body_2": "Porque, na minha opinião, não existe autoridade, valor, propósito, fé, dinheiro ou interesse que possa justificar fazer mal a uma pessoa, a violência e a coerção pela força.",
         "body_3_start": "Eu, {{name}}, sempre criarei e conduzirei as parcerias na plataforma ",
         "body_3_end": ", e resolverei as divergências nelas, somente por consentimento mútuo.",
-        "body_4": "Quando toda a população de {{countries}} concordar com esta Convenção e viver de acordo com ela, eu, {{name}}, junto com todos os demais, abrirei mão das minhas armas e dos policiais armados que o Estado de {{countries}} nomeia em meu nome, e viveremos por consentimento mútuo.",
-        "body_5": "Quando toda a humanidade concordar com esta Convenção e viver de acordo com ela, eu, {{name}}, abrirei mão das armas do exército de {{countries}}, enquanto todos os exércitos do mundo abrem mão das suas simultaneamente, e nos tornaremos uma humanidade desmilitarizada e livre.",
+        "body_4": "Hoje preciso da polícia apenas como meio de proteger a minha integridade física e a das pessoas que amo. No dia em que eu, {{name}}, e toda a população de {{countries}} nos sentirmos em segurança mesmo sem policiais armados, e todos menos eu já tiverem concordado em cuidar uns dos outros sem eles, eu também concordarei, e viveremos por consentimento mútuo.",
+        "body_5": "Também do exército preciso hoje apenas como meio de proteger a minha integridade física e a das pessoas que amo. No dia em que eu, {{name}}, e toda a humanidade nos sentirmos em segurança mesmo sem exércitos, e todos menos eu já tiverem concordado que todos os exércitos do mundo abram mão das suas armas ao mesmo tempo, eu também concordarei em abrir mão das armas do exército de {{countries}}, e nos tornaremos uma humanidade desmilitarizada e livre.",
         "body_6": "Confio na bondade fundamental do ser humano e, por isso, tenho a esperança e a expectativa de que, quando toda a humanidade concordar, a violência, os combates e a coerção pela força deixarão de ser uma forma de comunicação humana.",
         "title_empty": "Minha declaração:",
         "default_name": "o(a) abaixo-assinado(a)",
         "step1_title": "A partir de hoje",
-        "step2_title": "Quando todo o meu país aderir",
-        "step3_title": "Quando toda a humanidade aderir",
+        "step2_title": "Quando todo o meu país se sentir seguro",
+        "step3_title": "Quando toda a humanidade se sentir segura",
         "reassurance": "O segundo e o terceiro passos só valem com reciprocidade plena. Até lá, você não abriu mão de nada."
     },
     "status": {

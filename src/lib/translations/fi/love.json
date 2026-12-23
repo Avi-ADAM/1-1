@@ -59,14 +59,14 @@
         "body_2": "Sillä mielestäni ei ole olemassa valtaa, arvoa, päämäärää, uskoa, rahaa tai etua, joka voisi oikeuttaa ihmisen vahingoittamisen, väkivallan tai voimalla pakottamisen.",
         "body_3_start": "Minä, {{name}}, luon ja hoidan kumppanuuksia ",
         "body_3_end": " -alustalla ja ratkaisen niissä syntyvät erimielisyydet aina vain yhteisellä suostumuksella.",
-        "body_4": "Kun koko väestö maassa {{countries}} hyväksyy tämän yleissopimuksen ja elää sen mukaan, minä, {{name}}, luovun yhdessä kaikkien muiden kanssa aseistani ja niistä aseistetuista poliiseista, jotka valtio {{countries}} nimittää minun nimissäni, ja elämme yhteisellä suostumuksella.",
-        "body_5": "Kun koko ihmiskunta hyväksyy tämän yleissopimuksen ja elää sen mukaan, minä, {{name}}, luovun maan {{countries}} armeijan aseista samalla kun kaikki maailman armeijat luopuvat yhtä aikaa omistaan, ja meistä tulee aseeton ja vapaa ihmiskunta.",
+        "body_4": "Tänään tarvitsen poliisia vain keinona suojella omaa ja minulle rakkaiden ihmisten fyysistä koskemattomuutta. Sinä päivänä, kun minä, {{name}}, ja koko väestö maassa {{countries}} tunnemme olomme turvalliseksi myös ilman aseistettuja poliiseja ja kaikki muut paitsi minä ovat jo suostuneet siihen, että pidämme huolta toisistamme ilman heitä, minäkin suostun, ja elämme yhteisellä suostumuksella.",
+        "body_5": "Myös armeijaa tarvitsen tänään vain keinona suojella omaa ja minulle rakkaiden ihmisten fyysistä koskemattomuutta. Sinä päivänä, kun minä, {{name}}, ja koko ihmiskunta tunnemme olomme turvalliseksi myös ilman armeijoita ja kaikki muut paitsi minä ovat jo suostuneet siihen, että kaikki maailman armeijat luopuvat yhtä aikaa aseistaan, minäkin suostun luopumaan maan {{countries}} armeijan aseista, ja meistä tulee aseeton ja vapaa ihmiskunta.",
         "body_6": "Luotan ihmisen perimmäiseen hyvyyteen, ja siksi toivon ja odotan, että kun koko ihmiskunta suostuu, väkivalta, taistelut ja voimalla pakottaminen lakkaavat olemasta ihmisten välisen viestinnän muoto.",
         "title_empty": "Julistukseni:",
         "default_name": "allekirjoittanut",
         "step1_title": "Tästä päivästä alkaen",
-        "step2_title": "Kun koko maani on mukana",
-        "step3_title": "Kun koko ihmiskunta on mukana",
+        "step2_title": "Kun koko maani tuntee olonsa turvalliseksi",
+        "step3_title": "Kun koko ihmiskunta tuntee olonsa turvalliseksi",
         "reassurance": "Toinen ja kolmas askel astuvat voimaan vain täydellä vastavuoroisuudella. Siihen asti et ole luopunut mistään."
     },
     "status": {

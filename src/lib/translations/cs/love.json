@@ -59,14 +59,14 @@
         "body_2": "Protože podle mého názoru neexistuje žádná moc, hodnota, cíl, víra, peníze ani zájem, které by mohly ospravedlnit ublížení člověku, násilí a donucení silou.",
         "body_3_start": "Já, {{name}}, budu partnerství na platformě ",
         "body_3_end": " vždy vytvářet a vést a neshody v nich řešit pouze na základě vzájemného souhlasu.",
-        "body_4": "Až bude veškeré obyvatelstvo země {{countries}} s touto Úmluvou souhlasit a žít podle ní, já, {{name}}, se společně se všemi ostatními vzdám svých zbraní i ozbrojených policistů, které stát {{countries}} jmenuje mým jménem, a budeme žít ve vzájemném souhlasu.",
-        "body_5": "Až bude celé lidstvo s touto Úmluvou souhlasit a žít podle ní, já, {{name}}, se vzdám zbraní armády země {{countries}}, přičemž se svých zbraní současně vzdají všechny armády světa, a staneme se demilitarizovaným a svobodným lidstvem.",
+        "body_4": "Policii dnes potřebuji jen jako prostředek k ochraně své tělesné nedotknutelnosti a nedotknutelnosti lidí, kteří jsou mi drazí. V den, kdy se já, {{name}}, i veškeré obyvatelstvo země {{countries}} budeme cítit bezpečně i bez ozbrojených policistů a všichni kromě mě už budou souhlasit s tím, že se budeme navzájem chránit bez nich, budu souhlasit i já a budeme žít ve vzájemném souhlasu.",
+        "body_5": "I armádu dnes potřebuji jen jako prostředek k ochraně své tělesné nedotknutelnosti a nedotknutelnosti lidí, kteří jsou mi drazí. V den, kdy se já, {{name}}, i celé lidstvo budeme cítit bezpečně i bez armád a všichni kromě mě už budou souhlasit s tím, aby se všechny armády světa současně vzdaly svých zbraní, budu i já souhlasit s tím, že se vzdám zbraní armády země {{countries}}, a staneme se demilitarizovaným a svobodným lidstvem.",
         "body_6": "Věřím v základní dobro v člověku, a proto doufám a očekávám, že až bude souhlasit celé lidstvo, násilí, boje a donucení silou přestanou být formou lidské komunikace.",
         "title_empty": "Moje prohlášení:",
         "default_name": "podepsaná osoba",
         "step1_title": "Ode dneška",
-        "step2_title": "Až se připojí celá moje země",
-        "step3_title": "Až se připojí celé lidstvo",
+        "step2_title": "Až se celá moje země bude cítit bezpečně",
+        "step3_title": "Až se celé lidstvo bude cítit bezpečně",
         "reassurance": "Druhý a třetí krok platí jen při úplné vzájemnosti. Do té doby se ničeho nevzdáváte."
     },
     "status": {

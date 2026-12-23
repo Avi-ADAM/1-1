@@ -59,14 +59,14 @@
         "body_2": "Nítorí pé ní èrò mi, kò sí agbára, ìlànà, èrò, ìgbàgbọ́, owó tàbí àǹfààní kankan tó lè dá ṣíṣe ènìyàn léṣe, ìwà ipá àti fífi agbára múni láre.",
         "body_3_start": "Èmi, {{name}}, yóò máa dá àjọṣepọ̀ sílẹ̀, èmi yóò sì máa darí rẹ̀ lórí pèpéle ",
         "body_3_end": ", èmi yóò sì máa yanjú aáwọ̀ inú rẹ̀, nípasẹ̀ ìfohùnṣọ̀kan gbogbo ènìyàn nìkan.",
-        "body_4": "Nígbà tí gbogbo ará ìlú {{countries}} bá gbà Àdéhùn yìí tí wọ́n sì ń gbé ìgbé ayé wọn gẹ́gẹ́ bí ó ti wí, èmi, {{name}}, pẹ̀lú gbogbo àwọn yòókù, yóò kọ ohun ìjà mi sílẹ̀ àti àwọn ọlọ́pàá tó ń gbé ohun ìjà tí ìjọba {{countries}} ń yàn ní orúkọ mi, a ó sì máa gbé pẹ̀lú ìfohùnṣọ̀kan.",
-        "body_5": "Nígbà tí gbogbo ọmọ aráyé bá gbà Àdéhùn yìí tí wọ́n sì ń gbé ìgbé ayé wọn gẹ́gẹ́ bí ó ti wí, èmi, {{name}}, yóò kọ ohun ìjà ológun {{countries}} sílẹ̀, bí gbogbo ọmọ ogun àgbáyé ṣe ń kọ tiwọn sílẹ̀ ní àkókò kan náà, a ó sì di ọmọ aráyé tí kò ní ohun ìjà tó sì ní òmìnira.",
+        "body_4": "Lónìí, mo nílò àwọn ọlọ́pàá kìkì gẹ́gẹ́ bí ọ̀nà láti dáàbò bo ara mi àti ara àwọn ènìyàn tí mo fẹ́ràn. Ní ọjọ́ tí èmi, {{name}}, àti gbogbo ará ìlú {{countries}} bá ní ìmọ̀lára ààbò kódà láìsí àwọn ọlọ́pàá tó ń gbé ohun ìjà, tí gbogbo ènìyàn yàtọ̀ sí mi sì ti gbà láti máa tọ́jú ara wọn láìsí wọn, èmi náà yóò gbà, a ó sì máa gbé pẹ̀lú ìfohùnṣọ̀kan.",
+        "body_5": "Àwọn ológun pẹ̀lú, lónìí mo nílò wọn kìkì gẹ́gẹ́ bí ọ̀nà láti dáàbò bo ara mi àti ara àwọn ènìyàn tí mo fẹ́ràn. Ní ọjọ́ tí èmi, {{name}}, àti gbogbo ọmọ aráyé bá ní ìmọ̀lára ààbò kódà láìsí ọmọ ogun, tí gbogbo ènìyàn yàtọ̀ sí mi sì ti gbà pé kí gbogbo ọmọ ogun àgbáyé kọ ohun ìjà wọn sílẹ̀ ní àkókò kan náà, èmi náà yóò gbà láti kọ ohun ìjà ológun {{countries}} sílẹ̀, a ó sì di ọmọ aráyé tí kò ní ohun ìjà tó sì ní òmìnira.",
         "body_6": "Mo gbẹ́kẹ̀lé oore ìpìlẹ̀ tó wà nínú ènìyàn, nítorí náà mo ní ìrètí, mo sì ń retí pé nígbà tí gbogbo ọmọ aráyé bá gbà, ìwà ipá, ìjà àti fífi agbára múni kò ní jẹ́ ọ̀nà ìbánisọ̀rọ̀ ènìyàn mọ́.",
         "title_empty": "Ìkéde mi:",
         "default_name": "ẹni tó fọwọ́ sí i",
         "step1_title": "Láti òní lọ",
-        "step2_title": "Nígbà tí gbogbo orílẹ̀-èdè mi bá darapọ̀",
-        "step3_title": "Nígbà tí gbogbo ọmọ aráyé bá darapọ̀",
+        "step2_title": "Nígbà tí gbogbo orílẹ̀-èdè mi bá ní ìmọ̀lára ààbò",
+        "step3_title": "Nígbà tí gbogbo ọmọ aráyé bá ní ìmọ̀lára ààbò",
         "reassurance": "Ìgbésẹ̀ kejì àti kẹta máa bẹ̀rẹ̀ iṣẹ́ nìkan pẹ̀lú ìfọwọ́sowọ́pọ̀ pípé. Títí di ìgbà yẹn, o kò kọ ohunkóhun sílẹ̀."
     },
     "status": {

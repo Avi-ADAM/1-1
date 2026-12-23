@@ -59,14 +59,14 @@
         "body_2": "N'ihi na n'uche m, ọ dịghị ike ọchịchị, ụkpụrụ, ebumnobi, okwukwe, ego ma ọ bụ uru ọ bụla nwere ike ịkwado imerụ mmadụ ahụ, ime ihe ike na iji ike mmanye.",
         "body_3_start": "Mụ onwe m, {{name}}, ga-eji naanị nkwekọrịta nke akụkụ niile na-emepụta ma na-eduzi mmekọrịta azụmahịa n'ikpo okwu ",
         "body_3_end": " mgbe niile, na-edozikwa esemokwu dị n'ime ha.",
-        "body_4": "Mgbe ndị bi na {{countries}} niile kwenyere na Nkwekọrịta a ma na-ebi ndụ dịka o siri dị, mụ onwe m, {{name}}, mụ na ndị ọzọ niile, ga-ahapụ ngwa agha m na ndị uwe ojii ji ngwa agha nke steeti {{countries}} na-ahọpụta n'aha m, anyị ga-ebikwa n'nkwekọrịta.",
-        "body_5": "Mgbe mmadụ niile nọ n'ụwa kwenyere na Nkwekọrịta a ma na-ebi ndụ dịka o siri dị, mụ onwe m, {{name}}, ga-ahapụ ngwa agha ndị agha {{countries}}, ka ndị agha niile nke ụwa na-ahapụ nke ha n'otu oge ahụ, anyị ga-aghọkwa ụmụ mmadụ na-enweghị ngwa agha ma nwere onwe ha.",
+        "body_4": "Taa, ihe m ji achọ ndị uwe ojii bụ naanị ka ha bụrụ ụzọ e si echekwa ahụ m na ahụ ndị m hụrụ n'anya. N'ụbọchị mụ onwe m, {{name}}, na ndị bi na {{countries}} niile ga-eche na anyị nọ na nchekwa ọbụna ma ndị uwe ojii ji ngwa agha anọghị, mgbe mmadụ niile ma e wezụga m kwenyela ilekọta ibe ha na-enweghị ha, mụ onwe m ga-ekwenyekwa, anyị ga-ebikwa n'nkwekọrịta.",
+        "body_5": "Ndị agha kwa, ihe m ji achọ ha taa bụ naanị ka ha bụrụ ụzọ e si echekwa ahụ m na ahụ ndị m hụrụ n'anya. N'ụbọchị mụ onwe m, {{name}}, na mmadụ niile nọ n'ụwa ga-eche na anyị nọ na nchekwa ọbụna ma ndị agha anọghị, mgbe mmadụ niile ma e wezụga m kwenyela ka ndị agha niile nke ụwa hapụ ngwa agha ha n'otu oge ahụ, mụ onwe m ga-ekwenyekwa ịhapụ ngwa agha ndị agha {{countries}}, anyị ga-aghọkwa ụmụ mmadụ na-enweghị ngwa agha ma nwere onwe ha.",
         "body_6": "Atụkwasịrị m obi n'ezi ịdị mma dị n'ime mmadụ, ya mere enwere m olileanya ma na-atụ anya na mgbe mmadụ niile kwenyere, ime ihe ike, ọgụ na iji ike mmanye agaghị abụkwa ụzọ mmadụ si akparịta ụka.",
         "title_empty": "Nkwupụta m:",
         "default_name": "onye bịanyere aka",
         "step1_title": "Site taa",
-        "step2_title": "Mgbe obodo m niile sonyere",
-        "step3_title": "Mgbe mmadụ niile nọ n'ụwa sonyere",
+        "step2_title": "Mgbe obodo m niile na-eche na ha nọ na nchekwa",
+        "step3_title": "Mgbe mmadụ niile nọ n'ụwa na-eche na ha nọ na nchekwa",
         "reassurance": "Nzọụkwụ nke abụọ na nke atọ na-amalite naanị site na nkwekọrịta zuru ezu. Ruo mgbe ahụ, ị naghị ahapụ ihe ọ bụla."
     },
     "status": {

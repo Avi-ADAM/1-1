@@ -59,14 +59,14 @@
         "body_2": "Sababtoo ah aragtidayda ma jiro awood, qiime, ujeeddo, iimaan, lacag ama dan qiil u noqon kara waxyeellaynta qof, rabshad iyo ku qasbid xoog ah.",
         "body_3_start": "Aniga, {{name}}, had iyo jeer waxaan iskaashiyada madasha ",
         "body_3_end": " ku abuuri doonaa, ku maamuli doonaa, khilaafaadka ka dhex dhashana ku xallin doonaa oggolaansho labada dhinac ah oo keliya.",
-        "body_4": "Marka dadweynaha {{countries}} oo dhan ay oggolaadaan Heshiiskan oo ay ku noolaadaan, aniga, {{name}}, anigoo la jira dadka kale oo dhan, waan ka tanaasuli doonaa hubkayga iyo booliska hubeysan ee dawladda {{countries}} ay magacayga ku magacawdo, waxaanan ku noolaan doonnaa is-oggolaansho.",
-        "body_5": "Marka aadanaha oo dhan ay oggolaadaan Heshiiskan oo ay ku noolaadaan, aniga, {{name}}, waan ka tanaasuli doonaa hubka ciidamada {{countries}}, iyadoo ciidamada adduunka oo dhan ay isku mar ka tanaasulayaan hubkooda, waxaanan noqon doonnaa aadane hub la'aan ah oo xor ah.",
+        "body_4": "Maanta booliska waxaan ugu baahanahay oo keliya inuu ahaado hab lagu ilaaliyo badqabka jirkayga iyo kan dadka aan jeclahay. Maalinta aniga, {{name}}, iyo dadweynaha {{countries}} oo dhan aan dareenno ammaan xataa boolis hubeysan la'aantiis, oo qof kasta aniga mooyee uu horeba u oggolaaday inaan is-daryeelno iyaga la'aantood, anna waan oggolaan doonaa, waxaanan ku noolaan doonnaa is-oggolaansho.",
+        "body_5": "Ciidamadana maanta waxaan ugu baahanahay oo keliya inay ahaadaan hab lagu ilaaliyo badqabka jirkayga iyo kan dadka aan jeclahay. Maalinta aniga, {{name}}, iyo aadanaha oo dhan aan dareenno ammaan xataa ciidamo la'aantood, oo qof kasta aniga mooyee uu horeba u oggolaaday in ciidamada adduunka oo dhan ay isku mar ka tanaasulaan hubkooda, anna waan oggolaan doonaa inaan ka tanaasulo hubka ciidamada {{countries}}, waxaanan noqon doonnaa aadane hub la'aan ah oo xor ah.",
         "body_6": "Waxaan ku kalsoonahay wanaagga aasaasiga ah ee qofka ku jira, sidaas darteed waxaan rajaynayaa oo filayaa in marka aadanaha oo dhan ay oggolaadaan, rabshadda, dagaalka iyo ku qasbidda xoogga ahi ay joogsadaan inay ahaadaan nooc ka mid ah isgaarsiinta aadanaha.",
         "title_empty": "Baaqayga:",
         "default_name": "saxiixaha",
         "step1_title": "Laga Bilaabo Maanta",
-        "step2_title": "Marka Dalkayga oo Dhan Uu Ku Biiro",
-        "step3_title": "Marka Aadanaha oo Dhan Ay Ku Biiraan",
+        "step2_title": "Marka Dalkayga oo Dhan Uu Dareemo Ammaan",
+        "step3_title": "Marka Aadanaha oo Dhan Ay Dareemaan Ammaan",
         "reassurance": "Tallaabooyinka labaad iyo saddexaad waxay dhaqan galaan oo keliya marka la helo is-oggolaansho buuxa. Ilaa waqtigaas, waxba kama tanaasulin."
     },
     "status": {

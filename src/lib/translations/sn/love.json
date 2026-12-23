@@ -59,14 +59,14 @@
         "body_2": "Nokuti mukuona kwangu hapana simba, kukosha, chinangwa, kutenda, mari kana chido chingaruramisa kukuvadza munhu, mhirizhonga nekumanikidza nechisimba.",
         "body_3_start": "Ini, {{name}}, nguva dzose ndichavaka nekufambisa mibatanidzwa iri pachikuva che",
         "body_3_end": ", nekugadzirisa kusawirirana kuri mairi, nekubvumirana chete.",
-        "body_4": "Kana vanhu vose ve{{countries}} vabvumirana neChibvumirano ichi uye vachirarama maererano nacho, ini, {{name}}, pamwe chete nevamwe vose, ndichasiya zvombo zvangu nemapurisa ane zvombo anogadzwa nehurumende ye{{countries}} muzita rangu, uye tichararama nekubvumirana.",
-        "body_5": "Kana vanhu vose vepasi pose vabvumirana neChibvumirano ichi uye vachirarama maererano nacho, ini, {{name}}, ndichasiya zvombo zveuto re{{countries}}, panguva imwe chete iyo mauto ose epasi rose anosiya zvombo zvawo, uye tichava vanhu vasina zvombo uye vakasununguka.",
+        "body_4": "Nhasi ndinoda mapurisa chete senzira yekuchengetedza muviri wangu nemiviri yevanhu vandinoda. Pazuva iro ini, {{name}}, nevanhu vose ve{{countries}} tinonzwa takachengeteka kunyange pasina mapurisa ane zvombo, uye munhu wose kunze kwangu atobvuma kuti tichengetane pasina ivo, neniwo ndichabvuma, uye tichararama nekubvumirana.",
+        "body_5": "Mauto wo, nhasi ndinoada chete senzira yekuchengetedza muviri wangu nemiviri yevanhu vandinoda. Pazuva iro ini, {{name}}, nevanhu vose vepasi pose tinonzwa takachengeteka kunyange pasina mauto, uye munhu wose kunze kwangu atobvuma kuti mauto ose epasi rose asiye zvombo zvawo panguva imwe chete, neniwo ndichabvuma kusiya zvombo zveuto re{{countries}}, uye tichava vanhu vasina zvombo uye vakasununguka.",
         "body_6": "Ndinovimba nekunaka kwepakutanga kuri mumunhu, saka ndine tariro uye ndinotarisira kuti kana vanhu vose vabvumirana, mhirizhonga, kurwa nekumanikidza nechisimba zvicharega kuva nzira yekutaurirana kwevanhu.",
         "title_empty": "Chiziviso Changu:",
         "default_name": "asaina",
         "step1_title": "Kubva Nhasi",
-        "step2_title": "Kana Nyika Yangu Yose Yabatana",
-        "step3_title": "Kana Vanhu Vose Vabatana",
+        "step2_title": "Kana Nyika Yangu Yose Yanzwa Yakachengeteka",
+        "step3_title": "Kana Vanhu Vose Vanzwa Vakachengeteka",
         "reassurance": "Nhanho yechipiri neyechitatu dzinoshanda chete kana paine kubvumirana kwakazara. Kusvikira ipapo, hapana chawasiya."
     },
     "status": {

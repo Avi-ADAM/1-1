@@ -59,14 +59,14 @@
         "body_2": "Karena menurut saya tidak ada otoritas, nilai, tujuan, keyakinan, uang, atau kepentingan apa pun yang dapat membenarkan tindakan menyakiti manusia, kekerasan, dan pemaksaan dengan kekuatan.",
         "body_3_start": "Saya, {{name}}, akan selalu membangun dan menjalankan kemitraan di platform ",
         "body_3_end": ", serta menyelesaikan perbedaan pendapat di dalamnya, hanya dengan persetujuan bersama.",
-        "body_4": "Ketika seluruh penduduk {{countries}} menyetujui Konvensi ini dan hidup menurutnya, saya, {{name}}, bersama semua orang lainnya, akan melepaskan senjata saya dan polisi bersenjata yang ditunjuk Negara {{countries}} atas nama saya, dan kita akan hidup dengan persetujuan bersama.",
-        "body_5": "Ketika seluruh umat manusia menyetujui Konvensi ini dan hidup menurutnya, saya, {{name}}, akan melepaskan senjata tentara {{countries}}, saat semua tentara di dunia secara serentak melepaskan senjata mereka, dan kita akan menjadi umat manusia yang bebas senjata dan merdeka.",
+        "body_4": "Hari ini saya membutuhkan polisi hanya sebagai sarana untuk menjaga keselamatan fisik saya dan orang-orang yang saya sayangi. Pada hari ketika saya, {{name}}, dan seluruh penduduk {{countries}} merasa aman meski tanpa polisi bersenjata, dan semua orang selain saya sudah setuju untuk saling menjaga tanpa mereka, saya pun akan setuju, dan kita akan hidup dengan persetujuan bersama.",
+        "body_5": "Tentara pun saya butuhkan hari ini hanya sebagai sarana untuk menjaga keselamatan fisik saya dan orang-orang yang saya sayangi. Pada hari ketika saya, {{name}}, dan seluruh umat manusia merasa aman meski tanpa tentara, dan semua orang selain saya sudah setuju agar semua tentara di dunia melepaskan senjata mereka secara serentak, saya pun akan setuju untuk melepaskan senjata tentara {{countries}}, dan kita akan menjadi umat manusia yang bebas senjata dan merdeka.",
         "body_6": "Saya percaya pada kebaikan dasar dalam diri manusia, dan karena itu saya berharap dan menantikan bahwa ketika seluruh umat manusia setuju, kekerasan, pertempuran, dan pemaksaan dengan kekuatan tidak lagi menjadi bentuk komunikasi manusia.",
         "title_empty": "Pernyataan Saya:",
         "default_name": "yang bertanda tangan di bawah ini",
         "step1_title": "Mulai Hari Ini",
-        "step2_title": "Ketika Seluruh Negara Saya Bergabung",
-        "step3_title": "Ketika Seluruh Umat Manusia Bergabung",
+        "step2_title": "Ketika Seluruh Negara Saya Merasa Aman",
+        "step3_title": "Ketika Seluruh Umat Manusia Merasa Aman",
         "reassurance": "Langkah kedua dan ketiga hanya berlaku dengan timbal balik penuh. Sampai saat itu, Anda tidak melepaskan apa pun."
     },
     "status": {

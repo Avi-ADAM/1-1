@@ -59,14 +59,14 @@
         "body_2": "Çünkü bence hiçbir otorite, değer, amaç, inanç, para ya da çıkar, bir insana zarar vermeyi, şiddeti ve güç kullanarak zorlamayı haklı kılamaz.",
         "body_3_start": "Ben, {{name}}, ",
         "body_3_end": " platformundaki ortaklıkları her zaman yalnızca karşılıklı rızayla kuracak ve yürütecek, içlerindeki anlaşmazlıkları da yalnızca karşılıklı rızayla çözeceğim.",
-        "body_4": "{{countries}} halkının tamamı bu Sözleşme'yi kabul edip ona göre yaşadığında, ben, {{name}}, diğer herkesle birlikte silahlarımdan ve {{countries}} devletinin benim adıma görevlendirdiği silahlı polislerden vazgeçeceğim ve karşılıklı rızayla yaşayacağız.",
-        "body_5": "Tüm insanlık bu Sözleşme'yi kabul edip ona göre yaşadığında, dünyanın bütün orduları aynı anda silahlarından vazgeçerken ben, {{name}}, {{countries}} ordusunun silahlarından vazgeçeceğim ve silahsızlanmış, özgür bir insanlık olacağız.",
+        "body_4": "Bugün polise yalnızca kendimin ve sevdiğim insanların beden bütünlüğünü koruyan bir araç olarak ihtiyacım var. Ben, {{name}}, ve {{countries}} halkının tamamı silahlı polisler olmadan da kendimizi güvende hissettiğimiz ve benim dışımda herkes onlar olmadan birbirimizi kollamamızı çoktan kabul ettiği gün, ben de kabul edeceğim ve karşılıklı rızayla yaşayacağız.",
+        "body_5": "Orduya da bugün yalnızca kendimin ve sevdiğim insanların beden bütünlüğünü koruyan bir araç olarak ihtiyacım var. Ben, {{name}}, ve tüm insanlık ordular olmadan da kendimizi güvende hissettiğimiz ve benim dışımda herkes dünyanın bütün ordularının aynı anda silahlarından vazgeçmesini çoktan kabul ettiği gün, ben de {{countries}} ordusunun silahlarından vazgeçmeyi kabul edeceğim ve silahsızlanmış, özgür bir insanlık olacağız.",
         "body_6": "İnsanın özündeki temel iyiliğe güveniyorum; bu yüzden tüm insanlık kabul ettiğinde şiddetin, çatışmaların ve güç kullanarak zorlamanın bir insani iletişim biçimi olmaktan çıkacağını umuyor ve bekliyorum.",
         "title_empty": "Bildirgem:",
         "default_name": "aşağıda imzası bulunan",
         "step1_title": "Bugünden İtibaren",
-        "step2_title": "Bütün Ülkem Katıldığında",
-        "step3_title": "Tüm İnsanlık Katıldığında",
+        "step2_title": "Bütün Ülkem Kendini Güvende Hissettiğinde",
+        "step3_title": "Tüm İnsanlık Kendini Güvende Hissettiğinde",
         "reassurance": "İkinci ve üçüncü adımlar yalnızca tam karşılıklılıkla geçerli olur. O zamana kadar hiçbir şeyden vazgeçmiş olmazsınız."
     },
     "status": {

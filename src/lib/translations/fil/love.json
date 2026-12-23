@@ -59,14 +59,14 @@
         "body_2": "Sapagkat sa palagay ko, walang kapangyarihan, pagpapahalaga, layunin, pananampalataya, pera o interes na makapagbibigay-katwiran sa pananakit ng tao, sa karahasan at sa sapilitang pamimilit.",
         "body_3_start": "Ako, si {{name}}, ay laging bubuo at mamamahala ng mga pagsasosyo sa platapormang ",
         "body_3_end": ", at lulutas ng mga hindi pagkakasundo sa mga ito, sa pamamagitan lamang ng pagsang-ayon ng bawat panig.",
-        "body_4": "Kapag ang buong populasyon ng {{countries}} ay sumang-ayon na sa Kumbensyong ito at namumuhay ayon dito, ako, si {{name}}, kasama ng lahat ng iba pa, ay bibitaw sa aking mga armas at sa mga armadong pulis na itinatalaga ng Estado ng {{countries}} sa aking ngalan, at mamumuhay tayo sa pagsang-ayon ng bawat isa.",
-        "body_5": "Kapag ang buong sangkatauhan ay sumang-ayon na sa Kumbensyong ito at namumuhay ayon dito, ako, si {{name}}, ay bibitaw sa mga armas ng hukbo ng {{countries}}, kasabay ng sabay-sabay na pagbitaw ng lahat ng hukbo sa mundo sa kanilang mga armas, at tayo ay magiging isang sangkatauhang walang armas at malaya.",
+        "body_4": "Sa ngayon, kailangan ko ang pulisya bilang paraan lamang upang mapangalagaan ang kaligtasan ng aking katawan at ng mga taong mahal ko. Sa araw na ako, si {{name}}, at ang buong populasyon ng {{countries}} ay makaramdam ng kaligtasan kahit walang armadong pulis, at pumayag na ang lahat maliban sa akin na pangalagaan ang isa't isa nang wala sila, papayag din ako, at mamumuhay tayo sa pagsang-ayon ng bawat isa.",
+        "body_5": "Ang hukbo man ay kailangan ko sa ngayon bilang paraan lamang upang mapangalagaan ang kaligtasan ng aking katawan at ng mga taong mahal ko. Sa araw na ako, si {{name}}, at ang buong sangkatauhan ay makaramdam ng kaligtasan kahit walang mga hukbo, at pumayag na ang lahat maliban sa akin na sabay-sabay na bitawan ng lahat ng hukbo sa mundo ang kanilang mga armas, papayag din akong bitawan ang mga armas ng hukbo ng {{countries}}, at tayo ay magiging isang sangkatauhang walang armas at malaya.",
         "body_6": "Nagtitiwala ako sa pangunahing kabutihan ng tao, kaya umaasa at inaasahan kong kapag sumang-ayon ang buong sangkatauhan, ang karahasan, labanan at sapilitang pamimilit ay hindi na magiging anyo ng pakikipag-ugnayan ng tao.",
         "title_empty": "Ang Aking Pahayag:",
         "default_name": "ang nakalagda sa ibaba",
         "step1_title": "Simula Ngayon",
-        "step2_title": "Kapag Sumama ang Buong Bansa Ko",
-        "step3_title": "Kapag Sumama ang Buong Sangkatauhan",
+        "step2_title": "Kapag Ligtas na ang Pakiramdam ng Buong Bansa Ko",
+        "step3_title": "Kapag Ligtas na ang Pakiramdam ng Buong Sangkatauhan",
         "reassurance": "Ang ikalawa at ikatlong hakbang ay magkakabisa lamang kapag buo ang pagtutumbasan. Hanggang doon, wala kang isinusuko."
     },
     "status": {

@@ -60,14 +60,14 @@
         "body_2": "Porque, en mi opinión, no hay autoridad, valor, propósito, fe, dinero o interés que pueda justificar el daño a una persona, la violencia y la coacción por la fuerza.",
         "body_3_start": "Yo, {{name}}, siempre crearé y llevaré las asociaciones en la plataforma ",
         "body_3_end": ", y resolveré los desacuerdos en ellas, únicamente por consentimiento mutuo.",
-        "body_4": "Cuando toda la población de {{countries}} esté de acuerdo con esta Convención y viva conforme a ella, yo, {{name}}, renunciaré, junto con todos los demás, a mis armas y a los policías armados que el Estado de {{countries}} designa en mi nombre, y viviremos por consentimiento mutuo.",
-        "body_5": "Cuando toda la humanidad esté de acuerdo con esta Convención y viva conforme a ella, yo, {{name}}, renunciaré a las armas del ejército de {{countries}}, al mismo tiempo que todos los ejércitos del mundo renuncian a las suyas, y nos convertiremos en una humanidad desmilitarizada y libre.",
+        "body_4": "Hoy necesito a la policía solo como medio para proteger mi integridad física y la de las personas que quiero. El día en que yo, {{name}}, y toda la población de {{countries}} nos sintamos a salvo incluso sin policías armados, y todos menos yo ya hayan aceptado que nos cuidemos unos a otros sin ellos, yo también aceptaré, y viviremos por consentimiento mutuo.",
+        "body_5": "También al ejército lo necesito hoy solo como medio para proteger mi integridad física y la de las personas que quiero. El día en que yo, {{name}}, y toda la humanidad nos sintamos a salvo incluso sin ejércitos, y todos menos yo ya hayan aceptado que todos los ejércitos del mundo renuncien a sus armas al mismo tiempo, yo también aceptaré renunciar a las armas del ejército de {{countries}}, y nos convertiremos en una humanidad desmilitarizada y libre.",
         "body_6": "Confío en la bondad básica del ser humano, y por eso espero y confío en que, cuando toda la humanidad esté de acuerdo, la violencia, los combates y la coacción por la fuerza dejarán de ser una forma de comunicación humana.",
         "title_empty": "Mi Declaración:",
         "default_name": "quien suscribe",
         "step1_title": "Desde hoy",
-        "step2_title": "Cuando todo mi país se una",
-        "step3_title": "Cuando toda la humanidad se una",
+        "step2_title": "Cuando todo mi país se sienta seguro",
+        "step3_title": "Cuando toda la humanidad se sienta segura",
         "reassurance": "Los pasos dos y tres solo entran en vigor con reciprocidad plena. Hasta entonces, no has renunciado a nada."
     },
     "status": {

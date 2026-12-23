@@ -59,14 +59,14 @@
         "body_2": "For efter min mening findes der ingen myndighed, værdi, formål, tro, penge eller interesse, der kan retfærdiggøre at skade et menneske, vold eller tvang med magt.",
         "body_3_start": "Jeg, {{name}}, vil altid kun skabe og drive partnerskaber på platformen ",
         "body_3_end": " og løse uenigheder i dem ved gensidigt samtykke.",
-        "body_4": "Når hele befolkningen i {{countries}} er enig i denne konvention og lever efter den, vil jeg, {{name}}, sammen med alle de andre give afkald på mine våben og på de bevæbnede politibetjente, som staten {{countries}} udpeger i mit navn, og vi vil leve i gensidigt samtykke.",
-        "body_5": "Når hele menneskeheden er enig i denne konvention og lever efter den, vil jeg, {{name}}, give afkald på våbnene i hæren i {{countries}}, idet alle verdens hære samtidig giver afkald på deres, og vi bliver en demilitariseret og fri menneskehed.",
+        "body_4": "I dag har jeg kun brug for politiet som et middel til at beskytte min egen fysiske sikkerhed og sikkerheden for de mennesker, jeg holder af. Den dag, jeg, {{name}}, og hele befolkningen i {{countries}} føler os trygge også uden bevæbnede politibetjente, og alle andre end mig allerede har sagt ja til, at vi passer på hinanden uden dem, siger jeg også ja, og vi vil leve i gensidigt samtykke.",
+        "body_5": "Også hæren har jeg i dag kun brug for som et middel til at beskytte min egen fysiske sikkerhed og sikkerheden for de mennesker, jeg holder af. Den dag, jeg, {{name}}, og hele menneskeheden føler os trygge også uden hære, og alle andre end mig allerede har sagt ja til, at alle verdens hære samtidig giver afkald på deres våben, siger jeg også ja til at give afkald på våbnene i hæren i {{countries}}, og vi bliver en demilitariseret og fri menneskehed.",
         "body_6": "Jeg har tillid til det grundlæggende gode i mennesket, og derfor håber og forventer jeg, at når hele menneskeheden er enig, vil vold, kamp og tvang med magt ophøre med at være en form for menneskelig kommunikation.",
         "title_empty": "Min erklæring:",
         "default_name": "undertegnede",
         "step1_title": "Fra i dag",
-        "step2_title": "Når hele mit land er med",
-        "step3_title": "Når hele menneskeheden er med",
+        "step2_title": "Når hele mit land føler sig trygt",
+        "step3_title": "Når hele menneskeheden føler sig tryg",
         "reassurance": "Andet og tredje skridt træder kun i kraft ved fuld gensidighed. Indtil da har du ikke opgivet noget."
     },
     "status": {

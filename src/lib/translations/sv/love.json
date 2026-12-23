@@ -59,14 +59,14 @@
         "body_2": "För enligt min mening finns det ingen makt, inget värde, syfte, ingen tro, inga pengar eller intressen som kan rättfärdiga att en människa skadas, våld eller tvång med makt.",
         "body_3_start": "Jag, {{name}}, kommer alltid att skapa och driva partnerskap på plattformen ",
         "body_3_end": ", och lösa oenigheter i dem, endast genom ömsesidigt samtycke.",
-        "body_4": "När hela befolkningen i {{countries}} samtycker till denna konvention och lever efter den ska jag, {{name}}, tillsammans med alla andra avstå från mina vapen och från de beväpnade poliser som staten {{countries}} utser i mitt namn, och vi ska leva i ömsesidigt samtycke.",
-        "body_5": "När hela mänskligheten samtycker till denna konvention och lever efter den ska jag, {{name}}, avstå från vapnen i armén i {{countries}}, samtidigt som alla världens arméer avstår från sina, och vi blir en demilitariserad och fri mänsklighet.",
+        "body_4": "I dag behöver jag polisen bara som ett medel för att skydda min egen fysiska säkerhet och säkerheten för de människor jag håller av. Den dag då jag, {{name}}, och hela befolkningen i {{countries}} känner oss trygga även utan beväpnade poliser, och alla utom jag redan har gått med på att vi tar hand om varandra utan dem, går jag också med på det, och vi ska leva i ömsesidigt samtycke.",
+        "body_5": "Även armén behöver jag i dag bara som ett medel för att skydda min egen fysiska säkerhet och säkerheten för de människor jag håller av. Den dag då jag, {{name}}, och hela mänskligheten känner oss trygga även utan arméer, och alla utom jag redan har gått med på att alla världens arméer samtidigt avstår från sina vapen, går jag också med på att avstå från vapnen i armén i {{countries}}, och vi blir en demilitariserad och fri mänsklighet.",
         "body_6": "Jag litar på det grundläggande goda i människan, och därför hoppas och förväntar jag mig att våld, strider och tvång med makt upphör att vara en form av mänsklig kommunikation när hela mänskligheten samtycker.",
         "title_empty": "Min förklaring:",
         "default_name": "undertecknad",
         "step1_title": "Från och med i dag",
-        "step2_title": "När hela mitt land ansluter sig",
-        "step3_title": "När hela mänskligheten ansluter sig",
+        "step2_title": "När hela mitt land känner sig tryggt",
+        "step3_title": "När hela mänskligheten känner sig trygg",
         "reassurance": "Steg två och tre gäller bara vid full ömsesidighet. Fram till dess har du inte gett upp något."
     },
     "status": {

@@ -59,14 +59,14 @@
         "body_2": "Çünki məncə, insana zərər verməyə, zorakılığa və güclə məcbur etməyə haqq qazandıra biləcək heç bir hakimiyyət, dəyər, məqsəd, inanc, pul və ya maraq yoxdur.",
         "body_3_start": "Mən, {{name}}, ",
         "body_3_end": " platformasındakı ortaqlıqları həmişə yalnız qarşılıqlı razılıqla yaradacaq, aparacaq və oradakı fikir ayrılıqlarını yalnız qarşılıqlı razılıqla həll edəcəyəm.",
-        "body_4": "{{countries}} əhalisinin hamısı bu Konvensiya ilə razılaşıb ona uyğun yaşadıqda, mən, {{name}}, hamı ilə birlikdə öz silahımdan və {{countries}} dövlətinin mənim adımdan təyin etdiyi silahlı polislərdən imtina edəcəyəm və qarşılıqlı razılıqla yaşayacağıq.",
-        "body_5": "Bütün bəşəriyyət bu Konvensiya ilə razılaşıb ona uyğun yaşadıqda, dünyanın bütün orduları eyni vaxtda silahlarından imtina edərkən, mən, {{name}}, {{countries}} ordusunun silahından imtina edəcəyəm və biz silahsızlaşmış, azad bəşəriyyətə çevriləcəyik.",
+        "body_4": "Bu gün polis mənə yalnız özümün və əziz insanlarımın bədən toxunulmazlığını qorumaq vasitəsi kimi lazımdır. Mən, {{name}}, və {{countries}} əhalisinin hamısı silahlı polislər olmadan da özümüzü təhlükəsiz hiss etdiyimiz və məndən başqa hamının onlarsız bir-birini qorumağa artıq razılaşdığı gün mən də razılaşacağam və qarşılıqlı razılıqla yaşayacağıq.",
+        "body_5": "Ordu da bu gün mənə yalnız özümün və əziz insanlarımın bədən toxunulmazlığını qorumaq vasitəsi kimi lazımdır. Mən, {{name}}, və bütün bəşəriyyət ordular olmadan da özümüzü təhlükəsiz hiss etdiyimiz və məndən başqa hamının dünyanın bütün ordularının eyni vaxtda silahlarından imtina etməsinə artıq razılaşdığı gün mən də {{countries}} ordusunun silahından imtina etməyə razılaşacağam və biz silahsızlaşmış, azad bəşəriyyətə çevriləcəyik.",
         "body_6": "Mən insandakı təməl xeyirxahlığa inanıram və buna görə ümid edir və gözləyirəm ki, bütün bəşəriyyət razılaşdıqda zorakılıq, döyüş və güclə məcburetmə insanlar arasında ünsiyyət forması olmaqdan çıxacaq.",
         "title_empty": "Mənim bəyannaməm:",
         "default_name": "imzalayan",
         "step1_title": "Bu gündən",
-        "step2_title": "Bütün ölkəm qoşulduqda",
-        "step3_title": "Bütün bəşəriyyət qoşulduqda",
+        "step2_title": "Bütün ölkəm özünü təhlükəsiz hiss etdikdə",
+        "step3_title": "Bütün bəşəriyyət özünü təhlükəsiz hiss etdikdə",
         "reassurance": "İkinci və üçüncü addımlar yalnız tam qarşılıqlılıqla qüvvəyə minir. O vaxta qədər heç nədən imtina etmirsiniz."
     },
     "status": {

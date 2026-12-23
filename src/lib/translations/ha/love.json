@@ -59,14 +59,14 @@
         "body_2": "Domin a ra'ayina babu wani iko, daraja, manufa, imani, kuɗi ko amfani da zai iya halatta cutar da mutum, tashin hankali da tilastawa da ƙarfi.",
         "body_3_start": "Ni, {{name}}, kullum zan ƙirƙira kuma in gudanar da haɗin gwiwa a dandalin ",
         "body_3_end": ", in kuma warware saɓanin da ke cikinsu, ta hanyar amincewar juna kaɗai.",
-        "body_4": "Lokacin da dukkan al'ummar {{countries}} suka amince da wannan Yarjejeniya suka kuma rayu bisa gare ta, ni, {{name}}, tare da duk sauran mutane, zan ajiye makamaina da 'yan sanda masu makami da Ƙasar {{countries}} take naɗawa da sunana, kuma za mu rayu bisa amincewar juna.",
-        "body_5": "Lokacin da dukkan 'yan Adam suka amince da wannan Yarjejeniya suka kuma rayu bisa gare ta, ni, {{name}}, zan ajiye makaman sojojin {{countries}}, yayin da dukkan sojojin duniya suke ajiye nasu makaman a lokaci guda, kuma za mu zama al'ummar ɗan Adam marar makamai kuma mai 'yanci.",
+        "body_4": "A yau ina buƙatar 'yan sanda ne kawai a matsayin hanyar kare lafiyar jikina da ta mutanen da nake ƙauna. A ranar da ni, {{name}}, da dukkan al'ummar {{countries}} muka ji muna cikin aminci ko da babu 'yan sanda masu makami, kuma kowa in ban da ni ya riga ya amince mu kula da juna ba tare da su ba, ni ma zan amince, kuma za mu rayu bisa amincewar juna.",
+        "body_5": "Sojoji ma, a yau ina buƙatarsu ne kawai a matsayin hanyar kare lafiyar jikina da ta mutanen da nake ƙauna. A ranar da ni, {{name}}, da dukkan 'yan Adam muka ji muna cikin aminci ko da babu sojoji, kuma kowa in ban da ni ya riga ya amince dukkan sojojin duniya su ajiye makamansu a lokaci guda, ni ma zan amince in ajiye makaman sojojin {{countries}}, kuma za mu zama al'ummar ɗan Adam marar makamai kuma mai 'yanci.",
         "body_6": "Na dogara ga ainihin alherin da ke cikin ɗan Adam, don haka ina fata kuma ina sa rai cewa lokacin da dukkan 'yan Adam suka amince, tashin hankali, faɗa da tilastawa da ƙarfi za su daina zama hanyar sadarwar mutane.",
         "title_empty": "Sanarwata:",
         "default_name": "wanda ya sa hannu a ƙasa",
         "step1_title": "Daga Yau",
-        "step2_title": "Idan Dukkan Ƙasata ta Shiga",
-        "step3_title": "Idan Dukkan 'Yan Adam Suka Shiga",
+        "step2_title": "Idan Dukkan Ƙasata ta Ji Tana Cikin Aminci",
+        "step3_title": "Idan Dukkan 'Yan Adam Suka Ji Suna Cikin Aminci",
         "reassurance": "Mataki na biyu da na uku suna aiki ne kawai idan akwai cikakkiyar daidaito daga kowane ɓangare. Har zuwa lokacin, ba ka bar komai ba."
     },
     "status": {

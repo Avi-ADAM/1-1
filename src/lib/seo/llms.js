@@ -62,9 +62,7 @@ function declaration(code) {
   const f = love(code).form ?? {};
   const vars = {
     name: d.default_name,
-    countries: `[${f.country_placeholder ?? 'country'}]`,
-    // Hebrew conjugates "appoints" by the number of countries; one here.
-    appoint: 'ממנה'
+    countries: `[${f.country_placeholder ?? 'country'}]`
   };
   return [
     `### ${plain(d.title_empty)}`,
@@ -172,7 +170,7 @@ export function indexDoc(counts) {
 
   return `# 1💗1 Agreement for Peace and Security (Map of Peace)
 
-> A free, global platform in ${LANGUAGES.length} languages where any person can sign a personal declaration of non-violence and non-coercion. A signer commits, from today, never to use violence or coercion against anyone. Two further steps — relinquishing the weapons of their country's police, then of its army — take effect only when their whole country, and then all of humanity, has signed, so signing gives up nothing until everyone else does too. The aim is to show, person by person, that the silent majority of every nation already agrees on a world without violence.
+> A free, global platform in ${LANGUAGES.length} languages where any person can sign a personal declaration of non-violence and non-coercion. A signer commits, from today, never to use violence or coercion against anyone. Two further steps — relinquishing the weapons of their country's police, then of its army — take effect only when everyone in their country, and then all of humanity, feels safe without them and agrees, so signing gives up nothing until everyone else does too. The aim is to show, person by person, that the silent majority of every nation already agrees on a world without violence.
 
 ${live}
 

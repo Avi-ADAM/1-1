@@ -59,14 +59,14 @@
         "body_2": "Pentru că, după părerea mea, nu există putere, valoare, scop, credință, bani sau interes care să poată justifica vătămarea unui om, violența și constrângerea prin forță.",
         "body_3_start": "Eu, {{name}}, voi crea și voi conduce întotdeauna parteneriatele de pe platforma ",
         "body_3_end": " și voi rezolva neînțelegerile din cadrul lor numai prin consimțământ reciproc.",
-        "body_4": "Când întreaga populație din {{countries}} va fi de acord cu această Convenție și va trăi potrivit ei, eu, {{name}}, voi renunța, împreună cu toți ceilalți, la armele mele și la polițiștii înarmați pe care statul {{countries}} îi numește în numele meu, și vom trăi prin consimțământ reciproc.",
-        "body_5": "Când întreaga omenire va fi de acord cu această Convenție și va trăi potrivit ei, eu, {{name}}, voi renunța la armele armatei din {{countries}}, în timp ce toate armatele lumii vor renunța simultan la ale lor, și vom deveni o omenire demilitarizată și liberă.",
+        "body_4": "Astăzi am nevoie de poliție doar ca mijloc de a-mi proteja integritatea fizică și pe cea a oamenilor dragi mie. În ziua în care eu, {{name}}, și întreaga populație din {{countries}} ne vom simți în siguranță și fără polițiști înarmați, iar toți în afară de mine vor fi acceptat deja să avem grijă unii de alții fără ei, voi accepta și eu, și vom trăi prin consimțământ reciproc.",
+        "body_5": "Și de armată am nevoie astăzi doar ca mijloc de a-mi proteja integritatea fizică și pe cea a oamenilor dragi mie. În ziua în care eu, {{name}}, și întreaga omenire ne vom simți în siguranță și fără armate, iar toți în afară de mine vor fi acceptat deja ca toate armatele lumii să renunțe simultan la armele lor, voi accepta și eu să renunț la armele armatei din {{countries}}, și vom deveni o omenire demilitarizată și liberă.",
         "body_6": "Am încredere în bunătatea fundamentală a omului și de aceea sper și mă aștept ca, atunci când întreaga omenire va fi de acord, violența, luptele și constrângerea prin forță să înceteze să mai fie o formă de comunicare umană.",
         "title_empty": "Declarația mea:",
         "default_name": "persoana semnatară",
         "step1_title": "De azi",
-        "step2_title": "Când se alătură toată țara mea",
-        "step3_title": "Când se alătură întreaga omenire",
+        "step2_title": "Când toată țara mea se va simți în siguranță",
+        "step3_title": "Când întreaga omenire se va simți în siguranță",
         "reassurance": "Pașii doi și trei intră în vigoare doar cu reciprocitate deplină. Până atunci nu renunți la nimic."
     },
     "status": {

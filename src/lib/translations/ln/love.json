@@ -59,14 +59,14 @@
         "body_2": "Mpo na makanisi na ngai, ezali na bokonzi te, motuya te, mokano te, kondima te, mbongo te to litomba te oyo ekoki kolongisa kosala moto mabe, mobulu mpe kotinda bato na makasi.",
         "body_3_start": "Ngai, {{name}}, ntango nyonso nakokela mpe nakotambwisa boyokani ya mosala elongo na platforme ",
         "body_3_end": ", mpe nakosilisa bokeseni na kati na yango, kaka na boyokani ya bato nyonso.",
-        "body_4": "Ntango bato nyonso ya {{countries}} bakondima Boyokani oyo mpe bakobika na kolanda yango, ngai, {{name}}, elongo na bato mosusu nyonso, nakotika bibundeli na ngai mpe bapolisi oyo bazali na bibundeli oyo leta ya {{countries}} eponaka na nkombo na ngai, mpe tokobika na boyokani ya bato nyonso.",
-        "body_5": "Ntango bato nyonso ya mokili bakondima Boyokani oyo mpe bakobika na kolanda yango, ngai, {{name}}, nakotika bibundeli ya basoda ya {{countries}}, ntango mampinga nyonso ya mokili ekotika bibundeli na yango na mbala moko, mpe tokokoma bato bazangi bibundeli mpe bazali na bonsomi.",
+        "body_4": "Lelo nazali na mposa ya bapolisi kaka lokola mwaye ya kobatela nzoto na ngai mpe ya bato oyo nalingaka. Na mokolo oyo ngai, {{name}}, mpe bato nyonso ya {{countries}} tokomiyoka na libateli ata soki bapolisi oyo bazali na bibundeli bazali te, mpe bato nyonso longola ngai bakosila kondima ete tobatelana kozanga bango, ngai mpe nakondima, mpe tokobika na boyokani ya bato nyonso.",
+        "body_5": "Basoda mpe, lelo nazali na mposa na bango kaka lokola mwaye ya kobatela nzoto na ngai mpe ya bato oyo nalingaka. Na mokolo oyo ngai, {{name}}, mpe bato nyonso ya mokili tokomiyoka na libateli ata soki mampinga ezali te, mpe bato nyonso longola ngai bakosila kondima ete mampinga nyonso ya mokili etika bibundeli na yango na mbala moko, ngai mpe nakondima kotika bibundeli ya basoda ya {{countries}}, mpe tokokoma bato bazangi bibundeli mpe bazali na bonsomi.",
         "body_6": "Natyeli motema na bolamu ya solo oyo ezali na kati ya moto, yango wana nazali na elikya mpe nazali kozela ete ntango bato nyonso bakondima, mobulu, bitumba mpe kotinda na makasi ekotika kozala lolenge ya kosolola ya bato.",
         "title_empty": "Liloba na ngai:",
         "default_name": "moto oyo atyi sinyatili",
         "step1_title": "Kobanda lelo",
-        "step2_title": "Ntango ekólo na ngai mobimba ekosangana",
-        "step3_title": "Ntango bato nyonso ya mokili bakosangana",
+        "step2_title": "Ntango bato nyonso ya ekólo na ngai bakomiyoka na libateli",
+        "step3_title": "Ntango bato nyonso ya mokili bakomiyoka na libateli",
         "reassurance": "Etape ya mibale mpe ya misato ekosala kaka soki bato nyonso bayokani. Kino wana, otiki eloko moko te."
     },
     "status": {

@@ -59,14 +59,14 @@
         "body_2": "Jer po mojem mišljenju ne postoji vlast, vrijednost, cilj, vjera, novac ili interes koji bi mogao opravdati nanošenje zla čovjeku, nasilje i prisilu silom.",
         "body_3_start": "Ja, {{name}}, uvijek ću stvarati i voditi partnerstva na platformi ",
         "body_3_end": " i rješavati nesuglasice u njima samo uz međusobni pristanak.",
-        "body_4": "Kada se cjelokupno stanovništvo zemlje {{countries}} složi s ovom Konvencijom i bude živjelo po njoj, ja, {{name}}, zajedno sa svima ostalima odreći ću se svojeg oružja i naoružanih policajaca koje država {{countries}} imenuje u moje ime, i živjet ćemo uz međusobni pristanak.",
-        "body_5": "Kada se cijelo čovječanstvo složi s ovom Konvencijom i bude živjelo po njoj, ja, {{name}}, odreći ću se oružja vojske zemlje {{countries}}, dok se istodobno sve vojske svijeta odriču svojega, i postat ćemo demilitarizirano i slobodno čovječanstvo.",
+        "body_4": "Danas mi je policija potrebna samo kao sredstvo za zaštitu mojega tjelesnog integriteta i integriteta meni dragih ljudi. Onoga dana kada se ja, {{name}}, i cjelokupno stanovništvo zemlje {{countries}} budemo osjećali sigurno i bez naoružanih policajaca, i kada svi osim mene već pristanu da čuvamo jedni druge bez njih, pristat ću i ja, i živjet ćemo uz međusobni pristanak.",
+        "body_5": "I vojska mi je danas potrebna samo kao sredstvo za zaštitu mojega tjelesnog integriteta i integriteta meni dragih ljudi. Onoga dana kada se ja, {{name}}, i cijelo čovječanstvo budemo osjećali sigurno i bez vojski, i kada svi osim mene već pristanu da se sve vojske svijeta istodobno odreknu svojega oružja, i ja ću pristati odreći se oružja vojske zemlje {{countries}}, i postat ćemo demilitarizirano i slobodno čovječanstvo.",
         "body_6": "Vjerujem u temeljnu dobrotu u čovjeku i zato se nadam i očekujem da će, kada se cijelo čovječanstvo složi, nasilje, borbe i prisila silom prestati biti oblik ljudske komunikacije.",
         "title_empty": "Moja izjava:",
         "default_name": "potpisnik/potpisnica",
         "step1_title": "Od danas",
-        "step2_title": "Kada se cijela moja zemlja pridruži",
-        "step3_title": "Kada se cijelo čovječanstvo pridruži",
+        "step2_title": "Kada se cijela moja zemlja bude osjećala sigurno",
+        "step3_title": "Kada se cijelo čovječanstvo bude osjećalo sigurno",
         "reassurance": "Drugi i treći korak stupaju na snagu samo uz potpunu uzajamnost. Do tada se ničega ne odričete."
     },
     "status": {

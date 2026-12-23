@@ -123,20 +123,20 @@
   });
 
   // ── the text, with places to fill in ────────────────────────────────────
-  // How a language lists several countries: in "all the people of …", in
-  // "the State of …" and in "the army of …".
+  // How a language lists several countries: in "all the people of …" and in
+  // "the army of …".
   const JOIN = {
-    he: [' וכל אוכלוסיית ', ' ומדינת ', ' ושל צבא '],
-    ar: [' وكل سكان ', ' ودولة ', ' وجيش '],
-    fa: [' و همهٔ مردم ', ' و ', ' و ارتش '],
-    hu: [' és ', ' és ', ' és '],
-    ja: ['、', '、', '、'],
-    zh: ['、', '、', '、'],
-    am: ['፣ ', '፣ ', '፣ '],
-    ur: ['، ', '، ', '، '],
-    pnb: ['، ', '، ', '، '],
-    ps: ['، ', '، ', '، '],
-    ckb: ['، ', '، ', '، ']
+    he: [' וכל אוכלוסיית ', ' ושל צבא '],
+    ar: [' وكل سكان ', ' وجيش '],
+    fa: [' و همهٔ مردم ', ' و ارتش '],
+    hu: [' és ', ' és '],
+    ja: ['、', '、'],
+    zh: ['、', '、'],
+    am: ['፣ ', '፣ '],
+    ur: ['، ', '، '],
+    pnb: ['، ', '، '],
+    ps: ['، ', '، '],
+    ckb: ['، ', '، ']
   };
   let placeNames = $derived(places.map((id) => labels.get(id)).filter(Boolean));
   const joined = (/** @type {number} */ use) => placeNames.join(JOIN[$lang]?.[use] ?? ', ');
@@ -146,10 +146,9 @@
   /**
    * One sentence of the declaration as text and slots.
    * @param {string} text
-   * @param {number[]} uses which JOIN form each country slot takes, in order
+   * @param {number} use which JOIN form its country slot takes
    */
-  function parts(text, uses = [0, 1]) {
-    let k = 0;
+  function parts(text, use = 0) {
     return text
       .split(/([\u0001\u0002])/)
       .filter(Boolean)
@@ -157,11 +156,11 @@
         s === NAME
           ? { slot: 'name', text: name.trim() }
           : s === PLACE
-            ? { slot: 'place', text: joined(uses[k++] ?? 0) }
+            ? { slot: 'place', text: joined(use) }
             : { slot: null, text: s }
       );
   }
-  const vars = $derived({ name: NAME, countries: PLACE, appoint: places.length > 1 ? 'ממנות' : 'ממנה' });
+  const vars = { name: NAME, countries: PLACE };
   let title = $derived(
     name.trim() ? $t('love.declaration.title', { name: name.trim() }) : $t('love.declaration.title_empty')
   );
@@ -547,7 +546,7 @@
         <li>
           <b class="num" aria-hidden="true">3</b>
           <h3>{$t('love.declaration.step3_title')}</h3>
-          <p>{@render text(parts($t('love.declaration.body_5', vars), [2]))}</p>
+          <p>{@render text(parts($t('love.declaration.body_5', vars), 1))}</p>
         </li>
       </ol>
 

@@ -59,14 +59,14 @@
         "body_2": "Kuko uko mbibona, nta butegetsi, agaciro, intego, ukwemera, amafaranga cyangwa inyungu bishobora gutuma kugirira nabi umuntu, urugomo no guhatira abantu ku ngufu byemerwa.",
         "body_3_start": "Njyewe, {{name}}, nzahora nshinga kandi nyobora ubufatanye bukorerwa ku rubuga ",
         "body_3_end": ", nkanakemura ibyo tutumvikanaho muri bwo, binyuze gusa mu bwumvikane bwa bose.",
-        "body_4": "Igihe abaturage bose ba {{countries}} bazemera aya Masezerano kandi bakabaho bakurikije ibiyarimo, njyewe, {{name}}, hamwe n'abandi bose, nzareka intwaro zanjye n'abapolisi bitwaje intwaro Leta ya {{countries}} ishyiraho mu izina ryanjye, kandi tuzabaho mu bwumvikane.",
-        "body_5": "Igihe abantu bose bo ku isi bazemera aya Masezerano kandi bakabaho bakurikije ibiyarimo, njyewe, {{name}}, nzareka intwaro z'ingabo za {{countries}}, ubwo ingabo zose zo ku isi zizaba zirekera icyarimwe intwaro zazo, maze tube abantu batagira intwaro kandi bafite umudendezo.",
+        "body_4": "Uyu munsi nkeneye polisi gusa nk'uburyo bwo kurinda umutekano w'umubiri wanjye n'uw'abantu nkunda. Ku munsi njyewe, {{name}}, n'abaturage bose ba {{countries}} tuzumva dutekanye nubwo nta bapolisi bitwaje intwaro baba bahari, kandi abandi bose uretse njye bakaba baramaze kwemera ko twitanaho tutabifashishije, nanjye nzabyemera, kandi tuzabaho mu bwumvikane.",
+        "body_5": "Ingabo na zo, uyu munsi nzikeneye gusa nk'uburyo bwo kurinda umutekano w'umubiri wanjye n'uw'abantu nkunda. Ku munsi njyewe, {{name}}, n'abantu bose bo ku isi tuzumva dutekanye nubwo nta ngabo zaba zihari, kandi abandi bose uretse njye bakaba baramaze kwemera ko ingabo zose zo ku isi zirekera icyarimwe intwaro zazo, nanjye nzemera kureka intwaro z'ingabo za {{countries}}, maze tube abantu batagira intwaro kandi bafite umudendezo.",
         "body_6": "Nizera ubugwaneza bw'ibanze buri mu muntu, ni yo mpamvu nizeye kandi ntegereje ko igihe abantu bose bazaba babyemeye, urugomo, imirwano no guhatira abantu ku ngufu bizareka kuba uburyo abantu bavugana.",
         "title_empty": "Itangazo Ryanjye:",
         "default_name": "ushyizeho umukono",
         "step1_title": "Guhera Uyu Munsi",
-        "step2_title": "Igihe Igihugu Cyanjye Cyose Kizaba Cyifatanyije",
-        "step3_title": "Igihe Abantu Bose Bazaba Bifatanyije",
+        "step2_title": "Igihe Igihugu Cyanjye Cyose Kizumva Gitekanye",
+        "step3_title": "Igihe Abantu Bose Bazumva Batekanye",
         "reassurance": "Intambwe ya kabiri n'iya gatatu zikurikizwa gusa iyo habayeho ubwumvikane bwuzuye. Kugeza icyo gihe, nta na kimwe wigomwe."
     },
     "status": {

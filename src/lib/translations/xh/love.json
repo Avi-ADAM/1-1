@@ -59,14 +59,14 @@
         "body_2": "Kuba ngokwembono yam akukho gunya, xabiso, njongo, nkolo, mali okanye mdla unokuthethelela ukwenzakalisa umntu, ubundlobongela nokunyanzela ngenkani.",
         "body_3_start": "Mna, {{name}}, ndiya kuhlala ndisakha ndiqhuba intsebenziswano eqongeni ",
         "body_3_end": ", ndisombulule nokungavisisani okukuyo, ngemvumelwano yomntu wonke kuphela.",
-        "body_4": "Xa bonke abantu belizwe {{countries}} besivuma esi Sivumelwano kwaye bephila ngokwaso, mna, {{name}}, kunye nabo bonke abanye, ndiya kuyeka izixhobo zam namapolisa axhobileyo amiselwa ngurhulumente {{countries}} egameni lam, kwaye siya kuphila ngemvumelwano.",
-        "body_5": "Xa lonke uluntu lusivuma esi Sivumelwano kwaye luphila ngokwaso, mna, {{name}}, ndiya kuyeka izixhobo zomkhosi welizwe {{countries}}, ngelixa yonke imikhosi yehlabathi iyeka izixhobo zayo ngaxeshanye, kwaye siya kuba luluntu olungenazixhobo nolukhululekileyo.",
+        "body_4": "Namhlanje ndiwadinga amapolisa kuphela njengendlela yokukhusela umzimba wam nemizimba yabantu endibathandayo. Ngomhla apho mna, {{name}}, nabo bonke abantu belizwe {{countries}} siya kuziva sikhuselekile nokuba akukho mapolisa axhobileyo, kwaye wonke umntu ngaphandle kwam sele evumile ukuba sikhathalelane ngaphandle kwawo, nam ndiya kuvuma, kwaye siya kuphila ngemvumelwano.",
+        "body_5": "Nomkhosi ndiwudinga namhlanje kuphela njengendlela yokukhusela umzimba wam nemizimba yabantu endibathandayo. Ngomhla apho mna, {{name}}, nalo lonke uluntu siya kuziva sikhuselekile nokuba akukho mikhosi, kwaye wonke umntu ngaphandle kwam sele evumile ukuba yonke imikhosi yehlabathi iyeke izixhobo zayo ngaxeshanye, nam ndiya kuvuma ukuyeka izixhobo zomkhosi welizwe {{countries}}, kwaye siya kuba luluntu olungenazixhobo nolukhululekileyo.",
         "body_6": "Ndiyakuthemba ukulunga okusisiseko okusemntwini, ngoko ke ndinethemba kwaye ndilindele ukuba xa lonke uluntu luvuma, ubundlobongela, ukulwa nokunyanzela ngenkani kuya kuyeka ukuba luhlobo lonxibelelwano lwabantu.",
         "title_empty": "Isibhengezo Sam:",
         "default_name": "otyikityileyo",
         "step1_title": "Ukususela Namhlanje",
-        "step2_title": "Xa Lonke Ilizwe Lam Lijoyina",
-        "step3_title": "Xa Lonke Uluntu Lujoyina",
+        "step2_title": "Xa Lonke Ilizwe Lam Liziva Likhuselekile",
+        "step3_title": "Xa Lonke Uluntu Luziva Lukhuselekile",
         "reassurance": "Inyathelo lesibini nelesithathu asebenza kuphela xa bonke bevumelana ngokupheleleyo. De kube lelo xesha, akukho nto uyiyekileyo."
     },
     "status": {

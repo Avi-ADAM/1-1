@@ -59,14 +59,14 @@
         "body_2": "Ji ber ku bi dîtina min tu desthilat, nirx, armanc, bawerî, pere an berjewendî tune ku bikaribe zirardana mirovan, şîdet û zordariya bi hêzê rewa bike.",
         "body_3_start": "Ez, {{name}}, ê hevkariyên li ser platforma ",
         "body_3_end": " her tim tenê bi lihevkirina hevbeş biafirînim û bimeşînim û nakokiyên di wan de jî tenê bi vî awayî çareser bikim.",
-        "body_4": "Dema ku hemû gelê {{countries}} vê Peymanê bipejirîne û li gorî wê bijî, ez, {{name}}, ê bi hemû kesên din re dev ji çekên xwe û ji polîsên çekdar ên ku dewleta {{countries}} bi navê min tayîn dike berdim, û em ê bi lihevkirina hevbeş bijîn.",
-        "body_5": "Dema ku hemû mirovahî vê Peymanê bipejirîne û li gorî wê bijî, ez, {{name}}, ê dev ji çekên artêşa {{countries}} berdim, di heman demê de ku hemû artêşên cîhanê bi hev re dev ji çekên xwe berdidin, û em ê bibin mirovahiyeke bêçek û azad.",
+        "body_4": "Îro polîs tenê wekî amûrek ji bo parastina ewlehiya laşê min û laşê kesên ku ji min re ezîz in ji min re pêwîst e. Roja ku ez, {{name}}, û hemû gelê {{countries}} bêyî polîsên çekdar jî xwe ewle hîs bikin, û ji bilî min her kesî berê qebûl kiribe ku em bêyî wan li hev miqate bin, ez ê jî qebûl bikim, û em ê bi lihevkirina hevbeş bijîn.",
+        "body_5": "Artêş jî îro tenê wekî amûrek ji bo parastina ewlehiya laşê min û laşê kesên ku ji min re ezîz in ji min re pêwîst e. Roja ku ez, {{name}}, û hemû mirovahî bêyî artêşan jî xwe ewle hîs bikin, û ji bilî min her kesî berê qebûl kiribe ku hemû artêşên cîhanê di heman demê de dev ji çekên xwe berdin, ez ê jî qebûl bikim ku dev ji çekên artêşa {{countries}} berdim, û em ê bibin mirovahiyeke bêçek û azad.",
         "body_6": "Ez bi qenciya bingehîn a di mirovan de bawer dikim, loma ez hêvî dikim û li bendê me ku dema hemû mirovahî bipejirîne, şîdet, şer û zordariya bi hêzê êdî nebin şêweyekî têkiliya mirovan.",
         "title_empty": "Daxuyaniya min:",
         "default_name": "kesê îmzeker",
         "step1_title": "Ji îro ve",
-        "step2_title": "Dema hemû welatê min tevlî bibe",
-        "step3_title": "Dema hemû mirovahî tevlî bibe",
+        "step2_title": "Dema hemû welatê min xwe ewle hîs bike",
+        "step3_title": "Dema hemû mirovahî xwe ewle hîs bike",
         "reassurance": "Gava duyem û sêyem tenê bi hevberiya tevahî dikevin meriyetê. Heta wê demê tu dev ji tiştekî bernadî."
     },
     "status": {

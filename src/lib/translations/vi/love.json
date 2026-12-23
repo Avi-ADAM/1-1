@@ -59,14 +59,14 @@
         "body_2": "Bởi vì theo tôi, không có quyền lực, giá trị, mục đích, đức tin, tiền bạc hay lợi ích nào có thể biện minh cho việc làm hại con người, cho bạo lực và cưỡng ép bằng vũ lực.",
         "body_3_start": "Tôi, {{name}}, sẽ luôn tạo lập và điều hành các quan hệ hợp tác trên nền tảng ",
         "body_3_end": ", cũng như giải quyết các bất đồng trong đó, chỉ bằng sự đồng thuận lẫn nhau.",
-        "body_4": "Khi toàn thể người dân {{countries}} đồng ý với Công ước này và sống theo đó, tôi, {{name}}, cùng với tất cả những người khác, sẽ từ bỏ vũ khí của mình và các cảnh sát vũ trang mà nhà nước {{countries}} bổ nhiệm nhân danh tôi, và chúng ta sẽ sống bằng sự đồng thuận lẫn nhau.",
-        "body_5": "Khi toàn nhân loại đồng ý với Công ước này và sống theo đó, tôi, {{name}}, sẽ từ bỏ vũ khí của quân đội {{countries}}, khi tất cả quân đội trên thế giới đồng thời từ bỏ vũ khí của mình, và chúng ta sẽ trở thành một nhân loại phi vũ trang và tự do.",
+        "body_4": "Hôm nay, tôi cần cảnh sát chỉ như một phương tiện để bảo vệ sự an toàn thân thể của tôi và của những người thân yêu của tôi. Vào ngày mà tôi, {{name}}, và toàn thể người dân {{countries}} cảm thấy an toàn ngay cả khi không có cảnh sát vũ trang, và mọi người trừ tôi đều đã đồng ý bảo vệ, chăm lo cho nhau mà không cần đến họ, tôi cũng sẽ đồng ý, và chúng ta sẽ sống bằng sự đồng thuận lẫn nhau.",
+        "body_5": "Quân đội cũng vậy, hôm nay tôi cần chỉ như một phương tiện để bảo vệ sự an toàn thân thể của tôi và của những người thân yêu của tôi. Vào ngày mà tôi, {{name}}, và toàn nhân loại cảm thấy an toàn ngay cả khi không có quân đội, và mọi người trừ tôi đều đã đồng ý để tất cả quân đội trên thế giới đồng thời từ bỏ vũ khí, tôi cũng sẽ đồng ý từ bỏ vũ khí của quân đội {{countries}}, và chúng ta sẽ trở thành một nhân loại phi vũ trang và tự do.",
         "body_6": "Tôi tin vào điều thiện căn bản trong con người, và vì thế tôi hy vọng và mong đợi rằng khi toàn nhân loại đồng ý, bạo lực, giao tranh và cưỡng ép bằng vũ lực sẽ không còn là một hình thức giao tiếp của con người.",
         "title_empty": "Tuyên bố của tôi:",
         "default_name": "người ký tên dưới đây",
         "step1_title": "Bắt đầu từ hôm nay",
-        "step2_title": "Khi cả đất nước tôi tham gia",
-        "step3_title": "Khi toàn nhân loại tham gia",
+        "step2_title": "Khi cả đất nước tôi cảm thấy an toàn",
+        "step3_title": "Khi toàn nhân loại cảm thấy an toàn",
         "reassurance": "Bước hai và bước ba chỉ có hiệu lực khi có sự có đi có lại đầy đủ. Cho đến lúc đó, bạn chưa từ bỏ điều gì cả."
     },
     "status": {
