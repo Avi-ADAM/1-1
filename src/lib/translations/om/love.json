@@ -57,8 +57,6 @@
         "title": "Labsii Walabummaa — {{name}}:",
         "body_1": "Ani, {{name}}, nama kamiyyuu miidhuu hin barbaadu, yeroo kamiyyuus nama kamiyyuu hin miidhu.",
         "body_2": "Sababni isaas akka yaada kootti aangoon, duudhaan, kaayyoon, amantaan, maallaqni ykn faayidaan nama miidhuu, goolii fi humnaan dirqisiisuu sirreessuu danda'u tokkollee hin jiru.",
-        "body_3_start": "Ani, {{name}}, yeroo hunda michummaa hojii waltajjii ",
-        "body_3_end": " irratti walii galtee waliiniitiin qofa nan uuma, nan geggeessa, waldhabdee isaan keessaas akkasuma qofa nan fura.",
         "body_4": "Har'a poolisiin kan na barbaachisu akka karaa nageenya qaama kootii fi kan namoota ani jaalladhuu ittiin eeganiitti qofa. Guyyaa anatti, {{name}}, fi ummata {{countries}} hundatti poolisoota hidhatan malees nageenyi dhaga'amu, akkasumas namoonni na malee jiran hundi isaan malee wal eeguuf duraan dursanii walii galan, anis walii nan gala, walii galtee waliiniitiinis ni jiraanna.",
         "body_5": "Loltoonnis har'a kan na barbaachisan akka karaa nageenya qaama kootii fi kan namoota ani jaalladhuu ittiin eeganiitti qofa. Guyyaa anatti, {{name}}, fi dhala namaa hundatti loltoota malees nageenyi dhaga'amu, akkasumas namoonni na malee jiran hundi loltoonni addunyaa hundi yeroo tokkotti meeshaa waraanaa isaanii akka dhiisan duraan dursanii walii galan, anis meeshaa waraanaa loltoota {{countries}} dhiisuuf walii nan gala, nutis dhala namaa meeshaa waraanaa hin qabnee fi bilisa ta'e ni taana.",
         "body_6": "Gaarummaa bu'uuraa nama keessa jirutti nan amana, kanaaf yeroo dhalli namaa hundi walii galu gooliin, lolli fi humnaan dirqisiisuun bifa walqunnamtii namaa ta'uu akka dhaaban abdiin qaba, nan eegas.",
@@ -79,24 +77,12 @@
         "suggest_change": "jijjiirama barreeffamaa yaadi",
         "translate": "hiiki",
         "about": "waa'ee keenya",
-        "map": "Kaartaa walii galtee",
-        "register": "1💗1 irratti galmaa'i"
+        "map": "Kaartaa walii galtee"
     },
     "maze": {
         "title": "Si burjaajeessee? Haa ibsinu!",
-        "site_intro": "Marsariitiin kun fuula jalqabaa",
-        "agreement_name": "Walii Galtee Addunyaa Bilisummaaf",
-        "is_fabric": "kan \"wayyaa dha'ame\" tajaajila keessatti hojjetu",
-        "prerequisite": "Marsariitiin kun akkasumas ulaagaa dirqamaa galmee",
-        "after_agreement": "Erga waliigaltee guuttee qabduu tuqxee booda, galmeen ni banama:",
         "details_title": "Bal'inaan:",
-        "about_1lev1_title": "1💗1 maali?",
-        "about_1lev1_body": "1💗1 tajaajila adda ta'e kan waliigaltee bulchuuf ooludha. Garee wayyaa dha'ame jedhaman abjuu ykn kaayyoo kamiyyuu irratti walitti qabuu fi geggeessuu danda'a. Wayyaa dha'ame keessatti waliigaltee irratti mari'achuu fi murtee waloo irra ga'uun ni danda'ama. Waliigalteewwan waan wayyaan dha'ame hojjetu hunda of keessaa qabu: qooddii hojii, qabeenya fi galii.",
-        "about_fabric_title": "Walii Galtee Addunyaa Bilisummaaf",
-        "about_fabric_body": "Wayyaa dha'ame 1💗1 keessaa tokko Walii Galtee Addunyaa Bilisummaaf. Kaayyoon isaa walii galtee dhala namaa jireenya bilisaa irratti walitti fiduudha. Wayyaan dha'ame 1💗1 keessaa bilisummaan waan hojjetuuf, kanatti walii galuun ulaagaa galmeeti.",
         "how_works": "Akkamitti hojjeta?",
-        "step3": "Battalumatti galmeen 1💗1 ni banama",
-        "visit_1lev1": "1💗1 daawwadhu",
         "label": "Afaan"
     },
     "lang": {

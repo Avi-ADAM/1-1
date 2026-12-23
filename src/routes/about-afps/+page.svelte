@@ -41,15 +41,6 @@
     זה בזה, לדעת כי ערך החיים נמצא אצל כולם מעל הכל, ולהגיע להסכמה הדדית​
     <br />
     הארות הערות וכל דבר למייל baruch@1lev1.com
-    <br />
-    אודות
-    <span
-      ><a
-        target="”_blank”"
-        class="text-gold hover:text-mturk"
-        href="https://www.1lev1.com">1💗1</a
-      ></span
-    >
   </div>
   <div class="rabi">
     <strong>תפילה לשלום / רבי נחמן מברסלב</strong><br />
@@ -99,14 +90,6 @@
       </div>
     </span>
     <span class="sec">
-      <div style="white-space: nowrap; padding: 5px;">
-        <a
-          target="_blank"
-          href="https://www.1lev1.com/project/15"
-          class="text-barbi"
-          style="padding-top:16px;">להצטרפות לצוות או לתמיכה בעשיה באתר 1💗1</a
-        >
-      </div>
       <!-- <div class="th">
        <div style="white-space: nowrap; padding: 5px;">
           <a

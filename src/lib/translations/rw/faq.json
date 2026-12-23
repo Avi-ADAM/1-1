@@ -7,7 +7,8 @@
     },
     {
       "q": "Iyo nshyizeho umukono, niyemeza iki mu by’ukuri?",
-      "a": "Guhera uyu munsi: kutazigera nkoresha urugomo cyangwa agahato ku muntu uwo ari we wese, no gukemura amakimbirane binyuze mu bwumvikane bw’impande zombi. Iyi ni yo ntambwe yonyine ihita ishyirwa mu bikorwa."
+      "a": "Guhera uyu munsi: kutazigera nkoresha urugomo cyangwa agahato ku muntu uwo ari we wese, no gukemura amakimbirane binyuze mu bwumvikane bw’impande zombi. Iyi ni yo ntambwe yonyine ihita ishyirwa mu bikorwa.",
+      "see": "Kugira ngo ubishyire mu bikorwa uhereye uyu munsi: {{consensus}} ifasha kugera ku bwumvikane, naho {{lev}} igufasha kubona ubucuruzi bukora muri ubu buryo."
     },
     {
       "q": "Hari icyo ntanga iyo nshyizeho umukono?",

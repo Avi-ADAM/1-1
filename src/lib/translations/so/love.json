@@ -57,8 +57,6 @@
         "title": "Baaqa Madaxbannaanida — {{name}}:",
         "body_1": "Aniga, {{name}}, ma doonayo inaan qofna waxyeelleeyo, weligayna qofna waxyeelleyn maayo.",
         "body_2": "Sababtoo ah aragtidayda ma jiro awood, qiime, ujeeddo, iimaan, lacag ama dan qiil u noqon kara waxyeellaynta qof, rabshad iyo ku qasbid xoog ah.",
-        "body_3_start": "Aniga, {{name}}, had iyo jeer waxaan iskaashiyada madasha ",
-        "body_3_end": " ku abuuri doonaa, ku maamuli doonaa, khilaafaadka ka dhex dhashana ku xallin doonaa oggolaansho labada dhinac ah oo keliya.",
         "body_4": "Maanta booliska waxaan ugu baahanahay oo keliya inuu ahaado hab lagu ilaaliyo badqabka jirkayga iyo kan dadka aan jeclahay. Maalinta aniga, {{name}}, iyo dadweynaha {{countries}} oo dhan aan dareenno ammaan xataa boolis hubeysan la'aantiis, oo qof kasta aniga mooyee uu horeba u oggolaaday inaan is-daryeelno iyaga la'aantood, anna waan oggolaan doonaa, waxaanan ku noolaan doonnaa is-oggolaansho.",
         "body_5": "Ciidamadana maanta waxaan ugu baahanahay oo keliya inay ahaadaan hab lagu ilaaliyo badqabka jirkayga iyo kan dadka aan jeclahay. Maalinta aniga, {{name}}, iyo aadanaha oo dhan aan dareenno ammaan xataa ciidamo la'aantood, oo qof kasta aniga mooyee uu horeba u oggolaaday in ciidamada adduunka oo dhan ay isku mar ka tanaasulaan hubkooda, anna waan oggolaan doonaa inaan ka tanaasulo hubka ciidamada {{countries}}, waxaanan noqon doonnaa aadane hub la'aan ah oo xor ah.",
         "body_6": "Waxaan ku kalsoonahay wanaagga aasaasiga ah ee qofka ku jira, sidaas darteed waxaan rajaynayaa oo filayaa in marka aadanaha oo dhan ay oggolaadaan, rabshadda, dagaalka iyo ku qasbidda xoogga ahi ay joogsadaan inay ahaadaan nooc ka mid ah isgaarsiinta aadanaha.",
@@ -79,24 +77,12 @@
         "suggest_change": "soo jeedi beddel qoraalka ah",
         "translate": "turjun",
         "about": "annaga",
-        "map": "Khariidadda heshiiska",
-        "register": "Isku diiwaangeli 1💗1"
+        "map": "Khariidadda heshiiska"
     },
     "maze": {
         "title": "Ma wareersan tahay? Aan kuu caddeyno!",
-        "site_intro": "Boggan waa bogga hore ee",
-        "agreement_name": "Is-oggolaanshaha Caalamiga ah ee Xorriyadda",
-        "is_fabric": "kaas oo ah \"fabric\" (bulsho) laga maamulo goobta",
-        "prerequisite": "Boggan sidoo kale waa shardi qasab ah oo lagu isku diiwaangeliyo",
-        "after_agreement": "Kadib markaad buuxiso heshiiska oo aad riixdo badhanka, diiwaangelinta waxay ka furmaysaa",
         "details_title": "Si faahfaahsan:",
-        "about_1lev1_title": "Waa maxay 1💗1?",
-        "about_1lev1_body": "1💗1 waa goob gaar ah oo lagu maareeyo heshiisyada. Waxay isu keeni kartaa oo maamuli kartaa kooxo loo yaqaan fabric oo ku saabsan riyo ama hadaf kasta. Gudaha fabric-ga waad ka wada xaajoon kartaan heshiisyo oo waxaad gaari kartaan go'aan wadajir ah. Heshiisyadu waxay daboolaan wax kasta oo fabric-gu sameeyo — qaybinta hawlaha, kheyraadka iyo dakhliga.",
-        "about_fabric_title": "Is-oggolaanshaha Caalamiga ah ee Xorriyadda",
-        "about_fabric_body": "Mid ka mid ah fabric-yada 1💗1 waa Is-oggolaanshaha Caalamiga ah ee Xorriyadda. Ujeeddadeedu waa in la mideeyo is-oggolaanshaha aadanaha ee nolol xor ah. Maadaama fabric-yada 1💗1 ay si xor ah u shaqeeyaan, ku raacidda tan waa shardi diiwaangelinta.",
         "how_works": "Sidee u shaqeysaa?",
-        "step3": "Diiwaangelinta 1💗1 ayaa isla markiiba furmi doonta",
-        "visit_1lev1": "Booqo 1💗1",
         "label": "Luqadda"
     },
     "lang": {

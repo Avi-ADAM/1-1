@@ -57,8 +57,6 @@
         "title": "{{name}}'s Declaration of Independence:",
         "body_1": "I, {{name}}, do not want to harm anyone, and I will never harm anyone.",
         "body_2": "Because I believe there is no authority, value, purpose, faith, money or interest that could justify harming a person, violence or coercion by force.",
-        "body_3_start": "I, {{name}}, will always create and take part in, and resolve disagreements within, the \"fabrics\" (partnerships) run on ",
-        "body_3_end": " only by mutual consent.",
         "body_4": "Today I need the police only as a means of protecting my physical safety and that of the people dear to me. On the day when I, {{name}}, and the entire population of {{countries}} feel safe even without armed police officers, and everyone but me has already agreed to look out for one another without them, I will agree too, and we will live by mutual consent.",
         "body_5": "The army, too, I need today only as a means of protecting my physical safety and that of the people dear to me. On the day when I, {{name}}, and all of humanity feel safe even without armies, and everyone but me has already agreed that all the armies of the world will give up their weapons simultaneously, I too will agree to give up the weapons of the army of {{countries}}, and we will become a demilitarized and free humanity.",
         "body_6": "I trust in the basic goodness of people, and so I hope and expect that when all of humanity agrees, violence, fighting and coercion by force will cease to be a form of human communication.",
@@ -79,24 +77,12 @@
         "suggest_change": "suggest text change",
         "translate": "translate",
         "about": "about",
-        "map": "Agreement map",
-        "register": "Register to 1💗1"
+        "map": "Agreement map"
     },
     "maze": {
         "title": "Confused? Let's sort things out!",
-        "site_intro": "This page is the home page of",
-        "agreement_name": "Worldwide Consensus for Freedom",
-        "is_fabric": "which is a \"fabric\" managed on the site",
-        "prerequisite": "This page is also a mandatory prerequisite for registering on",
-        "after_agreement": "After completing the agreement and clicking the button, registration opens on",
         "details_title": "In more detail:",
-        "about_1lev1_title": "What is 1💗1?",
-        "about_1lev1_body": "1💗1 is a separate website for managing agreements. It can gather and manage groups called fabrics around any dream or goal. You can negotiate agreements within a fabric and reach a joint decision. Agreements cover anything the fabric does — task allocation, resources, and earnings.",
-        "about_fabric_title": "Worldwide Consensus for Freedom",
-        "about_fabric_body": "One of the fabrics on 1💗1 is the Worldwide Consensus for Freedom. Its goal is to unite humanity's agreement on free conduct. Since fabrics on 1💗1 operate freely, agreeing to this is a prerequisite for registration.",
         "how_works": "How does it work?",
-        "step3": "Registration to 1💗1 will open immediately after",
-        "visit_1lev1": "Visit 1💗1",
         "label": "Language"
     },
     "lang": {

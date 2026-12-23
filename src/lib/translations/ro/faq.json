@@ -7,7 +7,8 @@
     },
     {
       "q": "La ce mă angajez exact când semnez?",
-      "a": "De azi: să nu folosesc niciodată violența sau constrângerea împotriva nimănui și să rezolv neînțelegerile prin acord reciproc. Este singurul pas care se aplică imediat."
+      "a": "De azi: să nu folosesc niciodată violența sau constrângerea împotriva nimănui și să rezolv neînțelegerile prin acord reciproc. Este singurul pas care se aplică imediat.",
+      "see": "Ca să trăiești așa chiar de azi: {{consensus}} ajută la ajungerea la un acord, iar {{lev}} te ajută să găsești afaceri conduse în acest fel."
     },
     {
       "q": "Renunț la ceva dacă semnez?",

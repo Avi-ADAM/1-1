@@ -7,7 +7,8 @@
     },
     {
       "q": "Na što se točno obvezujem kad potpišem?",
-      "a": "Od danas: da nikada ni prema kome neću upotrijebiti nasilje ili prisilu i da ću nesuglasice rješavati međusobnim dogovorom. To je jedini korak koji vrijedi odmah."
+      "a": "Od danas: da nikada ni prema kome neću upotrijebiti nasilje ili prisilu i da ću nesuglasice rješavati međusobnim dogovorom. To je jedini korak koji vrijedi odmah.",
+      "see": "Da tako živite već danas: {{consensus}} pomaže postići dogovor, a {{lev}} pomaže pronaći tvrtke koje tako posluju."
     },
     {
       "q": "Odričem li se nečega potpisom?",

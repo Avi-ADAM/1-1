@@ -57,8 +57,6 @@
         "title": "Müstəqillik bəyannaməsi — {{name}}:",
         "body_1": "Mən, {{name}}, heç bir insana zərər vermək istəmirəm və heç vaxt heç bir insana zərər verməyəcəyəm.",
         "body_2": "Çünki məncə, insana zərər verməyə, zorakılığa və güclə məcbur etməyə haqq qazandıra biləcək heç bir hakimiyyət, dəyər, məqsəd, inanc, pul və ya maraq yoxdur.",
-        "body_3_start": "Mən, {{name}}, ",
-        "body_3_end": " platformasındakı ortaqlıqları həmişə yalnız qarşılıqlı razılıqla yaradacaq, aparacaq və oradakı fikir ayrılıqlarını yalnız qarşılıqlı razılıqla həll edəcəyəm.",
         "body_4": "Bu gün polis mənə yalnız özümün və əziz insanlarımın bədən toxunulmazlığını qorumaq vasitəsi kimi lazımdır. Mən, {{name}}, və {{countries}} əhalisinin hamısı silahlı polislər olmadan da özümüzü təhlükəsiz hiss etdiyimiz və məndən başqa hamının onlarsız bir-birini qorumağa artıq razılaşdığı gün mən də razılaşacağam və qarşılıqlı razılıqla yaşayacağıq.",
         "body_5": "Ordu da bu gün mənə yalnız özümün və əziz insanlarımın bədən toxunulmazlığını qorumaq vasitəsi kimi lazımdır. Mən, {{name}}, və bütün bəşəriyyət ordular olmadan da özümüzü təhlükəsiz hiss etdiyimiz və məndən başqa hamının dünyanın bütün ordularının eyni vaxtda silahlarından imtina etməsinə artıq razılaşdığı gün mən də {{countries}} ordusunun silahından imtina etməyə razılaşacağam və biz silahsızlaşmış, azad bəşəriyyətə çevriləcəyik.",
         "body_6": "Mən insandakı təməl xeyirxahlığa inanıram və buna görə ümid edir və gözləyirəm ki, bütün bəşəriyyət razılaşdıqda zorakılıq, döyüş və güclə məcburetmə insanlar arasında ünsiyyət forması olmaqdan çıxacaq.",
@@ -79,24 +77,12 @@
         "suggest_change": "mətndə dəyişiklik təklif edin",
         "translate": "tərcümə edin",
         "about": "haqqımızda",
-        "map": "Razılıq xəritəsi",
-        "register": "1💗1-də qeydiyyatdan keçin"
+        "map": "Razılıq xəritəsi"
     },
     "maze": {
         "title": "Çaşmısınız? Gəlin aydınlaşdıraq!",
-        "site_intro": "Bu sayt aşağıdakının əsas səhifəsidir:",
-        "agreement_name": "Azadlıq üçün dünya konsensusu",
-        "is_fabric": "bu xidmətdə işləyən bir \"toxuma\":",
-        "prerequisite": "Bu sayt həm də qeydiyyat üçün məcburi şərtdir:",
-        "after_agreement": "Razılaşmanı doldurub düyməni basdıqdan sonra qeydiyyat açılır:",
         "details_title": "Ətraflı:",
-        "about_1lev1_title": "1💗1 nədir?",
-        "about_1lev1_body": "1💗1 razılaşmaları idarə etmək üçün ayrıca xidmətdir. O, istənilən arzu və ya məqsəd ətrafında toxuma adlanan qrupları toplaya və idarə edə bilər. Toxuma daxilində razılaşmalar üzrə danışıqlar aparmaq və ortaq qərara gəlmək olar. Razılaşmalar toxumanın etdiyi hər şeyi əhatə edir: tapşırıqların bölgüsü, resurslar və qazanc.",
-        "about_fabric_title": "Azadlıq üçün dünya konsensusu",
-        "about_fabric_body": "1💗1-dəki toxumalardan biri Azadlıq üçün dünya konsensusudur. Onun məqsədi bəşəriyyətin azad həyat barədə razılığını birləşdirməkdir. 1💗1-dəki toxumalar azad işlədiyi üçün buna razılıq qeydiyyat şərtidir.",
         "how_works": "Bu necə işləyir?",
-        "step3": "Dərhal sonra 1💗1-də qeydiyyat açılacaq",
-        "visit_1lev1": "1💗1-ə daxil olun",
         "label": "Dil"
     },
     "lang": {

@@ -7,7 +7,8 @@
     },
     {
       "q": "Vad exakt förbinder jag mig till när jag skriver under?",
-      "a": "Från och med i dag: att aldrig använda våld eller tvång mot någon, och att lösa oenigheter genom ömsesidig överenskommelse. Det är det enda steget som gäller direkt."
+      "a": "Från och med i dag: att aldrig använda våld eller tvång mot någon, och att lösa oenigheter genom ömsesidig överenskommelse. Det är det enda steget som gäller direkt.",
+      "see": "Vill du leva så redan i dag? {{consensus}} hjälper till att nå en överenskommelse, och {{lev}} hjälper dig att hitta företag som drivs på det sättet."
     },
     {
       "q": "Avstår jag från något när jag skriver under?",

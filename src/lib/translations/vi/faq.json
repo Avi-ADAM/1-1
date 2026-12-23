@@ -7,7 +7,8 @@
     },
     {
       "q": "Khi ký, chính xác tôi cam kết điều gì?",
-      "a": "Từ hôm nay: không bao giờ dùng bạo lực hay cưỡng ép với bất kỳ ai, và giải quyết bất đồng bằng sự đồng thuận của các bên. Đó là bước duy nhất có hiệu lực ngay."
+      "a": "Từ hôm nay: không bao giờ dùng bạo lực hay cưỡng ép với bất kỳ ai, và giải quyết bất đồng bằng sự đồng thuận của các bên. Đó là bước duy nhất có hiệu lực ngay.",
+      "see": "Để sống như vậy ngay từ hôm nay: {{consensus}} giúp mọi người đi đến thỏa thuận, còn {{lev}} giúp bạn tìm những doanh nghiệp vận hành theo cách này."
     },
     {
       "q": "Ký vào có khiến tôi phải từ bỏ điều gì không?",

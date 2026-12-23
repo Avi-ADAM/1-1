@@ -7,7 +7,8 @@
     },
     {
       "q": "Apa persisé sing dakjanjèkaké yèn aku tandha tangan?",
-      "a": "Wiwit dina iki: ora bakal nggunakaké kekerasan utawa meksa marang sapa waé, lan ngrampungaké bédané panemu kanthi kasepakatan bebarengan. Mung langkah iki sing langsung laku."
+      "a": "Wiwit dina iki: ora bakal nggunakaké kekerasan utawa meksa marang sapa waé, lan ngrampungaké bédané panemu kanthi kasepakatan bebarengan. Mung langkah iki sing langsung laku.",
+      "see": "Supaya bisa dilakoni wiwit dina iki: {{consensus}} mbiyantu nggayuh kasepakatan, lan {{lev}} mbiyantu nemokaké usaha sing dilakokaké kanthi cara iki."
     },
     {
       "q": "Apa aku kudu ngeculaké apa-apa yèn tandha tangan?",

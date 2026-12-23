@@ -7,7 +7,8 @@
     },
     {
       "q": "İmzaladığımda tam olarak neyi taahhüt etmiş olurum?",
-      "a": "Bugünden itibaren: hiç kimseye karşı asla şiddet ya da zorlama kullanmamayı ve anlaşmazlıkları karşılıklı rızayla çözmeyi. Hemen yürürlüğe giren tek adım budur."
+      "a": "Bugünden itibaren: hiç kimseye karşı asla şiddet ya da zorlama kullanmamayı ve anlaşmazlıkları karşılıklı rızayla çözmeyi. Hemen yürürlüğe giren tek adım budur.",
+      "see": "Bunu bugünden yaşamak için: {{consensus}} uzlaşmaya varmaya, {{lev}} ise bu şekilde yürütülen işletmeleri bulmaya yardımcı olur."
     },
     {
       "q": "İmzalayarak bir şeyden vazgeçmiş olur muyum?",

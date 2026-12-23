@@ -7,7 +7,8 @@
     },
     {
       "q": "Imzolaganimda aynan nimaga va’da beraman?",
-      "a": "Bugundan boshlab: hech kimga nisbatan hech qachon zo‘ravonlik yoki majburlash qo‘llamaslik va kelishmovchiliklarni o‘zaro rozilik bilan hal qilish. Darhol kuchga kiradigan yagona qadam shu."
+      "a": "Bugundan boshlab: hech kimga nisbatan hech qachon zo‘ravonlik yoki majburlash qo‘llamaslik va kelishmovchiliklarni o‘zaro rozilik bilan hal qilish. Darhol kuchga kiradigan yagona qadam shu.",
+      "see": "Bugundan shunday yashash uchun: {{consensus}} kelishuvga erishishga, {{lev}} esa shu tarzda yuritiladigan bizneslarni topishga yordam beradi."
     },
     {
       "q": "Imzolasam, biror narsadan voz kechamanmi?",

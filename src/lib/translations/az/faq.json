@@ -7,7 +7,8 @@
     },
     {
       "q": "İmzalayanda dəqiq nəyi öhdəmə götürürəm?",
-      "a": "Bu gündən: heç kimə qarşı heç vaxt zorakılıq və ya məcburiyyət tətbiq etməmək, fikir ayrılıqlarını isə qarşılıqlı razılıqla həll etmək. Dərhal qüvvəyə minən yeganə addım budur."
+      "a": "Bu gündən: heç kimə qarşı heç vaxt zorakılıq və ya məcburiyyət tətbiq etməmək, fikir ayrılıqlarını isə qarşılıqlı razılıqla həll etmək. Dərhal qüvvəyə minən yeganə addım budur.",
+      "see": "Bunu elə bu gün tətbiq etmək üçün: {{consensus}} razılığa gəlməyə, {{lev}} isə bu cür idarə olunan bizneslər tapmağa kömək edir."
     },
     {
       "q": "İmzalamaqla nədənsə imtina edirəmmi?",

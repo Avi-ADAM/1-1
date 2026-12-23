@@ -532,11 +532,6 @@
             {@render text(parts($t('love.declaration.body_1', vars)), 'name')}
             {@render text(parts($t('love.declaration.body_2', vars)))}
           </p>
-          <p>
-            {@render text(parts($t('love.declaration.body_3_start', vars)))}
-            <bdi class="logo" dir="ltr">1<span>💗</span>1</bdi>
-            {@render text(parts($t('love.declaration.body_3_end', vars)))}
-          </p>
         </li>
         <li>
           <b class="num" aria-hidden="true">2</b>
@@ -671,7 +666,9 @@
   </div>
 
   <footer>
-    <a href="https://www.1lev1.com" dir="ltr">1💗1</a>
+    <!-- Stays on this site: whoever reads this has not signed yet. The sister
+         sites are offered after the signature (bein.svelte). -->
+    <a href={lhref('/home')} dir="ltr">1💗1</a>
     <span>{$t('love.site_subtitle')}</span>
   </footer>
 </div>
@@ -1046,11 +1043,6 @@
   .closing {
     padding-top: 22px;
     border-top: 1px solid rgba(185, 143, 53, 0.55);
-  }
-  .logo {
-    font-weight: 400;
-    color: var(--accent);
-    white-space: nowrap;
   }
 
   /* ── places to fill in, inside the text ── */

@@ -7,7 +7,8 @@
     },
     {
       "q": "Ntango nazali kotya sinyatili, nalakaka nini mpenza?",
-      "a": "Kobanda lelo: kosalela ata mokolo moko te mobulu to makasi likoló ya moto moko, mpe kosilisa bokeseni na makanisi na boyokani ya bato nyonso mibale. Ezali kaka etape oyo moko nde ebandaka kosala mbala moko."
+      "a": "Kobanda lelo: kosalela ata mokolo moko te mobulu to makasi likoló ya moto moko, mpe kosilisa bokeseni na makanisi na boyokani ya bato nyonso mibale. Ezali kaka etape oyo moko nde ebandaka kosala mbala moko.",
+      "see": "Mpo na kosalela yango banda lelo: {{consensus}} esalisaka mpo na kokoma na boyokani, mpe {{lev}} esalisaka mpo na kozwa mimbongo oyo etambwisamaka ndenge wana."
     },
     {
       "q": "Soki natye sinyatili, nakotika eloko moko?",

@@ -57,8 +57,6 @@
         "title": "Mustaqillik bayonoti — {{name}}:",
         "body_1": "Men, {{name}}, hech bir insonga zarar yetkazishni istamayman va hech qachon hech bir insonga zarar yetkazmayman.",
         "body_2": "Chunki menimcha, insonga zarar yetkazishni, zoʻravonlikni va kuch bilan majburlashni oqlay oladigan hech qanday hokimiyat, qadriyat, maqsad, eʼtiqod, pul yoki manfaat yoʻq.",
-        "body_3_start": "Men, {{name}}, ",
-        "body_3_end": " platformasidagi sherikliklarni doimo faqat oʻzaro rozilik bilan yarataman va yuritaman, ulardagi kelishmovchiliklarni ham faqat oʻzaro rozilik bilan hal qilaman.",
         "body_4": "Bugun politsiya menga faqat oʻzimning va men uchun aziz insonlarning jismoniy daxlsizligini himoya qilish vositasi sifatida kerak. Men, {{name}}, va {{countries}} davlatining butun aholisi qurolli politsiyachilarsiz ham oʻzimizni xavfsiz his qiladigan va mendan boshqa hamma ularsiz bir-birini asrashga allaqachon rozi boʻlgan kuni men ham rozi boʻlaman va biz oʻzaro rozilik bilan yashaymiz.",
         "body_5": "Armiya ham bugun menga faqat oʻzimning va men uchun aziz insonlarning jismoniy daxlsizligini himoya qilish vositasi sifatida kerak. Men, {{name}}, va butun insoniyat armiyalarsiz ham oʻzimizni xavfsiz his qiladigan va mendan boshqa hamma dunyodagi barcha armiyalar bir vaqtning oʻzida oʻz qurolidan voz kechishiga allaqachon rozi boʻlgan kuni men ham {{countries}} armiyasining qurolidan voz kechishga rozi boʻlaman va biz qurolsizlangan, erkin insoniyatga aylanamiz.",
         "body_6": "Men insondagi asosiy ezgulikka ishonaman, shuning uchun butun insoniyat rozi boʻlganda zoʻravonlik, janglar va kuch bilan majburlash insoniy muloqot shakli boʻlmay qolishiga umid qilaman va buni kutaman.",
@@ -79,24 +77,12 @@
         "suggest_change": "matnga oʻzgartirish taklif qilish",
         "translate": "tarjima qilish",
         "about": "biz haqimizda",
-        "map": "Rozilik xaritasi",
-        "register": "1💗1 da roʻyxatdan oʻtish"
+        "map": "Rozilik xaritasi"
     },
     "maze": {
         "title": "Adashdingizmi? Keling, tushuntiramiz!",
-        "site_intro": "Bu sayt quyidagining bosh sahifasi:",
-        "agreement_name": "Erkinlik uchun jahon konsensusi",
-        "is_fabric": "bu xizmatda ishlaydigan \"toʻqima\":",
-        "prerequisite": "Bu sayt shuningdek roʻyxatdan oʻtish uchun majburiy shart:",
-        "after_agreement": "Kelishuvni toʻldirib, tugmani bosgandan soʻng roʻyxatdan oʻtish ochiladi:",
         "details_title": "Batafsil:",
-        "about_1lev1_title": "1💗1 nima?",
-        "about_1lev1_body": "1💗1 — kelishuvlarni boshqarish uchun alohida xizmat. U har qanday orzu yoki maqsad atrofida toʻqima deb ataladigan guruhlarni toʻplashi va boshqarishi mumkin. Toʻqima ichida kelishuvlar boʻyicha muzokara olib borish va umumiy qarorga kelish mumkin. Kelishuvlar toʻqima qiladigan hamma narsani qamrab oladi: vazifalar taqsimoti, resurslar va daromad.",
-        "about_fabric_title": "Erkinlik uchun jahon konsensusi",
-        "about_fabric_body": "1💗1 dagi toʻqimalardan biri — Erkinlik uchun jahon konsensusi. Uning maqsadi insoniyatning erkin hayot haqidagi roziligini birlashtirishdir. 1💗1 dagi toʻqimalar erkin ishlagani uchun bunga rozilik roʻyxatdan oʻtish shartidir.",
         "how_works": "Bu qanday ishlaydi?",
-        "step3": "Darhol 1💗1 da roʻyxatdan oʻtish ochiladi",
-        "visit_1lev1": "1💗1 ga kirish",
         "label": "Til"
     },
     "lang": {

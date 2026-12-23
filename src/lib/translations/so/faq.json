@@ -7,7 +7,8 @@
     },
     {
       "q": "Marka aan saxiixo, si dhab ah maxaan ballanqaadayaa?",
-      "a": "Laga bilaabo maanta: in aanan weligay qof ku isticmaalin rabshad ama qasab, iyo in aan khilaafaadka ku xalliyo heshiis labada dhinac ah. Tani waa tallaabada kaliya ee isla markiiba dhaqan gasha."
+      "a": "Laga bilaabo maanta: in aanan weligay qof ku isticmaalin rabshad ama qasab, iyo in aan khilaafaadka ku xalliyo heshiis labada dhinac ah. Tani waa tallaabada kaliya ee isla markiiba dhaqan gasha.",
+      "see": "Si aad sidan ugu noolaato maanta laga bilaabo: {{consensus}} wuxuu gacan ka geystaa in heshiis la gaaro, halka {{lev}} uu kaa caawiyo inaad hesho ganacsiyo sidan loo maamulo."
     },
     {
       "q": "Ma wax baan ka tanaasulayaa haddii aan saxiixo?",

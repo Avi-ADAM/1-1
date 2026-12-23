@@ -7,7 +7,8 @@
     },
     {
       "q": "A cosa mi impegno esattamente firmando?",
-      "a": "Da oggi: a non usare mai violenza o coercizione contro nessuno, e a risolvere i disaccordi di comune accordo. È l’unico passo che vale subito."
+      "a": "Da oggi: a non usare mai violenza o coercizione contro nessuno, e a risolvere i disaccordi di comune accordo. È l’unico passo che vale subito.",
+      "see": "Per viverlo già oggi: {{consensus}} aiuta a raggiungere un accordo, e {{lev}} aiuta a trovare attività gestite in questo modo."
     },
     {
       "q": "Rinuncio a qualcosa firmando?",

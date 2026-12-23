@@ -57,8 +57,6 @@
         "title": "{{name}} — Bağımsızlık Bildirgesi:",
         "body_1": "Ben, {{name}}, hiçbir insana zarar vermek istemiyorum ve asla hiçbir insana zarar vermeyeceğim.",
         "body_2": "Çünkü bence hiçbir otorite, değer, amaç, inanç, para ya da çıkar, bir insana zarar vermeyi, şiddeti ve güç kullanarak zorlamayı haklı kılamaz.",
-        "body_3_start": "Ben, {{name}}, ",
-        "body_3_end": " platformundaki ortaklıkları her zaman yalnızca karşılıklı rızayla kuracak ve yürütecek, içlerindeki anlaşmazlıkları da yalnızca karşılıklı rızayla çözeceğim.",
         "body_4": "Bugün polise yalnızca kendimin ve sevdiğim insanların beden bütünlüğünü koruyan bir araç olarak ihtiyacım var. Ben, {{name}}, ve {{countries}} halkının tamamı silahlı polisler olmadan da kendimizi güvende hissettiğimiz ve benim dışımda herkes onlar olmadan birbirimizi kollamamızı çoktan kabul ettiği gün, ben de kabul edeceğim ve karşılıklı rızayla yaşayacağız.",
         "body_5": "Orduya da bugün yalnızca kendimin ve sevdiğim insanların beden bütünlüğünü koruyan bir araç olarak ihtiyacım var. Ben, {{name}}, ve tüm insanlık ordular olmadan da kendimizi güvende hissettiğimiz ve benim dışımda herkes dünyanın bütün ordularının aynı anda silahlarından vazgeçmesini çoktan kabul ettiği gün, ben de {{countries}} ordusunun silahlarından vazgeçmeyi kabul edeceğim ve silahsızlanmış, özgür bir insanlık olacağız.",
         "body_6": "İnsanın özündeki temel iyiliğe güveniyorum; bu yüzden tüm insanlık kabul ettiğinde şiddetin, çatışmaların ve güç kullanarak zorlamanın bir insani iletişim biçimi olmaktan çıkacağını umuyor ve bekliyorum.",
@@ -79,24 +77,12 @@
         "suggest_change": "metin değişikliği öner",
         "translate": "çevir",
         "about": "hakkında",
-        "map": "Uzlaşı haritası",
-        "register": "1💗1'e kaydol"
+        "map": "Uzlaşı haritası"
     },
     "maze": {
         "title": "Kafanız mı karıştı? Hadi netleştirelim!",
-        "site_intro": "Bu sayfa şunun ana sayfasıdır:",
-        "agreement_name": "Özgürlük için Dünya Uzlaşısı",
-        "is_fabric": "bu, sitede yönetilen bir \"dokuma\"dır",
-        "prerequisite": "Bu sayfa aynı zamanda şuraya kaydolmanın zorunlu ön koşuludur:",
-        "after_agreement": "Uzlaşıyı tamamlayıp düğmeye tıkladıktan sonra şurada kayıt açılır:",
         "details_title": "Daha ayrıntılı:",
-        "about_1lev1_title": "1💗1 nedir?",
-        "about_1lev1_body": "1💗1, uzlaşıları yönetmek için ayrı bir sitedir. Her türlü hayal ya da hedef etrafında \"dokuma\" denen grupları bir araya getirip yönetebilir. Bir dokuma içinde uzlaşılar üzerine müzakere edip ortak bir karara varabilirsiniz. Uzlaşılar dokumanın yaptığı her şeyi kapsar — görev paylaşımı, kaynaklar ve kazançlar.",
-        "about_fabric_title": "Özgürlük için Dünya Uzlaşısı",
-        "about_fabric_body": "1💗1'deki dokumalardan biri Özgürlük için Dünya Uzlaşısı'dır. Amacı, insanlığın özgür bir yaşam biçimi üzerindeki uzlaşısını bir araya getirmektir. 1💗1'deki dokumalar özgürce işlediği için bu uzlaşıyı kabul etmek kaydın ön koşuludur.",
         "how_works": "Nasıl işliyor?",
-        "step3": "Hemen ardından 1💗1 kaydı açılacak",
-        "visit_1lev1": "1💗1'i ziyaret et",
         "label": "Dil"
     },
     "lang": {

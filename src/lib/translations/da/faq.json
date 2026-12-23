@@ -7,7 +7,8 @@
     },
     {
       "q": "Hvad forpligter jeg mig præcist til, når jeg skriver under?",
-      "a": "Fra i dag: aldrig at bruge vold eller tvang mod nogen og at løse uenigheder ved gensidig aftale. Det er det eneste skridt, der gælder med det samme."
+      "a": "Fra i dag: aldrig at bruge vold eller tvang mod nogen og at løse uenigheder ved gensidig aftale. Det er det eneste skridt, der gælder med det samme.",
+      "see": "Vil du leve sådan allerede i dag? {{consensus}} hjælper med at nå til enighed, og {{lev}} hjælper dig med at finde virksomheder, der drives på den måde."
     },
     {
       "q": "Opgiver jeg noget, når jeg skriver under?",

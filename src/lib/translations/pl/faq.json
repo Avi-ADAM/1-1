@@ -7,7 +7,8 @@
     },
     {
       "q": "Do czego dokładnie zobowiązuję się, podpisując?",
-      "a": "Od dziś: nigdy nie stosować wobec nikogo przemocy ani przymusu, a spory rozwiązywać za obopólną zgodą. To jedyny krok, który obowiązuje od razu."
+      "a": "Od dziś: nigdy nie stosować wobec nikogo przemocy ani przymusu, a spory rozwiązywać za obopólną zgodą. To jedyny krok, który obowiązuje od razu.",
+      "see": "Jak żyć tak już dziś: {{consensus}} pomaga dojść do porozumienia, a {{lev}} pomaga znaleźć firmy, które tak działają."
     },
     {
       "q": "Czy podpisując, z czegoś rezygnuję?",

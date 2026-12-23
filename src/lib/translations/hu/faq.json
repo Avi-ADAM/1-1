@@ -7,7 +7,8 @@
     },
     {
       "q": "Pontosan mire kötelezem el magam az aláírással?",
-      "a": "Mától fogva: soha senkivel szemben nem alkalmazok erőszakot vagy kényszert, és a nézeteltéréseket kölcsönös megegyezéssel rendezem. Ez az egyetlen fok, amely azonnal érvényes."
+      "a": "Mától fogva: soha senkivel szemben nem alkalmazok erőszakot vagy kényszert, és a nézeteltéréseket kölcsönös megegyezéssel rendezem. Ez az egyetlen fok, amely azonnal érvényes.",
+      "see": "Hogy már ma így élhess: a {{consensus}} segít megegyezésre jutni, az {{lev}} pedig segít olyan vállalkozásokat találni, amelyek így működnek."
     },
     {
       "q": "Lemondok valamiről, ha aláírom?",

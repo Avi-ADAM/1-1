@@ -84,6 +84,15 @@
     qindex = qlist.indexOf(next);
   }
 
+  // ── what to do next ────────────────────────────────────────────────────
+  // One step at a time: 1lev1.com is offered to whoever has already signed (the
+  // signature leaves the `email` cookie, here and on .1lev1.com), and until
+  // then the only call is to the agreement.
+  let signed = $state(false);
+  $effect(() => {
+    signed = document.cookie.split('; ').some((c) => /^email=./.test(c));
+  });
+
   // ── pass it on ─────────────────────────────────────────────────────────
   let copied = $state(false);
   async function share() {
@@ -236,13 +245,18 @@
 
   <!-- ── Call to action ──────────────────────────────────────────────── -->
   <section class="cta">
-    <h2>{$t('love.cta.header')}</h2>
-    <p>{$t('love.cta.sub')}</p>
-    <div class="cta-buttons">
-      <a href={lhref('/hascama')} class="btn primary big-btn">{$t('love.cta.btn1')}</a>
-      <a href="https://www.1lev1.com" class="btn ghost big-btn">{$t('love.cta.btn2')}</a>
-    </div>
-    <small>{$t('love.cta.footer')}</small>
+    {#if signed}
+      <h2>{$t('love.cta.footer')}</h2>
+      <div class="cta-buttons">
+        <a href="https://www.1lev1.com" class="btn ghost big-btn">{$t('love.cta.btn2')}</a>
+      </div>
+    {:else}
+      <h2>{$t('love.cta.header')}</h2>
+      <p>{$t('love.cta.sub')}</p>
+      <div class="cta-buttons">
+        <a href={lhref('/hascama')} class="btn primary big-btn">{$t('love.cta.btn1')}</a>
+      </div>
+    {/if}
   </section>
 </main>
 
@@ -719,11 +733,8 @@
     justify-content: center;
     gap: 14px;
   }
-  .cta small {
-    display: block;
-    margin-top: 18px;
-    font-size: 13.5px;
-    color: rgba(255, 255, 255, 0.5);
+  .cta h2 + .cta-buttons {
+    margin-top: 22px;
   }
 
   @media (max-width: 760px) {

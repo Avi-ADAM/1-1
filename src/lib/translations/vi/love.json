@@ -57,8 +57,6 @@
         "title": "Tuyên ngôn Độc lập của {{name}}:",
         "body_1": "Tôi, {{name}}, không muốn làm hại bất kỳ ai và sẽ không bao giờ làm hại bất kỳ ai.",
         "body_2": "Bởi vì theo tôi, không có quyền lực, giá trị, mục đích, đức tin, tiền bạc hay lợi ích nào có thể biện minh cho việc làm hại con người, cho bạo lực và cưỡng ép bằng vũ lực.",
-        "body_3_start": "Tôi, {{name}}, sẽ luôn tạo lập và điều hành các quan hệ hợp tác trên nền tảng ",
-        "body_3_end": ", cũng như giải quyết các bất đồng trong đó, chỉ bằng sự đồng thuận lẫn nhau.",
         "body_4": "Hôm nay, tôi cần cảnh sát chỉ như một phương tiện để bảo vệ sự an toàn thân thể của tôi và của những người thân yêu của tôi. Vào ngày mà tôi, {{name}}, và toàn thể người dân {{countries}} cảm thấy an toàn ngay cả khi không có cảnh sát vũ trang, và mọi người trừ tôi đều đã đồng ý bảo vệ, chăm lo cho nhau mà không cần đến họ, tôi cũng sẽ đồng ý, và chúng ta sẽ sống bằng sự đồng thuận lẫn nhau.",
         "body_5": "Quân đội cũng vậy, hôm nay tôi cần chỉ như một phương tiện để bảo vệ sự an toàn thân thể của tôi và của những người thân yêu của tôi. Vào ngày mà tôi, {{name}}, và toàn nhân loại cảm thấy an toàn ngay cả khi không có quân đội, và mọi người trừ tôi đều đã đồng ý để tất cả quân đội trên thế giới đồng thời từ bỏ vũ khí, tôi cũng sẽ đồng ý từ bỏ vũ khí của quân đội {{countries}}, và chúng ta sẽ trở thành một nhân loại phi vũ trang và tự do.",
         "body_6": "Tôi tin vào điều thiện căn bản trong con người, và vì thế tôi hy vọng và mong đợi rằng khi toàn nhân loại đồng ý, bạo lực, giao tranh và cưỡng ép bằng vũ lực sẽ không còn là một hình thức giao tiếp của con người.",
@@ -79,24 +77,12 @@
         "suggest_change": "đề xuất sửa văn bản",
         "translate": "dịch",
         "about": "giới thiệu",
-        "map": "Bản đồ đồng thuận",
-        "register": "Đăng ký 1💗1"
+        "map": "Bản đồ đồng thuận"
     },
     "maze": {
         "title": "Bối rối? Cùng làm rõ nhé!",
-        "site_intro": "Trang này là trang chủ của",
-        "agreement_name": "Đồng thuận Toàn cầu vì Tự do",
-        "is_fabric": "một \"tấm dệt\" được quản lý trên trang",
-        "prerequisite": "Trang này cũng là điều kiện bắt buộc để đăng ký trên",
-        "after_agreement": "Sau khi hoàn tất bản đồng thuận và nhấn nút, việc đăng ký sẽ mở trên",
         "details_title": "Chi tiết hơn:",
-        "about_1lev1_title": "1💗1 là gì?",
-        "about_1lev1_body": "1💗1 là một trang web riêng để quản lý các thỏa thuận. Nó có thể tập hợp và quản lý các nhóm gọi là \"tấm dệt\" quanh bất kỳ ước mơ hay mục tiêu nào. Trong một tấm dệt, bạn có thể thương lượng các thỏa thuận và cùng đi đến quyết định chung. Thỏa thuận bao gồm mọi việc tấm dệt làm — phân công nhiệm vụ, nguồn lực và thu nhập.",
-        "about_fabric_title": "Đồng thuận Toàn cầu vì Tự do",
-        "about_fabric_body": "Một trong những tấm dệt trên 1💗1 là Đồng thuận Toàn cầu vì Tự do. Mục tiêu của nó là gom lại sự đồng thuận của nhân loại về một cách sống tự do. Vì các tấm dệt trên 1💗1 vận hành tự do, việc đồng ý với điều này là điều kiện để đăng ký.",
         "how_works": "Hoạt động thế nào?",
-        "step3": "Việc đăng ký 1💗1 sẽ mở ngay sau đó",
-        "visit_1lev1": "Truy cập 1💗1",
         "label": "Ngôn ngữ"
     },
     "lang": {

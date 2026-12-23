@@ -7,7 +7,8 @@
     },
     {
       "q": "K čemu přesně se podpisem zavazuji?",
-      "a": "Ode dneška: nikdy proti nikomu nepoužít násilí ani nátlak a neshody řešit vzájemnou dohodou. To je jediný krok, který platí hned."
+      "a": "Ode dneška: nikdy proti nikomu nepoužít násilí ani nátlak a neshody řešit vzájemnou dohodou. To je jediný krok, který platí hned.",
+      "see": "Jak tak žít už dnes: {{consensus}} pomáhá dospět k dohodě a {{lev}} pomáhá najít firmy, které takto fungují."
     },
     {
       "q": "Vzdávám se podpisem něčeho?",

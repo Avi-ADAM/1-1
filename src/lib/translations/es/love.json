@@ -58,8 +58,6 @@
         "title": "Declaración de Independencia de {{name}}:",
         "body_1": "Yo, {{name}}, no quiero hacer daño a ninguna persona y nunca haré daño a ninguna persona.",
         "body_2": "Porque, en mi opinión, no hay autoridad, valor, propósito, fe, dinero o interés que pueda justificar el daño a una persona, la violencia y la coacción por la fuerza.",
-        "body_3_start": "Yo, {{name}}, siempre crearé y llevaré las asociaciones en la plataforma ",
-        "body_3_end": ", y resolveré los desacuerdos en ellas, únicamente por consentimiento mutuo.",
         "body_4": "Hoy necesito a la policía solo como medio para proteger mi integridad física y la de las personas que quiero. El día en que yo, {{name}}, y toda la población de {{countries}} nos sintamos a salvo incluso sin policías armados, y todos menos yo ya hayan aceptado que nos cuidemos unos a otros sin ellos, yo también aceptaré, y viviremos por consentimiento mutuo.",
         "body_5": "También al ejército lo necesito hoy solo como medio para proteger mi integridad física y la de las personas que quiero. El día en que yo, {{name}}, y toda la humanidad nos sintamos a salvo incluso sin ejércitos, y todos menos yo ya hayan aceptado que todos los ejércitos del mundo renuncien a sus armas al mismo tiempo, yo también aceptaré renunciar a las armas del ejército de {{countries}}, y nos convertiremos en una humanidad desmilitarizada y libre.",
         "body_6": "Confío en la bondad básica del ser humano, y por eso espero y confío en que, cuando toda la humanidad esté de acuerdo, la violencia, los combates y la coacción por la fuerza dejarán de ser una forma de comunicación humana.",
@@ -80,24 +78,12 @@
         "suggest_change": "sugerir cambio de texto",
         "translate": "traducir",
         "about": "acerca de",
-        "map": "Mapa del acuerdo",
-        "register": "Registrarse en 1💗1"
+        "map": "Mapa del acuerdo"
     },
     "maze": {
         "title": "¿Algo no está claro? ¡Ordenemos un poco!",
-        "site_intro": "Esta página es la página de inicio de",
-        "agreement_name": "Consenso Mundial por la Libertad",
-        "is_fabric": "que es un \"tejido\" gestionado en el sitio",
-        "prerequisite": "Esta página también es un requisito previo obligatorio para registrarse en",
-        "after_agreement": "Tras completar el acuerdo y hacer clic en el botón, se abre el registro en",
         "details_title": "Con más detalle:",
-        "about_1lev1_title": "¿Qué es 1💗1?",
-        "about_1lev1_body": "1💗1 es un sitio web separado para gestionar acuerdos. Puede reunir y gestionar grupos llamados tejidos en torno a cualquier sueño u objetivo. Se pueden negociar acuerdos dentro de un tejido y llegar a una decisión conjunta.",
-        "about_fabric_title": "Consenso Mundial por la Libertad",
-        "about_fabric_body": "Uno de los tejidos en 1💗1 es el Consenso Mundial por la Libertad. Su objetivo es unir el acuerdo de toda la humanidad sobre una conducta libre. Como los tejidos en 1💗1 operan libremente, acordar esto es un requisito previo.",
         "how_works": "¿Cómo funciona?",
-        "step3": "El registro en 1💗1 se abrirá inmediatamente después",
-        "visit_1lev1": "Visitar 1💗1",
         "label": "Idioma"
     },
     "lang": {

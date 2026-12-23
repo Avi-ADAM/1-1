@@ -7,7 +7,8 @@
     },
     {
       "q": "¿A qué me comprometo exactamente al firmar?",
-      "a": "Desde hoy: a no usar nunca la violencia ni la coerción contra nadie, y a resolver los desacuerdos de mutuo acuerdo. Es el único paso que se aplica de inmediato."
+      "a": "Desde hoy: a no usar nunca la violencia ni la coerción contra nadie, y a resolver los desacuerdos de mutuo acuerdo. Es el único paso que se aplica de inmediato.",
+      "see": "Para vivirlo ya hoy: {{consensus}} ayuda a llegar a un acuerdo, y {{lev}} ayuda a encontrar negocios que funcionan así."
     },
     {
       "q": "¿Renuncio a algo al firmar?",

@@ -1,18 +1,29 @@
 <script>
-  // === i18n translations ===
+  // The agreement's help dialog: how to sign, and the questions people ask
+  // before they do. It is about this agreement only; the sister sites appear
+  // where an answer names them.
+  import { untrack } from 'svelte';
   import { t, locale } from '$lib/translations';
   import { localeDir } from '$lib/config/locales.js';
+  import { loadFaq, faqFor } from '$lib/content/faq.js';
   import LanguageSelect from '$lib/components/LanguageSelect.svelte';
+  import FaqAnswer from '$lib/components/love/FaqAnswer.svelte';
 
   let dir = $derived(localeDir($locale));
 
   // The form's own words, so the steps always match what the page shows.
   let howTo = $derived([
     ['name', 'country', 'email'].map((f) => $t(`love.form.${f}_placeholder`)).join(' · '),
-    $t('love.form.submit_button'),
-    $t('love.maze.step3')
+    $t('love.form.submit_button')
   ]);
 
+  let faq = $state(untrack(() => faqFor($locale)));
+  $effect(() => {
+    const code = $locale;
+    loadFaq(code).then((f) => {
+      if (code === $locale) faq = f;
+    });
+  });
 </script>
 
 <div class="maze-overlay" {dir}>
@@ -26,38 +37,12 @@
     <h2 class="maze-title">{$t('love.maze.title')}</h2>
 
     <!-- Intro strip -->
-    <div class="intro-strip">
-      {$t('love.maze.site_intro')}
-      <span class="highlight">{$t('love.maze.agreement_name')}</span>
-      — {$t('love.maze.is_fabric')}
-      <span class="site-name">1💗1</span>.
-      <br />
-      {$t('love.maze.prerequisite')} <span class="site-name">1💗1</span>.
-      <br />
-      {$t('love.maze.after_agreement')} <span class="site-name">1💗1</span>.
-    </div>
-
-    <!-- Details label -->
-    <div class="section-label">{$t('love.maze.details_title')}</div>
-
-    <!-- Two cards -->
-    <div class="cards">
-      <div class="card">
-        <div class="card-icon">💗</div>
-        <div class="card-title">{$t('love.maze.about_1lev1_title')}</div>
-        <div class="card-body">{$t('love.maze.about_1lev1_body')}</div>
-      </div>
-      <div class="card">
-        <div class="card-icon">🌍</div>
-        <div class="card-title">{$t('love.maze.about_fabric_title')}</div>
-        <div class="card-body">{$t('love.maze.about_fabric_body')}</div>
-      </div>
-    </div>
+    <div class="intro-strip">{$t('love.hascama.lead')}</div>
 
     <!-- How it works steps -->
     <div class="section-label">{$t('love.maze.how_works')}</div>
     <div class="steps">
-      {#each howTo as step, i}
+      {#each howTo as step, i (i)}
         <div class="step">
           <div class="step-num">{i + 1}</div>
           <span>{step}</span>
@@ -65,10 +50,17 @@
       {/each}
     </div>
 
-    <!-- CTA -->
-    <a class="cta-link" href="https://1lev1.com" target="_blank" rel="noopener">
-      🔑 {$t('love.maze.visit_1lev1')} — 1lev1.com
-    </a>
+    {#if faq}
+      <div class="section-label">{faq.title}</div>
+      <div class="faq">
+        {#each faq.items as item, i (i)}
+          <details>
+            <summary>{item.q}</summary>
+            <div class="answer"><FaqAnswer {item} /></div>
+          </details>
+        {/each}
+      </div>
+    {/if}
   </div>
 </div>
 
@@ -162,16 +154,6 @@
     color: #ccc;
   }
 
-  .intro-strip .highlight {
-    color: var(--barbi);
-    font-weight: 700;
-  }
-
-  .intro-strip .site-name {
-    color: var(--gold);
-    font-weight: 700;
-  }
-
   /* Section label */
   .section-label {
     font-family: 'Playfair Display', serif;
@@ -182,54 +164,6 @@
     margin-bottom: 1.2rem;
     text-align: center;
     opacity: 0.8;
-  }
-
-  /* Cards */
-  .cards {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-    margin-bottom: 1.5rem;
-  }
-
-  @media (max-width: 540px) {
-    .cards {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  .card {
-    background: var(--panel);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 1.2rem 1.3rem;
-    transition:
-      border-color 0.25s,
-      box-shadow 0.25s;
-  }
-
-  .card:hover {
-    border-color: rgba(201, 168, 76, 0.5);
-    box-shadow: 0 8px 30px rgba(201, 168, 76, 0.06);
-  }
-
-  .card-icon {
-    font-size: 1.8rem;
-    margin-bottom: 0.5rem;
-  }
-
-  .card-title {
-    color: var(--gold-light);
-    font-weight: 700;
-    font-size: 0.95rem;
-    margin-bottom: 0.5rem;
-    font-family: 'Playfair Display', serif;
-  }
-
-  .card-body {
-    color: #b0a898;
-    font-size: 0.87rem;
-    line-height: 1.7;
   }
 
   /* Steps */
@@ -266,33 +200,30 @@
     justify-content: center;
   }
 
-  /* CTA */
-  .cta-link {
-    display: block;
-    text-align: center;
-    background: linear-gradient(
-      135deg,
-      rgba(201, 168, 76, 0.15),
-      rgba(201, 168, 76, 0.05)
-    );
-    border: 1px solid var(--gold);
-    border-radius: 12px;
-    padding: 0.85rem 1.5rem;
-    color: var(--gold-light);
-    font-weight: 700;
-    font-size: 0.95rem;
-    text-decoration: none;
-    transition: all 0.25s;
-    letter-spacing: 0.04em;
+  /* Questions and answers */
+  .faq {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
   }
 
-  .cta-link:hover {
-    background: linear-gradient(
-      135deg,
-      rgba(201, 168, 76, 0.28),
-      rgba(201, 168, 76, 0.1)
-    );
-    box-shadow: 0 0 30px rgba(201, 168, 76, 0.15);
-    transform: translateY(-1px);
+  details {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+
+  summary {
+    cursor: pointer;
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+
+  .answer {
+    padding-top: 0.5rem;
+    color: #c0b8a8;
   }
 </style>

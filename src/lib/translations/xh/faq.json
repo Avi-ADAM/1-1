@@ -7,7 +7,8 @@
     },
     {
       "q": "Yintoni kanye endiyithembisayo xa nditykitya?",
-      "a": "Ukususela namhlanje: andisayi kuze ndisebenzise ubundlobongela okanye ukunyanzela nakubani na, kwaye ndiza kusombulula ukungavisisani ngemvumelwano yamacala omabini. Leli kuphela inyathelo elisebenza ngoko nangoko."
+      "a": "Ukususela namhlanje: andisayi kuze ndisebenzise ubundlobongela okanye ukunyanzela nakubani na, kwaye ndiza kusombulula ukungavisisani ngemvumelwano yamacala omabini. Leli kuphela inyathelo elisebenza ngoko nangoko.",
+      "see": "Ukuze uphile ngale ndlela ukususela namhlanje: i-{{consensus}} inceda ekufikeleleni kwimvumelwano, kwaye i-{{lev}} ikunceda ufumane amashishini aqhutywa ngale ndlela."
     },
     {
       "q": "Ingaba ndiyayeka into ethile xa nditykitya?",

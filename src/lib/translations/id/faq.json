@@ -7,7 +7,8 @@
     },
     {
       "q": "Apa tepatnya yang saya janjikan ketika menandatanganinya?",
-      "a": "Mulai hari ini: tidak pernah menggunakan kekerasan atau paksaan terhadap siapa pun, dan menyelesaikan perbedaan pendapat dengan kesepakatan bersama. Hanya langkah inilah yang langsung berlaku."
+      "a": "Mulai hari ini: tidak pernah menggunakan kekerasan atau paksaan terhadap siapa pun, dan menyelesaikan perbedaan pendapat dengan kesepakatan bersama. Hanya langkah inilah yang langsung berlaku.",
+      "see": "Untuk menjalankannya mulai hari ini: {{consensus}} membantu mencapai kesepakatan, dan {{lev}} membantu menemukan usaha yang dijalankan dengan cara ini."
     },
     {
       "q": "Apakah saya melepaskan sesuatu dengan menandatanganinya?",

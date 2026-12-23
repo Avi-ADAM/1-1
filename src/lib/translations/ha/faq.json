@@ -7,7 +7,8 @@
     },
     {
       "q": "Me daidai nake alƙawartawa idan na sa hannu?",
-      "a": "Daga yau: ba zan taɓa yin amfani da tashin hankali ko tilastawa a kan kowa ba, kuma zan warware saɓani ta hanyar yarjejeniya tsakanin juna. Wannan ne kaɗai matakin da ke aiki nan take."
+      "a": "Daga yau: ba zan taɓa yin amfani da tashin hankali ko tilastawa a kan kowa ba, kuma zan warware saɓani ta hanyar yarjejeniya tsakanin juna. Wannan ne kaɗai matakin da ke aiki nan take.",
+      "see": "Don aiwatar da wannan tun yau: {{consensus}} yana taimakawa a cimma yarjejeniya, {{lev}} kuma yana taimakawa a sami kasuwancin da ake gudanarwa ta wannan hanya."
     },
     {
       "q": "Shin zan bar wani abu idan na sa hannu?",

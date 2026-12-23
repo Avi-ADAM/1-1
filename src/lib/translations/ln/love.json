@@ -57,8 +57,6 @@
         "title": "Liloba ya bonsomi ya {{name}}:",
         "body_1": "Ngai, {{name}}, nalingi te kosala moto moko mabe, mpe nakosala moto moko mabe ata mokolo moko te.",
         "body_2": "Mpo na makanisi na ngai, ezali na bokonzi te, motuya te, mokano te, kondima te, mbongo te to litomba te oyo ekoki kolongisa kosala moto mabe, mobulu mpe kotinda bato na makasi.",
-        "body_3_start": "Ngai, {{name}}, ntango nyonso nakokela mpe nakotambwisa boyokani ya mosala elongo na platforme ",
-        "body_3_end": ", mpe nakosilisa bokeseni na kati na yango, kaka na boyokani ya bato nyonso.",
         "body_4": "Lelo nazali na mposa ya bapolisi kaka lokola mwaye ya kobatela nzoto na ngai mpe ya bato oyo nalingaka. Na mokolo oyo ngai, {{name}}, mpe bato nyonso ya {{countries}} tokomiyoka na libateli ata soki bapolisi oyo bazali na bibundeli bazali te, mpe bato nyonso longola ngai bakosila kondima ete tobatelana kozanga bango, ngai mpe nakondima, mpe tokobika na boyokani ya bato nyonso.",
         "body_5": "Basoda mpe, lelo nazali na mposa na bango kaka lokola mwaye ya kobatela nzoto na ngai mpe ya bato oyo nalingaka. Na mokolo oyo ngai, {{name}}, mpe bato nyonso ya mokili tokomiyoka na libateli ata soki mampinga ezali te, mpe bato nyonso longola ngai bakosila kondima ete mampinga nyonso ya mokili etika bibundeli na yango na mbala moko, ngai mpe nakondima kotika bibundeli ya basoda ya {{countries}}, mpe tokokoma bato bazangi bibundeli mpe bazali na bonsomi.",
         "body_6": "Natyeli motema na bolamu ya solo oyo ezali na kati ya moto, yango wana nazali na elikya mpe nazali kozela ete ntango bato nyonso bakondima, mobulu, bitumba mpe kotinda na makasi ekotika kozala lolenge ya kosolola ya bato.",
@@ -79,24 +77,12 @@
         "suggest_change": "pesá likanisi ya kobongola maloba",
         "translate": "kobongola na monoko mosusu",
         "about": "mpo na biso",
-        "map": "Karte ya boyokani",
-        "register": "Komikomisa na 1💗1"
+        "map": "Karte ya boyokani"
     },
     "maze": {
         "title": "Ozali kobungisa nzela? Tóyeba makambo malamu!",
-        "site_intro": "Lokasa oyo ezali lokasa ya liboso ya",
-        "agreement_name": "Boyokani ya mokili mobimba mpo na bonsomi",
-        "is_fabric": "oyo ezali « elamba » oyo etambwisami na site",
-        "prerequisite": "Lokasa oyo ezali mpe likambo esengeli liboso ya komikomisa na",
-        "after_agreement": "Sima ya kotondisa boyokani mpe kofina buto, komikomisa efungwami na",
         "details_title": "Na bozindo:",
-        "about_1lev1_title": "1💗1 ezali nini?",
-        "about_1lev1_body": "1💗1 ezali site mosusu mpo na kotambwisa boyokani. Ekoki koyanganisa mpe kotambwisa masanga oyo babengaka bilamba, zingazinga ya ndoto to mokano nyonso. Kati na elamba, okoki kosolola mpo na boyokani mpe kokóma na mokano moko. Boyokani ezali mpo na makambo nyonso oyo elamba esalaka — kokabola misala, biloko mpe mbongo oyo ekoti.",
-        "about_fabric_title": "Boyokani ya mokili mobimba mpo na bonsomi",
-        "about_fabric_body": "Elamba moko ya 1💗1 ezali Boyokani ya mokili mobimba mpo na bonsomi. Mokano na yango ezali koyanganisa boyokani ya bato nyonso mpo na kosala na bonsomi. Lokola bilamba ya 1💗1 esalaka na bonsomi, koyokana na yango ezali likambo esengeli mpo na komikomisa.",
         "how_works": "Esalaka ndenge nini?",
-        "step3": "Komikomisa na 1💗1 ekofungwama mbala moko sima na yango",
-        "visit_1lev1": "Kende na 1💗1",
         "label": "Monoko"
     },
     "lang": {

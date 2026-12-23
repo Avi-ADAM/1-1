@@ -15,6 +15,7 @@
 import { LANGUAGES, localeMeta } from './locales.js';
 import { BARE_LOCALE, localizePath } from './localePath.js';
 import { PAGE_CONCEPTS } from '../seo/concepts.js';
+import { faqText } from '../content/faq.js';
 
 /** This site. Not 1lev1.com, which is the sister platform it registers into. */
 export const SITE_URL = 'https://agreement.1lev1.com';
@@ -104,7 +105,7 @@ const SEO = Object.fromEntries(
  * at the end of the about page, published here as FAQPage. Optional, no
  * fallback — see $lib/content/faq.js.
  *
- * @type {Record<string, { title: string, items: { q: string, a: string }[] }>}
+ * @type {Record<string, import('$lib/content/faq.js').Faq>}
  */
 const FAQ = Object.fromEntries(
   Object.entries(
@@ -295,10 +296,10 @@ export function structuredData(seo) {
   // The questions and answers the page shows, word for word.
   if (seo.faq?.items?.length) {
     webPage['@type'] = ['WebPage', 'FAQPage'];
-    webPage.mainEntity = seo.faq.items.map(({ q, a }) => ({
+    webPage.mainEntity = seo.faq.items.map((item) => ({
       '@type': 'Question',
-      name: q,
-      acceptedAnswer: { '@type': 'Answer', text: a }
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: faqText(item) }
     }));
   }
 

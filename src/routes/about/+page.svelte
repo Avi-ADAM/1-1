@@ -1,5 +1,6 @@
 <script>
   import { t, locale } from '$lib/translations';
+  import { lhref } from '$lib/func/lhref.js';
   import LanguageSelect from '$lib/components/LanguageSelect.svelte';
   import { derived } from 'svelte/store';
   import { untrack } from 'svelte';
@@ -341,13 +342,6 @@
         src="https://res.cloudinary.com/love1/image/upload/v1641482980/discord-seeklogo.com_tkftet.svg"
       />
     </a>-->
-    <a
-      target="_blank"
-      href="https://www.1lev1.com/project/15"
-      class="flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 rounded-full px-4 py-2 text-pink-300 text-sm transition-all"
-    >
-      {content.teamLinkText}
-    </a>
   </div>
 
   <!-- ── Contact footer ─────────────────────────────────────────────────── -->
@@ -362,13 +356,7 @@
       </a>
     </p>
     <p class="text-white/30 text-xs mt-2">
-      <a
-        target="_blank"
-        class="hover:text-pink-300 transition-colors"
-        href="https://www.1lev1.com"
-      >
-        1💗1
-      </a>
+      <a class="hover:text-pink-300 transition-colors" href={lhref('/home')} dir="ltr">1💗1</a>
     </p>
   </div>
 

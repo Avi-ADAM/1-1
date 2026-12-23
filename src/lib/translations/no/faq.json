@@ -7,7 +7,8 @@
     },
     {
       "q": "Hva forplikter jeg meg egentlig til når jeg signerer?",
-      "a": "Fra i dag: aldri å bruke vold eller tvang mot noen, og å løse uenigheter ved gjensidig avtale. Det er det eneste steget som gjelder med en gang."
+      "a": "Fra i dag: aldri å bruke vold eller tvang mot noen, og å løse uenigheter ved gjensidig avtale. Det er det eneste steget som gjelder med en gang.",
+      "see": "Vil du leve slik allerede i dag? {{consensus}} hjelper med å komme til enighet, og {{lev}} hjelper deg å finne bedrifter som drives slik."
     },
     {
       "q": "Gir jeg fra meg noe når jeg signerer?",

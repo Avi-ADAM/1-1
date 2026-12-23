@@ -57,8 +57,6 @@
         "title": "Isimemezelo Senkululeko — {{name}}:",
         "body_1": "Mina, {{name}}, angifuni ukulimaza noma yimuphi umuntu, futhi angisoze ngalimaza noma yimuphi umuntu.",
         "body_2": "Ngoba ngokombono wami alikho igunya, inani, inhloso, ukholo, imali noma inzuzo engathethelela ukulimaza umuntu, udlame nokuphoqa ngendluzula.",
-        "body_3_start": "Mina, {{name}}, ngiyohlala ngakha futhi ngiqhuba ukubambisana enkundleni ",
-        "body_3_end": ", futhi ngixazulule ukungaboni ngaso linye okukukho, ngokuvumelana kwabo bonke kuphela.",
         "body_4": "Namuhla ngiwadinga amaphoyisa kuphela njengendlela yokuvikela umzimba wami nemizimba yabantu engibathandayo. Ngosuku lapho mina, {{name}}, nabo bonke abantu bezwe {{countries}} sizizwa siphephile ngisho nangaphandle kwamaphoyisa ahlomile, futhi wonke umuntu ngaphandle kwami esevumile ukuthi sinakekelane ngaphandle kwawo, nami ngiyovuma, futhi siyophila ngokuvumelana.",
         "body_5": "Nebutho ngilidinga namuhla kuphela njengendlela yokuvikela umzimba wami nemizimba yabantu engibathandayo. Ngosuku lapho mina, {{name}}, naso sonke isintu sizizwa siphephile ngisho nangaphandle kwamabutho, futhi wonke umuntu ngaphandle kwami esevumile ukuthi wonke amabutho omhlaba adele izikhali zawo ngasikhathi sinye, nami ngiyovuma ukudela izikhali zebutho lezwe {{countries}}, futhi siyoba yisintu esingenazikhali nesikhululekile.",
         "body_6": "Ngiyabethemba ubuhle obuyisisekelo obukumuntu, ngakho-ke nginethemba futhi ngilindele ukuthi lapho sonke isintu sesivuma, udlame, ukulwa nokuphoqa ngendluzula kuyoyeka ukuba uhlobo lokuxhumana kwabantu.",
@@ -79,24 +77,12 @@
         "suggest_change": "phakamisa ushintsho embhalweni",
         "translate": "humusha",
         "about": "mayelana",
-        "map": "Ibalazwe lesivumelwano",
-        "register": "Bhalisa ku-1💗1"
+        "map": "Ibalazwe lesivumelwano"
     },
     "maze": {
         "title": "Udidekile? Masikucacise!",
-        "site_intro": "Leli khasi yikhasi lasekhaya le-",
-        "agreement_name": "Ukuvumelana Komhlaba Wonke Ngenkululeko",
-        "is_fabric": "okuyi-\"fabric\" (umphakathi) ephathwa kule sayithi",
-        "prerequisite": "Leli khasi futhi liyimfuneko ephoqelekile yokubhalisa ku-",
-        "after_agreement": "Ngemva kokugcwalisa isivumelwano nokuchofoza inkinobho, ukubhalisa kuyavuleka ku-",
         "details_title": "Ngokuningiliziwe:",
-        "about_1lev1_title": "Yini i-1💗1?",
-        "about_1lev1_body": "I-1💗1 iyisayithi ehlukile yokuphatha izivumelwano. Ingaqoqa futhi iphathe amaqembu abizwa ngokuthi ama-fabric mayelana nanoma yiliphi iphupho noma inhloso. Ngaphakathi kwe-fabric ningaxoxisana ngezivumelwano futhi nifinyelele esinqumweni esifanayo. Izivumelwano zihlanganisa konke okwenziwa yi-fabric — ukwabiwa kwemisebenzi, izinsiza kanye nemali engenayo.",
-        "about_fabric_title": "Ukuvumelana Komhlaba Wonke Ngenkululeko",
-        "about_fabric_body": "Enye yama-fabric ku-1💗1 wukuVumelana Komhlaba Wonke Ngenkululeko. Inhloso yayo ukuhlanganisa ukuvumelana kwesintu ngempilo ekhululekile. Njengoba ama-fabric ku-1💗1 esebenza ngokukhululeka, ukuvumelana nalokhu kuyimfuneko yokubhalisa.",
         "how_works": "Kusebenza kanjani?",
-        "step3": "Ukubhalisa ku-1💗1 kuzovuleka ngokushesha ngemva kwalokho",
-        "visit_1lev1": "Vakashela i-1💗1",
         "label": "Ulimi"
     },
     "lang": {

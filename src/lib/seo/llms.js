@@ -19,6 +19,7 @@ import {
   localeUrl,
   languageFaq
 } from '$lib/config/seo.js';
+import { faqText } from '$lib/content/faq.js';
 
 const byCode = (/** @type {Record<string, any>} */ files) =>
   Object.fromEntries(
@@ -70,7 +71,6 @@ function declaration(code) {
     `**${d.step1_title}**`,
     '',
     `${fill(d.body_1, vars)} ${fill(d.body_2, vars)}`,
-    `${fill(d.body_3_start, vars)}1💗1${fill(d.body_3_end, vars)}`,
     '',
     `**${d.step2_title}**`,
     '',
@@ -95,7 +95,12 @@ function faqSection(code, title) {
   return [
     `## ${title ?? faq.title}`,
     '',
-    ...faq.items.flatMap(({ q, a }) => [`### ${q}`, '', a, ''])
+    ...faq.items.flatMap((item) => [
+      `### ${item.q}`,
+      '',
+      faqText(item, ({ name, href }) => `[${name}](${href})`),
+      ''
+    ])
   ];
 }
 
@@ -153,7 +158,6 @@ export function languageDoc(code, counts) {
     `- [${a.ctaButton}](${localeUrl('/hascama', code)})`,
     `- [${plain(c.card_love_title)}](${localeUrl('/love', code)})`,
     `- [${a.communityLinkText}](${localeUrl('/', code)})`,
-    `- [1💗1](${PARENT_SITE_URL})`,
     `- ${a.contactText} ${CONTACT_EMAIL}`
   );
   return lines.join('\n') + '\n';

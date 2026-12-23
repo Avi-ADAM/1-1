@@ -7,7 +7,8 @@
     },
     {
       "q": "Dema ku ez îmze dikim, bi rastî soza çi didim?",
-      "a": "Ji îro ve: tu carî li dijî kesî şîdet an zorê bi kar neynim, û nakokiyan bi lihevkirina herdu aliyan çareser bikim. Tenê ev gav yekser dikeve meriyetê."
+      "a": "Ji îro ve: tu carî li dijî kesî şîdet an zorê bi kar neynim, û nakokiyan bi lihevkirina herdu aliyan çareser bikim. Tenê ev gav yekser dikeve meriyetê.",
+      "see": "Ji bo ku tu ji îro ve wisa bijî: {{consensus}} alîkariyê dike ku hûn bigihîjin lihevkirinê, û {{lev}} alîkariyê dike ku tu karsaziyên ku bi vî rengî têne birêvebirin bibînî."
     },
     {
       "q": "Gelo bi îmzekirinê ez dev ji tiştekî berdidim?",

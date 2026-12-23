@@ -57,8 +57,6 @@
         "title": "Uavhengighetserklæring — {{name}}:",
         "body_1": "Jeg, {{name}}, ønsker ikke å skade noe menneske og vil aldri skade noe menneske.",
         "body_2": "For etter min mening finnes det ingen myndighet, verdi, hensikt, tro, penger eller interesse som kan rettferdiggjøre å skade et menneske, vold eller tvang med makt.",
-        "body_3_start": "Jeg, {{name}}, vil alltid bare skape og drive partnerskap på plattformen ",
-        "body_3_end": " og løse uenigheter i dem ved gjensidig samtykke.",
         "body_4": "I dag trenger jeg politiet bare som et middel til å beskytte min egen fysiske sikkerhet og sikkerheten til menneskene jeg er glad i. Den dagen jeg, {{name}}, og hele befolkningen i {{countries}} føler oss trygge også uten væpnede politibetjenter, og alle andre enn meg allerede har sagt ja til at vi passer på hverandre uten dem, sier jeg også ja, og vi vil leve i gjensidig samtykke.",
         "body_5": "Også hæren trenger jeg i dag bare som et middel til å beskytte min egen fysiske sikkerhet og sikkerheten til menneskene jeg er glad i. Den dagen jeg, {{name}}, og hele menneskeheten føler oss trygge også uten hærer, og alle andre enn meg allerede har sagt ja til at alle verdens hærer samtidig gir avkall på våpnene sine, sier jeg også ja til å gi avkall på våpnene til hæren i {{countries}}, og vi blir en demilitarisert og fri menneskehet.",
         "body_6": "Jeg har tillit til det grunnleggende gode i mennesket, og derfor håper og forventer jeg at når hele menneskeheten er enig, vil vold, kamp og tvang med makt slutte å være en form for menneskelig kommunikasjon.",
@@ -79,24 +77,12 @@
         "suggest_change": "foreslå en tekstendring",
         "translate": "oversett",
         "about": "om oss",
-        "map": "Avtalekartet",
-        "register": "Registrer deg på 1💗1"
+        "map": "Avtalekartet"
     },
     "maze": {
         "title": "Forvirret? La oss rydde opp!",
-        "site_intro": "Denne siden er forsiden for",
-        "agreement_name": "Verdensomspennende konsensus for frihet",
-        "is_fabric": "som er en «vev» som styres på nettstedet",
-        "prerequisite": "Denne siden er også et obligatorisk vilkår for å registrere seg på",
-        "after_agreement": "Når du har fylt ut avtalen og klikket på knappen, åpnes registreringen på",
         "details_title": "Mer detaljert:",
-        "about_1lev1_title": "Hva er 1💗1?",
-        "about_1lev1_body": "1💗1 er et eget nettsted for å styre avtaler. Det kan samle og styre grupper, kalt vever, rundt enhver drøm eller ethvert mål. Innenfor en vev kan man forhandle frem avtaler og komme til en felles beslutning. Avtalene dekker alt veven gjør — fordeling av oppgaver, ressurser og inntekter.",
-        "about_fabric_title": "Verdensomspennende konsensus for frihet",
-        "about_fabric_body": "En av vevene på 1💗1 er Verdensomspennende konsensus for frihet. Målet er å samle menneskehetens enighet om fri atferd. Siden vevene på 1💗1 fungerer fritt, er enighet om den et vilkår for registrering.",
         "how_works": "Hvordan fungerer det?",
-        "step3": "Registreringen på 1💗1 åpnes rett etterpå",
-        "visit_1lev1": "Besøk 1💗1",
         "label": "Språk"
     },
     "lang": {

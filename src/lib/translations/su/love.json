@@ -57,8 +57,6 @@
         "title": "Pernyataan Kamerdékaan — {{name}}:",
         "body_1": "Abdi, {{name}}, teu hayang nganyenyeri saha waé jeung moal pernah nganyenyeri saha waé.",
         "body_2": "Sabab numutkeun abdi teu aya kakawasaan, ajén, tujuan, kapercayaan, duit atawa kapentingan anu bisa ngabenerkeun nganyenyeri manusa, kekerasan jeung paksaan ku kakuatan.",
-        "body_3_start": "Abdi, {{name}}, bakal salawasna ngawangun jeung ngajalankeun kamitraan dina platform ",
-        "body_3_end": ", sarta ngaréngsékeun béda pamadegan di jerona, ngan ku kasapukan babarengan.",
         "body_4": "Dinten ieu abdi butuh pulisi ngan ukur salaku cara pikeun ngajaga kasalametan badan abdi jeung badan jalma-jalma anu dipikanyaah ku abdi. Dina poé nalika abdi, {{name}}, jeung sakabéh pangeusi {{countries}} ngarasa aman sanajan tanpa pulisi bersenjata, sarta sakabéh jalma iwal ti abdi geus satuju pikeun silih jaga tanpa maranéhna, abdi ogé bakal satuju, sarta urang bakal hirup ku kasapukan babarengan.",
         "body_5": "Tentara ogé, dinten ieu dibutuhkeun ku abdi ngan ukur salaku cara pikeun ngajaga kasalametan badan abdi jeung badan jalma-jalma anu dipikanyaah ku abdi. Dina poé nalika abdi, {{name}}, jeung sakabéh umat manusa ngarasa aman sanajan tanpa tentara, sarta sakabéh jalma iwal ti abdi geus satuju yén sakabéh tentara di dunya sakaligus ngantunkeun pakarangna, abdi ogé bakal satuju ngantunkeun pakarang tentara {{countries}}, sarta urang bakal jadi umat manusa anu tanpa pakarang jeung merdéka.",
         "body_6": "Abdi percaya kana kahadéan dasar dina diri manusa, ku kituna abdi ngarep-ngarep jeung ngadagoan yén lamun sakabéh umat manusa satuju, kekerasan, perang jeung paksaan ku kakuatan moal deui jadi wangun komunikasi manusa.",
@@ -79,24 +77,12 @@
         "suggest_change": "usulkeun parobahan téks",
         "translate": "tarjamahkeun",
         "about": "ngeunaan kami",
-        "map": "Peta kasapukan",
-        "register": "Daptar di 1💗1"
+        "map": "Peta kasapukan"
     },
     "maze": {
         "title": "Bingung? Hayu urang jelaskeun!",
-        "site_intro": "Situs ieu téh kaca utama",
-        "agreement_name": "Kasapukan Dunya pikeun Kabébasan",
-        "is_fabric": "nyaéta \"anyaman\" anu jalan dina layanan",
-        "prerequisite": "Situs ieu ogé sarat wajib pikeun ngadaptar di",
-        "after_agreement": "Sanggeus ngeusian kasapukan jeung mencét tombol, pendaptaran bakal dibuka di",
         "details_title": "Leuwih jéntré:",
-        "about_1lev1_title": "Naon ari 1💗1?",
-        "about_1lev1_body": "1💗1 nyaéta layanan misah pikeun ngatur kasapukan. Éta bisa ngumpulkeun jeung mingpin grup anu disebut anyaman dina hiji impian atawa tujuan naon waé. Di jero anyaman, bisa badami ngeunaan kasapukan jeung nepi ka putusan babarengan. Kasapukan ngawengku sagala anu dilakukeun ku anyaman: babagi pagawéan, sumber daya jeung panghasilan.",
-        "about_fabric_title": "Kasapukan Dunya pikeun Kabébasan",
-        "about_fabric_body": "Salah sahiji anyaman di 1💗1 nyaéta Kasapukan Dunya pikeun Kabébasan. Tujuanana ngahijikeun kasapukan umat manusa ngeunaan hirup anu bébas. Kusabab anyaman di 1💗1 jalan sacara bébas, satuju kana ieu jadi sarat pendaptaran.",
         "how_works": "Kumaha cara jalanna?",
-        "step3": "Langsung, pendaptaran di 1💗1 bakal dibuka",
-        "visit_1lev1": "Datangan 1💗1",
         "label": "Basa"
     },
     "lang": {

@@ -57,8 +57,6 @@
         "title": "Itangazo ry'Ubwigenge — {{name}}:",
         "body_1": "Njyewe, {{name}}, sinshaka kugirira nabi umuntu uwo ari we wese, kandi sinzigera ngirira nabi umuntu uwo ari we wese.",
         "body_2": "Kuko uko mbibona, nta butegetsi, agaciro, intego, ukwemera, amafaranga cyangwa inyungu bishobora gutuma kugirira nabi umuntu, urugomo no guhatira abantu ku ngufu byemerwa.",
-        "body_3_start": "Njyewe, {{name}}, nzahora nshinga kandi nyobora ubufatanye bukorerwa ku rubuga ",
-        "body_3_end": ", nkanakemura ibyo tutumvikanaho muri bwo, binyuze gusa mu bwumvikane bwa bose.",
         "body_4": "Uyu munsi nkeneye polisi gusa nk'uburyo bwo kurinda umutekano w'umubiri wanjye n'uw'abantu nkunda. Ku munsi njyewe, {{name}}, n'abaturage bose ba {{countries}} tuzumva dutekanye nubwo nta bapolisi bitwaje intwaro baba bahari, kandi abandi bose uretse njye bakaba baramaze kwemera ko twitanaho tutabifashishije, nanjye nzabyemera, kandi tuzabaho mu bwumvikane.",
         "body_5": "Ingabo na zo, uyu munsi nzikeneye gusa nk'uburyo bwo kurinda umutekano w'umubiri wanjye n'uw'abantu nkunda. Ku munsi njyewe, {{name}}, n'abantu bose bo ku isi tuzumva dutekanye nubwo nta ngabo zaba zihari, kandi abandi bose uretse njye bakaba baramaze kwemera ko ingabo zose zo ku isi zirekera icyarimwe intwaro zazo, nanjye nzemera kureka intwaro z'ingabo za {{countries}}, maze tube abantu batagira intwaro kandi bafite umudendezo.",
         "body_6": "Nizera ubugwaneza bw'ibanze buri mu muntu, ni yo mpamvu nizeye kandi ntegereje ko igihe abantu bose bazaba babyemeye, urugomo, imirwano no guhatira abantu ku ngufu bizareka kuba uburyo abantu bavugana.",
@@ -79,24 +77,12 @@
         "suggest_change": "tanga igitekerezo cyo guhindura inyandiko",
         "translate": "hindura ururimi",
         "about": "abo turi bo",
-        "map": "Ikarita y'amasezerano",
-        "register": "Iyandikishe kuri 1💗1"
+        "map": "Ikarita y'amasezerano"
     },
     "maze": {
         "title": "Urayobewe? Reka tubisobanure!",
-        "site_intro": "Uru rupapuro ni urupapuro rw'ibanze rwa",
-        "agreement_name": "Ubwumvikane bw'Isi yose ku Bwisanzure",
-        "is_fabric": "ni \"fabric\" (umuryango) icungirwa kuri uru rubuga",
-        "prerequisite": "Uru rupapuro kandi ni ngombwa mbere yo kwiyandikisha kuri",
-        "after_agreement": "Numara kuzuza amasezerano no gukanda buto, kwiyandikisha bifungukira kuri",
         "details_title": "Mu buryo burambuye:",
-        "about_1lev1_title": "1💗1 ni iki?",
-        "about_1lev1_body": "1💗1 ni urubuga rwihariye rwo gucunga amasezerano. Rushobora guhuriza hamwe no gucunga amatsinda yitwa fabric ku nzozi cyangwa intego iyo ari yo yose. Muri fabric mushobora kuganira ku masezerano no kugera ku cyemezo kimwe. Amasezerano areba ibyo fabric ikora byose — kugabana imirimo, umutungo n'inyungu.",
-        "about_fabric_title": "Ubwumvikane bw'Isi yose ku Bwisanzure",
-        "about_fabric_body": "Imwe muri fabric ziri kuri 1💗1 ni Ubwumvikane bw'Isi yose ku Bwisanzure. Intego yayo ni uguhuza ubwumvikane bw'abantu ku buzima bwisanzuye. Kubera ko fabric za 1💗1 zikora mu bwisanzure, kubyemera ni ngombwa kugira ngo wiyandikishe.",
         "how_works": "Bikora bite?",
-        "step3": "Kwiyandikisha kuri 1💗1 bizahita bifunguka",
-        "visit_1lev1": "Sura 1💗1",
         "label": "Ururimi"
     },
     "lang": {

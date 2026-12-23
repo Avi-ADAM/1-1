@@ -7,7 +7,8 @@
     },
     {
       "q": "Ndinovimbisa chii chaizvo kana ndasaina?",
-      "a": "Kubva nhasi: kusambofa ndakashandisa mhirizhonga kana kumanikidza kune chero munhu, uye kugadzirisa kusawirirana nekubvumirana kwemativi ese. Iyi ndiyo chete nhanho inotanga kushanda pakarepo."
+      "a": "Kubva nhasi: kusambofa ndakashandisa mhirizhonga kana kumanikidza kune chero munhu, uye kugadzirisa kusawirirana nekubvumirana kwemativi ese. Iyi ndiyo chete nhanho inotanga kushanda pakarepo.",
+      "see": "Kuti murarame saizvozvo kubva nhasi: {{consensus}} inobatsira kusvika pakubvumirana, uye {{lev}} inobatsira kuwana mabhizinesi anofambiswa nenzira iyi."
     },
     {
       "q": "Pane chandinorega here kana ndasaina?",

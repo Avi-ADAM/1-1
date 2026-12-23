@@ -7,7 +7,8 @@
     },
     {
       "q": "Ninaahidi nini hasa ninaposaini?",
-      "a": "Kuanzia leo: kutotumia kamwe vurugu wala kulazimisha dhidi ya mtu yeyote, na kutatua tofauti kwa makubaliano ya pande zote. Hii ndiyo hatua pekee inayoanza kutumika mara moja."
+      "a": "Kuanzia leo: kutotumia kamwe vurugu wala kulazimisha dhidi ya mtu yeyote, na kutatua tofauti kwa makubaliano ya pande zote. Hii ndiyo hatua pekee inayoanza kutumika mara moja.",
+      "see": "Ili kuishi hivi kuanzia leo: {{consensus}} husaidia kufikia makubaliano, na {{lev}} hukusaidia kupata biashara zinazoendeshwa kwa njia hii."
     },
     {
       "q": "Je, ninaacha kitu chochote ninaposaini?",

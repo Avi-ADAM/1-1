@@ -57,8 +57,6 @@
         "title": "Nkwupụta Nnwere Onwe — {{name}}:",
         "body_1": "Mụ onwe m, {{name}}, achọghị imerụ mmadụ ọ bụla ahụ, agaghịkwa m emerụ mmadụ ọ bụla ahụ ma ọlị.",
         "body_2": "N'ihi na n'uche m, ọ dịghị ike ọchịchị, ụkpụrụ, ebumnobi, okwukwe, ego ma ọ bụ uru ọ bụla nwere ike ịkwado imerụ mmadụ ahụ, ime ihe ike na iji ike mmanye.",
-        "body_3_start": "Mụ onwe m, {{name}}, ga-eji naanị nkwekọrịta nke akụkụ niile na-emepụta ma na-eduzi mmekọrịta azụmahịa n'ikpo okwu ",
-        "body_3_end": " mgbe niile, na-edozikwa esemokwu dị n'ime ha.",
         "body_4": "Taa, ihe m ji achọ ndị uwe ojii bụ naanị ka ha bụrụ ụzọ e si echekwa ahụ m na ahụ ndị m hụrụ n'anya. N'ụbọchị mụ onwe m, {{name}}, na ndị bi na {{countries}} niile ga-eche na anyị nọ na nchekwa ọbụna ma ndị uwe ojii ji ngwa agha anọghị, mgbe mmadụ niile ma e wezụga m kwenyela ilekọta ibe ha na-enweghị ha, mụ onwe m ga-ekwenyekwa, anyị ga-ebikwa n'nkwekọrịta.",
         "body_5": "Ndị agha kwa, ihe m ji achọ ha taa bụ naanị ka ha bụrụ ụzọ e si echekwa ahụ m na ahụ ndị m hụrụ n'anya. N'ụbọchị mụ onwe m, {{name}}, na mmadụ niile nọ n'ụwa ga-eche na anyị nọ na nchekwa ọbụna ma ndị agha anọghị, mgbe mmadụ niile ma e wezụga m kwenyela ka ndị agha niile nke ụwa hapụ ngwa agha ha n'otu oge ahụ, mụ onwe m ga-ekwenyekwa ịhapụ ngwa agha ndị agha {{countries}}, anyị ga-aghọkwa ụmụ mmadụ na-enweghị ngwa agha ma nwere onwe ha.",
         "body_6": "Atụkwasịrị m obi n'ezi ịdị mma dị n'ime mmadụ, ya mere enwere m olileanya ma na-atụ anya na mgbe mmadụ niile kwenyere, ime ihe ike, ọgụ na iji ike mmanye agaghị abụkwa ụzọ mmadụ si akparịta ụka.",
@@ -79,24 +77,12 @@
         "suggest_change": "tụọ aro mgbanwe ederede",
         "translate": "sụgharịa",
         "about": "banyere anyị",
-        "map": "Maapụ nkwenye",
-        "register": "Debanye aha na 1💗1"
+        "map": "Maapụ nkwenye"
     },
     "maze": {
         "title": "Ọ gbagwojuru gị anya? Ka anyị kọwaa!",
-        "site_intro": "Saịtị a bụ ibe mbụ nke",
-        "agreement_name": "Nkwekọrịta Ụwa Maka Nnwere Onwe",
-        "is_fabric": "nke bụ \"akwa a kpara akpa\" na-arụ ọrụ n'ọrụ",
-        "prerequisite": "Saịtị a bụkwa ihe a ga-emerịrị tupu idebanye aha na",
-        "after_agreement": "Mgbe i dejuchara nkwekọrịta ahụ ma pịa bọtịnụ, ndebanye aha ga-emeghe na",
         "details_title": "N'ụzọ zuru ezu:",
-        "about_1lev1_title": "Gịnị bụ 1💗1?",
-        "about_1lev1_body": "1💗1 bụ ọrụ dị iche maka ijikwa nkwekọrịta. Ọ nwere ike ịchịkọta ma duzie otu a na-akpọ akwa a kpara akpa gburugburu nrọ ma ọ bụ ebumnobi ọ bụla. N'ime akwa a kpara akpa, unu nwere ike ịkparịta nkwekọrịta ma ruo mkpebi ọnụ. Nkwekọrịta ahụ gụnyere ihe niile akwa ahụ na-eme: ikesa ọrụ, akụrụngwa na ego a na-enweta.",
-        "about_fabric_title": "Nkwekọrịta Ụwa Maka Nnwere Onwe",
-        "about_fabric_body": "Otu n'ime akwa a kpara akpa na 1💗1 bụ Nkwekọrịta Ụwa Maka Nnwere Onwe. Ebumnobi ya bụ ijikọ nkwenye mmadụ niile banyere ndụ nnwere onwe. Ebe ọ bụ na akwa a kpara akpa na 1💗1 na-arụ ọrụ na nnwere onwe, ikwenye na ya bụ ihe achọrọ maka ndebanye aha.",
         "how_works": "Kedu ka o si arụ ọrụ?",
-        "step3": "Ozugbo, ndebanye aha na 1💗1 ga-emeghe",
-        "visit_1lev1": "Gaa na 1💗1",
         "label": "Asụsụ"
     },
     "lang": {

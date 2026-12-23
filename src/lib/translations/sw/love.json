@@ -57,8 +57,6 @@
         "title": "Tamko la Uhuru la {{name}}:",
         "body_1": "Mimi, {{name}}, sitaki kumdhuru mtu yeyote na sitamdhuru mtu yeyote kamwe.",
         "body_2": "Kwa sababu kwa maoni yangu hakuna mamlaka, thamani, lengo, imani, fedha wala maslahi yanayoweza kuhalalisha kumdhuru mtu, vurugu na kulazimisha kwa nguvu.",
-        "body_3_start": "Mimi, {{name}}, daima nitaanzisha na kuendesha ushirikiano kwenye jukwaa la ",
-        "body_3_end": ", na kutatua tofauti ndani yake, kwa makubaliano ya pande zote pekee.",
         "body_4": "Leo ninahitaji polisi kama njia tu ya kulinda usalama wa mwili wangu na wa watu ninaowapenda. Siku ambayo mimi, {{name}}, na wananchi wote wa {{countries}} tutajihisi salama hata bila polisi wenye silaha, na watu wote isipokuwa mimi watakuwa tayari wamekubali kulindana bila wao, mimi pia nitakubali, nasi tutaishi kwa makubaliano ya pande zote.",
         "body_5": "Jeshi pia ninalihitaji leo kama njia tu ya kulinda usalama wa mwili wangu na wa watu ninaowapenda. Siku ambayo mimi, {{name}}, na binadamu wote tutajihisi salama hata bila majeshi, na watu wote isipokuwa mimi watakuwa tayari wamekubali kwamba majeshi yote ya dunia yaache silaha zao kwa wakati mmoja, mimi pia nitakubali kuacha silaha za jeshi la {{countries}}, nasi tutakuwa binadamu wasio na silaha na walio huru.",
         "body_6": "Ninaamini wema wa msingi ulio ndani ya mwanadamu, na kwa hiyo ninatumaini na kutarajia kwamba binadamu wote watakapokubali, vurugu, mapigano na kulazimisha kwa nguvu havitakuwa tena aina ya mawasiliano ya binadamu.",
@@ -79,24 +77,12 @@
         "suggest_change": "pendekeza mabadiliko ya maandishi",
         "translate": "tafsiri",
         "about": "kuhusu",
-        "map": "Ramani ya makubaliano",
-        "register": "Jisajili 1💗1"
+        "map": "Ramani ya makubaliano"
     },
     "maze": {
         "title": "Umechanganyikiwa? Tuweke mambo sawa!",
-        "site_intro": "Ukurasa huu ni ukurasa wa mwanzo wa",
-        "agreement_name": "Maridhiano ya Dunia kwa Uhuru",
-        "is_fabric": "ambayo ni \"kitambaa\" kinachoendeshwa kwenye tovuti ya",
-        "prerequisite": "Ukurasa huu pia ni sharti la lazima kabla ya kujisajili kwenye",
-        "after_agreement": "Baada ya kukamilisha makubaliano na kubofya kitufe, usajili hufunguka kwenye",
         "details_title": "Kwa undani zaidi:",
-        "about_1lev1_title": "1💗1 ni nini?",
-        "about_1lev1_body": "1💗1 ni tovuti tofauti ya kusimamia makubaliano. Inaweza kukusanya na kuendesha vikundi vinavyoitwa \"vitambaa\" kuzunguka ndoto au lengo lolote. Ndani ya kitambaa mnaweza kujadiliana makubaliano na kufikia uamuzi wa pamoja. Makubaliano yanahusu kila kitu kitambaa kinachofanya — mgawanyo wa kazi, rasilimali na mapato.",
-        "about_fabric_title": "Maridhiano ya Dunia kwa Uhuru",
-        "about_fabric_body": "Moja ya vitambaa kwenye 1💗1 ni Maridhiano ya Dunia kwa Uhuru. Lengo lake ni kuunganisha makubaliano ya binadamu juu ya maisha huru. Kwa kuwa vitambaa kwenye 1💗1 vinaendeshwa kwa uhuru, kukubali hili ni sharti la usajili.",
         "how_works": "Inafanyaje kazi?",
-        "step3": "Usajili wa 1💗1 utafunguka mara moja baadaye",
-        "visit_1lev1": "Tembelea 1💗1",
         "label": "Lugha"
     },
     "lang": {

@@ -7,7 +7,8 @@
     },
     {
       "q": "Ano mismo ang ipinapangako ko kapag pumirma ako?",
-      "a": "Simula ngayon: hinding-hindi gagamit ng karahasan o pamimilit laban kaninuman, at aayusin ang mga hindi pagkakasundo sa pamamagitan ng mutwal na pagsang-ayon. Ito lang ang hakbang na agad na umiiral."
+      "a": "Simula ngayon: hinding-hindi gagamit ng karahasan o pamimilit laban kaninuman, at aayusin ang mga hindi pagkakasundo sa pamamagitan ng mutwal na pagsang-ayon. Ito lang ang hakbang na agad na umiiral.",
+      "see": "Para maisabuhay ito ngayon din: tumutulong ang {{consensus}} na magkasundo, at tumutulong ang {{lev}} na makahanap ng mga negosyong ganito ang pamamalakad."
     },
     {
       "q": "May isusuko ba ako kapag pumirma ako?",
