@@ -101,6 +101,20 @@ function rosette(r) {
   );
 }
 
+/** How much larger than its outline every heart of the crown is drawn. */
+const HEART = 1.25;
+
+/** The outline of a heart, 0.46 wide, its point down. */
+function heartShape() {
+  const h = new Shape();
+  h.moveTo(0, -0.2);
+  h.bezierCurveTo(-0.08, -0.12, -0.23, -0.02, -0.23, 0.11);
+  h.bezierCurveTo(-0.23, 0.22, -0.07, 0.27, 0, 0.13);
+  h.bezierCurveTo(0.07, 0.27, 0.23, 0.22, 0.23, 0.11);
+  h.bezierCurveTo(0.23, -0.02, 0.08, -0.12, 0, -0.2);
+  return h;
+}
+
 function crown(gold, pearl, gem) {
   const g = new Group();
   const add = (geometry, material) => {
@@ -170,34 +184,21 @@ function crown(gold, pearl, gem) {
     });
   }
 
-  // eight crosses
-  const arm = new Shape();
-  const X = 0.25;
-  arm.moveTo(0.045, 0.045);
-  arm.quadraticCurveTo(0.1, 0.12, 0.15, X);
-  arm.quadraticCurveTo(0, X + 0.05, -0.15, X);
-  arm.quadraticCurveTo(-0.1, 0.12, -0.045, 0.045);
-  arm.quadraticCurveTo(-0.12, 0.1, -X, 0.14);
-  arm.quadraticCurveTo(-X - 0.04, 0, -X, -0.14);
-  arm.quadraticCurveTo(-0.12, -0.1, -0.045, -0.045);
-  arm.quadraticCurveTo(-0.1, -0.12, -0.13, -X);
-  arm.lineTo(0.13, -X);
-  arm.quadraticCurveTo(0.1, -0.12, 0.045, -0.045);
-  arm.quadraticCurveTo(0.12, -0.1, X, -0.14);
-  arm.quadraticCurveTo(X + 0.04, 0, X, 0.14);
-  arm.quadraticCurveTo(0.12, 0.1, 0.045, 0.045);
-  const cross = new ExtrudeGeometry(arm, {
+  // eight golden hearts, each at the foot of its arch
+  const goldHeart = new ExtrudeGeometry(heartShape(), {
     depth: 0.03,
     bevelEnabled: true,
-    bevelSize: 0.022,
-    bevelThickness: 0.035,
-    bevelSegments: 3,
-    curveSegments: 7
+    bevelSize: 0.06,
+    bevelThickness: 0.06,
+    bevelOffset: -0.04,
+    bevelSegments: 5,
+    curveSegments: 12
   });
-  const crosses = [];
+  goldHeart.scale(HEART, HEART, 1);
+  const hearts = [];
   const pearls = [];
   for (let i = 0; i < 8; i++) {
-    crosses.push({ at: around(i, 8, 1.12, 0.5) });
+    hearts.push({ at: around(i, 8, 1.12, 0.51) });
     stones.push({
       at: around(i, 8, 1.21, 0.5),
       scale: [0.082, 0.1, 0.06],
@@ -205,12 +206,15 @@ function crown(gold, pearl, gem) {
     });
     pearls.push({ at: around(i, 8, 1.13, 0.42, 0.5), scale: [1.05, 1.05, 1.05] });
   }
-  instances(cross, gold, crosses);
+  instances(goldHeart, gold, hearts);
 
-  // scallops carrying the pearl between two crosses
+  // scallops carrying the pearl from one heart to the next, their ends behind
+  // the hearts
   const scallop = [];
-  for (let i = 0; i < 8; i++) scallop.push({ at: around(i, 8, 1.09, 0.36, 0.5) });
-  instances(new TorusGeometry(0.17, 0.028, 8, 20, Math.PI), gold, scallop.map((s) => ({ ...s, roll: Math.PI })));
+  for (let i = 0; i < 8; i++) {
+    scallop.push({ at: around(i, 8, 1.09, 0.4, 0.5), scale: [1.75, 0.95, 1], roll: Math.PI });
+  }
+  instances(new TorusGeometry(0.17, 0.028, 8, 20, Math.PI), gold, scallop);
 
   // four full arches, dipping at the middle, each beaded with pearls
   for (let i = 0; i < 8; i++) {
@@ -234,13 +238,7 @@ function crown(gold, pearl, gem) {
 
   // and a heart on top
   add(new SphereGeometry(0.1, 20, 14), gold).position.y = 1.43;
-  const h = new Shape();
-  h.moveTo(0, -0.2);
-  h.bezierCurveTo(-0.08, -0.12, -0.23, -0.02, -0.23, 0.11);
-  h.bezierCurveTo(-0.23, 0.22, -0.07, 0.27, 0, 0.13);
-  h.bezierCurveTo(0.07, 0.27, 0.23, 0.22, 0.23, 0.11);
-  h.bezierCurveTo(0.23, -0.02, 0.08, -0.12, 0, -0.2);
-  const heart = new ExtrudeGeometry(h, {
+  const heart = new ExtrudeGeometry(heartShape(), {
     depth: 0.01,
     bevelEnabled: true,
     bevelSize: 0.07,
@@ -250,7 +248,7 @@ function crown(gold, pearl, gem) {
     curveSegments: 18
   });
   heart.translate(0, 0, -0.005);
-  heart.scale(1.25, 1.25, 1.25);
+  heart.scale(HEART, HEART, HEART);
   const top = add(heart, matcap(heartMatcap()));
   top.position.y = 1.78;
   return g;

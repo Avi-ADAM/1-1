@@ -161,9 +161,6 @@
       );
   }
   const vars = { name: NAME, countries: PLACE };
-  let title = $derived(
-    name.trim() ? $t('love.declaration.title', { name: name.trim() }) : $t('love.declaration.title_empty')
-  );
 
   // The home page's card carries an emoji after its title.
   let plainTitle = $derived($t('love.card_agreement_title').replace(/\p{Extended_Pictographic}|\uFE0F/gu, '').trim());
@@ -522,7 +519,7 @@
 
   <div class="spread">
     <article class="deed" id="declaration">
-      <h2>{title}</h2>
+      <h2>{$t('love.declaration.title_empty')}</h2>
 
       <ol>
         <li>
