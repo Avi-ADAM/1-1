@@ -4,7 +4,7 @@
     "nonviolence_pledge": ["peace pledge", "non-violence pledge", "non violence"],
     "world_peace_petition": ["petition for world peace", "petition for peace", "world peace pledge"],
     "sign_for_peace": ["sign for peace", "sign the peace pledge"],
-    "how_to_help_peace": ["contribute to world peace", "how to help world peace"],
+    "how_to_help_peace": ["world peace", "contribute to world peace", "how to help world peace"],
     "non_coercion": ["non-coercion", "non aggression principle", "freedom and security"],
     "peace_movement": ["peace movement"],
     "peace_map": ["peace map"],
@@ -13,8 +13,8 @@
   "local": ["world peace"],
   "pages": {
     "/": {
-      "title": "Declaration of Peace: a Personal Non-Violence Pledge | 1💗1",
-      "description": "A declaration of peace anyone can join: a personal pledge of non-violence and non-coercion, signed by people across the world. Your step toward world peace."
+      "title": "World Peace: a Declaration of Peace Anyone Can Sign | 1💗1",
+      "description": "World peace starts with one step: yours. A declaration of peace anyone can join, a personal pledge of non-violence and non-coercion, in your own language."
     },
     "/hascama": {
       "title": "Sign for Peace: the World Peace Pledge | 1💗1",

@@ -1254,6 +1254,8 @@
     return row ? decodeURIComponent(row.split('=')[1]) : '';
   }
 
+  /** The form api/chezin accepts as the inviter. */
+  const isSignerId = (/** @type {string} */ id) => /^\d{1,12}$/.test(id);
   let signerId = $state('');
   let origin = $state('https://www.1lev1.com');
   let registerHref = $state('https://www.1lev1.com');
@@ -1265,7 +1267,14 @@
       linkos = localStorage.getItem('linkos') || '';
     } catch {}
     const fromLinkos = new URLSearchParams(linkos).get('id') || '';
-    signerId = String(get(fpval) || readCookie('fpval') || fromLinkos || '');
+    signerId = [get(fpval), readCookie('fpval'), fromLinkos].map((v) => String(v ?? '')).find(isSignerId) ?? '';
+    // Signed on www or a sister site: only the server can read that cookie.
+    if (!signerId) {
+      fetch('/api/signer')
+        .then((r) => r.json())
+        .then(({ id }) => (signerId = id ?? ''))
+        .catch(() => {});
+    }
     if (linkos) registerHref = `https://www.1lev1.com/hascama?${linkos}`;
     try {
       shares = Number(localStorage.getItem('sharesSent')) || 0;
@@ -1278,7 +1287,7 @@
   let link = $derived(
     `${origin}/hascama?` +
       new URLSearchParams({
-        ...(/^[\w-]+$/.test(signerId) ? { by: signerId } : {}),
+        ...(signerId ? { by: signerId } : {}),
         lang: $lang
       }).toString()
   );

@@ -97,6 +97,12 @@
       contriesi.set(array);
       regHelper.set(1);
       fpval.set(page.url.searchParams.get('id'));
+      // Kept as signing here keeps it, so the personal link still has its id next time.
+      if (page.url.searchParams.get('id')) {
+        try {
+          localStorage.setItem('linkos', page.url.search.slice(1));
+        } catch {}
+      }
       console.log(x, kvar, user, $contriesi);
     }
     if (document.cookie) {
