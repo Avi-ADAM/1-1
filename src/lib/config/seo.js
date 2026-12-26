@@ -70,6 +70,12 @@ const ABOUT = Object.fromEntries(
   ).map(([path, json]) => [path.split('/').at(-2), json])
 );
 
+/** `base.json`: the page at /base. Hebrew only so far, see PAGE_LOCALES. */
+const BASE = import.meta.glob('../translations/*/base.json', { eager: true, import: 'default' });
+
+/** Pages that exist in some of the languages only. @type {Record<string, string[]>} */
+const PAGE_LOCALES = { '/base': ['he'] };
+
 /** `quotes.json` for every locale: the page titles of /quotes. */
 const QUOTES = Object.fromEntries(
   Object.entries(
@@ -178,7 +184,11 @@ const PAGES = {
   '/quotes': (c, a, q) => ({
     title: `${q.ui.page_title} | ${c.site_title}`,
     description: q.ui.page_lead
-  })
+  }),
+  '/base': (c) => {
+    const base = /** @type {any} */ (BASE['../translations/he/base.json']);
+    return { title: `${base.title} | ${c.site_title}`, description: base.description };
+  }
 };
 
 /**
@@ -208,13 +218,14 @@ export function localeUrl(path, code) {
  * @param {string} path a path already through `canonicalPath`
  */
 export function alternates(path) {
+  const only = PAGE_LOCALES[path];
   return [
-    ...LANGUAGES.map(({ code }) => ({
+    ...LANGUAGES.filter(({ code }) => !only || only.includes(code)).map(({ code }) => ({
       hreflang: code,
       ogLocale: ogLocale(code),
       href: localeUrl(path, code)
     })),
-    { hreflang: 'x-default', href: localeUrl(path, BARE_URL_LOCALE) }
+    { hreflang: 'x-default', href: localeUrl(path, only ? only[0] : BARE_URL_LOCALE) }
   ];
 }
 
