@@ -174,7 +174,7 @@
         {#if !result.manual}<p class="fine">{c.own.ai}</p>{/if}
         {#each result.rows as r (r.id)}
           <div class="part">
-            <p class="line"><Line line={lineOf(base.text.parts, r.id)} name={c.me} /></p>
+            <p class="say"><Line line={lineOf(base.text.parts, r.id)} name={c.me} /></p>
             {#if r.stand}
               <p class="stand {r.stand}">{c.own.stand[r.stand]}</p>
               {#if r.quote}<q class="hand">{r.quote}</q>{/if}
@@ -202,7 +202,7 @@
         {#if result.offer && (other.length || yes === POINTS.length)}
           <div class="part">
             <p><b>{other.length ? c.own.change : c.own.change_also}</b></p>
-            <p class="line"><Line line={lineOf(base.text.parts, result.offer.point, { ...result.offer, words: offerWords })} name={c.me} /></p>
+            <p class="say"><Line line={lineOf(base.text.parts, result.offer.point, { ...result.offer, words: offerWords })} name={c.me} /></p>
             {#if offered}<p>{c.own.proposed}</p>
             {:else}
               <label for="own-offer">{c.own.change_words}</label>
@@ -360,11 +360,11 @@
     padding-top: 14px;
     border-top: 1px solid #d9c391;
   }
-  .own .line,
-  .own .line :global(*) {
+  .own .say,
+  .own .say :global(*) {
     font-family: 'David', 'Bellefair', serif;
   }
-  .line {
+  .say {
     font-size: 21px;
     line-height: 1.5;
   }

@@ -69,7 +69,7 @@
   {#each offers as o (o.id)}
     {@const a = answers[o.id] ?? {}}
     <div class="offer">
-      <p class="line"><Line line={lineOf(base.text.parts, o.point, o)} name={c.me} /></p>
+      <p class="say"><Line line={lineOf(base.text.parts, o.point, o)} name={c.me} /></p>
       {#if o.sameMeaning}<p class="fine">{c.sheet.same}</p>{/if}
       <div class="q"><span>{c.sheet.say}</span><Pick label={c.sheet.say} options={YES_NO} value={a.say} choose={(v) => answer(o.id, 'say', v)} /></div>
       <div class="q"><span>{c.sheet.hear}</span><Pick label={c.sheet.hear} options={YES_NO} value={a.hear} choose={(v) => answer(o.id, 'hear', v)} /></div>
@@ -131,7 +131,7 @@
     border-radius: 14px;
     padding: 14px;
   }
-  .line {
+  .say {
     font: 500 21px/1.5 'David', 'Bellefair', serif;
   }
   .q {
