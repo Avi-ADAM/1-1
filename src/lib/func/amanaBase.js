@@ -8,7 +8,7 @@
 /**
  * @typedef {'harm' | 'coerce' | 'consent'} Point
  * @typedef {{ t: string, i: Point, w?: string, s?: 'name' }} Part
- * @typedef {{ id: string, kind: 'swap' | 'drop' | 'add' | 'whole', point: Point, part: string | null, words: string, sameMeaning: boolean }} Offer
+ * @typedef {{ id: string, kind: 'swap' | 'drop' | 'add' | 'whole', point: Point, part: string | null, words: string, sameMeaning: boolean, draft?: boolean }} Offer
  * @typedef {{ signed: number, no: number, defence: number, points: Record<Point, { no: number, defence: number }> }} Counts
  * @typedef {{
  *   open: true, text: { id: string, lang: string, parts: Part[], number: number }, counts: Counts,
@@ -25,6 +25,8 @@ const API = import.meta.env.VITE_AMANA_API || 'https://www.1lev1.com/api/amana';
 export const POINTS = ['harm', 'coerce', 'consent'];
 /** Points where "only because of defending the body" is an answer. @type {Point[]} */
 export const DEFENCE_POINTS = ['harm', 'coerce'];
+/** In a whole line: where the name stands. The same as NAME_SLOT in 1.0's src/lib/amana/base.ts. */
+const NAME_SLOT = '{name}';
 /** Words that can be put differently but not taken out. */
 export const KEPT = ['harm', 'coerce', 'consent'];
 
@@ -38,6 +40,32 @@ export const FIRST = [
 ].map(([i, t, w, slot]) => /** @type {Part} */ (slot ? { i, t, s: 'name' } : w ? { i, t, w } : { i, t }));
 
 /**
+ * What stands before a new wording of a whole line: "I, (name), " in the line with
+ * the name, nothing in the others.
+ * @param {Part[]} parts @param {Point} point @returns {Part[]}
+ */
+export function openingOf(parts, point) {
+  const line = parts.filter((p) => p.i === point);
+  const slot = line.findIndex((p) => p.s);
+  // The comma after the name belongs to it.
+  return slot < 0 ? [] : line.slice(0, line[slot + 1] && !line[slot + 1].w ? slot + 2 : slot + 1);
+}
+
+/** @param {Part[]} parts @param {Point} point @param {string} words @returns {(Part & { mark?: 'new' })[]} */
+function wholeLine(parts, point, words) {
+  const line = parts.filter((p) => p.i === point);
+  const opening = openingOf(parts, point);
+  const piece = (/** @type {string} */ t) => ({ i: point, t, mark: /** @type {const} */ ('new') });
+  // Something put before the line, which itself stays: only that is new.
+  const today = line.map((p) => (p.s ? NAME_SLOT : p.t)).join('');
+  if (words.endsWith(today)) return [piece(words.slice(0, -today.length)), ...line].filter((p) => p.t || p.s);
+  if (!opening.length) return [piece(words)];
+  const at = words.indexOf(NAME_SLOT);
+  if (at < 0) return [...opening, piece(words)];
+  return [piece(words.slice(0, at)), { i: point, t: '', s: 'name' }, piece(words.slice(at + NAME_SLOT.length))].filter((p) => p.t || p.s);
+}
+
+/**
  * One line, as pieces to show. With `offer`, the change stands in its place, marked.
  * @param {Part[]} parts
  * @param {Point} point
@@ -47,11 +75,16 @@ export const FIRST = [
 export function lineOf(parts, point, offer = null) {
   const line = parts.filter((p) => p.i === point);
   if (!offer) return line;
-  if (offer.kind === 'whole') return [{ i: point, t: offer.words, mark: 'new' }];
+  if (offer.kind === 'whole') return wholeLine(parts, point, offer.words);
   if (offer.kind === 'swap' || offer.kind === 'drop')
-    return line.map((p) =>
-      p.w && p.w === offer.part ? { i: point, t: offer.kind === 'drop' ? p.t : offer.words, mark: offer.kind === 'drop' ? 'out' : 'new' } : p
-    );
+    return line.flatMap((p) => {
+      if (!p.w || p.w !== offer.part) return [p];
+      if (offer.kind === 'drop') return [{ i: point, t: p.t, mark: 'out' }];
+      // Words added after the ones that are there: only they are new.
+      const kept = offer.words.startsWith(p.t) && /^[\s,:]/.test(offer.words.slice(p.t.length)) ? /^.[\s]?/.exec(offer.words.slice(p.t.length))[0] : null;
+      if (kept === null) return [{ i: point, t: offer.words, mark: 'new' }];
+      return [{ i: point, t: p.t + kept }, { i: point, t: offer.words.slice(p.t.length + kept.length), mark: 'new' }];
+    });
   // One more reason: after the last one of the list, which stops being the last.
   const last = line.findIndex((p) => p.w === 'interest');
   if (last < 1) return [...line, { i: point, t: ' ' }, { i: point, t: offer.words, mark: 'new' }];
