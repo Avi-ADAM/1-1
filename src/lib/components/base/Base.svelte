@@ -177,7 +177,7 @@
           {#each POINTS as p (p)}
             {@const d = draft[p] ?? {}}
             <div class="card">
-              <p class="line"><Line line={lineOf(parts, p)} name={c.me} touch={d.v === 'n' ? touch : null} /></p>
+              <p class="say"><Line line={lineOf(parts, p)} name={c.me} touch={d.v === 'n' ? touch : null} /></p>
               <Pick label={c.points[p]} options={YES_NO} value={d.v} choose={(v) => (draft[p] = { ...d, v })} />
               {#if d.v === 'n'}
                 <p>{c.no.what}</p>
@@ -460,11 +460,11 @@
   .card .fine {
     color: var(--soft);
   }
-  .base .line,
-  .base .line :global(*) {
+  .base .say,
+  .base .say :global(*) {
     font-family: var(--text);
   }
-  .line {
+  .say {
     font-size: 21px;
     line-height: 1.5;
   }

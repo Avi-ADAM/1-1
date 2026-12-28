@@ -1,7 +1,7 @@
 <script>
-  // What people offer in place of one word, or of a whole line, and a place to
-  // offer something else. A person reads every offer before it is shown.
-  import { KEPT, lineOf, tellBase } from '$lib/func/amanaBase.js';
+  // What is offered for one line, first what touches the word that was pressed, and
+  // a place to offer something else. A person reads every offer before it is shown.
+  import { KEPT, lineOf, openingOf, tellBase } from '$lib/func/amanaBase.js';
   import { fill } from './words.js';
   import Line from './Line.svelte';
   import Pick from './Pick.svelte';
@@ -19,11 +19,11 @@
 
   let word = $derived(at.kind === 'word' ? base.text.parts.find((p) => p.w === at.part) : null);
   let title = $derived(word ? `"${word.t}"` : at.kind === 'add' ? c.sheet.add : c.sheet.rewrite);
-  let offers = $derived(
-    base.offers.filter((o) =>
-      at.kind === 'word' ? o.part === at.part : at.kind === 'add' ? o.kind === 'add' : o.kind === 'whole' && o.point === at.point
-    )
-  );
+  let point = $derived(at.kind === 'whole' ? at.point : at.kind === 'add' ? 'coerce' : word?.i);
+  let line = $derived(base.offers.filter((o) => o.point === point));
+  let here = $derived(line.filter((o) => (at.kind === 'word' ? o.part === at.part : o.kind === at.kind)));
+  let more = $derived(line.filter((o) => !here.includes(o)));
+  let opening = $derived(at.kind === 'whole' ? openingOf(base.text.parts, at.point) : []);
   let kept = $derived(at.kind === 'word' && KEPT.includes(at.part));
 
   /** @type {Record<string, { say?: string, hear?: string, tally?: { answers: number, say: number | null, hear: number | null }, error?: string }>} */
@@ -63,27 +63,29 @@
   const YES_NO = /** @type {[string, string][]} */ ([['y', c.no.yes], ['n', c.no.no]]);
 </script>
 
+{#snippet card(/** @type {import('$lib/func/amanaBase.js').Offer} */ o)}
+  {@const a = answers[o.id] ?? {}}
+  <div class="offer">
+    <p class="say"><Line line={lineOf(base.text.parts, o.point, o)} name={c.me} /></p>
+    {#if o.draft}<p class="fine">{c.sheet.draft}</p>{/if}
+    {#if o.sameMeaning}<p class="fine">{c.sheet.same}</p>{/if}
+    <div class="q"><span>{c.sheet.say}</span><Pick label={c.sheet.say} options={YES_NO} value={a.say} choose={(v) => answer(o.id, 'say', v)} /></div>
+    <div class="q"><span>{c.sheet.hear}</span><Pick label={c.sheet.hear} options={YES_NO} value={a.hear} choose={(v) => answer(o.id, 'hear', v)} /></div>
+    <p class="fine" aria-live="polite">
+      {#if a.error}{a.error}
+      {:else if !a.tally}{c.sheet.closed}
+      {:else if a.tally.say == null || a.tally.hear == null}{fill(c.sheet.few, { n: a.tally.answers })}
+      {:else}{fill(c.sheet.tally, { say: a.tally.say, hear: a.tally.hear, n: a.tally.answers })}
+        {#if a.tally.say - a.tally.hear >= 30}{c.sheet.cheap}{/if}
+      {/if}
+    </p>
+  </div>
+{/snippet}
+
 <div class="sheet">
   <h2>{title}</h2>
-  {#if !offers.length}<p>{c.sheet.empty}</p>{/if}
-  {#each offers as o (o.id)}
-    {@const a = answers[o.id] ?? {}}
-    <div class="offer">
-      <p class="line"><Line line={lineOf(base.text.parts, o.point, o)} name={c.me} /></p>
-      {#if o.sameMeaning}<p class="fine">{c.sheet.same}</p>{/if}
-      <div class="q"><span>{c.sheet.say}</span><Pick label={c.sheet.say} options={YES_NO} value={a.say} choose={(v) => answer(o.id, 'say', v)} /></div>
-      <div class="q"><span>{c.sheet.hear}</span><Pick label={c.sheet.hear} options={YES_NO} value={a.hear} choose={(v) => answer(o.id, 'hear', v)} /></div>
-      <p class="fine" aria-live="polite">
-        {#if a.error}{a.error}
-        {:else if !a.tally}{c.sheet.closed}
-        {:else if a.tally.say == null || a.tally.hear == null}{fill(c.sheet.few, { n: a.tally.answers })}
-        {:else}{fill(c.sheet.tally, { say: a.tally.say, hear: a.tally.hear, n: a.tally.answers })}
-          {#if a.tally.say - a.tally.hear >= 30}{c.sheet.cheap}{/if}
-        {/if}
-      </p>
-    </div>
-  {/each}
-
+  {#if !here.length}<p>{c.sheet.empty}</p>{/if}
+  {#each here as o (o.id)}{@render card(o)}{/each}
   <form
     class="offer"
     onsubmit={(e) => {
@@ -92,6 +94,7 @@
     }}
   >
     <label for="base-offer">{at.kind === 'word' ? c.sheet.other_word : at.kind === 'add' ? c.sheet.other_reason : c.sheet.other_line}</label>
+    {#if opening.length}<p class="say"><Line line={opening} name={c.me} /></p>{/if}
     <input id="base-offer" bind:value={words} maxlength="160" autocomplete="off" />
     <button class="send" type="submit" disabled={sending}>{sending ? c.sending : c.sheet.offer}</button>
     {#if at.kind === 'word'}
@@ -101,6 +104,10 @@
     <p role="status">{said}</p>
   </form>
   <p class="fine">{c.sheet.whole}</p>
+  {#if more.length}
+    <h3>{c.sheet.more}</h3>
+    {#each more as o (o.id)}{@render card(o)}{/each}
+  {/if}
 </div>
 
 <style>
@@ -115,11 +122,23 @@
     color: #2a1708;
     font: 17px/1.5 'Heebo', system-ui, sans-serif;
   }
-  h2 {
+  /* app.postcss sets a face on bare elements */
+  .sheet :is(h2, h3, p, div, span, label) {
+    font-family: inherit;
+  }
+  h2,
+  h3 {
     margin: 0;
-    padding-inline-end: 44px;
+    background: none;
     font-size: 24px;
     font-weight: 700;
+  }
+  h2 {
+    padding-inline-end: 44px;
+  }
+  h3 {
+    margin-top: 8px;
+    font-size: 20px;
   }
   p {
     margin: 0;
@@ -131,7 +150,7 @@
     border-radius: 14px;
     padding: 14px;
   }
-  .line {
+  .sheet .say {
     font: 500 21px/1.5 'David', 'Bellefair', serif;
   }
   .q {
