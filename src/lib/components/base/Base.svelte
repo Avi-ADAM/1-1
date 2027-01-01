@@ -4,11 +4,12 @@
   // keeps nothing itself: what was answered, and every number, is the server's.
   import { onMount, tick } from 'svelte';
   import { lhref } from '$lib/func/lhref.js';
-  import { DEFENCE_POINTS, FIRST, POINTS, lineOf, loadBase, tellBase } from '$lib/func/amanaBase.js';
+  import { FIRST, POINTS, lineOf, loadBase, tellBase } from '$lib/func/amanaBase.js';
   import Modal from '$lib/components/agreement/Modal.svelte';
   import Line from './Line.svelte';
   import Pick from './Pick.svelte';
   import WordSheet from './WordSheet.svelte';
+  import Wording from './Wording.svelte';
   import OwnWords from './OwnWords.svelte';
   import { fill, num } from './words.js';
   import c from '$lib/translations/he/base.json';
@@ -36,7 +37,7 @@
   let name = $state('');
   let busy = $state(false);
   let message = $state('');
-  /** @type {Record<string, { v?: string, defence?: boolean, stop?: string }>} */
+  /** `others`: the other wordings of the line are in view. @type {Record<string, { v?: string, others?: boolean, stop?: string }>} */
   let draft = $state({});
 
   /** @type {HTMLInputElement | undefined} */
@@ -77,7 +78,7 @@
   }
 
   function choose() {
-    draft = Object.fromEntries(mineNo.map((p) => [p, { v: 'n', defence: base?.mine.no[p] === 'defence' }]));
+    draft = Object.fromEntries(mineNo.map((p) => [p, { v: 'n', others: true }]));
     choosing = true;
     message = '';
   }
@@ -90,7 +91,7 @@
     }
     const ok = await tell({
       action: 'no',
-      no: Object.fromEntries(no.map((p) => [p, { because: draft[p].defence ? 'defence' : 'other', stop: draft[p].stop ?? '' }]))
+      no: Object.fromEntries(no.map((p) => [p, { because: 'other', stop: draft[p].stop ?? '' }]))
     });
     if (ok) choosing = editing = returning = false;
   }
@@ -110,7 +111,7 @@
   let answered = $derived(!!signed || (mineNo.length > 0 && !choosing && !returning));
   let counts = $derived(base?.counts ?? null);
   let all = $derived(counts ? counts.signed + counts.no : 0);
-  const YES_NO = /** @type {[string, string][]} */ ([['y', c.no.yes], ['n', c.no.no]]);
+  const FITS = /** @type {[string, string][]} */ ([['y', c.no.fits], ['n', c.no.fits_not]]);
 </script>
 
 {#snippet bar(/** @type {string} */ words, /** @type {number} */ n, /** @type {string} */ tone)}
@@ -123,7 +124,7 @@
 <main class="base" dir="rtl" lang="he">
   <section class="stage" bind:this={stage}>
     <div class="in">
-      {#if !answered}<h1>{c.ask}</h1>{/if}
+      {#if !answered || choosing}<h1>{choosing ? c.no.which : c.ask}</h1>{/if}
 
       {#if !choosing}
         <div class="scroll">
@@ -173,22 +174,27 @@
           <a class="big" href={lhref('/hascama')}>{c.to_full}</a>
           {#if server.why === 'down'}<button type="button" class="ghost" onclick={load}>{c.closed.again}</button>{/if}
         {:else if choosing}
-          <h2>{c.no.which}</h2>
           {#each POINTS as p (p)}
             {@const d = draft[p] ?? {}}
+            {@const others = base?.offers.filter((o) => o.point === p) ?? []}
+            {@const drafts = others.every((o) => o.draft)}
             <div class="card">
               <p class="say"><Line line={lineOf(parts, p)} name={c.me} touch={d.v === 'n' ? touch : null} /></p>
-              <Pick label={c.points[p]} options={YES_NO} value={d.v} choose={(v) => (draft[p] = { ...d, v })} />
+              <Pick label={c.points[p]} options={FITS} value={d.v} choose={(v) => ((draft[p] = { ...d, v, others: d.others || v === 'n' }), (message = ''))} />
+              {#if others.length && !d.others}
+                <button type="button" class="link" onclick={() => (draft[p] = { ...d, others: true })}>{fill(c.no.others, { n: others.length })}</button>
+              {:else if others.length && base}
+                <p><b>{c.no.maybe}</b></p>
+                {#if drafts}<p class="fine">{c.no.drafts}</p>{/if}
+                {#each others as o (o.id)}<Wording {base} offer={o} {problem} from={!drafts} />{/each}
+              {/if}
               {#if d.v === 'n'}
-                <p>{c.no.what}</p>
                 <div class="chips">
-                  {#if DEFENCE_POINTS.includes(p)}
-                    <button type="button" class="chip dark" aria-pressed={!!d.defence} onclick={() => (draft[p] = { ...d, defence: !d.defence })}>{c.no.defence}</button>
-                  {/if}
-                  <button type="button" class="chip dark" onclick={() => look({ kind: 'whole', point: p })}>{c.no.rewrite}</button>
+                  <button type="button" class="chip" onclick={() => look({ kind: 'whole', point: p })}>{c.no.own}</button>
                 </div>
-                {#if d.defence}<p class="fine">{c.no.defence_means} {c.no.defence_apart}</p>{/if}
-                <textarea rows="2" maxlength="300" aria-label={c.no.words} placeholder={c.no.words} value={d.stop ?? ''} oninput={(e) => (draft[p] = { ...d, stop: e.currentTarget.value })}></textarea>
+                <p class="fine">{c.no.touch}</p>
+                <label for="stop-{p}">{c.no.stop}</label>
+                <textarea id="stop-{p}" rows="2" maxlength="300" placeholder={c.no.stop_how} value={d.stop ?? ''} oninput={(e) => (draft[p] = { ...d, stop: e.currentTarget.value })}></textarea>
               {/if}
             </div>
           {/each}
@@ -205,8 +211,8 @@
           <p class="error" role="status">{message}</p>
         {:else if !start}
           <h2>{c.answered.title}</h2>
-          <p>{fill(c.answered.body, { list: mineNo.map((p) => `"${c.points[p]}"${base?.mine.no[p] === 'defence' ? `, ${c.answered.because}` : ''}`).join(c.answered.and) })}</p>
-          {#if mineNo.every((p) => base?.mine.no[p] === 'defence')}<p>{c.answered.defence}</p>{/if}
+          <p>{c.answered.body}</p>
+          {#each mineNo as p (p)}<p class="say"><Line line={lineOf(parts, p)} name={c.me} /></p>{/each}
           <button type="button" class="ghost" onclick={choose}>{c.answered.change}</button>
           <button type="button" class="link" onclick={() => ((returning = true), tick().then(() => nameField?.focus()))}>{c.yes}</button>
           <p class="error" role="status">{message}</p>
@@ -233,17 +239,15 @@
           <h2>{c.numbers.title}</h2>
           <div class="bars">
             {@render bar(c.numbers.signed, counts.signed, 'yes')}
-            {@render bar(c.numbers.defence, counts.defence, 'defence')}
-            {@render bar(c.numbers.other, counts.no - counts.defence, 'no')}
+            {@render bar(c.numbers.no, counts.no, 'no')}
           </div>
           <h3>{c.numbers.where}</h3>
           <div class="bars">
-            {#each POINTS as p (p)}
-              {@const n = counts.points[p]}
-              {@render bar(n.defence ? `${c.points[p]}, ${fill(c.numbers.of_defence, { n: num(n.defence) })}` : c.points[p], n.no, 'no')}
+            {#each POINTS as p, i (p)}
+              {@render bar(fill(c.numbers.line, { n: i + 1, point: c.points[p] }), counts.points[p].no, 'no')}
             {/each}
           </div>
-          <p class="soft">{c.no.defence_means} {c.numbers.self}</p>
+          <p class="soft">{c.numbers.self}</p>
         {:else}
           <p>{c.numbers.later}</p>
         {/if}
@@ -491,6 +495,9 @@
     background: var(--ink);
     color: var(--light);
   }
+  label {
+    font-weight: 700;
+  }
   textarea {
     width: 100%;
     min-height: 48px;
@@ -534,9 +541,6 @@
   }
   .bar u.yes {
     background: var(--red);
-  }
-  .bar u.defence {
-    background: #a07a1e;
   }
   .soft {
     font-size: 15px;
