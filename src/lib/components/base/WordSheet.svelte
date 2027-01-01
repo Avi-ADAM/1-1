@@ -1,10 +1,10 @@
 <script>
   // What is offered for one line, first what touches the word that was pressed, and
   // a place to offer something else. A person reads every offer before it is shown.
-  import { KEPT, lineOf, openingOf, tellBase } from '$lib/func/amanaBase.js';
+  import { KEPT, openingOf, tellBase } from '$lib/func/amanaBase.js';
   import { fill } from './words.js';
   import Line from './Line.svelte';
-  import Pick from './Pick.svelte';
+  import Wording from './Wording.svelte';
   import c from '$lib/translations/he/base.json';
 
   /**
@@ -26,22 +26,6 @@
   let opening = $derived(at.kind === 'whole' ? openingOf(base.text.parts, at.point) : []);
   let kept = $derived(at.kind === 'word' && KEPT.includes(at.part));
 
-  /** @type {Record<string, { say?: string, hear?: string, tally?: { answers: number, say: number | null, hear: number | null }, error?: string }>} */
-  let answers = $state({});
-  async function answer(/** @type {string} */ id, /** @type {'say' | 'hear'} */ which, /** @type {string} */ v) {
-    const a = (answers[id] ??= {});
-    a[which] = v;
-    const { say, hear } = a;
-    if (!say || !hear) return;
-    try {
-      const { tally } = await tellBase(base, { action: 'judge', offer: id, say: say === 'y', hear: hear === 'y' });
-      a.tally = tally;
-      a.error = '';
-    } catch (e) {
-      a.error = problem(e?.code);
-    }
-  }
-
   let words = $state('');
   let sending = $state(false);
   let said = $state('');
@@ -60,32 +44,12 @@
       sending = false;
     }
   }
-  const YES_NO = /** @type {[string, string][]} */ ([['y', c.no.yes], ['n', c.no.no]]);
 </script>
-
-{#snippet card(/** @type {import('$lib/func/amanaBase.js').Offer} */ o)}
-  {@const a = answers[o.id] ?? {}}
-  <div class="offer">
-    <p class="say"><Line line={lineOf(base.text.parts, o.point, o)} name={c.me} /></p>
-    {#if o.draft}<p class="fine">{c.sheet.draft}</p>{/if}
-    {#if o.sameMeaning}<p class="fine">{c.sheet.same}</p>{/if}
-    <div class="q"><span>{c.sheet.say}</span><Pick label={c.sheet.say} options={YES_NO} value={a.say} choose={(v) => answer(o.id, 'say', v)} /></div>
-    <div class="q"><span>{c.sheet.hear}</span><Pick label={c.sheet.hear} options={YES_NO} value={a.hear} choose={(v) => answer(o.id, 'hear', v)} /></div>
-    <p class="fine" aria-live="polite">
-      {#if a.error}{a.error}
-      {:else if !a.tally}{c.sheet.closed}
-      {:else if a.tally.say == null || a.tally.hear == null}{fill(c.sheet.few, { n: a.tally.answers })}
-      {:else}{fill(c.sheet.tally, { say: a.tally.say, hear: a.tally.hear, n: a.tally.answers })}
-        {#if a.tally.say - a.tally.hear >= 30}{c.sheet.cheap}{/if}
-      {/if}
-    </p>
-  </div>
-{/snippet}
 
 <div class="sheet">
   <h2>{title}</h2>
   {#if !here.length}<p>{c.sheet.empty}</p>{/if}
-  {#each here as o (o.id)}{@render card(o)}{/each}
+  {#each here as o (o.id)}<Wording {base} offer={o} {problem} />{/each}
   <form
     class="offer"
     onsubmit={(e) => {
@@ -106,7 +70,7 @@
   <p class="fine">{c.sheet.whole}</p>
   {#if more.length}
     <h3>{c.sheet.more}</h3>
-    {#each more as o (o.id)}{@render card(o)}{/each}
+    {#each more as o (o.id)}<Wording {base} offer={o} {problem} />{/each}
   {/if}
 </div>
 
@@ -152,12 +116,6 @@
   }
   .sheet .say {
     font: 500 21px/1.5 'David', 'Bellefair', serif;
-  }
-  .q {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 124px;
-    gap: 10px;
-    align-items: center;
   }
   .fine {
     font-size: 15px;

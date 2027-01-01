@@ -1,18 +1,17 @@
 <script>
-  // A few answers side by side (or one under the other), one of them chosen. None is chosen in advance.
+  // A few answers side by side, one of them chosen. None is chosen in advance.
   /**
    * @typedef {Object} Props
    * @property {[string, string][]} options value, words
    * @property {string | null | undefined} value
    * @property {(value: string) => void} choose
    * @property {string} label
-   * @property {boolean} [stack]
    */
   /** @type {Props} */
-  let { options, value, choose, label, stack = false } = $props();
+  let { options, value, choose, label } = $props();
 </script>
 
-<div class="pick" class:stack role="group" aria-label={label}>
+<div class="pick" role="group" aria-label={label}>
   {#each options as [v, words] (v)}
     <button type="button" aria-pressed={value === v} onclick={() => choose(v)}>{words}</button>
   {/each}
@@ -42,24 +41,6 @@
   button[aria-pressed='true'] {
     background: #2a1708;
     color: #fff6e2;
-  }
-  .stack {
-    display: grid;
-    gap: 8px;
-    border: 0;
-    border-radius: 0;
-    background: none;
-    overflow: visible;
-  }
-  .stack button {
-    border: 1px solid #6a5130;
-    border-radius: 11px;
-    background: #fff;
-    padding: 8px 14px;
-    text-align: start;
-  }
-  .stack button[aria-pressed='true'] {
-    background: #2a1708;
   }
   button:focus-visible {
     outline: 3px solid #c9a550;

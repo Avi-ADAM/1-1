@@ -2,7 +2,7 @@
   // "And how do you say it?" After the base, and only where 1.0 has an AI for it:
   // the person writes, the AI says beside each line whether it reads the same, and
   // what is marked here is the person's own. It signs, counts and sends nothing.
-  import { DEFENCE_POINTS, POINTS, compareWords, lineOf, tellBase } from '$lib/func/amanaBase.js';
+  import { POINTS, compareWords, lineOf, tellBase } from '$lib/func/amanaBase.js';
   import { fill } from './words.js';
   import Line from './Line.svelte';
   import Pick from './Pick.svelte';
@@ -28,7 +28,7 @@
   let asking = $state.raw(null);
   /** @type {{ rows: Row[], question: string, offer: { kind: 'swap' | 'whole', point: Point, part: string | null, words: string } | null, care: boolean, manual: boolean } | null} */
   let result = $state.raw(null);
-  /** What the person marked: y, n, or d (no, only because of defence). @type {Partial<Record<Point, string>>} */
+  /** What the person marked: y or n. @type {Partial<Record<Point, string>>} */
   let mark = $state({});
   let more = $state('');
   let offerWords = $state('');
@@ -60,7 +60,8 @@
       if (asking !== mine) return;
       result = { rows: r.points, question: r.question, offer: r.offer, care: r.care, manual: false };
       offerWords = r.offer?.words ?? '';
-      // The AI's "same" and "different" are where the marks begin; "defence" is always left open.
+      // The AI's "same" and "different" are where the marks begin. Stopping an attack does not
+      // contradict the line, and still it is the person who says that the line fits.
       mark = Object.fromEntries(r.points.flatMap((p) => (p.stand === 'agree' ? [[p.id, 'y']] : p.stand === 'against' ? [[p.id, 'n']] : [])));
     } catch (e) {
       if (asking !== mine) return;
@@ -87,7 +88,6 @@
 
   let yes = $derived(POINTS.filter((p) => mark[p] === 'y').length);
   let other = $derived(POINTS.filter((p) => mark[p] === 'n'));
-  let defence = $derived(POINTS.filter((p) => mark[p] === 'd'));
   let waits = $derived(!!result?.rows.some((r) => r.stand === 'defence' && !mark[r.id]));
   let heading = $derived(
     yes === POINTS.length
@@ -96,11 +96,9 @@
         ? c.own.differs
         : waits
           ? c.own.is_defence
-          : defence.length
-            ? c.own.only_defence
-            : result?.manual
-              ? c.own.mark
-              : c.own.unclear
+          : result?.manual
+            ? c.own.mark
+            : c.own.unclear
   );
 
   /** @param {() => Promise<void>} step */
@@ -121,7 +119,7 @@
       set(
         await tellBase(base, {
           action: 'no',
-          no: Object.fromEntries([...other.map((p) => [p, { because: 'other' }]), ...defence.map((p) => [p, { because: 'defence' }])])
+          no: Object.fromEntries(other.map((p) => [p, { because: 'other' }]))
         })
       )
     );
@@ -133,12 +131,11 @@
     });
   const show = () =>
     run(async () => {
-      set(await tellBase(base, { action: 'say', words, no: [...other, ...defence] }));
+      set(await tellBase(base, { action: 'say', words, no: other }));
       shown = true;
     });
 
   const YES_NO = /** @type {[string, string][]} */ ([['y', c.no.yes], ['n', c.no.no]]);
-  const THREE = /** @type {[string, string][]} */ ([['y', c.own.opt_yes], ['d', c.own.opt_defence], ['n', c.own.opt_no]]);
 </script>
 
 <svelte:head>
@@ -180,14 +177,8 @@
               {#if r.quote}<q class="hand">{r.quote}</q>{/if}
               <p>{r.why}</p>
             {/if}
-            {#if r.stand === 'defence' || (result.manual && DEFENCE_POINTS.includes(r.id) && (mark[r.id] === 'n' || mark[r.id] === 'd'))}
-              <p>{result.manual ? c.own.fits : c.own.attacked}</p>
-              <Pick stack label={c.points[r.id]} options={THREE} value={mark[r.id]} choose={(v) => (mark[r.id] = v)} />
-              <p class="fine">{c.no.defence_means}</p>
-            {:else}
-              <p>{c.own.fits}</p>
-              <Pick label={c.points[r.id]} options={YES_NO} value={mark[r.id]} choose={(v) => (mark[r.id] = v)} />
-            {/if}
+            <p>{r.stand === 'defence' ? c.own.attacked : c.own.fits}</p>
+            <Pick label={c.points[r.id]} options={YES_NO} value={mark[r.id]} choose={(v) => (mark[r.id] = v)} />
           </div>
         {/each}
 
@@ -214,11 +205,11 @@
 
         <div class="part">
           {#if base.mine.signed}
-            <p>{other.length || defence.length ? c.own.signed_differs : c.own.already}</p>
-            {#if other.length || defence.length}<button type="button" class="link" onclick={withdraw}>{c.signed.withdraw}</button>{/if}
+            <p>{other.length ? c.own.signed_differs : c.own.already}</p>
+            {#if other.length}<button type="button" class="link" onclick={withdraw}>{c.signed.withdraw}</button>{/if}
           {:else if yes === POINTS.length}
             <button type="button" class="big red" onclick={toSign}>{c.own.sign}</button>
-          {:else if other.length || defence.length}
+          {:else if other.length}
             <button type="button" class="ghost" disabled={busy} onclick={log}>{c.own.log}</button>
           {:else}
             <p class="fine">{c.own.nothing}</p>

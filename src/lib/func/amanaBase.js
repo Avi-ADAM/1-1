@@ -9,10 +9,10 @@
  * @typedef {'harm' | 'coerce' | 'consent'} Point
  * @typedef {{ t: string, i: Point, w?: string, s?: 'name' }} Part
  * @typedef {{ id: string, kind: 'swap' | 'drop' | 'add' | 'whole', point: Point, part: string | null, words: string, sameMeaning: boolean, draft?: boolean }} Offer
- * @typedef {{ signed: number, no: number, defence: number, points: Record<Point, { no: number, defence: number }> }} Counts
+ * @typedef {{ signed: number, no: number, points: Record<Point, { no: number }> }} Counts
  * @typedef {{
  *   open: true, text: { id: string, lang: string, parts: Part[], number: number }, counts: Counts,
- *   mine: { signed: { name: string } | null, no: Partial<Record<Point, 'defence' | 'other'>> },
+ *   mine: { signed: { name: string } | null, no: Partial<Record<Point, string>> },
  *   offers: Offer[], sayings: { id: string, words: string, no: Point[] }[], ai: boolean
  * }} Base
  * @typedef {{ open: false, why: 'off' | 'down' | 'lang' }} Closed
@@ -23,8 +23,6 @@ const API = import.meta.env.VITE_AMANA_API || 'https://www.1lev1.com/api/amana';
 
 /** @type {Point[]} */
 export const POINTS = ['harm', 'coerce', 'consent'];
-/** Points where "only because of defending the body" is an answer. @type {Point[]} */
-export const DEFENCE_POINTS = ['harm', 'coerce'];
 /** In a whole line: where the name stands. The same as NAME_SLOT in 1.0's src/lib/amana/base.ts. */
 const NAME_SLOT = '{name}';
 /** Words that can be put differently but not taken out. */
