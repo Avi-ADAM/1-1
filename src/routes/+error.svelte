@@ -19,7 +19,7 @@
 
 <main class="err" {dir}>
   <div class="card">
-    <a class="brand" href={lhref('/')}>1<span>💗</span>1</a>
+    <a class="brand" href={lhref('/')}><img src="/amana-scroll.svg" alt={$t('errors.home')} width="96" height="96" /></a>
 
     <p class="status" aria-label="{$t('errors.code')} {status}">{status}</p>
     <h1>{is404 ? $t('errors.not_found') : $t('errors.error')}</h1>
@@ -62,10 +62,10 @@
     box-shadow: 0 20px 45px -15px rgba(190, 24, 93, 0.25);
   }
   .brand {
-    font-size: 1.6rem;
-    font-weight: 800;
-    color: #be185d;
-    text-decoration: none;
+    display: inline-block;
+  }
+  .brand img {
+    display: block;
   }
   .status {
     margin: 1rem 0 0;

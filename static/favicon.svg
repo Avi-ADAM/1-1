@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- The Amana's scroll, drawn for small sizes: no text lines, a larger heart. The full drawing is /amana-scroll.svg. -->
+  <defs>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B8791A"/><stop offset=".3" stop-color="#FFE9A3"/><stop offset=".55" stop-color="#EDB63A"/><stop offset="1" stop-color="#9A5F10"/>
+    </linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFEFB8"/><stop offset=".5" stop-color="#F8D67A"/><stop offset="1" stop-color="#E7B245"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#1E0B3A"/>
+  <rect x="12" y="12" width="40" height="40" fill="url(#p)"/>
+  <rect x="4" y="6" width="56" height="10" rx="5" fill="url(#r)"/>
+  <rect x="4" y="48" width="56" height="10" rx="5" fill="url(#r)"/>
+  <path transform="translate(32,46) scale(.26)" d="M0,0 C-14,-20 -50,-42 -50,-72 C-50,-92 -35,-102 -22,-102 C-11,-102 -3,-95 0,-86 C3,-95 11,-102 22,-102 C35,-102 50,-92 50,-72 C50,-42 14,-20 0,0 Z" fill="#F0407F"/>
+</svg>
