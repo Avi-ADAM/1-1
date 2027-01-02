@@ -380,7 +380,7 @@
     <div
       class="rounded-2xl bg-gradient-to-br from-pink-600/20 to-purple-600/20 border border-pink-500/30 p-8"
     >
-      <div class="text-4xl mb-4">1💗1</div>
+      <img src="/amana-scroll.svg" alt="" width="112" height="112" class="mx-auto -mt-4 mb-1" />
       <h2 class="text-white font-bold text-2xl mb-2">{content.ctaTitle}</h2>
       <p class="text-white/70 mb-6">{content.ctaText}</p>
       <a
